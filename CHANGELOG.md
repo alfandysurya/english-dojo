@@ -9,5 +9,5 @@
 - Works offline and can be added to the Home Screen.
 - All 30 units are approved: 15 for B1 and 15 for B2, with 600 words, 200 collocations and 30 grammar points.
 - The rules for mastery, reviews, typed answers, lessons, placement, games and streaks.
-- Lesson checks and build,; a unit ships only when it is approved.
+- Lesson checks and build; a unit ships only when it is approved.
 - Progress saved on the device, with backup and restore.
