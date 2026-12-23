@@ -1,0 +1,2732 @@
+{
+  "unit": {
+    "id": "b2-home-and-services",
+    "title": "Home and services",
+    "level": "B2",
+    "order": 15,
+    "topic": "home",
+    "grammar": "g:have-something-done",
+    "lessons": [
+      {
+        "id": "b2-home-and-services-l1",
+        "newItems": [
+          "g:have-something-done"
+        ],
+        "sentences": [
+          "s:b2-home-and-services-001",
+          "s:b2-home-and-services-002",
+          "s:b2-home-and-services-003",
+          "s:b2-home-and-services-004",
+          "s:b2-home-and-services-005",
+          "s:b2-home-and-services-006",
+          "s:b2-home-and-services-007",
+          "s:b2-home-and-services-008",
+          "s:b2-home-and-services-009",
+          "s:b2-home-and-services-010",
+          "s:b2-home-and-services-011",
+          "s:b2-home-and-services-012",
+          "s:b2-home-and-services-013"
+        ]
+      },
+      {
+        "id": "b2-home-and-services-l2",
+        "newItems": [
+          "w:renovate:verb",
+          "w:landlord:noun",
+          "w:tenant:noun",
+          "w:leak:noun",
+          "w:plumber:noun",
+          "c:pay-the-rent",
+          "c:detached-house"
+        ],
+        "sentences": [
+          "s:b2-home-and-services-014",
+          "s:b2-home-and-services-015",
+          "s:b2-home-and-services-016",
+          "s:b2-home-and-services-017",
+          "s:b2-home-and-services-018",
+          "s:b2-home-and-services-019",
+          "s:b2-home-and-services-020",
+          "s:b2-home-and-services-021",
+          "s:b2-home-and-services-022",
+          "s:b2-home-and-services-023",
+          "s:b2-home-and-services-024",
+          "s:b2-home-and-services-025",
+          "s:b2-home-and-services-026",
+          "s:b2-home-and-services-027"
+        ]
+      },
+      {
+        "id": "b2-home-and-services-l3",
+        "newItems": [
+          "w:install:verb",
+          "w:appliance:noun",
+          "w:faulty:adjective",
+          "w:spacious:adjective",
+          "w:decorate:verb",
+          "c:running-water",
+          "c:damage-to"
+        ],
+        "sentences": [
+          "s:b2-home-and-services-028",
+          "s:b2-home-and-services-029",
+          "s:b2-home-and-services-030",
+          "s:b2-home-and-services-031",
+          "s:b2-home-and-services-032",
+          "s:b2-home-and-services-033",
+          "s:b2-home-and-services-034",
+          "s:b2-home-and-services-035",
+          "s:b2-home-and-services-036",
+          "s:b2-home-and-services-037",
+          "s:b2-home-and-services-038",
+          "s:b2-home-and-services-039",
+          "s:b2-home-and-services-040",
+          "s:b2-home-and-services-041"
+        ]
+      },
+      {
+        "id": "b2-home-and-services-l4",
+        "newItems": [
+          "w:maintenance:noun",
+          "w:property:noun",
+          "w:furnished:adjective",
+          "w:insulate:verb",
+          "w:electrician:noun",
+          "c:carry-out-repairs"
+        ],
+        "sentences": [
+          "s:b2-home-and-services-042",
+          "s:b2-home-and-services-043",
+          "s:b2-home-and-services-044",
+          "s:b2-home-and-services-045",
+          "s:b2-home-and-services-046",
+          "s:b2-home-and-services-047",
+          "s:b2-home-and-services-048",
+          "s:b2-home-and-services-049",
+          "s:b2-home-and-services-050",
+          "s:b2-home-and-services-051",
+          "s:b2-home-and-services-052",
+          "s:b2-home-and-services-053"
+        ]
+      },
+      {
+        "id": "b2-home-and-services-l5",
+        "newItems": [
+          "w:cramped:adjective",
+          "w:deposit:noun",
+          "w:neglect:verb",
+          "w:utility:noun",
+          "w:lend-a-hand:phrase",
+          "c:clean-thoroughly"
+        ],
+        "sentences": [
+          "s:b2-home-and-services-054",
+          "s:b2-home-and-services-055",
+          "s:b2-home-and-services-056",
+          "s:b2-home-and-services-057",
+          "s:b2-home-and-services-058",
+          "s:b2-home-and-services-059",
+          "s:b2-home-and-services-060",
+          "s:b2-home-and-services-061",
+          "s:b2-home-and-services-062",
+          "s:b2-home-and-services-063",
+          "s:b2-home-and-services-064",
+          "s:b2-home-and-services-065"
+        ]
+      },
+      {
+        "id": "b2-home-and-services-l6",
+        "newItems": [],
+        "sentences": [
+          "s:b2-home-and-services-014",
+          "s:b2-home-and-services-018",
+          "s:b2-home-and-services-025",
+          "s:b2-home-and-services-030",
+          "s:b2-home-and-services-036",
+          "s:b2-home-and-services-041",
+          "s:b2-home-and-services-046",
+          "s:b2-home-and-services-053",
+          "s:b2-home-and-services-058",
+          "s:b2-science-and-research-054",
+          "s:b2-making-decisions-018",
+          "s:b2-social-media-and-communication-032"
+        ]
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g:have-something-done",
+      "level": "B2",
+      "topic": "home",
+      "tags": [
+        "task1",
+        "task2",
+        "speaking"
+      ],
+      "source": "Grammar list in the PRD; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "grammar",
+      "title": "Have something done",
+      "rule": "Use it when another person does a job for you.",
+      "form": "have + object + V3",
+      "area": "passive",
+      "mistake": {
+        "wrong": "I cut my hair at the salon.",
+        "right": "I had my hair cut at the salon.",
+        "why": "Another person did it, so use have + object + V3."
+      },
+      "examples": [
+        "s:b2-home-and-services-001",
+        "s:b2-home-and-services-002",
+        "s:b2-home-and-services-003"
+      ],
+      "practice": [
+        "s:b2-home-and-services-004",
+        "s:b2-home-and-services-005",
+        "s:b2-home-and-services-006",
+        "s:b2-home-and-services-007",
+        "s:b2-home-and-services-008",
+        "s:b2-home-and-services-009",
+        "s:b2-home-and-services-010",
+        "s:b2-home-and-services-011",
+        "s:b2-home-and-services-012",
+        "s:b2-home-and-services-013",
+        "s:b2-home-and-services-014",
+        "s:b2-home-and-services-016",
+        "s:b2-home-and-services-018",
+        "s:b2-home-and-services-020",
+        "s:b2-home-and-services-022",
+        "s:b2-home-and-services-025",
+        "s:b2-home-and-services-027",
+        "s:b2-home-and-services-028",
+        "s:b2-home-and-services-030",
+        "s:b2-home-and-services-032",
+        "s:b2-home-and-services-034",
+        "s:b2-home-and-services-036",
+        "s:b2-home-and-services-039",
+        "s:b2-home-and-services-041",
+        "s:b2-home-and-services-042",
+        "s:b2-home-and-services-044",
+        "s:b2-home-and-services-046",
+        "s:b2-home-and-services-048",
+        "s:b2-home-and-services-050",
+        "s:b2-home-and-services-053",
+        "s:b2-home-and-services-054",
+        "s:b2-home-and-services-056",
+        "s:b2-home-and-services-058",
+        "s:b2-home-and-services-060",
+        "s:b2-home-and-services-062",
+        "s:b2-home-and-services-065"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "id": "w:renovate:verb",
+      "level": "B2",
+      "topic": "home",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "renovate",
+      "type": "verb",
+      "meaning": "to repair an old building so that it is in good condition",
+      "verb": {
+        "v1": "renovate",
+        "v2": [
+          "renovated"
+        ],
+        "v3": [
+          "renovated"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "renovate"
+      ],
+      "synonyms": [
+        {
+          "text": "restore"
+        },
+        {
+          "text": "do up",
+          "note": "informal"
+        }
+      ],
+      "family": [
+        "renovation"
+      ],
+      "examples": [
+        "s:b2-home-and-services-014",
+        "s:b2-home-and-services-015"
+      ]
+    },
+    {
+      "id": "w:landlord:noun",
+      "level": "B2",
+      "topic": "home",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "landlord",
+      "type": "noun",
+      "meaning": "a person who owns a home and lets others live there for money",
+      "spellings": [
+        "landlord"
+      ],
+      "synonyms": [
+        {
+          "text": "property owner"
+        }
+      ],
+      "family": [
+        "landlady"
+      ],
+      "examples": [
+        "s:b2-home-and-services-016",
+        "s:b2-home-and-services-017"
+      ]
+    },
+    {
+      "id": "w:tenant:noun",
+      "level": "B2",
+      "topic": "home",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "tenant",
+      "type": "noun",
+      "meaning": "a person who pays to live in a home",
+      "spellings": [
+        "tenant"
+      ],
+      "synonyms": [
+        {
+          "text": "renter"
+        },
+        {
+          "text": "occupant"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-home-and-services-018",
+        "s:b2-home-and-services-019"
+      ]
+    },
+    {
+      "id": "w:leak:noun",
+      "level": "B2",
+      "topic": "home",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "leak",
+      "type": "noun",
+      "meaning": "a hole that lets water or gas get out",
+      "spellings": [
+        "leak"
+      ],
+      "synonyms": [
+        {
+          "text": "hole"
+        },
+        {
+          "text": "escape of water"
+        }
+      ],
+      "family": [
+        "leak (verb)",
+        "leaky"
+      ],
+      "examples": [
+        "s:b2-home-and-services-020",
+        "s:b2-home-and-services-021"
+      ]
+    },
+    {
+      "id": "w:plumber:noun",
+      "level": "B2",
+      "topic": "home",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "plumber",
+      "type": "noun",
+      "meaning": "a person who repairs water pipes",
+      "spellings": [
+        "plumber"
+      ],
+      "synonyms": [
+        {
+          "text": "pipe repairer"
+        }
+      ],
+      "family": [
+        "plumbing"
+      ],
+      "examples": [
+        "s:b2-home-and-services-022",
+        "s:b2-home-and-services-023"
+      ]
+    },
+    {
+      "id": "w:install:verb",
+      "level": "B2",
+      "topic": "home",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "install",
+      "type": "verb",
+      "meaning": "to put a machine in place so that it can be used",
+      "verb": {
+        "v1": "install",
+        "v2": [
+          "installed"
+        ],
+        "v3": [
+          "installed"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "install"
+      ],
+      "synonyms": [
+        {
+          "text": "fit"
+        },
+        {
+          "text": "put in"
+        }
+      ],
+      "family": [
+        "installation"
+      ],
+      "examples": [
+        "s:b2-home-and-services-028",
+        "s:b2-home-and-services-029"
+      ]
+    },
+    {
+      "id": "w:appliance:noun",
+      "level": "B2",
+      "topic": "home",
+      "tags": [
+        "task2"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "appliance",
+      "type": "noun",
+      "meaning": "a machine used in the home, such as a fridge",
+      "spellings": [
+        "appliance"
+      ],
+      "synonyms": [
+        {
+          "text": "household machine"
+        },
+        {
+          "text": "device"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-home-and-services-030",
+        "s:b2-home-and-services-031"
+      ]
+    },
+    {
+      "id": "w:faulty:adjective",
+      "level": "B2",
+      "topic": "home",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "faulty",
+      "type": "adjective",
+      "meaning": "not working or not made correctly",
+      "spellings": [
+        "faulty"
+      ],
+      "synonyms": [
+        {
+          "text": "broken"
+        },
+        {
+          "text": "defective"
+        }
+      ],
+      "family": [
+        "fault"
+      ],
+      "examples": [
+        "s:b2-home-and-services-032",
+        "s:b2-home-and-services-033"
+      ]
+    },
+    {
+      "id": "w:spacious:adjective",
+      "level": "B2",
+      "topic": "home",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "spacious",
+      "type": "adjective",
+      "meaning": "with a lot of space",
+      "spellings": [
+        "spacious"
+      ],
+      "synonyms": [
+        {
+          "text": "roomy"
+        },
+        {
+          "text": "large"
+        }
+      ],
+      "family": [
+        "space"
+      ],
+      "examples": [
+        "s:b2-home-and-services-034",
+        "s:b2-home-and-services-035"
+      ]
+    },
+    {
+      "id": "w:decorate:verb",
+      "level": "B2",
+      "topic": "home",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "decorate",
+      "type": "verb",
+      "meaning": "to make a room look nice, for example with paint",
+      "verb": {
+        "v1": "decorate",
+        "v2": [
+          "decorated"
+        ],
+        "v3": [
+          "decorated"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "decorate"
+      ],
+      "synonyms": [
+        {
+          "text": "paint"
+        },
+        {
+          "text": "do up",
+          "note": "informal"
+        }
+      ],
+      "family": [
+        "decoration",
+        "decorator",
+        "decorative"
+      ],
+      "examples": [
+        "s:b2-home-and-services-036",
+        "s:b2-home-and-services-037"
+      ]
+    },
+    {
+      "id": "w:maintenance:noun",
+      "level": "B2",
+      "topic": "home",
+      "tags": [
+        "task2"
+      ],
+      "source": "Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "maintenance",
+      "type": "noun",
+      "meaning": "the work needed to keep something in good condition",
+      "spellings": [
+        "maintenance"
+      ],
+      "synonyms": [
+        {
+          "text": "repairs"
+        },
+        {
+          "text": "upkeep"
+        }
+      ],
+      "family": [
+        "maintain"
+      ],
+      "examples": [
+        "s:b2-home-and-services-042",
+        "s:b2-home-and-services-043"
+      ]
+    },
+    {
+      "id": "w:property:noun",
+      "level": "B2",
+      "topic": "home",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "property",
+      "type": "noun",
+      "meaning": "a building or land that someone owns",
+      "spellings": [
+        "property"
+      ],
+      "synonyms": [
+        {
+          "text": "building"
+        },
+        {
+          "text": "real estate"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-home-and-services-044",
+        "s:b2-home-and-services-045"
+      ]
+    },
+    {
+      "id": "w:furnished:adjective",
+      "level": "B2",
+      "topic": "home",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "furnished",
+      "type": "adjective",
+      "meaning": "rented with furniture already in it",
+      "spellings": [
+        "furnished"
+      ],
+      "synonyms": [
+        {
+          "text": "with furniture"
+        }
+      ],
+      "family": [
+        "furnish",
+        "furniture",
+        "unfurnished"
+      ],
+      "examples": [
+        "s:b2-home-and-services-046",
+        "s:b2-home-and-services-047"
+      ]
+    },
+    {
+      "id": "w:insulate:verb",
+      "level": "B2",
+      "topic": "home",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "insulate",
+      "type": "verb",
+      "meaning": "to cover something to keep heat in",
+      "verb": {
+        "v1": "insulate",
+        "v2": [
+          "insulated"
+        ],
+        "v3": [
+          "insulated"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "insulate"
+      ],
+      "synonyms": [
+        {
+          "text": "protect from cold"
+        }
+      ],
+      "family": [
+        "insulation"
+      ],
+      "examples": [
+        "s:b2-home-and-services-048",
+        "s:b2-home-and-services-049"
+      ]
+    },
+    {
+      "id": "w:electrician:noun",
+      "level": "B2",
+      "topic": "home",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "electrician",
+      "type": "noun",
+      "meaning": "a person who repairs electric things in buildings",
+      "spellings": [
+        "electrician"
+      ],
+      "synonyms": [
+        {
+          "text": "electrical engineer"
+        }
+      ],
+      "family": [
+        "electric",
+        "electrical",
+        "electricity"
+      ],
+      "examples": [
+        "s:b2-home-and-services-050",
+        "s:b2-home-and-services-051"
+      ]
+    },
+    {
+      "id": "w:cramped:adjective",
+      "level": "B2",
+      "topic": "home",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "cramped",
+      "type": "adjective",
+      "meaning": "too small, with not enough space",
+      "spellings": [
+        "cramped"
+      ],
+      "synonyms": [
+        {
+          "text": "tiny"
+        },
+        {
+          "text": "confined"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-home-and-services-054",
+        "s:b2-home-and-services-055"
+      ]
+    },
+    {
+      "id": "w:deposit:noun",
+      "level": "B2",
+      "topic": "home",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "deposit",
+      "type": "noun",
+      "meaning": "money you pay first and may get back later",
+      "spellings": [
+        "deposit"
+      ],
+      "synonyms": [
+        {
+          "text": "down payment"
+        },
+        {
+          "text": "security money"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-home-and-services-056",
+        "s:b2-home-and-services-057"
+      ]
+    },
+    {
+      "id": "w:neglect:verb",
+      "level": "B2",
+      "topic": "home",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "neglect",
+      "type": "verb",
+      "meaning": "to not take care of something",
+      "verb": {
+        "v1": "neglect",
+        "v2": [
+          "neglected"
+        ],
+        "v3": [
+          "neglected"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "neglect"
+      ],
+      "synonyms": [
+        {
+          "text": "fail to look after"
+        },
+        {
+          "text": "ignore"
+        }
+      ],
+      "family": [
+        "neglect (noun)",
+        "neglected"
+      ],
+      "examples": [
+        "s:b2-home-and-services-058",
+        "s:b2-home-and-services-059"
+      ]
+    },
+    {
+      "id": "w:utility:noun",
+      "level": "B2",
+      "topic": "home",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "utility",
+      "type": "noun",
+      "meaning": "a service such as gas, water or electricity",
+      "spellings": [
+        "utility"
+      ],
+      "synonyms": [
+        {
+          "text": "public service"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-home-and-services-060",
+        "s:b2-home-and-services-061"
+      ]
+    },
+    {
+      "id": "w:lend-a-hand:phrase",
+      "level": "B2",
+      "topic": "home",
+      "tags": [
+        "speaking",
+        "idiom"
+      ],
+      "source": "IDIOMS FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "lend a hand",
+      "type": "phrase",
+      "meaning": "to help someone",
+      "spellings": [
+        "lend a hand"
+      ],
+      "synonyms": [
+        {
+          "text": "help"
+        },
+        {
+          "text": "give a hand"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-home-and-services-062",
+        "s:b2-home-and-services-063"
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "id": "c:pay-the-rent",
+      "level": "B2",
+      "topic": "home",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "pay the rent",
+      "meaning": "to give money to live in a home",
+      "gap": "pay",
+      "accepted": [],
+      "wrongPartners": [
+        "buy",
+        "do",
+        "make"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b2-home-and-services-024",
+        "s:b2-home-and-services-025"
+      ]
+    },
+    {
+      "id": "c:detached-house",
+      "level": "B2",
+      "topic": "home",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "detached house",
+      "meaning": "a house that is not joined to another house",
+      "gap": "detached",
+      "accepted": [],
+      "wrongPartners": [
+        "alone",
+        "lonely",
+        "separated"
+      ],
+      "pattern": "adj+noun",
+      "examples": [
+        "s:b2-home-and-services-026",
+        "s:b2-home-and-services-027"
+      ]
+    },
+    {
+      "id": "c:running-water",
+      "level": "B2",
+      "topic": "home",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "running water",
+      "meaning": "water that comes through pipes into a building",
+      "gap": "running",
+      "accepted": [],
+      "wrongPartners": [
+        "walking",
+        "moving",
+        "going"
+      ],
+      "pattern": "adj+noun",
+      "examples": [
+        "s:b2-home-and-services-038",
+        "s:b2-home-and-services-039"
+      ]
+    },
+    {
+      "id": "c:damage-to",
+      "level": "B2",
+      "topic": "home",
+      "tags": [
+        "task2"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "damage to",
+      "meaning": "harm done to something",
+      "gap": "to",
+      "accepted": [],
+      "wrongPartners": [
+        "of",
+        "at",
+        "for"
+      ],
+      "pattern": "noun+prep",
+      "examples": [
+        "s:b2-home-and-services-040",
+        "s:b2-home-and-services-041"
+      ]
+    },
+    {
+      "id": "c:carry-out-repairs",
+      "level": "B2",
+      "topic": "home",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "carry out repairs",
+      "meaning": "to repair something",
+      "gap": "carry out",
+      "accepted": [
+        "do",
+        "make"
+      ],
+      "wrongPartners": [
+        "put on",
+        "take up",
+        "give out"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b2-home-and-services-052",
+        "s:b2-home-and-services-053"
+      ]
+    },
+    {
+      "id": "c:clean-thoroughly",
+      "level": "B2",
+      "topic": "home",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "clean thoroughly",
+      "meaning": "to clean every part very well",
+      "gap": "thoroughly",
+      "accepted": [
+        "completely",
+        "carefully"
+      ],
+      "wrongPartners": [
+        "fully",
+        "highly",
+        "entirely"
+      ],
+      "pattern": "verb+adv",
+      "examples": [
+        "s:b2-home-and-services-064",
+        "s:b2-home-and-services-065"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s:b2-home-and-services-001",
+      "text": "I had my car washed yesterday.",
+      "grammar": "g:have-something-done",
+      "uses": [
+        "g:have-something-done"
+      ],
+      "blanks": [
+        {
+          "item": "g:have-something-done",
+          "answer": "washed",
+          "accepted": [],
+          "cue": "(wash)",
+          "wrong": [
+            "wash",
+            "washing",
+            "to wash"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-002",
+      "text": "She is having her house painted.",
+      "grammar": "g:have-something-done",
+      "uses": [
+        "g:have-something-done"
+      ],
+      "blanks": [
+        {
+          "item": "g:have-something-done",
+          "answer": "painted",
+          "accepted": [],
+          "cue": "(paint)",
+          "wrong": [
+            "paint",
+            "painting",
+            "to paint"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-003",
+      "text": "We need to have the roof repaired.",
+      "grammar": "g:have-something-done",
+      "uses": [
+        "g:have-something-done"
+      ],
+      "blanks": [
+        {
+          "item": "g:have-something-done",
+          "answer": "repaired",
+          "accepted": [],
+          "cue": "(repair)",
+          "wrong": [
+            "repair",
+            "repairing",
+            "to repair"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-004",
+      "text": "He had his shoes cleaned at the station.",
+      "grammar": "g:have-something-done",
+      "uses": [
+        "g:have-something-done"
+      ],
+      "blanks": [
+        {
+          "item": "g:have-something-done",
+          "answer": "cleaned",
+          "accepted": [],
+          "cue": "(clean)",
+          "wrong": [
+            "clean",
+            "cleaning",
+            "to clean"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-005",
+      "text": "I have my eyes tested every year.",
+      "grammar": "g:have-something-done",
+      "uses": [
+        "g:have-something-done"
+      ],
+      "blanks": [
+        {
+          "item": "g:have-something-done",
+          "answer": "tested",
+          "accepted": [],
+          "cue": "(test)",
+          "wrong": [
+            "test",
+            "testing",
+            "to test"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-006",
+      "text": "They had their photo taken by a friend.",
+      "grammar": "g:have-something-done",
+      "uses": [
+        "g:have-something-done"
+      ],
+      "blanks": [
+        {
+          "item": "g:have-something-done",
+          "answer": "taken",
+          "accepted": [],
+          "cue": "(take)",
+          "wrong": [
+            "take",
+            "taking",
+            "to take"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-007",
+      "text": "She has her food brought to the house.",
+      "grammar": "g:have-something-done",
+      "uses": [
+        "g:have-something-done"
+      ],
+      "blanks": [
+        {
+          "item": "g:have-something-done",
+          "answer": "brought",
+          "accepted": [],
+          "cue": "(bring)",
+          "wrong": [
+            "bring",
+            "bringing",
+            "to bring"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-008",
+      "text": "We had a new door made last month.",
+      "grammar": "g:have-something-done",
+      "uses": [
+        "g:have-something-done"
+      ],
+      "blanks": [
+        {
+          "item": "g:have-something-done",
+          "answer": "made",
+          "accepted": [],
+          "cue": "(make)",
+          "wrong": [
+            "make",
+            "making",
+            "to make"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-009",
+      "text": "He is having his computer checked today.",
+      "grammar": "g:have-something-done",
+      "uses": [
+        "g:have-something-done"
+      ],
+      "blanks": [
+        {
+          "item": "g:have-something-done",
+          "answer": "checked",
+          "accepted": [],
+          "cue": "(check)",
+          "wrong": [
+            "check",
+            "checking",
+            "to check"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-010",
+      "text": "I want to have this coat cleaned.",
+      "grammar": "g:have-something-done",
+      "uses": [
+        "g:have-something-done"
+      ],
+      "blanks": [
+        {
+          "item": "g:have-something-done",
+          "answer": "cleaned",
+          "accepted": [],
+          "cue": "(clean)",
+          "wrong": [
+            "clean",
+            "cleaning",
+            "to clean"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-011",
+      "text": "You should have your bike fixed.",
+      "grammar": "g:have-something-done",
+      "uses": [
+        "g:have-something-done"
+      ],
+      "blanks": [
+        {
+          "item": "g:have-something-done",
+          "answer": "fixed",
+          "accepted": [],
+          "cue": "(fix)",
+          "wrong": [
+            "fix",
+            "fixing",
+            "to fix"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-012",
+      "text": "They are having a pool built.",
+      "grammar": "g:have-something-done",
+      "uses": [
+        "g:have-something-done"
+      ],
+      "blanks": [
+        {
+          "item": "g:have-something-done",
+          "answer": "built",
+          "accepted": [],
+          "cue": "(build)",
+          "wrong": [
+            "build",
+            "building",
+            "to build"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-013",
+      "text": "My aunt had her dress made in Paris.",
+      "grammar": "g:have-something-done",
+      "uses": [
+        "g:have-something-done"
+      ],
+      "blanks": [
+        {
+          "item": "g:have-something-done",
+          "answer": "made",
+          "accepted": [],
+          "cue": "(make)",
+          "wrong": [
+            "make",
+            "making",
+            "to make"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-014",
+      "text": "They had the old farmhouse renovated.",
+      "grammar": "g:have-something-done",
+      "uses": [
+        "g:have-something-done",
+        "w:renovate:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:renovate:verb",
+          "answer": "renovated",
+          "accepted": [],
+          "cue": "(repair an old building)",
+          "wrong": [
+            "sold",
+            "destroyed",
+            "rented"
+          ]
+        },
+        {
+          "item": "g:have-something-done",
+          "answer": "renovated",
+          "accepted": [],
+          "cue": "(renovate)",
+          "wrong": [
+            "renovate",
+            "renovating",
+            "to renovate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-015",
+      "text": "We plan to renovate the kitchen.",
+      "uses": [
+        "w:renovate:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:renovate:verb",
+          "answer": "renovate",
+          "accepted": [],
+          "cue": "(repair an old building)",
+          "wrong": [
+            "sell",
+            "destroy",
+            "rent"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-016",
+      "text": "My landlord had the windows changed.",
+      "grammar": "g:have-something-done",
+      "uses": [
+        "g:have-something-done",
+        "w:landlord:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:landlord:noun",
+          "answer": "landlord",
+          "accepted": [],
+          "cue": "(the owner of a rented home)",
+          "wrong": [
+            "guest",
+            "neighbour",
+            "builder"
+          ]
+        },
+        {
+          "item": "g:have-something-done",
+          "answer": "changed",
+          "accepted": [],
+          "cue": "(change)",
+          "wrong": [
+            "change",
+            "changing",
+            "to change"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-017",
+      "text": "The landlord wants more rent.",
+      "uses": [
+        "w:landlord:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:landlord:noun",
+          "answer": "landlord",
+          "accepted": [],
+          "cue": "(the owner of a rented home)",
+          "wrong": [
+            "guest",
+            "neighbour",
+            "builder"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-018",
+      "text": "The tenant had her carpets cleaned.",
+      "grammar": "g:have-something-done",
+      "uses": [
+        "g:have-something-done",
+        "w:tenant:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:tenant:noun",
+          "answer": "tenant",
+          "accepted": [],
+          "cue": "(a person who pays rent)",
+          "wrong": [
+            "owner",
+            "builder",
+            "cleaner"
+          ]
+        },
+        {
+          "item": "g:have-something-done",
+          "answer": "cleaned",
+          "accepted": [],
+          "cue": "(clean)",
+          "wrong": [
+            "clean",
+            "cleaning",
+            "to clean"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-019",
+      "text": "The new tenant moved in on Monday.",
+      "uses": [
+        "w:tenant:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:tenant:noun",
+          "answer": "tenant",
+          "accepted": [],
+          "cue": "(a person who pays rent)",
+          "wrong": [
+            "owner",
+            "builder",
+            "cleaner"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-020",
+      "text": "We had the leak fixed on Sunday.",
+      "grammar": "g:have-something-done",
+      "uses": [
+        "g:have-something-done",
+        "w:leak:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:leak:noun",
+          "answer": "leak",
+          "accepted": [],
+          "cue": "(water getting out through a hole)",
+          "wrong": [
+            "smell",
+            "noise",
+            "wall"
+          ]
+        },
+        {
+          "item": "g:have-something-done",
+          "answer": "fixed",
+          "accepted": [],
+          "cue": "(fix)",
+          "wrong": [
+            "fix",
+            "fixing",
+            "to fix"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-021",
+      "text": "There is a leak under the sink.",
+      "uses": [
+        "w:leak:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:leak:noun",
+          "answer": "leak",
+          "accepted": [],
+          "cue": "(water getting out through a hole)",
+          "wrong": [
+            "smell",
+            "noise",
+            "wall"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-022",
+      "text": "We called a plumber and had the pipe replaced.",
+      "grammar": "g:have-something-done",
+      "uses": [
+        "g:have-something-done",
+        "w:replace:verb",
+        "w:plumber:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:plumber:noun",
+          "answer": "plumber",
+          "accepted": [],
+          "cue": "(a person who repairs water pipes)",
+          "wrong": [
+            "gardener",
+            "painter",
+            "baker"
+          ]
+        },
+        {
+          "item": "g:have-something-done",
+          "answer": "replaced",
+          "accepted": [],
+          "cue": "(replace)",
+          "wrong": [
+            "replace",
+            "replacing",
+            "to replace"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-023",
+      "text": "The plumber came at eight o’clock.",
+      "uses": [
+        "w:plumber:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:plumber:noun",
+          "answer": "plumber",
+          "accepted": [],
+          "cue": "(a person who repairs water pipes)",
+          "wrong": [
+            "gardener",
+            "painter",
+            "baker"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-024",
+      "text": "I pay the rent on the first day of the month.",
+      "uses": [
+        "c:pay-the-rent"
+      ],
+      "blanks": [
+        {
+          "item": "c:pay-the-rent",
+          "answer": "pay",
+          "accepted": [],
+          "cue": "(give money for)",
+          "wrong": [
+            "buy",
+            "do",
+            "make"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-025",
+      "text": "He had his salary stopped, so he could not pay the rent.",
+      "grammar": "g:have-something-done",
+      "uses": [
+        "g:have-something-done",
+        "c:pay-the-rent"
+      ],
+      "blanks": [
+        {
+          "item": "c:pay-the-rent",
+          "answer": "pay",
+          "accepted": [],
+          "cue": "(give money for)",
+          "wrong": [
+            "buy",
+            "do",
+            "make"
+          ]
+        },
+        {
+          "item": "g:have-something-done",
+          "answer": "stopped",
+          "accepted": [],
+          "cue": "(stop)",
+          "wrong": [
+            "stop",
+            "stopping",
+            "to stop"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-026",
+      "text": "They live in a detached house with a big garden.",
+      "uses": [
+        "c:detached-house"
+      ],
+      "blanks": [
+        {
+          "item": "c:detached-house",
+          "answer": "detached",
+          "accepted": [],
+          "cue": "(not joined to another)",
+          "wrong": [
+            "alone",
+            "lonely",
+            "separated"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-027",
+      "text": "She had a detached house built near the lake.",
+      "grammar": "g:have-something-done",
+      "uses": [
+        "g:have-something-done",
+        "c:detached-house"
+      ],
+      "blanks": [
+        {
+          "item": "c:detached-house",
+          "answer": "detached",
+          "accepted": [],
+          "cue": "(not joined to another)",
+          "wrong": [
+            "alone",
+            "lonely",
+            "separated"
+          ]
+        },
+        {
+          "item": "g:have-something-done",
+          "answer": "built",
+          "accepted": [],
+          "cue": "(build)",
+          "wrong": [
+            "build",
+            "building",
+            "to build"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-028",
+      "text": "We had a new heater installed.",
+      "grammar": "g:have-something-done",
+      "uses": [
+        "g:have-something-done",
+        "w:install:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:install:verb",
+          "answer": "installed",
+          "accepted": [],
+          "cue": "(put in place and ready to use)",
+          "wrong": [
+            "removed",
+            "borrowed",
+            "designed"
+          ]
+        },
+        {
+          "item": "g:have-something-done",
+          "answer": "installed",
+          "accepted": [],
+          "cue": "(install)",
+          "wrong": [
+            "install",
+            "installing",
+            "to install"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-029",
+      "text": "He installed a lock on the door.",
+      "uses": [
+        "w:install:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:install:verb",
+          "answer": "installed",
+          "accepted": [],
+          "cue": "(put in place and ready to use)",
+          "wrong": [
+            "removed",
+            "borrowed",
+            "designed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-030",
+      "text": "I had every appliance checked before I moved in.",
+      "grammar": "g:have-something-done",
+      "uses": [
+        "g:have-something-done",
+        "w:appliance:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:appliance:noun",
+          "answer": "appliance",
+          "accepted": [],
+          "cue": "(a machine used in the home)",
+          "wrong": [
+            "furniture",
+            "curtain",
+            "carpet"
+          ]
+        },
+        {
+          "item": "g:have-something-done",
+          "answer": "checked",
+          "accepted": [],
+          "cue": "(check)",
+          "wrong": [
+            "check",
+            "checking",
+            "to check"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-031",
+      "text": "The kitchen has every appliance you need.",
+      "uses": [
+        "w:appliance:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:appliance:noun",
+          "answer": "appliance",
+          "accepted": [],
+          "cue": "(a machine used in the home)",
+          "wrong": [
+            "furniture",
+            "curtain",
+            "carpet"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-032",
+      "text": "She had the faulty lamp repaired.",
+      "grammar": "g:have-something-done",
+      "uses": [
+        "g:have-something-done",
+        "w:faulty:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:faulty:adjective",
+          "answer": "faulty",
+          "accepted": [],
+          "cue": "(not working correctly)",
+          "wrong": [
+            "modern",
+            "spare",
+            "safe"
+          ]
+        },
+        {
+          "item": "g:have-something-done",
+          "answer": "repaired",
+          "accepted": [],
+          "cue": "(repair)",
+          "wrong": [
+            "repair",
+            "repairing",
+            "to repair"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-033",
+      "text": "The fire was caused by a faulty heater.",
+      "uses": [
+        "w:faulty:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:faulty:adjective",
+          "answer": "faulty",
+          "accepted": [],
+          "cue": "(not working correctly)",
+          "wrong": [
+            "modern",
+            "spare",
+            "safe"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-034",
+      "text": "They had the room made more spacious.",
+      "grammar": "g:have-something-done",
+      "uses": [
+        "g:have-something-done",
+        "w:spacious:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:spacious:adjective",
+          "answer": "spacious",
+          "accepted": [],
+          "cue": "(with a lot of space)",
+          "wrong": [
+            "tiny",
+            "dark",
+            "noisy"
+          ]
+        },
+        {
+          "item": "g:have-something-done",
+          "answer": "made",
+          "accepted": [],
+          "cue": "(make)",
+          "wrong": [
+            "make",
+            "making",
+            "to make"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-035",
+      "text": "The flat is spacious and full of light.",
+      "uses": [
+        "w:spacious:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:spacious:adjective",
+          "answer": "spacious",
+          "accepted": [],
+          "cue": "(with a lot of space)",
+          "wrong": [
+            "tiny",
+            "dark",
+            "noisy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-036",
+      "text": "I am having my bedroom decorated.",
+      "grammar": "g:have-something-done",
+      "uses": [
+        "g:have-something-done",
+        "w:decorate:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:decorate:verb",
+          "answer": "decorated",
+          "accepted": [],
+          "cue": "(make a room look nice)",
+          "wrong": [
+            "emptied",
+            "locked",
+            "measured"
+          ]
+        },
+        {
+          "item": "g:have-something-done",
+          "answer": "decorated",
+          "accepted": [],
+          "cue": "(decorate)",
+          "wrong": [
+            "decorate",
+            "decorating",
+            "to decorate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-037",
+      "text": "We decorated the hall in blue.",
+      "uses": [
+        "w:decorate:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:decorate:verb",
+          "answer": "decorated",
+          "accepted": [],
+          "cue": "(make a room look nice)",
+          "wrong": [
+            "emptied",
+            "locked",
+            "measured"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-038",
+      "text": "Some homes in the village have no running water.",
+      "uses": [
+        "w:village:noun",
+        "c:running-water"
+      ],
+      "blanks": [
+        {
+          "item": "c:running-water",
+          "answer": "running",
+          "accepted": [],
+          "cue": "(coming through pipes)",
+          "wrong": [
+            "walking",
+            "moving",
+            "going"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-039",
+      "text": "They had running water put into the house.",
+      "grammar": "g:have-something-done",
+      "uses": [
+        "g:have-something-done",
+        "c:running-water"
+      ],
+      "blanks": [
+        {
+          "item": "c:running-water",
+          "answer": "running",
+          "accepted": [],
+          "cue": "(coming through pipes)",
+          "wrong": [
+            "walking",
+            "moving",
+            "going"
+          ]
+        },
+        {
+          "item": "g:have-something-done",
+          "answer": "put",
+          "accepted": [],
+          "cue": "(put)",
+          "wrong": [
+            "putted",
+            "putting",
+            "to put"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-040",
+      "text": "The storm caused damage to many homes.",
+      "uses": [
+        "w:storm:noun",
+        "c:cause-damage",
+        "c:damage-to"
+      ],
+      "blanks": [
+        {
+          "item": "c:damage-to",
+          "answer": "to",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "of",
+            "at",
+            "for"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-041",
+      "text": "We had the damage to the roof repaired.",
+      "grammar": "g:have-something-done",
+      "uses": [
+        "g:have-something-done",
+        "c:damage-to"
+      ],
+      "blanks": [
+        {
+          "item": "c:damage-to",
+          "answer": "to",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "of",
+            "at",
+            "for"
+          ]
+        },
+        {
+          "item": "g:have-something-done",
+          "answer": "repaired",
+          "accepted": [],
+          "cue": "(repair)",
+          "wrong": [
+            "repair",
+            "repairing",
+            "to repair"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-042",
+      "text": "The owner has the maintenance done every spring.",
+      "grammar": "g:have-something-done",
+      "uses": [
+        "g:have-something-done",
+        "w:maintenance:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:maintenance:noun",
+          "answer": "maintenance",
+          "accepted": [],
+          "cue": "(work to keep things in good condition)",
+          "wrong": [
+            "decoration",
+            "rent",
+            "design"
+          ]
+        },
+        {
+          "item": "g:have-something-done",
+          "answer": "done",
+          "accepted": [],
+          "cue": "(do)",
+          "wrong": [
+            "do",
+            "doing",
+            "to do"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-043",
+      "text": "Old houses need a lot of maintenance.",
+      "uses": [
+        "w:maintenance:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:maintenance:noun",
+          "answer": "maintenance",
+          "accepted": [],
+          "cue": "(work to keep things in good condition)",
+          "wrong": [
+            "decoration",
+            "rent",
+            "design"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-044",
+      "text": "He had the property valued before he sold it.",
+      "grammar": "g:have-something-done",
+      "uses": [
+        "g:have-something-done",
+        "w:property:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:property:noun",
+          "answer": "property",
+          "accepted": [],
+          "cue": "(a building or land that you own)",
+          "wrong": [
+            "furniture",
+            "garden tool",
+            "salary"
+          ]
+        },
+        {
+          "item": "g:have-something-done",
+          "answer": "valued",
+          "accepted": [],
+          "cue": "(value, for the price)",
+          "wrong": [
+            "value",
+            "valuing",
+            "to value"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-045",
+      "text": "She owns a property in Spain.",
+      "uses": [
+        "w:property:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:property:noun",
+          "answer": "property",
+          "accepted": [],
+          "cue": "(a building or land that you own)",
+          "wrong": [
+            "furniture",
+            "garden tool",
+            "salary"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-046",
+      "text": "She rented a furnished flat and had the walls painted.",
+      "grammar": "g:have-something-done",
+      "uses": [
+        "g:have-something-done",
+        "w:furnished:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:furnished:adjective",
+          "answer": "furnished",
+          "accepted": [],
+          "cue": "(with furniture in it)",
+          "wrong": [
+            "empty",
+            "outdoor",
+            "detached"
+          ]
+        },
+        {
+          "item": "g:have-something-done",
+          "answer": "painted",
+          "accepted": [],
+          "cue": "(paint)",
+          "wrong": [
+            "paint",
+            "painting",
+            "to paint"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-047",
+      "text": "I am looking for a furnished room.",
+      "uses": [
+        "w:furnished:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:furnished:adjective",
+          "answer": "furnished",
+          "accepted": [],
+          "cue": "(with furniture in it)",
+          "wrong": [
+            "empty",
+            "outdoor",
+            "detached"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-048",
+      "text": "We had the walls insulated before winter.",
+      "grammar": "g:have-something-done",
+      "uses": [
+        "g:have-something-done",
+        "w:insulate:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:insulate:verb",
+          "answer": "insulated",
+          "accepted": [],
+          "cue": "(cover something to keep heat in)",
+          "wrong": [
+            "opened",
+            "heated",
+            "cleaned"
+          ]
+        },
+        {
+          "item": "g:have-something-done",
+          "answer": "insulated",
+          "accepted": [],
+          "cue": "(insulate)",
+          "wrong": [
+            "insulate",
+            "insulating",
+            "to insulate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-049",
+      "text": "You can save money if you insulate your home.",
+      "uses": [
+        "c:save-money",
+        "w:insulate:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:insulate:verb",
+          "answer": "insulate",
+          "accepted": [],
+          "cue": "(cover something to keep heat in)",
+          "wrong": [
+            "open",
+            "heat",
+            "clean"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-050",
+      "text": "The electrician had his van stolen.",
+      "grammar": "g:have-something-done",
+      "uses": [
+        "g:have-something-done",
+        "w:electrician:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:electrician:noun",
+          "answer": "electrician",
+          "accepted": [],
+          "cue": "(a person who repairs lights and wires)",
+          "wrong": [
+            "plumber",
+            "painter",
+            "gardener"
+          ]
+        },
+        {
+          "item": "g:have-something-done",
+          "answer": "stolen",
+          "accepted": [],
+          "cue": "(steal)",
+          "wrong": [
+            "steal",
+            "stealing",
+            "to steal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-051",
+      "text": "An electrician should check these wires.",
+      "uses": [
+        "w:electrician:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:electrician:noun",
+          "answer": "electrician",
+          "accepted": [],
+          "cue": "(a person who repairs lights and wires)",
+          "wrong": [
+            "plumber",
+            "painter",
+            "gardener"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-052",
+      "text": "They carried out repairs on the bridge.",
+      "uses": [
+        "c:carry-out",
+        "c:carry-out-repairs"
+      ],
+      "blanks": [
+        {
+          "item": "c:carry-out-repairs",
+          "answer": "carried out",
+          "accepted": [
+            "did",
+            "made"
+          ],
+          "cue": "(perform)",
+          "wrong": [
+            "put on",
+            "took up",
+            "gave out"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-053",
+      "text": "The landlord had the flat emptied so that he could carry out repairs.",
+      "grammar": "g:have-something-done",
+      "uses": [
+        "g:have-something-done",
+        "c:carry-out",
+        "w:landlord:noun",
+        "c:carry-out-repairs"
+      ],
+      "blanks": [
+        {
+          "item": "c:carry-out-repairs",
+          "answer": "carry out",
+          "accepted": [
+            "do",
+            "make"
+          ],
+          "cue": "(perform)",
+          "wrong": [
+            "put on",
+            "take up",
+            "give out"
+          ]
+        },
+        {
+          "item": "g:have-something-done",
+          "answer": "emptied",
+          "accepted": [],
+          "cue": "(empty)",
+          "wrong": [
+            "empty",
+            "emptying",
+            "to empty"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-054",
+      "text": "The cramped office had a wall removed.",
+      "grammar": "g:have-something-done",
+      "uses": [
+        "g:have-something-done",
+        "w:remove:verb",
+        "w:cramped:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:cramped:adjective",
+          "answer": "cramped",
+          "accepted": [],
+          "cue": "(without enough space)",
+          "wrong": [
+            "spacious",
+            "modern",
+            "bright"
+          ]
+        },
+        {
+          "item": "g:have-something-done",
+          "answer": "removed",
+          "accepted": [],
+          "cue": "(remove)",
+          "wrong": [
+            "remove",
+            "removing",
+            "to remove"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-055",
+      "text": "Five people live in a cramped flat.",
+      "uses": [
+        "w:cramped:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:cramped:adjective",
+          "answer": "cramped",
+          "accepted": [],
+          "cue": "(without enough space)",
+          "wrong": [
+            "spacious",
+            "modern",
+            "bright"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-056",
+      "text": "She had her deposit returned after a week.",
+      "grammar": "g:have-something-done",
+      "uses": [
+        "g:have-something-done",
+        "w:deposit:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:deposit:noun",
+          "answer": "deposit",
+          "accepted": [],
+          "cue": "(money you pay first)",
+          "wrong": [
+            "wage",
+            "discount",
+            "receipt"
+          ]
+        },
+        {
+          "item": "g:have-something-done",
+          "answer": "returned",
+          "accepted": [],
+          "cue": "(return)",
+          "wrong": [
+            "return",
+            "returning",
+            "to return"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-057",
+      "text": "You must pay a deposit of 500 pounds.",
+      "uses": [
+        "w:deposit:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:deposit:noun",
+          "answer": "deposit",
+          "accepted": [],
+          "cue": "(money you pay first)",
+          "wrong": [
+            "wage",
+            "discount",
+            "receipt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-058",
+      "text": "He neglected the garden and never had the trees cut.",
+      "grammar": "g:have-something-done",
+      "uses": [
+        "g:have-something-done",
+        "w:neglect:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:neglect:verb",
+          "answer": "neglected",
+          "accepted": [],
+          "cue": "(not take care of)",
+          "wrong": [
+            "decorated",
+            "protected",
+            "admired"
+          ]
+        },
+        {
+          "item": "g:have-something-done",
+          "answer": "cut",
+          "accepted": [],
+          "cue": "(cut)",
+          "wrong": [
+            "cutted",
+            "cutting",
+            "to cut"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-059",
+      "text": "The owner has neglected the building for years.",
+      "uses": [
+        "w:neglect:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:neglect:verb",
+          "answer": "neglected",
+          "accepted": [],
+          "cue": "(not take care of)",
+          "wrong": [
+            "decorated",
+            "protected",
+            "admired"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-060",
+      "text": "We had every utility connected on the first day.",
+      "grammar": "g:have-something-done",
+      "uses": [
+        "g:have-something-done",
+        "w:utility:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:utility:noun",
+          "answer": "utility",
+          "accepted": [],
+          "cue": "(a service such as gas or water)",
+          "wrong": [
+            "appliance",
+            "taxi",
+            "shop"
+          ]
+        },
+        {
+          "item": "g:have-something-done",
+          "answer": "connected",
+          "accepted": [],
+          "cue": "(connect)",
+          "wrong": [
+            "connect",
+            "connecting",
+            "to connect"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-061",
+      "text": "Which utility costs you the most each month?",
+      "uses": [
+        "w:utility:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:utility:noun",
+          "answer": "utility",
+          "accepted": [],
+          "cue": "(a service such as gas or water)",
+          "wrong": [
+            "appliance",
+            "taxi",
+            "shop"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-062",
+      "text": "We did not have the furniture moved, because friends lent a hand.",
+      "grammar": "g:have-something-done",
+      "uses": [
+        "g:have-something-done",
+        "w:lend-a-hand:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:lend-a-hand:phrase",
+          "answer": "lent a hand",
+          "accepted": [],
+          "cue": "(help)",
+          "wrong": [
+            "paid a visit",
+            "took a seat",
+            "caught a cold"
+          ]
+        },
+        {
+          "item": "g:have-something-done",
+          "answer": "moved",
+          "accepted": [],
+          "cue": "(move)",
+          "wrong": [
+            "move",
+            "moving",
+            "to move"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-063",
+      "text": "Can you lend a hand with these boxes?",
+      "uses": [
+        "w:lend-a-hand:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:lend-a-hand:phrase",
+          "answer": "lend a hand",
+          "accepted": [],
+          "cue": "(help)",
+          "wrong": [
+            "pay a visit",
+            "take a seat",
+            "catch a cold"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-064",
+      "text": "Clean the oven thoroughly before you leave.",
+      "uses": [
+        "c:clean-thoroughly"
+      ],
+      "blanks": [
+        {
+          "item": "c:clean-thoroughly",
+          "answer": "thoroughly",
+          "accepted": [
+            "completely",
+            "carefully"
+          ],
+          "cue": "(very well, in every part)",
+          "wrong": [
+            "fully",
+            "highly",
+            "entirely"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-home-and-services-065",
+      "text": "I had the carpet cleaned thoroughly.",
+      "grammar": "g:have-something-done",
+      "uses": [
+        "g:have-something-done",
+        "c:clean-thoroughly"
+      ],
+      "blanks": [
+        {
+          "item": "c:clean-thoroughly",
+          "answer": "thoroughly",
+          "accepted": [
+            "completely",
+            "carefully"
+          ],
+          "cue": "(very well, in every part)",
+          "wrong": [
+            "fully",
+            "highly",
+            "entirely"
+          ]
+        },
+        {
+          "item": "g:have-something-done",
+          "answer": "cleaned",
+          "accepted": [],
+          "cue": "(clean)",
+          "wrong": [
+            "clean",
+            "cleaning",
+            "to clean"
+          ]
+        }
+      ]
+    }
+  ]
+}

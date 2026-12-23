@@ -1,0 +1,2770 @@
+{
+  "unit": {
+    "id": "b2-social-media-and-communication",
+    "title": "Social media and communication",
+    "level": "B2",
+    "order": 12,
+    "topic": "communication",
+    "grammar": "g:the-more-the-more",
+    "lessons": [
+      {
+        "id": "b2-social-media-and-communication-l1",
+        "newItems": [
+          "g:the-more-the-more"
+        ],
+        "sentences": [
+          "s:b2-social-media-and-communication-001",
+          "s:b2-social-media-and-communication-002",
+          "s:b2-social-media-and-communication-003",
+          "s:b2-social-media-and-communication-004",
+          "s:b2-social-media-and-communication-005",
+          "s:b2-social-media-and-communication-006",
+          "s:b2-social-media-and-communication-007",
+          "s:b2-social-media-and-communication-008",
+          "s:b2-social-media-and-communication-009",
+          "s:b2-social-media-and-communication-010",
+          "s:b2-social-media-and-communication-011",
+          "s:b2-social-media-and-communication-012",
+          "s:b2-social-media-and-communication-013"
+        ]
+      },
+      {
+        "id": "b2-social-media-and-communication-l2",
+        "newItems": [
+          "w:interact:verb",
+          "w:platform:noun",
+          "w:follower:noun",
+          "w:anonymous:adjective",
+          "w:constantly:adverb",
+          "c:hold-a-conversation",
+          "c:communicate-with"
+        ],
+        "sentences": [
+          "s:b2-social-media-and-communication-014",
+          "s:b2-social-media-and-communication-015",
+          "s:b2-social-media-and-communication-016",
+          "s:b2-social-media-and-communication-017",
+          "s:b2-social-media-and-communication-018",
+          "s:b2-social-media-and-communication-019",
+          "s:b2-social-media-and-communication-020",
+          "s:b2-social-media-and-communication-021",
+          "s:b2-social-media-and-communication-022",
+          "s:b2-social-media-and-communication-023",
+          "s:b2-social-media-and-communication-024",
+          "s:b2-social-media-and-communication-025",
+          "s:b2-social-media-and-communication-026",
+          "s:b2-social-media-and-communication-027"
+        ]
+      },
+      {
+        "id": "b2-social-media-and-communication-l3",
+        "newItems": [
+          "w:addictive:adjective",
+          "w:misunderstanding:noun",
+          "w:gesture:noun",
+          "w:express:verb",
+          "w:meaningful:adjective",
+          "c:social-interaction",
+          "c:build-trust"
+        ],
+        "sentences": [
+          "s:b2-social-media-and-communication-028",
+          "s:b2-social-media-and-communication-029",
+          "s:b2-social-media-and-communication-030",
+          "s:b2-social-media-and-communication-031",
+          "s:b2-social-media-and-communication-032",
+          "s:b2-social-media-and-communication-033",
+          "s:b2-social-media-and-communication-034",
+          "s:b2-social-media-and-communication-035",
+          "s:b2-social-media-and-communication-036",
+          "s:b2-social-media-and-communication-037",
+          "s:b2-social-media-and-communication-038",
+          "s:b2-social-media-and-communication-039",
+          "s:b2-social-media-and-communication-040",
+          "s:b2-social-media-and-communication-041"
+        ]
+      },
+      {
+        "id": "b2-social-media-and-communication-l4",
+        "newItems": [
+          "w:persuade:verb",
+          "w:superficial:adjective",
+          "w:gossip:noun",
+          "w:expose:verb",
+          "w:viral:adjective",
+          "c:online-community"
+        ],
+        "sentences": [
+          "s:b2-social-media-and-communication-042",
+          "s:b2-social-media-and-communication-043",
+          "s:b2-social-media-and-communication-044",
+          "s:b2-social-media-and-communication-045",
+          "s:b2-social-media-and-communication-046",
+          "s:b2-social-media-and-communication-047",
+          "s:b2-social-media-and-communication-048",
+          "s:b2-social-media-and-communication-049",
+          "s:b2-social-media-and-communication-050",
+          "s:b2-social-media-and-communication-051",
+          "s:b2-social-media-and-communication-052",
+          "s:b2-social-media-and-communication-053"
+        ]
+      },
+      {
+        "id": "b2-social-media-and-communication-l5",
+        "newItems": [
+          "w:content:noun",
+          "w:cyberbullying:noun",
+          "w:spontaneous:adjective",
+          "w:convey:verb",
+          "w:on-the-same-wavelength:phrase",
+          "c:attract-attention"
+        ],
+        "sentences": [
+          "s:b2-social-media-and-communication-054",
+          "s:b2-social-media-and-communication-055",
+          "s:b2-social-media-and-communication-056",
+          "s:b2-social-media-and-communication-057",
+          "s:b2-social-media-and-communication-058",
+          "s:b2-social-media-and-communication-059",
+          "s:b2-social-media-and-communication-060",
+          "s:b2-social-media-and-communication-061",
+          "s:b2-social-media-and-communication-062",
+          "s:b2-social-media-and-communication-063",
+          "s:b2-social-media-and-communication-064",
+          "s:b2-social-media-and-communication-065"
+        ]
+      },
+      {
+        "id": "b2-social-media-and-communication-l6",
+        "newItems": [],
+        "sentences": [
+          "s:b2-social-media-and-communication-014",
+          "s:b2-social-media-and-communication-018",
+          "s:b2-social-media-and-communication-025",
+          "s:b2-social-media-and-communication-030",
+          "s:b2-social-media-and-communication-036",
+          "s:b2-social-media-and-communication-041",
+          "s:b2-social-media-and-communication-046",
+          "s:b2-social-media-and-communication-053",
+          "s:b2-social-media-and-communication-058",
+          "s:b2-describing-change-025",
+          "s:b2-business-and-economy-039",
+          "s:b2-working-from-home-053"
+        ]
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g:the-more-the-more",
+      "level": "B2",
+      "topic": "communication",
+      "tags": [
+        "task1",
+        "task2",
+        "speaking"
+      ],
+      "source": "Grammar list in the PRD; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "grammar",
+      "title": "The more …, the more …",
+      "rule": "Use two comparatives with “the” to show that two things change together.",
+      "form": "the + comparative (+ clause), the + comparative (+ clause)",
+      "area": "comparison",
+      "mistake": {
+        "wrong": "More you practise, better you get.",
+        "right": "The more you practise, the better you get.",
+        "why": "Both parts need “the” before the comparative."
+      },
+      "examples": [
+        "s:b2-social-media-and-communication-001",
+        "s:b2-social-media-and-communication-002",
+        "s:b2-social-media-and-communication-003"
+      ],
+      "practice": [
+        "s:b2-social-media-and-communication-004",
+        "s:b2-social-media-and-communication-005",
+        "s:b2-social-media-and-communication-006",
+        "s:b2-social-media-and-communication-007",
+        "s:b2-social-media-and-communication-008",
+        "s:b2-social-media-and-communication-009",
+        "s:b2-social-media-and-communication-010",
+        "s:b2-social-media-and-communication-011",
+        "s:b2-social-media-and-communication-012",
+        "s:b2-social-media-and-communication-013",
+        "s:b2-social-media-and-communication-014",
+        "s:b2-social-media-and-communication-016",
+        "s:b2-social-media-and-communication-018",
+        "s:b2-social-media-and-communication-020",
+        "s:b2-social-media-and-communication-022",
+        "s:b2-social-media-and-communication-025",
+        "s:b2-social-media-and-communication-027",
+        "s:b2-social-media-and-communication-028",
+        "s:b2-social-media-and-communication-030",
+        "s:b2-social-media-and-communication-032",
+        "s:b2-social-media-and-communication-034",
+        "s:b2-social-media-and-communication-036",
+        "s:b2-social-media-and-communication-039",
+        "s:b2-social-media-and-communication-041",
+        "s:b2-social-media-and-communication-042",
+        "s:b2-social-media-and-communication-044",
+        "s:b2-social-media-and-communication-046",
+        "s:b2-social-media-and-communication-048",
+        "s:b2-social-media-and-communication-050",
+        "s:b2-social-media-and-communication-053",
+        "s:b2-social-media-and-communication-054",
+        "s:b2-social-media-and-communication-056",
+        "s:b2-social-media-and-communication-058",
+        "s:b2-social-media-and-communication-060",
+        "s:b2-social-media-and-communication-062",
+        "s:b2-social-media-and-communication-065"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "id": "w:interact:verb",
+      "level": "B2",
+      "topic": "communication",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Academic collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "interact",
+      "type": "verb",
+      "meaning": "to talk to and do things with other people",
+      "verb": {
+        "v1": "interact",
+        "v2": [
+          "interacted"
+        ],
+        "v3": [
+          "interacted"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "interact"
+      ],
+      "synonyms": [
+        {
+          "text": "communicate"
+        },
+        {
+          "text": "mix with others"
+        }
+      ],
+      "family": [
+        "interaction",
+        "interactive"
+      ],
+      "examples": [
+        "s:b2-social-media-and-communication-014",
+        "s:b2-social-media-and-communication-015"
+      ]
+    },
+    {
+      "id": "w:platform:noun",
+      "level": "B2",
+      "topic": "communication",
+      "tags": [
+        "task2"
+      ],
+      "source": "Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "platform",
+      "type": "noun",
+      "meaning": "a website or service that many people use online",
+      "spellings": [
+        "platform"
+      ],
+      "synonyms": [
+        {
+          "text": "site"
+        },
+        {
+          "text": "online service"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-social-media-and-communication-016",
+        "s:b2-social-media-and-communication-017"
+      ]
+    },
+    {
+      "id": "w:follower:noun",
+      "level": "B2",
+      "topic": "communication",
+      "tags": [
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "follower",
+      "type": "noun",
+      "meaning": "a person who chooses to see what you write online",
+      "spellings": [
+        "follower"
+      ],
+      "synonyms": [
+        {
+          "text": "fan"
+        },
+        {
+          "text": "supporter"
+        }
+      ],
+      "family": [
+        "follow"
+      ],
+      "examples": [
+        "s:b2-social-media-and-communication-018",
+        "s:b2-social-media-and-communication-019"
+      ]
+    },
+    {
+      "id": "w:anonymous:adjective",
+      "level": "B2",
+      "topic": "communication",
+      "tags": [
+        "task2"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "anonymous",
+      "type": "adjective",
+      "meaning": "with a name that is not known or shown",
+      "spellings": [
+        "anonymous"
+      ],
+      "synonyms": [
+        {
+          "text": "unnamed"
+        },
+        {
+          "text": "nameless"
+        }
+      ],
+      "family": [
+        "anonymously",
+        "anonymity"
+      ],
+      "examples": [
+        "s:b2-social-media-and-communication-020",
+        "s:b2-social-media-and-communication-021"
+      ]
+    },
+    {
+      "id": "w:constantly:adverb",
+      "level": "B2",
+      "topic": "communication",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Academic collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "constantly",
+      "type": "adverb",
+      "meaning": "all the time",
+      "spellings": [
+        "constantly"
+      ],
+      "synonyms": [
+        {
+          "text": "always"
+        },
+        {
+          "text": "all the time"
+        }
+      ],
+      "family": [
+        "constant"
+      ],
+      "examples": [
+        "s:b2-social-media-and-communication-022",
+        "s:b2-social-media-and-communication-023"
+      ]
+    },
+    {
+      "id": "w:addictive:adjective",
+      "level": "B2",
+      "topic": "communication",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "addictive",
+      "type": "adjective",
+      "meaning": "making you want to have or do it again and again",
+      "spellings": [
+        "addictive"
+      ],
+      "synonyms": [
+        {
+          "text": "hard to stop"
+        },
+        {
+          "text": "habit-forming"
+        }
+      ],
+      "family": [
+        "addict",
+        "addicted",
+        "addiction"
+      ],
+      "examples": [
+        "s:b2-social-media-and-communication-028",
+        "s:b2-social-media-and-communication-029"
+      ]
+    },
+    {
+      "id": "w:misunderstanding:noun",
+      "level": "B2",
+      "topic": "communication",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "misunderstanding",
+      "type": "noun",
+      "meaning": "when someone does not understand something correctly",
+      "spellings": [
+        "misunderstanding"
+      ],
+      "synonyms": [
+        {
+          "text": "confusion"
+        },
+        {
+          "text": "mix-up"
+        }
+      ],
+      "family": [
+        "misunderstand"
+      ],
+      "examples": [
+        "s:b2-social-media-and-communication-030",
+        "s:b2-social-media-and-communication-031"
+      ]
+    },
+    {
+      "id": "w:gesture:noun",
+      "level": "B2",
+      "topic": "communication",
+      "tags": [
+        "task2"
+      ],
+      "source": "Collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "gesture",
+      "type": "noun",
+      "meaning": "a movement of your hand or head that shows meaning",
+      "spellings": [
+        "gesture"
+      ],
+      "synonyms": [
+        {
+          "text": "sign"
+        },
+        {
+          "text": "hand movement"
+        }
+      ],
+      "family": [
+        "gesture (verb)"
+      ],
+      "examples": [
+        "s:b2-social-media-and-communication-032",
+        "s:b2-social-media-and-communication-033"
+      ]
+    },
+    {
+      "id": "w:express:verb",
+      "level": "B2",
+      "topic": "communication",
+      "tags": [
+        "task2",
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Collocation.pdf, Linking words for IELTS.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "express",
+      "type": "verb",
+      "meaning": "to show what you think or feel",
+      "verb": {
+        "v1": "express",
+        "v2": [
+          "expressed"
+        ],
+        "v3": [
+          "expressed"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "express"
+      ],
+      "synonyms": [
+        {
+          "text": "show"
+        },
+        {
+          "text": "communicate"
+        }
+      ],
+      "family": [
+        "expression",
+        "expressive"
+      ],
+      "examples": [
+        "s:b2-social-media-and-communication-034",
+        "s:b2-social-media-and-communication-035"
+      ]
+    },
+    {
+      "id": "w:meaningful:adjective",
+      "level": "B2",
+      "topic": "communication",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "meaningful",
+      "type": "adjective",
+      "meaning": "serious, useful or important",
+      "spellings": [
+        "meaningful"
+      ],
+      "synonyms": [
+        {
+          "text": "significant"
+        },
+        {
+          "text": "worthwhile"
+        }
+      ],
+      "family": [
+        "meaning",
+        "meaningless"
+      ],
+      "examples": [
+        "s:b2-social-media-and-communication-036",
+        "s:b2-social-media-and-communication-037"
+      ]
+    },
+    {
+      "id": "w:persuade:verb",
+      "level": "B2",
+      "topic": "communication",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "persuade",
+      "type": "verb",
+      "meaning": "to make someone agree to do something",
+      "verb": {
+        "v1": "persuade",
+        "v2": [
+          "persuaded"
+        ],
+        "v3": [
+          "persuaded"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "persuade"
+      ],
+      "synonyms": [
+        {
+          "text": "convince"
+        }
+      ],
+      "family": [
+        "persuasion",
+        "persuasive"
+      ],
+      "examples": [
+        "s:b2-social-media-and-communication-042",
+        "s:b2-social-media-and-communication-043"
+      ]
+    },
+    {
+      "id": "w:superficial:adjective",
+      "level": "B2",
+      "topic": "communication",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "superficial",
+      "type": "adjective",
+      "meaning": "not deep or serious",
+      "spellings": [
+        "superficial"
+      ],
+      "synonyms": [
+        {
+          "text": "shallow"
+        }
+      ],
+      "family": [
+        "superficially"
+      ],
+      "examples": [
+        "s:b2-social-media-and-communication-044",
+        "s:b2-social-media-and-communication-045"
+      ]
+    },
+    {
+      "id": "w:gossip:noun",
+      "level": "B2",
+      "topic": "communication",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "gossip",
+      "type": "noun",
+      "meaning": "talk about other people’s private lives",
+      "spellings": [
+        "gossip"
+      ],
+      "synonyms": [
+        {
+          "text": "rumours"
+        },
+        {
+          "text": "chat"
+        }
+      ],
+      "family": [
+        "gossip (verb)"
+      ],
+      "examples": [
+        "s:b2-social-media-and-communication-046",
+        "s:b2-social-media-and-communication-047"
+      ]
+    },
+    {
+      "id": "w:expose:verb",
+      "level": "B2",
+      "topic": "communication",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "expose",
+      "type": "verb",
+      "meaning": "to let someone see or experience something harmful",
+      "verb": {
+        "v1": "expose",
+        "v2": [
+          "exposed"
+        ],
+        "v3": [
+          "exposed"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "expose"
+      ],
+      "synonyms": [
+        {
+          "text": "leave unprotected"
+        },
+        {
+          "text": "uncover",
+          "note": "a secret"
+        }
+      ],
+      "family": [
+        "exposure"
+      ],
+      "examples": [
+        "s:b2-social-media-and-communication-048",
+        "s:b2-social-media-and-communication-049"
+      ]
+    },
+    {
+      "id": "w:viral:adjective",
+      "level": "B2",
+      "topic": "communication",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "viral",
+      "type": "adjective",
+      "meaning": "spreading very quickly on the internet",
+      "spellings": [
+        "viral"
+      ],
+      "synonyms": [
+        {
+          "text": "widely shared"
+        }
+      ],
+      "family": [
+        "virus"
+      ],
+      "examples": [
+        "s:b2-social-media-and-communication-050",
+        "s:b2-social-media-and-communication-051"
+      ]
+    },
+    {
+      "id": "w:content:noun",
+      "level": "B2",
+      "topic": "communication",
+      "tags": [
+        "task2"
+      ],
+      "source": "Collocation.pdf, Linking words for IELTS.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "content",
+      "type": "noun",
+      "meaning": "the words, pictures or videos on a website or in a book",
+      "spellings": [
+        "content"
+      ],
+      "synonyms": [
+        {
+          "text": "material"
+        },
+        {
+          "text": "subject matter"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-social-media-and-communication-054",
+        "s:b2-social-media-and-communication-055"
+      ]
+    },
+    {
+      "id": "w:cyberbullying:noun",
+      "level": "B2",
+      "topic": "communication",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "cyberbullying",
+      "type": "noun",
+      "meaning": "being cruel to someone on the internet",
+      "spellings": [
+        "cyberbullying"
+      ],
+      "synonyms": [
+        {
+          "text": "online bullying"
+        }
+      ],
+      "family": [
+        "cyberbully"
+      ],
+      "examples": [
+        "s:b2-social-media-and-communication-056",
+        "s:b2-social-media-and-communication-057"
+      ]
+    },
+    {
+      "id": "w:spontaneous:adjective",
+      "level": "B2",
+      "topic": "communication",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "spontaneous",
+      "type": "adjective",
+      "meaning": "happening naturally, without a plan",
+      "spellings": [
+        "spontaneous"
+      ],
+      "synonyms": [
+        {
+          "text": "unplanned"
+        },
+        {
+          "text": "natural"
+        }
+      ],
+      "family": [
+        "spontaneously",
+        "spontaneity"
+      ],
+      "examples": [
+        "s:b2-social-media-and-communication-058",
+        "s:b2-social-media-and-communication-059"
+      ]
+    },
+    {
+      "id": "w:convey:verb",
+      "level": "B2",
+      "topic": "communication",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Collocation.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "convey",
+      "type": "verb",
+      "meaning": "to make ideas or feelings known to someone",
+      "verb": {
+        "v1": "convey",
+        "v2": [
+          "conveyed"
+        ],
+        "v3": [
+          "conveyed"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "convey"
+      ],
+      "synonyms": [
+        {
+          "text": "communicate"
+        },
+        {
+          "text": "express"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-social-media-and-communication-060",
+        "s:b2-social-media-and-communication-061"
+      ]
+    },
+    {
+      "id": "w:on-the-same-wavelength:phrase",
+      "level": "B2",
+      "topic": "communication",
+      "tags": [
+        "speaking",
+        "idiom"
+      ],
+      "source": "IDIOMS FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "on the same wavelength",
+      "type": "phrase",
+      "meaning": "thinking in the same way as someone else",
+      "spellings": [
+        "on the same wavelength"
+      ],
+      "synonyms": [
+        {
+          "text": "in agreement"
+        },
+        {
+          "text": "thinking alike"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-social-media-and-communication-062",
+        "s:b2-social-media-and-communication-063"
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "id": "c:hold-a-conversation",
+      "level": "B2",
+      "topic": "communication",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "hold a conversation",
+      "meaning": "to talk with someone for some time",
+      "gap": "hold",
+      "accepted": [
+        "have"
+      ],
+      "wrongPartners": [
+        "make",
+        "say",
+        "speak"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b2-social-media-and-communication-024",
+        "s:b2-social-media-and-communication-025"
+      ]
+    },
+    {
+      "id": "c:communicate-with",
+      "level": "B2",
+      "topic": "communication",
+      "tags": [
+        "task2",
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "communicate with",
+      "meaning": "to give and get information from someone",
+      "gap": "with",
+      "accepted": [],
+      "wrongPartners": [
+        "at",
+        "for",
+        "by"
+      ],
+      "pattern": "verb+prep",
+      "examples": [
+        "s:b2-social-media-and-communication-026",
+        "s:b2-social-media-and-communication-027"
+      ]
+    },
+    {
+      "id": "c:social-interaction",
+      "level": "B2",
+      "topic": "communication",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "social interaction",
+      "meaning": "talking to and spending time with other people",
+      "gap": "social",
+      "accepted": [],
+      "wrongPartners": [
+        "society",
+        "friend",
+        "sociable"
+      ],
+      "pattern": "adj+noun",
+      "examples": [
+        "s:b2-social-media-and-communication-038",
+        "s:b2-social-media-and-communication-039"
+      ]
+    },
+    {
+      "id": "c:build-trust",
+      "level": "B2",
+      "topic": "communication",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "build trust",
+      "meaning": "to make people believe in you over time",
+      "gap": "build",
+      "accepted": [
+        "develop",
+        "establish",
+        "gain"
+      ],
+      "wrongPartners": [
+        "make up",
+        "grow up",
+        "do"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b2-social-media-and-communication-040",
+        "s:b2-social-media-and-communication-041"
+      ]
+    },
+    {
+      "id": "c:online-community",
+      "level": "B2",
+      "topic": "communication",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "online community",
+      "meaning": "a group of people who talk to each other on the internet",
+      "gap": "online",
+      "accepted": [
+        "virtual",
+        "digital"
+      ],
+      "wrongPartners": [
+        "wired",
+        "electric",
+        "screened"
+      ],
+      "pattern": "adj+noun",
+      "examples": [
+        "s:b2-social-media-and-communication-052",
+        "s:b2-social-media-and-communication-053"
+      ]
+    },
+    {
+      "id": "c:attract-attention",
+      "level": "B2",
+      "topic": "communication",
+      "tags": [
+        "task2"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "attract attention",
+      "meaning": "to make people notice something",
+      "gap": "attract",
+      "accepted": [
+        "draw",
+        "get",
+        "catch"
+      ],
+      "wrongPartners": [
+        "do",
+        "push",
+        "make"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b2-social-media-and-communication-064",
+        "s:b2-social-media-and-communication-065"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s:b2-social-media-and-communication-001",
+      "text": "The more you read, the better you write.",
+      "grammar": "g:the-more-the-more",
+      "uses": [
+        "g:the-more-the-more"
+      ],
+      "blanks": [
+        {
+          "item": "g:the-more-the-more",
+          "answer": "the better",
+          "accepted": [],
+          "cue": "((good))",
+          "wrong": [
+            "the best",
+            "better",
+            "the good"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-002",
+      "text": "The older I get, the happier I am.",
+      "grammar": "g:the-more-the-more",
+      "uses": [
+        "g:the-more-the-more"
+      ],
+      "blanks": [
+        {
+          "item": "g:the-more-the-more",
+          "answer": "The older",
+          "accepted": [],
+          "cue": "((old))",
+          "wrong": [
+            "The oldest",
+            "Older",
+            "The old"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-003",
+      "text": "The more he talks, the less I listen.",
+      "grammar": "g:the-more-the-more",
+      "uses": [
+        "g:the-more-the-more"
+      ],
+      "blanks": [
+        {
+          "item": "g:the-more-the-more",
+          "answer": "the less",
+          "accepted": [],
+          "cue": "((little))",
+          "wrong": [
+            "the least",
+            "less",
+            "the little"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-004",
+      "text": "The faster you drive, the sooner you arrive.",
+      "grammar": "g:the-more-the-more",
+      "uses": [
+        "g:the-more-the-more"
+      ],
+      "blanks": [
+        {
+          "item": "g:the-more-the-more",
+          "answer": "The faster",
+          "accepted": [],
+          "cue": "((fast))",
+          "wrong": [
+            "The fastest",
+            "Faster",
+            "The fast"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-005",
+      "text": "The longer we wait, the colder we get.",
+      "grammar": "g:the-more-the-more",
+      "uses": [
+        "g:the-more-the-more"
+      ],
+      "blanks": [
+        {
+          "item": "g:the-more-the-more",
+          "answer": "the colder",
+          "accepted": [],
+          "cue": "((cold))",
+          "wrong": [
+            "the coldest",
+            "colder",
+            "the cold"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-006",
+      "text": "The more you eat, the bigger you get.",
+      "grammar": "g:the-more-the-more",
+      "uses": [
+        "g:the-more-the-more"
+      ],
+      "blanks": [
+        {
+          "item": "g:the-more-the-more",
+          "answer": "The more",
+          "accepted": [],
+          "cue": "((much))",
+          "wrong": [
+            "The most",
+            "More",
+            "The much"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-007",
+      "text": "The earlier we leave, the better it is.",
+      "grammar": "g:the-more-the-more",
+      "uses": [
+        "g:the-more-the-more"
+      ],
+      "blanks": [
+        {
+          "item": "g:the-more-the-more",
+          "answer": "the better",
+          "accepted": [],
+          "cue": "((good))",
+          "wrong": [
+            "the best",
+            "better",
+            "the good"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-008",
+      "text": "The harder she works, the more she earns.",
+      "grammar": "g:the-more-the-more",
+      "uses": [
+        "g:the-more-the-more"
+      ],
+      "blanks": [
+        {
+          "item": "g:the-more-the-more",
+          "answer": "The harder",
+          "accepted": [],
+          "cue": "((hard))",
+          "wrong": [
+            "The hardest",
+            "Harder",
+            "The hard"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-009",
+      "text": "The bigger the house, the higher the price.",
+      "grammar": "g:the-more-the-more",
+      "uses": [
+        "g:the-more-the-more"
+      ],
+      "blanks": [
+        {
+          "item": "g:the-more-the-more",
+          "answer": "the higher",
+          "accepted": [],
+          "cue": "((high))",
+          "wrong": [
+            "the highest",
+            "higher",
+            "the high"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-010",
+      "text": "The less I sleep, the worse I feel.",
+      "grammar": "g:the-more-the-more",
+      "uses": [
+        "g:the-more-the-more"
+      ],
+      "blanks": [
+        {
+          "item": "g:the-more-the-more",
+          "answer": "The less",
+          "accepted": [],
+          "cue": "((little))",
+          "wrong": [
+            "The least",
+            "Less",
+            "The little"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-011",
+      "text": "The hotter the day, the more we drink.",
+      "grammar": "g:the-more-the-more",
+      "uses": [
+        "g:the-more-the-more"
+      ],
+      "blanks": [
+        {
+          "item": "g:the-more-the-more",
+          "answer": "the more",
+          "accepted": [],
+          "cue": "((much))",
+          "wrong": [
+            "the most",
+            "more",
+            "the much"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-012",
+      "text": "The nearer we came, the louder the music was.",
+      "grammar": "g:the-more-the-more",
+      "uses": [
+        "g:the-more-the-more"
+      ],
+      "blanks": [
+        {
+          "item": "g:the-more-the-more",
+          "answer": "The nearer",
+          "accepted": [],
+          "cue": "((near))",
+          "wrong": [
+            "The nearest",
+            "Nearer",
+            "The near"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-013",
+      "text": "The more I learn, the easier it is.",
+      "grammar": "g:the-more-the-more",
+      "uses": [
+        "g:the-more-the-more"
+      ],
+      "blanks": [
+        {
+          "item": "g:the-more-the-more",
+          "answer": "the easier",
+          "accepted": [],
+          "cue": "((easy))",
+          "wrong": [
+            "the easiest",
+            "easier",
+            "the easy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-014",
+      "text": "The more children interact, the faster they learn to speak.",
+      "grammar": "g:the-more-the-more",
+      "uses": [
+        "g:the-more-the-more",
+        "w:interact:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:interact:verb",
+          "answer": "interact",
+          "accepted": [],
+          "cue": "(talk to and do things with others)",
+          "wrong": [
+            "compete",
+            "disagree",
+            "hide"
+          ]
+        },
+        {
+          "item": "g:the-more-the-more",
+          "answer": "The more",
+          "accepted": [],
+          "cue": "((much))",
+          "wrong": [
+            "The most",
+            "More",
+            "The much"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-015",
+      "text": "The teacher interacts well with her class.",
+      "uses": [
+        "w:interact:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:interact:verb",
+          "answer": "interacts",
+          "accepted": [],
+          "cue": "(talk to and do things with others)",
+          "wrong": [
+            "competes",
+            "disagrees",
+            "hides"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-016",
+      "text": "The bigger the platform, the more people see your photos.",
+      "grammar": "g:the-more-the-more",
+      "uses": [
+        "g:the-more-the-more",
+        "w:platform:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:platform:noun",
+          "answer": "platform",
+          "accepted": [],
+          "cue": "(a website or service for many users)",
+          "wrong": [
+            "keyboard",
+            "password",
+            "phone"
+          ]
+        },
+        {
+          "item": "g:the-more-the-more",
+          "answer": "The bigger",
+          "accepted": [],
+          "cue": "((big))",
+          "wrong": [
+            "The biggest",
+            "Bigger",
+            "The big"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-017",
+      "text": "They sell their clothes on an online platform.",
+      "uses": [
+        "w:platform:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:platform:noun",
+          "answer": "platform",
+          "accepted": [],
+          "cue": "(a website or service for many users)",
+          "wrong": [
+            "keyboard",
+            "password",
+            "phone"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-018",
+      "text": "The more followers she has, the more money she makes.",
+      "grammar": "g:the-more-the-more",
+      "uses": [
+        "g:the-more-the-more",
+        "w:follower:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:follower:noun",
+          "answer": "followers",
+          "accepted": [],
+          "cue": "(a person who reads what you write online)",
+          "wrong": [
+            "writers",
+            "strangers",
+            "managers"
+          ]
+        },
+        {
+          "item": "g:the-more-the-more",
+          "answer": "The more",
+          "accepted": [],
+          "cue": "((many))",
+          "wrong": [
+            "The most",
+            "More",
+            "The many"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-019",
+      "text": "He has two million followers.",
+      "uses": [
+        "w:follower:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:follower:noun",
+          "answer": "followers",
+          "accepted": [],
+          "cue": "(a person who reads what you write online)",
+          "wrong": [
+            "writers",
+            "strangers",
+            "managers"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-020",
+      "text": "The more anonymous people feel, the ruder they are.",
+      "grammar": "g:the-more-the-more",
+      "uses": [
+        "g:the-more-the-more",
+        "w:anonymous:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:anonymous:adjective",
+          "answer": "anonymous",
+          "accepted": [],
+          "cue": "(without showing a name)",
+          "wrong": [
+            "famous",
+            "honest",
+            "official"
+          ]
+        },
+        {
+          "item": "g:the-more-the-more",
+          "answer": "the ruder",
+          "accepted": [],
+          "cue": "((rude))",
+          "wrong": [
+            "the rudest",
+            "ruder",
+            "the rude"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-021",
+      "text": "I got an anonymous letter.",
+      "uses": [
+        "w:anonymous:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:anonymous:adjective",
+          "answer": "anonymous",
+          "accepted": [],
+          "cue": "(without showing a name)",
+          "wrong": [
+            "famous",
+            "honest",
+            "official"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-022",
+      "text": "The more constantly he checks his phone, the less he sleeps.",
+      "grammar": "g:the-more-the-more",
+      "uses": [
+        "g:the-more-the-more",
+        "w:constantly:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:constantly:adverb",
+          "answer": "constantly",
+          "accepted": [],
+          "cue": "(all the time)",
+          "wrong": [
+            "rarely",
+            "recently",
+            "slowly"
+          ]
+        },
+        {
+          "item": "g:the-more-the-more",
+          "answer": "the less",
+          "accepted": [],
+          "cue": "((little))",
+          "wrong": [
+            "the least",
+            "less",
+            "the little"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-023",
+      "text": "She is constantly on her phone.",
+      "uses": [
+        "w:constantly:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:constantly:adverb",
+          "answer": "constantly",
+          "accepted": [],
+          "cue": "(all the time)",
+          "wrong": [
+            "rarely",
+            "recently",
+            "slowly"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-024",
+      "text": "He can hold a conversation in four languages.",
+      "uses": [
+        "c:hold-a-conversation"
+      ],
+      "blanks": [
+        {
+          "item": "c:hold-a-conversation",
+          "answer": "hold",
+          "accepted": [
+            "have"
+          ],
+          "cue": "(keep going; also means “have in your hand”)",
+          "wrong": [
+            "make",
+            "say",
+            "speak"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-025",
+      "text": "The louder the music is, the harder it is to hold a conversation.",
+      "grammar": "g:the-more-the-more",
+      "uses": [
+        "g:the-more-the-more",
+        "c:hold-a-conversation"
+      ],
+      "blanks": [
+        {
+          "item": "c:hold-a-conversation",
+          "answer": "hold",
+          "accepted": [
+            "have"
+          ],
+          "cue": "(keep going; also means “have in your hand”)",
+          "wrong": [
+            "make",
+            "say",
+            "speak"
+          ]
+        },
+        {
+          "item": "g:the-more-the-more",
+          "answer": "The louder",
+          "accepted": [],
+          "cue": "((loud))",
+          "wrong": [
+            "The loudest",
+            "Louder",
+            "The loud"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-026",
+      "text": "I communicate with my family by phone.",
+      "uses": [
+        "c:communicate-with"
+      ],
+      "blanks": [
+        {
+          "item": "c:communicate-with",
+          "answer": "with",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "at",
+            "for",
+            "by"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-027",
+      "text": "The more we communicate with each other, the better it is.",
+      "grammar": "g:the-more-the-more",
+      "uses": [
+        "g:the-more-the-more",
+        "c:communicate-with"
+      ],
+      "blanks": [
+        {
+          "item": "c:communicate-with",
+          "answer": "with",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "at",
+            "for",
+            "by"
+          ]
+        },
+        {
+          "item": "g:the-more-the-more",
+          "answer": "the better",
+          "accepted": [],
+          "cue": "((good))",
+          "wrong": [
+            "the best",
+            "better",
+            "the good"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-028",
+      "text": "The longer you play, the more addictive the game is.",
+      "grammar": "g:the-more-the-more",
+      "uses": [
+        "g:the-more-the-more",
+        "w:addictive:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:addictive:adjective",
+          "answer": "addictive",
+          "accepted": [],
+          "cue": "(very hard to stop using)",
+          "wrong": [
+            "boring",
+            "harmless",
+            "expensive"
+          ]
+        },
+        {
+          "item": "g:the-more-the-more",
+          "answer": "The longer",
+          "accepted": [],
+          "cue": "((long))",
+          "wrong": [
+            "The longest",
+            "Longer",
+            "The long"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-029",
+      "text": "Social media can be addictive.",
+      "uses": [
+        "c:social-media",
+        "w:addictive:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:addictive:adjective",
+          "answer": "addictive",
+          "accepted": [],
+          "cue": "(very hard to stop using)",
+          "wrong": [
+            "boring",
+            "harmless",
+            "expensive"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-030",
+      "text": "The shorter the message, the greater the chance of a misunderstanding.",
+      "grammar": "g:the-more-the-more",
+      "uses": [
+        "g:the-more-the-more",
+        "w:misunderstanding:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:misunderstanding:noun",
+          "answer": "misunderstanding",
+          "accepted": [],
+          "cue": "(when someone gets the wrong meaning)",
+          "wrong": [
+            "discussion",
+            "agreement",
+            "joke"
+          ]
+        },
+        {
+          "item": "g:the-more-the-more",
+          "answer": "The shorter",
+          "accepted": [],
+          "cue": "((short))",
+          "wrong": [
+            "The shortest",
+            "Shorter",
+            "The short"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-031",
+      "text": "There was a misunderstanding about the time.",
+      "uses": [
+        "w:misunderstanding:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:misunderstanding:noun",
+          "answer": "misunderstanding",
+          "accepted": [],
+          "cue": "(when someone gets the wrong meaning)",
+          "wrong": [
+            "discussion",
+            "agreement",
+            "joke"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-032",
+      "text": "The bigger his gestures were, the more people looked.",
+      "grammar": "g:the-more-the-more",
+      "uses": [
+        "g:the-more-the-more",
+        "w:gesture:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:gesture:noun",
+          "answer": "gestures",
+          "accepted": [],
+          "cue": "(a hand movement with a meaning)",
+          "wrong": [
+            "sentences",
+            "voices",
+            "smiles"
+          ]
+        },
+        {
+          "item": "g:the-more-the-more",
+          "answer": "The bigger",
+          "accepted": [],
+          "cue": "((big))",
+          "wrong": [
+            "The biggest",
+            "Bigger",
+            "The big"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-033",
+      "text": "This gesture is rude in some countries.",
+      "uses": [
+        "w:gesture:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:gesture:noun",
+          "answer": "gesture",
+          "accepted": [],
+          "cue": "(a hand movement with a meaning)",
+          "wrong": [
+            "sentence",
+            "voice",
+            "smile"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-034",
+      "text": "The more words you know, the easier it is to express yourself.",
+      "grammar": "g:the-more-the-more",
+      "uses": [
+        "g:the-more-the-more",
+        "w:express:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:express:verb",
+          "answer": "express",
+          "accepted": [],
+          "cue": "(show what you feel)",
+          "wrong": [
+            "hide",
+            "forget",
+            "notice"
+          ]
+        },
+        {
+          "item": "g:the-more-the-more",
+          "answer": "the easier",
+          "accepted": [],
+          "cue": "((easy))",
+          "wrong": [
+            "the easiest",
+            "easier",
+            "the easy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-035",
+      "text": "She expresses her ideas clearly.",
+      "uses": [
+        "w:express:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:express:verb",
+          "answer": "expresses",
+          "accepted": [],
+          "cue": "(show what you feel)",
+          "wrong": [
+            "hides",
+            "forgets",
+            "notices"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-036",
+      "text": "The closer the friends, the more meaningful the talk.",
+      "grammar": "g:the-more-the-more",
+      "uses": [
+        "g:the-more-the-more",
+        "w:meaningful:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:meaningful:adjective",
+          "answer": "meaningful",
+          "accepted": [],
+          "cue": "(serious and important)",
+          "wrong": [
+            "empty",
+            "brief",
+            "silly"
+          ]
+        },
+        {
+          "item": "g:the-more-the-more",
+          "answer": "The closer",
+          "accepted": [],
+          "cue": "((close))",
+          "wrong": [
+            "The closest",
+            "Closer",
+            "The close"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-037",
+      "text": "They had a meaningful conversation about life.",
+      "uses": [
+        "w:meaningful:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:meaningful:adjective",
+          "answer": "meaningful",
+          "accepted": [],
+          "cue": "(serious and important)",
+          "wrong": [
+            "empty",
+            "brief",
+            "silly"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-038",
+      "text": "Old people need social interaction.",
+      "uses": [
+        "c:social-interaction"
+      ],
+      "blanks": [
+        {
+          "item": "c:social-interaction",
+          "answer": "social",
+          "accepted": [],
+          "cue": "(with other people)",
+          "wrong": [
+            "society",
+            "friend",
+            "sociable"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-039",
+      "text": "The less social interaction we have, the lonelier we feel.",
+      "grammar": "g:the-more-the-more",
+      "uses": [
+        "g:the-more-the-more",
+        "c:social-interaction"
+      ],
+      "blanks": [
+        {
+          "item": "c:social-interaction",
+          "answer": "social",
+          "accepted": [],
+          "cue": "(with other people)",
+          "wrong": [
+            "society",
+            "friend",
+            "sociable"
+          ]
+        },
+        {
+          "item": "g:the-more-the-more",
+          "answer": "The less",
+          "accepted": [],
+          "cue": "((little))",
+          "wrong": [
+            "The least",
+            "Less",
+            "The little"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-040",
+      "text": "It takes a long time to build trust.",
+      "uses": [
+        "w:trust:verb",
+        "c:build-trust"
+      ],
+      "blanks": [
+        {
+          "item": "c:build-trust",
+          "answer": "build",
+          "accepted": [
+            "develop",
+            "establish",
+            "gain"
+          ],
+          "cue": "(create step by step)",
+          "wrong": [
+            "make up",
+            "grow up",
+            "do"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-041",
+      "text": "The more honest you are, the faster you build trust.",
+      "grammar": "g:the-more-the-more",
+      "uses": [
+        "g:the-more-the-more",
+        "w:trust:verb",
+        "w:honest:adjective",
+        "c:build-trust"
+      ],
+      "blanks": [
+        {
+          "item": "c:build-trust",
+          "answer": "build",
+          "accepted": [
+            "develop",
+            "establish",
+            "gain"
+          ],
+          "cue": "(create step by step)",
+          "wrong": [
+            "make up",
+            "grow up",
+            "do"
+          ]
+        },
+        {
+          "item": "g:the-more-the-more",
+          "answer": "The more",
+          "accepted": [],
+          "cue": "((much))",
+          "wrong": [
+            "The most",
+            "More",
+            "The much"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-042",
+      "text": "The nicer the photo, the easier it is to persuade people to buy.",
+      "grammar": "g:the-more-the-more",
+      "uses": [
+        "g:the-more-the-more",
+        "w:persuade:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:persuade:verb",
+          "answer": "persuade",
+          "accepted": [],
+          "cue": "(make someone agree)",
+          "wrong": [
+            "prevent",
+            "forbid",
+            "warn"
+          ]
+        },
+        {
+          "item": "g:the-more-the-more",
+          "answer": "The nicer",
+          "accepted": [],
+          "cue": "((nice))",
+          "wrong": [
+            "The nicest",
+            "Nicer",
+            "The nice"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-043",
+      "text": "He persuaded me to join the group.",
+      "uses": [
+        "w:persuade:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:persuade:verb",
+          "answer": "persuaded",
+          "accepted": [],
+          "cue": "(make someone agree)",
+          "wrong": [
+            "prevented",
+            "forbade",
+            "warned"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-044",
+      "text": "The more friends you have online, the more superficial your friendships are.",
+      "grammar": "g:the-more-the-more",
+      "uses": [
+        "g:the-more-the-more",
+        "w:superficial:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:superficial:adjective",
+          "answer": "superficial",
+          "accepted": [],
+          "cue": "(not deep)",
+          "wrong": [
+            "lifelong",
+            "meaningful",
+            "honest"
+          ]
+        },
+        {
+          "item": "g:the-more-the-more",
+          "answer": "the more",
+          "accepted": [],
+          "cue": "((much))",
+          "wrong": [
+            "the most",
+            "more",
+            "the much"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-045",
+      "text": "Their talk was very superficial.",
+      "uses": [
+        "w:superficial:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:superficial:adjective",
+          "answer": "superficial",
+          "accepted": [],
+          "cue": "(not deep)",
+          "wrong": [
+            "lifelong",
+            "meaningful",
+            "honest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-046",
+      "text": "The more famous you are, the more gossip there is.",
+      "grammar": "g:the-more-the-more",
+      "uses": [
+        "g:the-more-the-more",
+        "w:gossip:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:gossip:noun",
+          "answer": "gossip",
+          "accepted": [],
+          "cue": "(talk about others’ private lives)",
+          "wrong": [
+            "advice",
+            "news",
+            "truth"
+          ]
+        },
+        {
+          "item": "g:the-more-the-more",
+          "answer": "The more",
+          "accepted": [],
+          "cue": "((much))",
+          "wrong": [
+            "The most",
+            "More",
+            "The much"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-047",
+      "text": "Do not listen to office gossip.",
+      "uses": [
+        "w:gossip:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:gossip:noun",
+          "answer": "gossip",
+          "accepted": [],
+          "cue": "(talk about others’ private lives)",
+          "wrong": [
+            "advice",
+            "news",
+            "truth"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-048",
+      "text": "The younger the child, the more dangerous it is to expose them to such games.",
+      "grammar": "g:the-more-the-more",
+      "uses": [
+        "g:the-more-the-more",
+        "w:expose:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:expose:verb",
+          "answer": "expose",
+          "accepted": [],
+          "cue": "(leave without protection)",
+          "wrong": [
+            "protect",
+            "forbid",
+            "invite"
+          ]
+        },
+        {
+          "item": "g:the-more-the-more",
+          "answer": "The younger",
+          "accepted": [],
+          "cue": "((young))",
+          "wrong": [
+            "The youngest",
+            "Younger",
+            "The young"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-049",
+      "text": "Children are exposed to too many advertisements.",
+      "uses": [
+        "w:advertisement:noun",
+        "w:expose:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:expose:verb",
+          "answer": "exposed",
+          "accepted": [],
+          "cue": "(leave without protection)",
+          "wrong": [
+            "protected",
+            "forbidden",
+            "invited"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-050",
+      "text": "The funnier the video is, the faster it goes viral.",
+      "grammar": "g:the-more-the-more",
+      "uses": [
+        "g:the-more-the-more",
+        "w:viral:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:viral:adjective",
+          "answer": "viral",
+          "accepted": [],
+          "cue": "(shared very quickly by many people)",
+          "wrong": [
+            "private",
+            "obsolete",
+            "printed"
+          ]
+        },
+        {
+          "item": "g:the-more-the-more",
+          "answer": "The funnier",
+          "accepted": [],
+          "cue": "((funny))",
+          "wrong": [
+            "The funniest",
+            "Funnier",
+            "The funny"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-051",
+      "text": "Her song went viral last week.",
+      "uses": [
+        "w:viral:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:viral:adjective",
+          "answer": "viral",
+          "accepted": [],
+          "cue": "(shared very quickly by many people)",
+          "wrong": [
+            "private",
+            "obsolete",
+            "printed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-052",
+      "text": "She found an online community for new mothers.",
+      "uses": [
+        "w:community:noun",
+        "c:online-community"
+      ],
+      "blanks": [
+        {
+          "item": "c:online-community",
+          "answer": "online",
+          "accepted": [
+            "virtual",
+            "digital"
+          ],
+          "cue": "(on the internet)",
+          "wrong": [
+            "wired",
+            "electric",
+            "screened"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-053",
+      "text": "The larger the online community, the more help you get.",
+      "grammar": "g:the-more-the-more",
+      "uses": [
+        "g:the-more-the-more",
+        "w:community:noun",
+        "c:online-community"
+      ],
+      "blanks": [
+        {
+          "item": "c:online-community",
+          "answer": "online",
+          "accepted": [
+            "virtual",
+            "digital"
+          ],
+          "cue": "(on the internet)",
+          "wrong": [
+            "wired",
+            "electric",
+            "screened"
+          ]
+        },
+        {
+          "item": "g:the-more-the-more",
+          "answer": "The larger",
+          "accepted": [],
+          "cue": "((large))",
+          "wrong": [
+            "The largest",
+            "Larger",
+            "The large"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-054",
+      "text": "The better your content, the more people will watch.",
+      "grammar": "g:the-more-the-more",
+      "uses": [
+        "g:the-more-the-more",
+        "w:content:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:content:noun",
+          "answer": "content",
+          "accepted": [],
+          "cue": "(the words, pictures or videos)",
+          "wrong": [
+            "audience",
+            "password",
+            "screen"
+          ]
+        },
+        {
+          "item": "g:the-more-the-more",
+          "answer": "The better",
+          "accepted": [],
+          "cue": "((good))",
+          "wrong": [
+            "The best",
+            "Better",
+            "The good"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-055",
+      "text": "She makes content for children.",
+      "uses": [
+        "w:content:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:content:noun",
+          "answer": "content",
+          "accepted": [],
+          "cue": "(the words, pictures or videos)",
+          "wrong": [
+            "audience",
+            "password",
+            "screen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-056",
+      "text": "The earlier we stop cyberbullying, the better.",
+      "grammar": "g:the-more-the-more",
+      "uses": [
+        "g:the-more-the-more",
+        "w:cyberbullying:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:cyberbullying:noun",
+          "answer": "cyberbullying",
+          "accepted": [],
+          "cue": "(being cruel to someone online)",
+          "wrong": [
+            "advertising",
+            "shopping",
+            "privacy"
+          ]
+        },
+        {
+          "item": "g:the-more-the-more",
+          "answer": "The earlier",
+          "accepted": [],
+          "cue": "((early))",
+          "wrong": [
+            "The earliest",
+            "Earlier",
+            "The early"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-057",
+      "text": "Cyberbullying is a problem in many schools.",
+      "uses": [
+        "w:cyberbullying:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:cyberbullying:noun",
+          "answer": "Cyberbullying",
+          "accepted": [],
+          "cue": "(being cruel to someone online)",
+          "wrong": [
+            "Advertising",
+            "Shopping",
+            "Privacy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-058",
+      "text": "The more tired I am, the less spontaneous I am.",
+      "grammar": "g:the-more-the-more",
+      "uses": [
+        "g:the-more-the-more",
+        "w:spontaneous:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:spontaneous:adjective",
+          "answer": "spontaneous",
+          "accepted": [],
+          "cue": "(not planned)",
+          "wrong": [
+            "careful",
+            "formal",
+            "ancient"
+          ]
+        },
+        {
+          "item": "g:the-more-the-more",
+          "answer": "the less",
+          "accepted": [],
+          "cue": "((little))",
+          "wrong": [
+            "the least",
+            "less",
+            "the little"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-059",
+      "text": "We took a spontaneous trip to the sea.",
+      "uses": [
+        "w:spontaneous:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:spontaneous:adjective",
+          "answer": "spontaneous",
+          "accepted": [],
+          "cue": "(not planned)",
+          "wrong": [
+            "careful",
+            "formal",
+            "ancient"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-060",
+      "text": "The simpler the words, the better they convey your message.",
+      "grammar": "g:the-more-the-more",
+      "uses": [
+        "g:the-more-the-more",
+        "w:convey:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:convey:verb",
+          "answer": "convey",
+          "accepted": [],
+          "cue": "(make ideas known)",
+          "wrong": [
+            "hide",
+            "receive",
+            "misunderstand"
+          ]
+        },
+        {
+          "item": "g:the-more-the-more",
+          "answer": "The simpler",
+          "accepted": [],
+          "cue": "((simple))",
+          "wrong": [
+            "The simplest",
+            "Simpler",
+            "The simple"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-061",
+      "text": "A picture can convey strong feelings.",
+      "uses": [
+        "w:convey:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:convey:verb",
+          "answer": "convey",
+          "accepted": [],
+          "cue": "(make ideas known)",
+          "wrong": [
+            "hide",
+            "receive",
+            "misunderstand"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-062",
+      "text": "The longer we talked, the more we were on the same wavelength.",
+      "grammar": "g:the-more-the-more",
+      "uses": [
+        "g:the-more-the-more",
+        "w:on-the-same-wavelength:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:on-the-same-wavelength:phrase",
+          "answer": "on the same wavelength",
+          "accepted": [],
+          "cue": "(thinking in the same way)",
+          "wrong": [
+            "at each other’s throats",
+            "out of touch",
+            "at a loose end"
+          ]
+        },
+        {
+          "item": "g:the-more-the-more",
+          "answer": "The longer",
+          "accepted": [],
+          "cue": "((long))",
+          "wrong": [
+            "The longest",
+            "Longer",
+            "The long"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-063",
+      "text": "My sister and I are on the same wavelength.",
+      "uses": [
+        "w:on-the-same-wavelength:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:on-the-same-wavelength:phrase",
+          "answer": "on the same wavelength",
+          "accepted": [],
+          "cue": "(thinking in the same way)",
+          "wrong": [
+            "at each other’s throats",
+            "out of touch",
+            "at a loose end"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-064",
+      "text": "She wore a red hat to attract attention.",
+      "uses": [
+        "c:attract-attention"
+      ],
+      "blanks": [
+        {
+          "item": "c:attract-attention",
+          "answer": "attract",
+          "accepted": [
+            "draw",
+            "get",
+            "catch"
+          ],
+          "cue": "(make people give)",
+          "wrong": [
+            "do",
+            "push",
+            "make"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-social-media-and-communication-065",
+      "text": "The stranger the title, the more attention it attracts.",
+      "grammar": "g:the-more-the-more",
+      "uses": [
+        "g:the-more-the-more",
+        "c:attract-attention"
+      ],
+      "blanks": [
+        {
+          "item": "c:attract-attention",
+          "answer": "attracts",
+          "accepted": [
+            "draws",
+            "gets",
+            "catches"
+          ],
+          "cue": "(make people give)",
+          "wrong": [
+            "does",
+            "pushes",
+            "makes"
+          ]
+        },
+        {
+          "item": "g:the-more-the-more",
+          "answer": "The stranger",
+          "accepted": [],
+          "cue": "((strange))",
+          "wrong": [
+            "The strangest",
+            "Stranger",
+            "The strange"
+          ]
+        }
+      ]
+    }
+  ]
+}

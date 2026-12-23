@@ -1,0 +1,2967 @@
+{
+  "unit": {
+    "id": "b1-school-and-study",
+    "title": "School and study",
+    "level": "B1",
+    "order": 8,
+    "topic": "education",
+    "grammar": "g:time-and-reason-clauses",
+    "lessons": [
+      {
+        "id": "b1-school-and-study-l1",
+        "newItems": [
+          "g:time-and-reason-clauses"
+        ],
+        "sentences": [
+          "s:b1-school-and-study-001",
+          "s:b1-school-and-study-002",
+          "s:b1-school-and-study-003",
+          "s:b1-school-and-study-004",
+          "s:b1-school-and-study-005",
+          "s:b1-school-and-study-006",
+          "s:b1-school-and-study-007",
+          "s:b1-school-and-study-008",
+          "s:b1-school-and-study-009",
+          "s:b1-school-and-study-010",
+          "s:b1-school-and-study-011",
+          "s:b1-school-and-study-012",
+          "s:b1-school-and-study-013"
+        ]
+      },
+      {
+        "id": "b1-school-and-study-l2",
+        "newItems": [
+          "w:knowledge:noun",
+          "w:concentrate:verb",
+          "w:assignment:noun",
+          "w:lecture:noun",
+          "w:attend:verb",
+          "c:take-notes",
+          "c:higher-education"
+        ],
+        "sentences": [
+          "s:b1-school-and-study-014",
+          "s:b1-school-and-study-015",
+          "s:b1-school-and-study-016",
+          "s:b1-school-and-study-017",
+          "s:b1-school-and-study-018",
+          "s:b1-school-and-study-019",
+          "s:b1-school-and-study-020",
+          "s:b1-school-and-study-021",
+          "s:b1-school-and-study-022",
+          "s:b1-school-and-study-023",
+          "s:b1-school-and-study-024",
+          "s:b1-school-and-study-025",
+          "s:b1-school-and-study-026",
+          "s:b1-school-and-study-027"
+        ]
+      },
+      {
+        "id": "b1-school-and-study-l3",
+        "newItems": [
+          "w:revise:verb",
+          "w:improve:verb",
+          "w:academic:adjective",
+          "w:focus:verb",
+          "w:feedback:noun",
+          "c:pay-attention",
+          "c:learn-quickly"
+        ],
+        "sentences": [
+          "s:b1-school-and-study-028",
+          "s:b1-school-and-study-029",
+          "s:b1-school-and-study-030",
+          "s:b1-school-and-study-031",
+          "s:b1-school-and-study-032",
+          "s:b1-school-and-study-033",
+          "s:b1-school-and-study-034",
+          "s:b1-school-and-study-035",
+          "s:b1-school-and-study-036",
+          "s:b1-school-and-study-037",
+          "s:b1-school-and-study-038",
+          "s:b1-school-and-study-039",
+          "s:b1-school-and-study-040",
+          "s:b1-school-and-study-041"
+        ]
+      },
+      {
+        "id": "b1-school-and-study-l4",
+        "newItems": [
+          "w:challenging:adjective",
+          "w:inspiring:adjective",
+          "w:submit:verb",
+          "w:graduate:verb",
+          "w:fail:verb",
+          "c:interest-in",
+          "c:gain-knowledge"
+        ],
+        "sentences": [
+          "s:b1-school-and-study-042",
+          "s:b1-school-and-study-043",
+          "s:b1-school-and-study-044",
+          "s:b1-school-and-study-045",
+          "s:b1-school-and-study-046",
+          "s:b1-school-and-study-047",
+          "s:b1-school-and-study-048",
+          "s:b1-school-and-study-049",
+          "s:b1-school-and-study-050",
+          "s:b1-school-and-study-051",
+          "s:b1-school-and-study-052",
+          "s:b1-school-and-study-053",
+          "s:b1-school-and-study-054",
+          "s:b1-school-and-study-055"
+        ]
+      },
+      {
+        "id": "b1-school-and-study-l5",
+        "newItems": [
+          "w:seminar:noun",
+          "w:ability:noun",
+          "w:essential:adjective",
+          "w:motivated:adjective",
+          "w:get-the-hang-of:phrase",
+          "c:particularly-useful"
+        ],
+        "sentences": [
+          "s:b1-school-and-study-056",
+          "s:b1-school-and-study-057",
+          "s:b1-school-and-study-058",
+          "s:b1-school-and-study-059",
+          "s:b1-school-and-study-060",
+          "s:b1-school-and-study-061",
+          "s:b1-school-and-study-062",
+          "s:b1-school-and-study-063",
+          "s:b1-school-and-study-064",
+          "s:b1-school-and-study-065",
+          "s:b1-school-and-study-066",
+          "s:b1-school-and-study-067"
+        ]
+      },
+      {
+        "id": "b1-school-and-study-l6",
+        "newItems": [],
+        "sentences": [
+          "s:b1-school-and-study-014",
+          "s:b1-school-and-study-018",
+          "s:b1-school-and-study-025",
+          "s:b1-school-and-study-030",
+          "s:b1-school-and-study-036",
+          "s:b1-school-and-study-042",
+          "s:b1-school-and-study-048",
+          "s:b1-school-and-study-055",
+          "s:b1-school-and-study-060",
+          "s:b1-work-and-jobs-032",
+          "s:b1-how-things-are-made-046",
+          "s:b1-dream-journeys-060"
+        ]
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g:time-and-reason-clauses",
+      "level": "B1",
+      "topic": "education",
+      "tags": [
+        "task1",
+        "task2",
+        "speaking"
+      ],
+      "source": "Grammar list in the PRD; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "grammar",
+      "title": "Time and reason clauses",
+      "rule": "Use when, while, until and as soon as for time, and because, since and so that for reasons. For the future, use the present after a time word.",
+      "form": "when/while/until/because/so that + clause",
+      "area": "clauses",
+      "mistake": {
+        "wrong": "I will call you when I will arrive.",
+        "right": "I will call you when I arrive.",
+        "why": "After “when”, “until” and “as soon as”, use the present to talk about the future."
+      },
+      "examples": [
+        "s:b1-school-and-study-001",
+        "s:b1-school-and-study-002",
+        "s:b1-school-and-study-003"
+      ],
+      "practice": [
+        "s:b1-school-and-study-004",
+        "s:b1-school-and-study-005",
+        "s:b1-school-and-study-006",
+        "s:b1-school-and-study-007",
+        "s:b1-school-and-study-008",
+        "s:b1-school-and-study-009",
+        "s:b1-school-and-study-010",
+        "s:b1-school-and-study-011",
+        "s:b1-school-and-study-012",
+        "s:b1-school-and-study-013",
+        "s:b1-school-and-study-014",
+        "s:b1-school-and-study-016",
+        "s:b1-school-and-study-018",
+        "s:b1-school-and-study-020",
+        "s:b1-school-and-study-022",
+        "s:b1-school-and-study-025",
+        "s:b1-school-and-study-027",
+        "s:b1-school-and-study-028",
+        "s:b1-school-and-study-030",
+        "s:b1-school-and-study-032",
+        "s:b1-school-and-study-034",
+        "s:b1-school-and-study-036",
+        "s:b1-school-and-study-039",
+        "s:b1-school-and-study-041",
+        "s:b1-school-and-study-042",
+        "s:b1-school-and-study-044",
+        "s:b1-school-and-study-046",
+        "s:b1-school-and-study-048",
+        "s:b1-school-and-study-050",
+        "s:b1-school-and-study-053",
+        "s:b1-school-and-study-055",
+        "s:b1-school-and-study-056",
+        "s:b1-school-and-study-058",
+        "s:b1-school-and-study-060",
+        "s:b1-school-and-study-062",
+        "s:b1-school-and-study-064",
+        "s:b1-school-and-study-067"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "id": "w:knowledge:noun",
+      "level": "B1",
+      "topic": "education",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "knowledge",
+      "type": "noun",
+      "meaning": "the things you know about a subject",
+      "spellings": [
+        "knowledge"
+      ],
+      "synonyms": [
+        {
+          "text": "understanding"
+        },
+        {
+          "text": "information"
+        }
+      ],
+      "family": [
+        "know",
+        "knowledgeable"
+      ],
+      "examples": [
+        "s:b1-school-and-study-014",
+        "s:b1-school-and-study-015"
+      ]
+    },
+    {
+      "id": "w:concentrate:verb",
+      "level": "B1",
+      "topic": "education",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "concentrate",
+      "type": "verb",
+      "meaning": "to think only about what you are doing",
+      "verb": {
+        "v1": "concentrate",
+        "v2": [
+          "concentrated"
+        ],
+        "v3": [
+          "concentrated"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "concentrate"
+      ],
+      "synonyms": [
+        {
+          "text": "focus"
+        },
+        {
+          "text": "pay attention"
+        }
+      ],
+      "family": [
+        "concentration"
+      ],
+      "examples": [
+        "s:b1-school-and-study-016",
+        "s:b1-school-and-study-017"
+      ]
+    },
+    {
+      "id": "w:assignment:noun",
+      "level": "B1",
+      "topic": "education",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "assignment",
+      "type": "noun",
+      "meaning": "a piece of work that a teacher gives you",
+      "spellings": [
+        "assignment"
+      ],
+      "synonyms": [
+        {
+          "text": "task"
+        },
+        {
+          "text": "homework"
+        }
+      ],
+      "family": [
+        "assign"
+      ],
+      "examples": [
+        "s:b1-school-and-study-018",
+        "s:b1-school-and-study-019"
+      ]
+    },
+    {
+      "id": "w:lecture:noun",
+      "level": "B1",
+      "topic": "education",
+      "tags": [
+        "task2",
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "lecture",
+      "type": "noun",
+      "meaning": "a long talk to a group of students",
+      "spellings": [
+        "lecture"
+      ],
+      "synonyms": [
+        {
+          "text": "talk"
+        },
+        {
+          "text": "presentation"
+        }
+      ],
+      "family": [
+        "lecturer"
+      ],
+      "examples": [
+        "s:b1-school-and-study-020",
+        "s:b1-school-and-study-021"
+      ]
+    },
+    {
+      "id": "w:attend:verb",
+      "level": "B1",
+      "topic": "education",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "attend",
+      "type": "verb",
+      "meaning": "to go to a class, school or meeting",
+      "verb": {
+        "v1": "attend",
+        "v2": [
+          "attended"
+        ],
+        "v3": [
+          "attended"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "attend"
+      ],
+      "synonyms": [
+        {
+          "text": "go to"
+        },
+        {
+          "text": "be present at"
+        }
+      ],
+      "family": [
+        "attendance"
+      ],
+      "examples": [
+        "s:b1-school-and-study-022",
+        "s:b1-school-and-study-023"
+      ]
+    },
+    {
+      "id": "w:revise:verb",
+      "level": "B1",
+      "topic": "education",
+      "tags": [
+        "speaking",
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "revise",
+      "type": "verb",
+      "meaning": "to study something again before an exam",
+      "verb": {
+        "v1": "revise",
+        "v2": [
+          "revised"
+        ],
+        "v3": [
+          "revised"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "revise"
+      ],
+      "synonyms": [
+        {
+          "text": "study again"
+        },
+        {
+          "text": "review",
+          "note": "American"
+        }
+      ],
+      "family": [
+        "revision"
+      ],
+      "examples": [
+        "s:b1-school-and-study-028",
+        "s:b1-school-and-study-029"
+      ]
+    },
+    {
+      "id": "w:improve:verb",
+      "level": "B1",
+      "topic": "education",
+      "tags": [
+        "task1",
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, Linking words for IELTS.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "improve",
+      "type": "verb",
+      "meaning": "to get better or make something better",
+      "verb": {
+        "v1": "improve",
+        "v2": [
+          "improved"
+        ],
+        "v3": [
+          "improved"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "improve"
+      ],
+      "synonyms": [
+        {
+          "text": "get better"
+        },
+        {
+          "text": "make better"
+        }
+      ],
+      "family": [
+        "improvement"
+      ],
+      "examples": [
+        "s:b1-school-and-study-030",
+        "s:b1-school-and-study-031"
+      ]
+    },
+    {
+      "id": "w:academic:adjective",
+      "level": "B1",
+      "topic": "education",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Linking words for IELTS.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "academic",
+      "type": "adjective",
+      "meaning": "about study at school or university",
+      "spellings": [
+        "academic"
+      ],
+      "synonyms": [
+        {
+          "text": "educational"
+        },
+        {
+          "text": "scholarly",
+          "note": "more formal"
+        }
+      ],
+      "family": [
+        "academically",
+        "academy"
+      ],
+      "examples": [
+        "s:b1-school-and-study-032",
+        "s:b1-school-and-study-033"
+      ]
+    },
+    {
+      "id": "w:focus:verb",
+      "level": "B1",
+      "topic": "education",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Linking words for IELTS.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "focus",
+      "type": "verb",
+      "meaning": "to give all your attention to one thing",
+      "verb": {
+        "v1": "focus",
+        "v2": [
+          "focused"
+        ],
+        "v3": [
+          "focused"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "focus"
+      ],
+      "synonyms": [
+        {
+          "text": "concentrate"
+        }
+      ],
+      "family": [
+        "focus (noun)",
+        "focused"
+      ],
+      "examples": [
+        "s:b1-school-and-study-034",
+        "s:b1-school-and-study-035"
+      ]
+    },
+    {
+      "id": "w:feedback:noun",
+      "level": "B1",
+      "topic": "education",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Academic collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "feedback",
+      "type": "noun",
+      "meaning": "what someone says about your work to help you do it better",
+      "spellings": [
+        "feedback"
+      ],
+      "synonyms": [
+        {
+          "text": "comments"
+        },
+        {
+          "text": "advice"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-school-and-study-036",
+        "s:b1-school-and-study-037"
+      ]
+    },
+    {
+      "id": "w:challenging:adjective",
+      "level": "B1",
+      "topic": "education",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "challenging",
+      "type": "adjective",
+      "meaning": "difficult in an interesting way",
+      "spellings": [
+        "challenging"
+      ],
+      "synonyms": [
+        {
+          "text": "demanding"
+        },
+        {
+          "text": "difficult"
+        }
+      ],
+      "family": [
+        "challenge"
+      ],
+      "examples": [
+        "s:b1-school-and-study-042",
+        "s:b1-school-and-study-043"
+      ]
+    },
+    {
+      "id": "w:inspiring:adjective",
+      "level": "B1",
+      "topic": "education",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "inspiring",
+      "type": "adjective",
+      "meaning": "making you want to do something good or new",
+      "spellings": [
+        "inspiring"
+      ],
+      "synonyms": [
+        {
+          "text": "motivating"
+        },
+        {
+          "text": "encouraging"
+        }
+      ],
+      "family": [
+        "inspire",
+        "inspiration"
+      ],
+      "examples": [
+        "s:b1-school-and-study-044",
+        "s:b1-school-and-study-045"
+      ]
+    },
+    {
+      "id": "w:submit:verb",
+      "level": "B1",
+      "topic": "education",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "submit",
+      "type": "verb",
+      "meaning": "to give work to a teacher or an official person",
+      "verb": {
+        "v1": "submit",
+        "v2": [
+          "submitted"
+        ],
+        "v3": [
+          "submitted"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "submit"
+      ],
+      "synonyms": [
+        {
+          "text": "hand in",
+          "note": "less formal"
+        }
+      ],
+      "family": [
+        "submission"
+      ],
+      "examples": [
+        "s:b1-school-and-study-046",
+        "s:b1-school-and-study-047"
+      ]
+    },
+    {
+      "id": "w:graduate:verb",
+      "level": "B1",
+      "topic": "education",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "graduate",
+      "type": "verb",
+      "meaning": "to finish your studies at a university",
+      "verb": {
+        "v1": "graduate",
+        "v2": [
+          "graduated"
+        ],
+        "v3": [
+          "graduated"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "graduate"
+      ],
+      "synonyms": [
+        {
+          "text": "get your degree"
+        }
+      ],
+      "family": [
+        "graduation",
+        "graduate (noun)"
+      ],
+      "examples": [
+        "s:b1-school-and-study-048",
+        "s:b1-school-and-study-049"
+      ]
+    },
+    {
+      "id": "w:fail:verb",
+      "level": "B1",
+      "topic": "education",
+      "tags": [
+        "task2",
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Linking words for IELTS.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "fail",
+      "type": "verb",
+      "meaning": "to not pass an exam, or not succeed",
+      "verb": {
+        "v1": "fail",
+        "v2": [
+          "failed"
+        ],
+        "v3": [
+          "failed"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "fail"
+      ],
+      "synonyms": [
+        {
+          "text": "not pass"
+        },
+        {
+          "text": "be unsuccessful"
+        }
+      ],
+      "family": [
+        "failure"
+      ],
+      "examples": [
+        "s:b1-school-and-study-050",
+        "s:b1-school-and-study-051"
+      ]
+    },
+    {
+      "id": "w:seminar:noun",
+      "level": "B1",
+      "topic": "education",
+      "tags": [
+        "speaking",
+        "task2"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "seminar",
+      "type": "noun",
+      "meaning": "a class where a small group of students talk about a subject",
+      "spellings": [
+        "seminar"
+      ],
+      "synonyms": [
+        {
+          "text": "discussion class"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-school-and-study-056",
+        "s:b1-school-and-study-057"
+      ]
+    },
+    {
+      "id": "w:ability:noun",
+      "level": "B1",
+      "topic": "education",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, Linking words for IELTS.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "ability",
+      "type": "noun",
+      "meaning": "being able to do something",
+      "spellings": [
+        "ability"
+      ],
+      "synonyms": [
+        {
+          "text": "skill"
+        },
+        {
+          "text": "talent",
+          "note": "natural ability"
+        }
+      ],
+      "family": [
+        "able",
+        "unable"
+      ],
+      "examples": [
+        "s:b1-school-and-study-058",
+        "s:b1-school-and-study-059"
+      ]
+    },
+    {
+      "id": "w:essential:adjective",
+      "level": "B1",
+      "topic": "education",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Collocation.pdf, Linking words for IELTS.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "essential",
+      "type": "adjective",
+      "meaning": "very important and needed",
+      "spellings": [
+        "essential"
+      ],
+      "synonyms": [
+        {
+          "text": "necessary"
+        },
+        {
+          "text": "vital"
+        }
+      ],
+      "family": [
+        "essentially"
+      ],
+      "examples": [
+        "s:b1-school-and-study-060",
+        "s:b1-school-and-study-061"
+      ]
+    },
+    {
+      "id": "w:motivated:adjective",
+      "level": "B1",
+      "topic": "education",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Academic collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "motivated",
+      "type": "adjective",
+      "meaning": "wanting to work hard to do something",
+      "spellings": [
+        "motivated"
+      ],
+      "synonyms": [
+        {
+          "text": "keen"
+        },
+        {
+          "text": "determined"
+        }
+      ],
+      "family": [
+        "motivate",
+        "motivation"
+      ],
+      "examples": [
+        "s:b1-school-and-study-062",
+        "s:b1-school-and-study-063"
+      ]
+    },
+    {
+      "id": "w:get-the-hang-of:phrase",
+      "level": "B1",
+      "topic": "education",
+      "tags": [
+        "speaking",
+        "idiom"
+      ],
+      "source": "IDIOMS FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "get the hang of",
+      "type": "phrase",
+      "meaning": "to learn how to do something after some practice",
+      "spellings": [
+        "get the hang of"
+      ],
+      "synonyms": [
+        {
+          "text": "learn how to do"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-school-and-study-064",
+        "s:b1-school-and-study-065"
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "id": "c:take-notes",
+      "level": "B1",
+      "topic": "education",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "take notes",
+      "meaning": "to write down important things you hear or read",
+      "gap": "take",
+      "accepted": [
+        "make"
+      ],
+      "wrongPartners": [
+        "do",
+        "put",
+        "give"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b1-school-and-study-024",
+        "s:b1-school-and-study-025"
+      ]
+    },
+    {
+      "id": "c:higher-education",
+      "level": "B1",
+      "topic": "education",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "higher education",
+      "meaning": "study at a university or college",
+      "gap": "higher",
+      "accepted": [],
+      "wrongPartners": [
+        "taller",
+        "upper",
+        "bigger"
+      ],
+      "pattern": "adj+noun",
+      "examples": [
+        "s:b1-school-and-study-026",
+        "s:b1-school-and-study-027"
+      ]
+    },
+    {
+      "id": "c:pay-attention",
+      "level": "B1",
+      "topic": "education",
+      "tags": [
+        "task2",
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "pay attention",
+      "meaning": "to listen or watch carefully",
+      "gap": "pay",
+      "accepted": [],
+      "wrongPartners": [
+        "make",
+        "do",
+        "put"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b1-school-and-study-038",
+        "s:b1-school-and-study-039"
+      ]
+    },
+    {
+      "id": "c:learn-quickly",
+      "level": "B1",
+      "topic": "education",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "learn quickly",
+      "meaning": "to learn in a short time",
+      "gap": "quickly",
+      "accepted": [
+        "fast",
+        "rapidly"
+      ],
+      "wrongPartners": [
+        "sharply",
+        "shortly",
+        "highly"
+      ],
+      "pattern": "verb+adv",
+      "examples": [
+        "s:b1-school-and-study-040",
+        "s:b1-school-and-study-041"
+      ]
+    },
+    {
+      "id": "c:interest-in",
+      "level": "B1",
+      "topic": "education",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "interest in",
+      "meaning": "wanting to know more about something",
+      "gap": "in",
+      "accepted": [],
+      "wrongPartners": [
+        "on",
+        "for",
+        "at"
+      ],
+      "pattern": "noun+prep",
+      "examples": [
+        "s:b1-school-and-study-052",
+        "s:b1-school-and-study-053"
+      ]
+    },
+    {
+      "id": "c:gain-knowledge",
+      "level": "B1",
+      "topic": "education",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "gain knowledge",
+      "meaning": "to learn new things",
+      "gap": "gain",
+      "accepted": [
+        "get",
+        "acquire"
+      ],
+      "wrongPartners": [
+        "win",
+        "do",
+        "earn"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b1-school-and-study-054",
+        "s:b1-school-and-study-055"
+      ]
+    },
+    {
+      "id": "c:particularly-useful",
+      "level": "B1",
+      "topic": "education",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "particularly useful",
+      "meaning": "more useful than other things",
+      "gap": "particularly",
+      "accepted": [
+        "especially",
+        "really"
+      ],
+      "wrongPartners": [
+        "strongly",
+        "highly",
+        "deeply"
+      ],
+      "pattern": "adv+adj",
+      "examples": [
+        "s:b1-school-and-study-066",
+        "s:b1-school-and-study-067"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s:b1-school-and-study-001",
+      "text": "I stayed at home because I was ill.",
+      "grammar": "g:time-and-reason-clauses",
+      "uses": [
+        "g:time-and-reason-clauses"
+      ],
+      "blanks": [
+        {
+          "item": "g:time-and-reason-clauses",
+          "answer": "because",
+          "accepted": [
+            "as",
+            "since"
+          ],
+          "cue": "(for the reason that)",
+          "wrong": [
+            "until",
+            "while",
+            "so that"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-002",
+      "text": "Wait here until the rain stops.",
+      "grammar": "g:time-and-reason-clauses",
+      "uses": [
+        "g:time-and-reason-clauses"
+      ],
+      "blanks": [
+        {
+          "item": "g:time-and-reason-clauses",
+          "answer": "until",
+          "accepted": [
+            "till"
+          ],
+          "cue": "(up to the time that)",
+          "wrong": [
+            "while",
+            "because",
+            "so that"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-003",
+      "text": "She spoke slowly so that we could understand.",
+      "grammar": "g:time-and-reason-clauses",
+      "uses": [
+        "g:time-and-reason-clauses"
+      ],
+      "blanks": [
+        {
+          "item": "g:time-and-reason-clauses",
+          "answer": "so that",
+          "accepted": [
+            "so"
+          ],
+          "cue": "(for this purpose)",
+          "wrong": [
+            "because",
+            "until",
+            "while"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-004",
+      "text": "I will call you when I arrive.",
+      "grammar": "g:time-and-reason-clauses",
+      "uses": [
+        "g:time-and-reason-clauses"
+      ],
+      "blanks": [
+        {
+          "item": "g:time-and-reason-clauses",
+          "answer": "arrive",
+          "accepted": [],
+          "cue": "(arrive)",
+          "wrong": [
+            "will arrive",
+            "arriving",
+            "arrived"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-005",
+      "text": "We went to bed early because we were tired.",
+      "grammar": "g:time-and-reason-clauses",
+      "uses": [
+        "g:time-and-reason-clauses"
+      ],
+      "blanks": [
+        {
+          "item": "g:time-and-reason-clauses",
+          "answer": "because",
+          "accepted": [
+            "as",
+            "since"
+          ],
+          "cue": "(for the reason that)",
+          "wrong": [
+            "until",
+            "while",
+            "so that"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-006",
+      "text": "He listens to music while he is cooking.",
+      "grammar": "g:time-and-reason-clauses",
+      "uses": [
+        "g:time-and-reason-clauses"
+      ],
+      "blanks": [
+        {
+          "item": "g:time-and-reason-clauses",
+          "answer": "while",
+          "accepted": [
+            "when",
+            "as"
+          ],
+          "cue": "(during the time that)",
+          "wrong": [
+            "until",
+            "so that",
+            "although"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-007",
+      "text": "Do not open the door until I tell you.",
+      "grammar": "g:time-and-reason-clauses",
+      "uses": [
+        "g:time-and-reason-clauses"
+      ],
+      "blanks": [
+        {
+          "item": "g:time-and-reason-clauses",
+          "answer": "until",
+          "accepted": [
+            "till"
+          ],
+          "cue": "(up to the time that)",
+          "wrong": [
+            "because",
+            "while",
+            "so that"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-008",
+      "text": "I wrote it down so that I would not forget.",
+      "grammar": "g:time-and-reason-clauses",
+      "uses": [
+        "g:time-and-reason-clauses"
+      ],
+      "blanks": [
+        {
+          "item": "g:time-and-reason-clauses",
+          "answer": "so that",
+          "accepted": [
+            "so"
+          ],
+          "cue": "(for this purpose)",
+          "wrong": [
+            "because",
+            "until",
+            "while"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-009",
+      "text": "She will leave as soon as she finishes her tea.",
+      "grammar": "g:time-and-reason-clauses",
+      "uses": [
+        "g:time-and-reason-clauses"
+      ],
+      "blanks": [
+        {
+          "item": "g:time-and-reason-clauses",
+          "answer": "finishes",
+          "accepted": [],
+          "cue": "(finish)",
+          "wrong": [
+            "will finish",
+            "finishing",
+            "is finish"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-010",
+      "text": "When I was five, I had a red bike.",
+      "grammar": "g:time-and-reason-clauses",
+      "uses": [
+        "g:time-and-reason-clauses"
+      ],
+      "blanks": [
+        {
+          "item": "g:time-and-reason-clauses",
+          "answer": "When",
+          "accepted": [],
+          "cue": "(at the time that)",
+          "wrong": [
+            "Until",
+            "So that",
+            "Because of"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-011",
+      "text": "I will wait until you come back.",
+      "grammar": "g:time-and-reason-clauses",
+      "uses": [
+        "g:time-and-reason-clauses"
+      ],
+      "blanks": [
+        {
+          "item": "g:time-and-reason-clauses",
+          "answer": "come",
+          "accepted": [],
+          "cue": "(come)",
+          "wrong": [
+            "will come",
+            "coming",
+            "came"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-012",
+      "text": "He took a taxi because he was late.",
+      "grammar": "g:time-and-reason-clauses",
+      "uses": [
+        "g:time-and-reason-clauses"
+      ],
+      "blanks": [
+        {
+          "item": "g:time-and-reason-clauses",
+          "answer": "because",
+          "accepted": [
+            "as",
+            "since"
+          ],
+          "cue": "(for the reason that)",
+          "wrong": [
+            "until",
+            "while",
+            "so that"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-013",
+      "text": "They left the window open so that the cat could get in.",
+      "grammar": "g:time-and-reason-clauses",
+      "uses": [
+        "g:time-and-reason-clauses"
+      ],
+      "blanks": [
+        {
+          "item": "g:time-and-reason-clauses",
+          "answer": "so that",
+          "accepted": [
+            "so"
+          ],
+          "cue": "(for this purpose)",
+          "wrong": [
+            "because",
+            "until",
+            "while"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-014",
+      "text": "He reads a lot because he wants more knowledge.",
+      "grammar": "g:time-and-reason-clauses",
+      "uses": [
+        "g:time-and-reason-clauses",
+        "w:knowledge:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:knowledge:noun",
+          "answer": "knowledge",
+          "accepted": [],
+          "cue": "(the things you know)",
+          "wrong": [
+            "homework",
+            "paper",
+            "ability"
+          ]
+        },
+        {
+          "item": "g:time-and-reason-clauses",
+          "answer": "because",
+          "accepted": [
+            "as",
+            "since"
+          ],
+          "cue": "(for the reason that)",
+          "wrong": [
+            "until",
+            "although",
+            "so that"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-015",
+      "text": "Her knowledge of history is excellent.",
+      "uses": [
+        "w:knowledge:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:knowledge:noun",
+          "answer": "knowledge",
+          "accepted": [],
+          "cue": "(the things you know)",
+          "wrong": [
+            "homework",
+            "paper",
+            "ability"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-016",
+      "text": "I cannot concentrate while the TV is on.",
+      "grammar": "g:time-and-reason-clauses",
+      "uses": [
+        "g:time-and-reason-clauses",
+        "w:concentrate:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:concentrate:verb",
+          "answer": "concentrate",
+          "accepted": [],
+          "cue": "(think only about one thing)",
+          "wrong": [
+            "chat",
+            "relax",
+            "dream"
+          ]
+        },
+        {
+          "item": "g:time-and-reason-clauses",
+          "answer": "while",
+          "accepted": [
+            "when",
+            "as"
+          ],
+          "cue": "(during the time that)",
+          "wrong": [
+            "until",
+            "so that",
+            "although"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-017",
+      "text": "He concentrated on his homework for an hour.",
+      "uses": [
+        "w:concentrate:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:concentrate:verb",
+          "answer": "concentrated",
+          "accepted": [],
+          "cue": "(think only about one thing)",
+          "wrong": [
+            "chatted",
+            "relaxed",
+            "dreamed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-018",
+      "text": "I will relax as soon as I finish this assignment.",
+      "grammar": "g:time-and-reason-clauses",
+      "uses": [
+        "g:time-and-reason-clauses",
+        "w:assignment:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:assignment:noun",
+          "answer": "assignment",
+          "accepted": [],
+          "cue": "(work that a teacher gives you)",
+          "wrong": [
+            "lesson",
+            "teacher",
+            "holiday"
+          ]
+        },
+        {
+          "item": "g:time-and-reason-clauses",
+          "answer": "finish",
+          "accepted": [],
+          "cue": "(finish)",
+          "wrong": [
+            "will finish",
+            "finishing",
+            "am finish"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-019",
+      "text": "We have three assignments this week.",
+      "uses": [
+        "w:assignment:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:assignment:noun",
+          "answer": "assignments",
+          "accepted": [],
+          "cue": "(work that a teacher gives you)",
+          "wrong": [
+            "lessons",
+            "teachers",
+            "holidays"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-020",
+      "text": "She sat at the front so that she could hear the lecture.",
+      "grammar": "g:time-and-reason-clauses",
+      "uses": [
+        "g:time-and-reason-clauses",
+        "w:lecture:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:lecture:noun",
+          "answer": "lecture",
+          "accepted": [],
+          "cue": "(a long talk to students)",
+          "wrong": [
+            "exam",
+            "book",
+            "break"
+          ]
+        },
+        {
+          "item": "g:time-and-reason-clauses",
+          "answer": "so that",
+          "accepted": [
+            "so"
+          ],
+          "cue": "(for this purpose)",
+          "wrong": [
+            "because",
+            "until",
+            "while"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-021",
+      "text": "The lecture on art starts at ten.",
+      "uses": [
+        "w:lecture:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:lecture:noun",
+          "answer": "lecture",
+          "accepted": [],
+          "cue": "(a long talk to students)",
+          "wrong": [
+            "exam",
+            "book",
+            "break"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-022",
+      "text": "You cannot take the exam until you attend ten classes.",
+      "grammar": "g:time-and-reason-clauses",
+      "uses": [
+        "g:time-and-reason-clauses",
+        "w:attend:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:attend:verb",
+          "answer": "attend",
+          "accepted": [],
+          "cue": "(go to a class or meeting)",
+          "wrong": [
+            "leave",
+            "miss",
+            "plan"
+          ]
+        },
+        {
+          "item": "g:time-and-reason-clauses",
+          "answer": "until",
+          "accepted": [
+            "till"
+          ],
+          "cue": "(up to the time that)",
+          "wrong": [
+            "because",
+            "while",
+            "so that"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-023",
+      "text": "About 200 students attended the talk.",
+      "uses": [
+        "w:attend:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:attend:verb",
+          "answer": "attended",
+          "accepted": [],
+          "cue": "(go to a class or meeting)",
+          "wrong": [
+            "left",
+            "missed",
+            "planned"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-024",
+      "text": "You should take notes in every class.",
+      "uses": [
+        "c:take-notes"
+      ],
+      "blanks": [
+        {
+          "item": "c:take-notes",
+          "answer": "take",
+          "accepted": [
+            "make"
+          ],
+          "cue": "(write down)",
+          "wrong": [
+            "do",
+            "put",
+            "give"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-025",
+      "text": "She takes notes so that she can study later.",
+      "grammar": "g:time-and-reason-clauses",
+      "uses": [
+        "g:time-and-reason-clauses",
+        "c:take-notes"
+      ],
+      "blanks": [
+        {
+          "item": "c:take-notes",
+          "answer": "takes",
+          "accepted": [
+            "makes"
+          ],
+          "cue": "(write down)",
+          "wrong": [
+            "does",
+            "puts",
+            "gives"
+          ]
+        },
+        {
+          "item": "g:time-and-reason-clauses",
+          "answer": "so that",
+          "accepted": [
+            "so"
+          ],
+          "cue": "(for this purpose)",
+          "wrong": [
+            "because",
+            "until",
+            "while"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-026",
+      "text": "Not everyone wants to go into higher education.",
+      "uses": [
+        "c:higher-education"
+      ],
+      "blanks": [
+        {
+          "item": "c:higher-education",
+          "answer": "higher",
+          "accepted": [],
+          "cue": "(at university)",
+          "wrong": [
+            "taller",
+            "upper",
+            "bigger"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-027",
+      "text": "Higher education is important because it leads to better jobs.",
+      "grammar": "g:time-and-reason-clauses",
+      "uses": [
+        "g:time-and-reason-clauses",
+        "c:lead-to",
+        "c:higher-education"
+      ],
+      "blanks": [
+        {
+          "item": "c:higher-education",
+          "answer": "Higher",
+          "accepted": [],
+          "cue": "(at university)",
+          "wrong": [
+            "Taller",
+            "Upper",
+            "Bigger"
+          ]
+        },
+        {
+          "item": "g:time-and-reason-clauses",
+          "answer": "because",
+          "accepted": [
+            "as",
+            "since"
+          ],
+          "cue": "(for the reason that)",
+          "wrong": [
+            "until",
+            "although",
+            "so that"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-028",
+      "text": "I always turn off my phone when I revise.",
+      "grammar": "g:time-and-reason-clauses",
+      "uses": [
+        "g:time-and-reason-clauses",
+        "w:revise:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:revise:verb",
+          "answer": "revise",
+          "accepted": [],
+          "cue": "(study again before an exam)",
+          "wrong": [
+            "teach",
+            "forget",
+            "finish"
+          ]
+        },
+        {
+          "item": "g:time-and-reason-clauses",
+          "answer": "when",
+          "accepted": [
+            "while",
+            "whenever"
+          ],
+          "cue": "(at the time that)",
+          "wrong": [
+            "until",
+            "so that",
+            "although"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-029",
+      "text": "He revised for his exam all weekend.",
+      "uses": [
+        "w:revise:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:revise:verb",
+          "answer": "revised",
+          "accepted": [],
+          "cue": "(study again before an exam)",
+          "wrong": [
+            "taught",
+            "forgot",
+            "finished"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-030",
+      "text": "Your English will improve when you speak every day.",
+      "grammar": "g:time-and-reason-clauses",
+      "uses": [
+        "g:time-and-reason-clauses",
+        "w:improve:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:improve:verb",
+          "answer": "improve",
+          "accepted": [],
+          "cue": "(get better)",
+          "wrong": [
+            "fail",
+            "stop",
+            "forget"
+          ]
+        },
+        {
+          "item": "g:time-and-reason-clauses",
+          "answer": "when",
+          "accepted": [
+            "if",
+            "as"
+          ],
+          "cue": "(at the time that)",
+          "wrong": [
+            "until",
+            "so that",
+            "although"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-031",
+      "text": "She improved her writing with daily practice.",
+      "uses": [
+        "w:improve:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:improve:verb",
+          "answer": "improved",
+          "accepted": [],
+          "cue": "(get better)",
+          "wrong": [
+            "failed",
+            "stopped",
+            "forgot"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-032",
+      "text": "He gets help because his academic work is weak.",
+      "grammar": "g:time-and-reason-clauses",
+      "uses": [
+        "g:time-and-reason-clauses",
+        "w:academic:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:academic:adjective",
+          "answer": "academic",
+          "accepted": [],
+          "cue": "(about study)",
+          "wrong": [
+            "sporty",
+            "musical",
+            "social"
+          ]
+        },
+        {
+          "item": "g:time-and-reason-clauses",
+          "answer": "because",
+          "accepted": [
+            "as",
+            "since"
+          ],
+          "cue": "(for the reason that)",
+          "wrong": [
+            "until",
+            "while",
+            "so that"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-033",
+      "text": "Her academic results are excellent.",
+      "uses": [
+        "w:academic:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:academic:adjective",
+          "answer": "academic",
+          "accepted": [],
+          "cue": "(about study)",
+          "wrong": [
+            "sporty",
+            "musical",
+            "social"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-034",
+      "text": "He closed the door so that he could focus.",
+      "grammar": "g:time-and-reason-clauses",
+      "uses": [
+        "g:time-and-reason-clauses",
+        "w:focus:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:focus:verb",
+          "answer": "focus",
+          "accepted": [],
+          "cue": "(give attention to one thing)",
+          "wrong": [
+            "joke",
+            "sleep",
+            "wait"
+          ]
+        },
+        {
+          "item": "g:time-and-reason-clauses",
+          "answer": "so that",
+          "accepted": [
+            "so"
+          ],
+          "cue": "(for this purpose)",
+          "wrong": [
+            "because",
+            "until",
+            "while"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-035",
+      "text": "This course focuses on spoken English.",
+      "uses": [
+        "w:focus:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:focus:verb",
+          "answer": "focuses",
+          "accepted": [],
+          "cue": "(give attention to one thing)",
+          "wrong": [
+            "jokes",
+            "sleeps",
+            "waits"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-036",
+      "text": "I will change my essay when I get some feedback.",
+      "grammar": "g:time-and-reason-clauses",
+      "uses": [
+        "g:time-and-reason-clauses",
+        "w:feedback:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:feedback:noun",
+          "answer": "feedback",
+          "accepted": [],
+          "cue": "(comments to help you)",
+          "wrong": [
+            "marks",
+            "exams",
+            "questions"
+          ]
+        },
+        {
+          "item": "g:time-and-reason-clauses",
+          "answer": "get",
+          "accepted": [],
+          "cue": "(get)",
+          "wrong": [
+            "will get",
+            "getting",
+            "got"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-037",
+      "text": "The teacher gave us useful feedback.",
+      "uses": [
+        "w:feedback:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:feedback:noun",
+          "answer": "feedback",
+          "accepted": [],
+          "cue": "(comments to help you)",
+          "wrong": [
+            "marks",
+            "exams",
+            "questions"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-038",
+      "text": "Please pay attention to the teacher.",
+      "uses": [
+        "c:pay-attention"
+      ],
+      "blanks": [
+        {
+          "item": "c:pay-attention",
+          "answer": "pay",
+          "accepted": [],
+          "cue": "(give)",
+          "wrong": [
+            "make",
+            "do",
+            "put"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-039",
+      "text": "I could not pay attention because I was hungry.",
+      "grammar": "g:time-and-reason-clauses",
+      "uses": [
+        "g:time-and-reason-clauses",
+        "c:pay-attention"
+      ],
+      "blanks": [
+        {
+          "item": "c:pay-attention",
+          "answer": "pay",
+          "accepted": [],
+          "cue": "(give)",
+          "wrong": [
+            "make",
+            "do",
+            "put"
+          ]
+        },
+        {
+          "item": "g:time-and-reason-clauses",
+          "answer": "because",
+          "accepted": [
+            "as",
+            "since"
+          ],
+          "cue": "(for the reason that)",
+          "wrong": [
+            "until",
+            "while",
+            "so that"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-040",
+      "text": "Young children learn quickly.",
+      "uses": [
+        "c:learn-quickly"
+      ],
+      "blanks": [
+        {
+          "item": "c:learn-quickly",
+          "answer": "quickly",
+          "accepted": [
+            "fast",
+            "rapidly"
+          ],
+          "cue": "(in a short time)",
+          "wrong": [
+            "sharply",
+            "shortly",
+            "highly"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-041",
+      "text": "You will learn quickly when you start to enjoy it.",
+      "grammar": "g:time-and-reason-clauses",
+      "uses": [
+        "g:time-and-reason-clauses",
+        "c:learn-quickly"
+      ],
+      "blanks": [
+        {
+          "item": "c:learn-quickly",
+          "answer": "quickly",
+          "accepted": [
+            "fast",
+            "rapidly"
+          ],
+          "cue": "(in a short time)",
+          "wrong": [
+            "sharply",
+            "shortly",
+            "highly"
+          ]
+        },
+        {
+          "item": "g:time-and-reason-clauses",
+          "answer": "when",
+          "accepted": [
+            "if",
+            "once"
+          ],
+          "cue": "(at the time that)",
+          "wrong": [
+            "until",
+            "so that",
+            "although"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-042",
+      "text": "I like maths because it is challenging.",
+      "grammar": "g:time-and-reason-clauses",
+      "uses": [
+        "g:time-and-reason-clauses",
+        "w:challenging:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:challenging:adjective",
+          "answer": "challenging",
+          "accepted": [],
+          "cue": "(difficult but interesting)",
+          "wrong": [
+            "easy",
+            "boring",
+            "quick"
+          ]
+        },
+        {
+          "item": "g:time-and-reason-clauses",
+          "answer": "because",
+          "accepted": [
+            "as",
+            "since"
+          ],
+          "cue": "(for the reason that)",
+          "wrong": [
+            "until",
+            "while",
+            "so that"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-043",
+      "text": "It was the most challenging exam of the year.",
+      "uses": [
+        "w:challenging:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:challenging:adjective",
+          "answer": "challenging",
+          "accepted": [],
+          "cue": "(difficult but interesting)",
+          "wrong": [
+            "easy",
+            "boring",
+            "quick"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-044",
+      "text": "We loved her classes because she was so inspiring.",
+      "grammar": "g:time-and-reason-clauses",
+      "uses": [
+        "g:time-and-reason-clauses",
+        "w:inspiring:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:inspiring:adjective",
+          "answer": "inspiring",
+          "accepted": [],
+          "cue": "(making you want to do something)",
+          "wrong": [
+            "dull",
+            "strict",
+            "tiring"
+          ]
+        },
+        {
+          "item": "g:time-and-reason-clauses",
+          "answer": "because",
+          "accepted": [
+            "as",
+            "since"
+          ],
+          "cue": "(for the reason that)",
+          "wrong": [
+            "until",
+            "while",
+            "so that"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-045",
+      "text": "He gave an inspiring talk about space.",
+      "uses": [
+        "w:inspiring:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:inspiring:adjective",
+          "answer": "inspiring",
+          "accepted": [],
+          "cue": "(making you want to do something)",
+          "wrong": [
+            "dull",
+            "strict",
+            "tiring"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-046",
+      "text": "Check your essay before you submit it.",
+      "grammar": "g:time-and-reason-clauses",
+      "uses": [
+        "g:time-and-reason-clauses",
+        "w:submit:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:submit:verb",
+          "answer": "submit",
+          "accepted": [],
+          "cue": "(hand in)",
+          "wrong": [
+            "copy",
+            "lose",
+            "read"
+          ]
+        },
+        {
+          "item": "g:time-and-reason-clauses",
+          "answer": "before",
+          "accepted": [],
+          "cue": "(earlier than the time that)",
+          "wrong": [
+            "until",
+            "because",
+            "so that"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-047",
+      "text": "He submitted his work one day late.",
+      "uses": [
+        "w:submit:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:submit:verb",
+          "answer": "submitted",
+          "accepted": [],
+          "cue": "(hand in)",
+          "wrong": [
+            "copied",
+            "lost",
+            "read"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-048",
+      "text": "She will travel when she graduates.",
+      "grammar": "g:time-and-reason-clauses",
+      "uses": [
+        "g:time-and-reason-clauses",
+        "w:graduate:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:graduate:verb",
+          "answer": "graduates",
+          "accepted": [],
+          "cue": "(finish university)",
+          "wrong": [
+            "enters",
+            "fails",
+            "travels"
+          ]
+        },
+        {
+          "item": "g:time-and-reason-clauses",
+          "answer": "graduates",
+          "accepted": [],
+          "cue": "(graduate)",
+          "wrong": [
+            "will graduate",
+            "graduating",
+            "is graduate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-049",
+      "text": "My brother graduated from university in 2021.",
+      "uses": [
+        "w:graduate:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:graduate:verb",
+          "answer": "graduated",
+          "accepted": [],
+          "cue": "(finish university)",
+          "wrong": [
+            "entered",
+            "failed",
+            "travelled"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-050",
+      "text": "He was sad because he failed his driving test.",
+      "grammar": "g:time-and-reason-clauses",
+      "uses": [
+        "g:time-and-reason-clauses",
+        "w:fail:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:fail:verb",
+          "answer": "failed",
+          "accepted": [],
+          "cue": "(not pass)",
+          "wrong": [
+            "passed",
+            "won",
+            "chose"
+          ]
+        },
+        {
+          "item": "g:time-and-reason-clauses",
+          "answer": "because",
+          "accepted": [
+            "as",
+            "since"
+          ],
+          "cue": "(for the reason that)",
+          "wrong": [
+            "until",
+            "while",
+            "so that"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-051",
+      "text": "Two students failed the exam.",
+      "uses": [
+        "w:fail:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:fail:verb",
+          "answer": "failed",
+          "accepted": [],
+          "cue": "(not pass)",
+          "wrong": [
+            "passed",
+            "won",
+            "chose"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-052",
+      "text": "She has a strong interest in music.",
+      "uses": [
+        "c:interest-in"
+      ],
+      "blanks": [
+        {
+          "item": "c:interest-in",
+          "answer": "in",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "on",
+            "for",
+            "at"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-053",
+      "text": "He took the class because he had an interest in art.",
+      "grammar": "g:time-and-reason-clauses",
+      "uses": [
+        "g:time-and-reason-clauses",
+        "c:interest-in"
+      ],
+      "blanks": [
+        {
+          "item": "c:interest-in",
+          "answer": "in",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "on",
+            "for",
+            "at"
+          ]
+        },
+        {
+          "item": "g:time-and-reason-clauses",
+          "answer": "because",
+          "accepted": [
+            "as",
+            "since"
+          ],
+          "cue": "(for the reason that)",
+          "wrong": [
+            "until",
+            "while",
+            "so that"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-054",
+      "text": "Students gain knowledge from books and from life.",
+      "uses": [
+        "w:knowledge:noun",
+        "c:gain-knowledge"
+      ],
+      "blanks": [
+        {
+          "item": "c:gain-knowledge",
+          "answer": "gain",
+          "accepted": [
+            "get",
+            "acquire"
+          ],
+          "cue": "(win or obtain)",
+          "wrong": [
+            "win",
+            "do",
+            "earn"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-055",
+      "text": "People travel so that they can gain knowledge.",
+      "grammar": "g:time-and-reason-clauses",
+      "uses": [
+        "g:time-and-reason-clauses",
+        "w:knowledge:noun",
+        "c:gain-knowledge"
+      ],
+      "blanks": [
+        {
+          "item": "c:gain-knowledge",
+          "answer": "gain",
+          "accepted": [
+            "get",
+            "acquire"
+          ],
+          "cue": "(win or obtain)",
+          "wrong": [
+            "win",
+            "do",
+            "earn"
+          ]
+        },
+        {
+          "item": "g:time-and-reason-clauses",
+          "answer": "so that",
+          "accepted": [
+            "so"
+          ],
+          "cue": "(for this purpose)",
+          "wrong": [
+            "because",
+            "until",
+            "while"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-056",
+      "text": "I was nervous when I spoke in my first seminar.",
+      "grammar": "g:time-and-reason-clauses",
+      "uses": [
+        "g:time-and-reason-clauses",
+        "w:seminar:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:seminar:noun",
+          "answer": "seminar",
+          "accepted": [],
+          "cue": "(a class with a small group)",
+          "wrong": [
+            "playground",
+            "exam",
+            "library"
+          ]
+        },
+        {
+          "item": "g:time-and-reason-clauses",
+          "answer": "when",
+          "accepted": [
+            "while",
+            "as"
+          ],
+          "cue": "(at the time that)",
+          "wrong": [
+            "until",
+            "so that",
+            "although"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-057",
+      "text": "There are twelve students in our seminar.",
+      "uses": [
+        "w:seminar:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:seminar:noun",
+          "answer": "seminar",
+          "accepted": [],
+          "cue": "(a class with a small group)",
+          "wrong": [
+            "playground",
+            "exam",
+            "library"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-058",
+      "text": "He got the prize because of his ability in sport.",
+      "grammar": "g:time-and-reason-clauses",
+      "uses": [
+        "g:time-and-reason-clauses",
+        "w:ability:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:ability:noun",
+          "answer": "ability",
+          "accepted": [],
+          "cue": "(being able to do something)",
+          "wrong": [
+            "wish",
+            "problem",
+            "subject"
+          ]
+        },
+        {
+          "item": "g:time-and-reason-clauses",
+          "answer": "because",
+          "accepted": [],
+          "cue": "(for the reason)",
+          "wrong": [
+            "so",
+            "while",
+            "although"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-059",
+      "text": "She has the ability to learn songs very fast.",
+      "uses": [
+        "w:ability:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:ability:noun",
+          "answer": "ability",
+          "accepted": [],
+          "cue": "(being able to do something)",
+          "wrong": [
+            "wish",
+            "problem",
+            "subject"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-060",
+      "text": "Sleep is essential when you have exams.",
+      "grammar": "g:time-and-reason-clauses",
+      "uses": [
+        "g:time-and-reason-clauses",
+        "w:essential:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:essential:adjective",
+          "answer": "essential",
+          "accepted": [],
+          "cue": "(very important)",
+          "wrong": [
+            "useless",
+            "extra",
+            "funny"
+          ]
+        },
+        {
+          "item": "g:time-and-reason-clauses",
+          "answer": "when",
+          "accepted": [
+            "if"
+          ],
+          "cue": "(at the time that)",
+          "wrong": [
+            "until",
+            "so that",
+            "although"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-061",
+      "text": "Water is essential for life.",
+      "uses": [
+        "w:essential:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:essential:adjective",
+          "answer": "essential",
+          "accepted": [],
+          "cue": "(very important)",
+          "wrong": [
+            "useless",
+            "extra",
+            "funny"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-062",
+      "text": "She studied every night because she was motivated.",
+      "grammar": "g:time-and-reason-clauses",
+      "uses": [
+        "g:time-and-reason-clauses",
+        "w:motivated:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:motivated:adjective",
+          "answer": "motivated",
+          "accepted": [],
+          "cue": "(wanting to work hard)",
+          "wrong": [
+            "lazy",
+            "sleepy",
+            "angry"
+          ]
+        },
+        {
+          "item": "g:time-and-reason-clauses",
+          "answer": "because",
+          "accepted": [
+            "as",
+            "since"
+          ],
+          "cue": "(for the reason that)",
+          "wrong": [
+            "until",
+            "while",
+            "so that"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-063",
+      "text": "Motivated students get better results.",
+      "uses": [
+        "w:motivated:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:motivated:adjective",
+          "answer": "Motivated",
+          "accepted": [],
+          "cue": "(wanting to work hard)",
+          "wrong": [
+            "Lazy",
+            "Sleepy",
+            "Angry"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-064",
+      "text": "Try every day until you get the hang of it.",
+      "grammar": "g:time-and-reason-clauses",
+      "uses": [
+        "g:time-and-reason-clauses",
+        "w:get-the-hang-of:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:get-the-hang-of:phrase",
+          "answer": "get the hang of",
+          "accepted": [],
+          "cue": "(learn how to do)",
+          "wrong": [
+            "lose touch with",
+            "take care of",
+            "get rid of"
+          ]
+        },
+        {
+          "item": "g:time-and-reason-clauses",
+          "answer": "until",
+          "accepted": [
+            "till"
+          ],
+          "cue": "(up to the time that)",
+          "wrong": [
+            "because",
+            "while",
+            "so that"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-065",
+      "text": "It took me a week to get the hang of the new bike.",
+      "uses": [
+        "w:get-the-hang-of:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:get-the-hang-of:phrase",
+          "answer": "get the hang of",
+          "accepted": [],
+          "cue": "(learn how to do)",
+          "wrong": [
+            "lose touch with",
+            "take care of",
+            "get rid of"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-066",
+      "text": "I found the first class particularly useful.",
+      "uses": [
+        "c:particularly-useful"
+      ],
+      "blanks": [
+        {
+          "item": "c:particularly-useful",
+          "answer": "particularly",
+          "accepted": [
+            "especially",
+            "really"
+          ],
+          "cue": "(more than others)",
+          "wrong": [
+            "strongly",
+            "highly",
+            "deeply"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-school-and-study-067",
+      "text": "This app is particularly useful when you travel.",
+      "grammar": "g:time-and-reason-clauses",
+      "uses": [
+        "g:time-and-reason-clauses",
+        "c:particularly-useful"
+      ],
+      "blanks": [
+        {
+          "item": "c:particularly-useful",
+          "answer": "particularly",
+          "accepted": [
+            "especially",
+            "really"
+          ],
+          "cue": "(more than others)",
+          "wrong": [
+            "strongly",
+            "highly",
+            "deeply"
+          ]
+        },
+        {
+          "item": "g:time-and-reason-clauses",
+          "answer": "when",
+          "accepted": [
+            "if"
+          ],
+          "cue": "(at the time that)",
+          "wrong": [
+            "until",
+            "so that",
+            "although"
+          ]
+        }
+      ]
+    }
+  ]
+}

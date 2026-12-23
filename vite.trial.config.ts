@@ -1,4 +1,4 @@
-// npm run build:trial   writes dist-trial/index.html: one file with everything inside, drafts included.
+// npm run build:trial   writes dist-trial/index.html: one file with everything inside, approved units only.
 import react from '@vitejs/plugin-react';
 import { defineConfig, type Plugin } from 'vite';
 

@@ -1,0 +1,2810 @@
+{
+  "unit": {
+    "id": "b1-dream-journeys",
+    "title": "Dream journeys",
+    "level": "B1",
+    "order": 5,
+    "topic": "travel",
+    "grammar": "g:second-conditional",
+    "lessons": [
+      {
+        "id": "b1-dream-journeys-l1",
+        "newItems": [
+          "g:second-conditional"
+        ],
+        "sentences": [
+          "s:b1-dream-journeys-001",
+          "s:b1-dream-journeys-002",
+          "s:b1-dream-journeys-003",
+          "s:b1-dream-journeys-004",
+          "s:b1-dream-journeys-005",
+          "s:b1-dream-journeys-006",
+          "s:b1-dream-journeys-007",
+          "s:b1-dream-journeys-008",
+          "s:b1-dream-journeys-009",
+          "s:b1-dream-journeys-010",
+          "s:b1-dream-journeys-011",
+          "s:b1-dream-journeys-012",
+          "s:b1-dream-journeys-013"
+        ]
+      },
+      {
+        "id": "b1-dream-journeys-l2",
+        "newItems": [
+          "w:destination:noun",
+          "w:accommodation:noun",
+          "w:abroad:adverb",
+          "w:journey:noun",
+          "w:explore:verb",
+          "c:tourist-attraction",
+          "c:go-sightseeing"
+        ],
+        "sentences": [
+          "s:b1-dream-journeys-014",
+          "s:b1-dream-journeys-015",
+          "s:b1-dream-journeys-016",
+          "s:b1-dream-journeys-017",
+          "s:b1-dream-journeys-018",
+          "s:b1-dream-journeys-019",
+          "s:b1-dream-journeys-020",
+          "s:b1-dream-journeys-021",
+          "s:b1-dream-journeys-022",
+          "s:b1-dream-journeys-023",
+          "s:b1-dream-journeys-024",
+          "s:b1-dream-journeys-025",
+          "s:b1-dream-journeys-026",
+          "s:b1-dream-journeys-027"
+        ]
+      },
+      {
+        "id": "b1-dream-journeys-l3",
+        "newItems": [
+          "w:affordable:adjective",
+          "w:luggage:noun",
+          "w:scenery:noun",
+          "w:local:adjective",
+          "w:culture:noun",
+          "c:local-people",
+          "c:book-in-advance"
+        ],
+        "sentences": [
+          "s:b1-dream-journeys-028",
+          "s:b1-dream-journeys-029",
+          "s:b1-dream-journeys-030",
+          "s:b1-dream-journeys-031",
+          "s:b1-dream-journeys-032",
+          "s:b1-dream-journeys-033",
+          "s:b1-dream-journeys-034",
+          "s:b1-dream-journeys-035",
+          "s:b1-dream-journeys-036",
+          "s:b1-dream-journeys-037",
+          "s:b1-dream-journeys-038",
+          "s:b1-dream-journeys-039",
+          "s:b1-dream-journeys-040",
+          "s:b1-dream-journeys-041"
+        ]
+      },
+      {
+        "id": "b1-dream-journeys-l4",
+        "newItems": [
+          "w:unforgettable:adjective",
+          "w:adventure:noun",
+          "w:guide:noun",
+          "w:delay:noun",
+          "w:cancel:verb",
+          "c:arrive-in",
+          "c:valuable-experience"
+        ],
+        "sentences": [
+          "s:b1-dream-journeys-042",
+          "s:b1-dream-journeys-043",
+          "s:b1-dream-journeys-044",
+          "s:b1-dream-journeys-045",
+          "s:b1-dream-journeys-046",
+          "s:b1-dream-journeys-047",
+          "s:b1-dream-journeys-048",
+          "s:b1-dream-journeys-049",
+          "s:b1-dream-journeys-050",
+          "s:b1-dream-journeys-051",
+          "s:b1-dream-journeys-052",
+          "s:b1-dream-journeys-053",
+          "s:b1-dream-journeys-054",
+          "s:b1-dream-journeys-055"
+        ]
+      },
+      {
+        "id": "b1-dream-journeys-l5",
+        "newItems": [
+          "w:foreign:adjective",
+          "w:border:noun",
+          "w:remote:adjective",
+          "w:relaxing:adjective",
+          "w:play-it-by-ear:phrase",
+          "c:absolutely-beautiful"
+        ],
+        "sentences": [
+          "s:b1-dream-journeys-056",
+          "s:b1-dream-journeys-057",
+          "s:b1-dream-journeys-058",
+          "s:b1-dream-journeys-059",
+          "s:b1-dream-journeys-060",
+          "s:b1-dream-journeys-061",
+          "s:b1-dream-journeys-062",
+          "s:b1-dream-journeys-063",
+          "s:b1-dream-journeys-064",
+          "s:b1-dream-journeys-065",
+          "s:b1-dream-journeys-066",
+          "s:b1-dream-journeys-067"
+        ]
+      },
+      {
+        "id": "b1-dream-journeys-l6",
+        "newItems": [],
+        "sentences": [
+          "s:b1-dream-journeys-014",
+          "s:b1-dream-journeys-018",
+          "s:b1-dream-journeys-025",
+          "s:b1-dream-journeys-030",
+          "s:b1-dream-journeys-036",
+          "s:b1-dream-journeys-042",
+          "s:b1-dream-journeys-048",
+          "s:b1-dream-journeys-055",
+          "s:b1-dream-journeys-060",
+          "s:b1-staying-healthy-055",
+          "s:b1-changing-cities-016",
+          "s:b1-childhood-memories-030"
+        ]
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g:second-conditional",
+      "level": "B1",
+      "topic": "travel",
+      "tags": [
+        "task1",
+        "task2",
+        "speaking"
+      ],
+      "source": "Grammar list in the PRD; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "grammar",
+      "title": "Second conditional",
+      "rule": "Use it for something that is not real now, or is not likely to happen.",
+      "form": "If + V2, would + V1",
+      "area": "conditionals",
+      "mistake": {
+        "wrong": "If I would have more money, I would travel.",
+        "right": "If I had more money, I would travel.",
+        "why": "Use V2, not “would”, in the part with “if”."
+      },
+      "examples": [
+        "s:b1-dream-journeys-001",
+        "s:b1-dream-journeys-002",
+        "s:b1-dream-journeys-003"
+      ],
+      "practice": [
+        "s:b1-dream-journeys-004",
+        "s:b1-dream-journeys-005",
+        "s:b1-dream-journeys-006",
+        "s:b1-dream-journeys-007",
+        "s:b1-dream-journeys-008",
+        "s:b1-dream-journeys-009",
+        "s:b1-dream-journeys-010",
+        "s:b1-dream-journeys-011",
+        "s:b1-dream-journeys-012",
+        "s:b1-dream-journeys-013",
+        "s:b1-dream-journeys-014",
+        "s:b1-dream-journeys-016",
+        "s:b1-dream-journeys-018",
+        "s:b1-dream-journeys-020",
+        "s:b1-dream-journeys-022",
+        "s:b1-dream-journeys-025",
+        "s:b1-dream-journeys-027",
+        "s:b1-dream-journeys-028",
+        "s:b1-dream-journeys-030",
+        "s:b1-dream-journeys-032",
+        "s:b1-dream-journeys-034",
+        "s:b1-dream-journeys-036",
+        "s:b1-dream-journeys-039",
+        "s:b1-dream-journeys-040",
+        "s:b1-dream-journeys-042",
+        "s:b1-dream-journeys-044",
+        "s:b1-dream-journeys-046",
+        "s:b1-dream-journeys-048",
+        "s:b1-dream-journeys-050",
+        "s:b1-dream-journeys-053",
+        "s:b1-dream-journeys-055",
+        "s:b1-dream-journeys-056",
+        "s:b1-dream-journeys-058",
+        "s:b1-dream-journeys-060",
+        "s:b1-dream-journeys-062",
+        "s:b1-dream-journeys-064",
+        "s:b1-dream-journeys-067"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "id": "w:destination:noun",
+      "level": "B1",
+      "topic": "travel",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Linking words for IELTS.pdf, VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "destination",
+      "type": "noun",
+      "meaning": "the place you are going to",
+      "spellings": [
+        "destination"
+      ],
+      "synonyms": [
+        {
+          "text": "place you are going"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-dream-journeys-014",
+        "s:b1-dream-journeys-015"
+      ]
+    },
+    {
+      "id": "w:accommodation:noun",
+      "level": "B1",
+      "topic": "travel",
+      "tags": [
+        "task2",
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "accommodation",
+      "type": "noun",
+      "meaning": "a place to stay or live, such as a hotel",
+      "spellings": [
+        "accommodation"
+      ],
+      "synonyms": [
+        {
+          "text": "place to stay"
+        },
+        {
+          "text": "lodging"
+        }
+      ],
+      "family": [
+        "accommodate"
+      ],
+      "examples": [
+        "s:b1-dream-journeys-016",
+        "s:b1-dream-journeys-017"
+      ]
+    },
+    {
+      "id": "w:abroad:adverb",
+      "level": "B1",
+      "topic": "travel",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "abroad",
+      "type": "adverb",
+      "meaning": "in or to another country",
+      "spellings": [
+        "abroad"
+      ],
+      "synonyms": [
+        {
+          "text": "overseas"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-dream-journeys-018",
+        "s:b1-dream-journeys-019"
+      ]
+    },
+    {
+      "id": "w:journey:noun",
+      "level": "B1",
+      "topic": "travel",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "journey",
+      "type": "noun",
+      "meaning": "when you travel from one place to another",
+      "spellings": [
+        "journey"
+      ],
+      "synonyms": [
+        {
+          "text": "trip",
+          "note": "there and back, often short"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-dream-journeys-020",
+        "s:b1-dream-journeys-021"
+      ]
+    },
+    {
+      "id": "w:explore:verb",
+      "level": "B1",
+      "topic": "travel",
+      "tags": [
+        "task1",
+        "speaking"
+      ],
+      "source": "Academic collocation.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "explore",
+      "type": "verb",
+      "meaning": "to travel around a place to learn about it",
+      "verb": {
+        "v1": "explore",
+        "v2": [
+          "explored"
+        ],
+        "v3": [
+          "explored"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "explore"
+      ],
+      "synonyms": [
+        {
+          "text": "discover"
+        },
+        {
+          "text": "look around"
+        }
+      ],
+      "family": [
+        "exploration",
+        "explorer"
+      ],
+      "examples": [
+        "s:b1-dream-journeys-022",
+        "s:b1-dream-journeys-023"
+      ]
+    },
+    {
+      "id": "w:affordable:adjective",
+      "level": "B1",
+      "topic": "travel",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "affordable",
+      "type": "adjective",
+      "meaning": "cheap enough for people to buy",
+      "spellings": [
+        "affordable"
+      ],
+      "synonyms": [
+        {
+          "text": "reasonable"
+        },
+        {
+          "text": "inexpensive"
+        }
+      ],
+      "family": [
+        "afford",
+        "affordability"
+      ],
+      "examples": [
+        "s:b1-dream-journeys-028",
+        "s:b1-dream-journeys-029"
+      ]
+    },
+    {
+      "id": "w:luggage:noun",
+      "level": "B1",
+      "topic": "travel",
+      "tags": [
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "luggage",
+      "type": "noun",
+      "meaning": "the bags you take when you travel",
+      "spellings": [
+        "luggage"
+      ],
+      "synonyms": [
+        {
+          "text": "baggage",
+          "note": "American"
+        },
+        {
+          "text": "bags"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-dream-journeys-030",
+        "s:b1-dream-journeys-031"
+      ]
+    },
+    {
+      "id": "w:scenery:noun",
+      "level": "B1",
+      "topic": "travel",
+      "tags": [
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "scenery",
+      "type": "noun",
+      "meaning": "the natural things you see around you, such as mountains and trees",
+      "spellings": [
+        "scenery"
+      ],
+      "synonyms": [
+        {
+          "text": "landscape"
+        },
+        {
+          "text": "view"
+        }
+      ],
+      "family": [
+        "scenic"
+      ],
+      "examples": [
+        "s:b1-dream-journeys-032",
+        "s:b1-dream-journeys-033"
+      ]
+    },
+    {
+      "id": "w:local:adjective",
+      "level": "B1",
+      "topic": "travel",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Academic collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "local",
+      "type": "adjective",
+      "meaning": "from or in the area you are talking about",
+      "spellings": [
+        "local"
+      ],
+      "synonyms": [
+        {
+          "text": "nearby"
+        },
+        {
+          "text": "regional"
+        }
+      ],
+      "family": [
+        "locally",
+        "locals"
+      ],
+      "examples": [
+        "s:b1-dream-journeys-034",
+        "s:b1-dream-journeys-035"
+      ]
+    },
+    {
+      "id": "w:culture:noun",
+      "level": "B1",
+      "topic": "travel",
+      "tags": [
+        "task2",
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "culture",
+      "type": "noun",
+      "meaning": "the way of life, art and ideas of a group of people",
+      "spellings": [
+        "culture"
+      ],
+      "synonyms": [
+        {
+          "text": "way of life"
+        },
+        {
+          "text": "civilisation"
+        }
+      ],
+      "family": [
+        "cultural",
+        "culturally"
+      ],
+      "examples": [
+        "s:b1-dream-journeys-036",
+        "s:b1-dream-journeys-037"
+      ]
+    },
+    {
+      "id": "w:unforgettable:adjective",
+      "level": "B1",
+      "topic": "travel",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "unforgettable",
+      "type": "adjective",
+      "meaning": "so good or special that you will always remember it",
+      "spellings": [
+        "unforgettable"
+      ],
+      "synonyms": [
+        {
+          "text": "memorable"
+        }
+      ],
+      "family": [
+        "forget",
+        "forgettable"
+      ],
+      "examples": [
+        "s:b1-dream-journeys-042",
+        "s:b1-dream-journeys-043"
+      ]
+    },
+    {
+      "id": "w:adventure:noun",
+      "level": "B1",
+      "topic": "travel",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "adventure",
+      "type": "noun",
+      "meaning": "an exciting and sometimes dangerous experience",
+      "spellings": [
+        "adventure"
+      ],
+      "synonyms": [
+        {
+          "text": "exciting experience"
+        }
+      ],
+      "family": [
+        "adventurous"
+      ],
+      "examples": [
+        "s:b1-dream-journeys-044",
+        "s:b1-dream-journeys-045"
+      ]
+    },
+    {
+      "id": "w:guide:noun",
+      "level": "B1",
+      "topic": "travel",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Academic collocation.pdf, Linking words for IELTS.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "guide",
+      "type": "noun",
+      "meaning": "a person who shows visitors around a place",
+      "spellings": [
+        "guide"
+      ],
+      "synonyms": [
+        {
+          "text": "tour leader"
+        }
+      ],
+      "family": [
+        "guide (verb)",
+        "guidance"
+      ],
+      "examples": [
+        "s:b1-dream-journeys-046",
+        "s:b1-dream-journeys-047"
+      ]
+    },
+    {
+      "id": "w:delay:noun",
+      "level": "B1",
+      "topic": "travel",
+      "tags": [
+        "task2",
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Linking words for IELTS.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "delay",
+      "type": "noun",
+      "meaning": "a time when something is later than planned",
+      "spellings": [
+        "delay"
+      ],
+      "synonyms": [
+        {
+          "text": "wait"
+        },
+        {
+          "text": "hold-up",
+          "note": "less formal"
+        }
+      ],
+      "family": [
+        "delay (verb)",
+        "delayed"
+      ],
+      "examples": [
+        "s:b1-dream-journeys-048",
+        "s:b1-dream-journeys-049"
+      ]
+    },
+    {
+      "id": "w:cancel:verb",
+      "level": "B1",
+      "topic": "travel",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Linking words for IELTS.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "cancel",
+      "type": "verb",
+      "meaning": "to say that something planned will not happen",
+      "verb": {
+        "v1": "cancel",
+        "v2": [
+          "cancelled"
+        ],
+        "v3": [
+          "cancelled"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "cancel"
+      ],
+      "synonyms": [
+        {
+          "text": "call off",
+          "note": "less formal"
+        }
+      ],
+      "family": [
+        "cancellation"
+      ],
+      "examples": [
+        "s:b1-dream-journeys-050",
+        "s:b1-dream-journeys-051"
+      ]
+    },
+    {
+      "id": "w:foreign:adjective",
+      "level": "B1",
+      "topic": "travel",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "foreign",
+      "type": "adjective",
+      "meaning": "from a country that is not yours",
+      "spellings": [
+        "foreign"
+      ],
+      "synonyms": [
+        {
+          "text": "overseas"
+        },
+        {
+          "text": "international"
+        }
+      ],
+      "family": [
+        "foreigner"
+      ],
+      "examples": [
+        "s:b1-dream-journeys-056",
+        "s:b1-dream-journeys-057"
+      ]
+    },
+    {
+      "id": "w:border:noun",
+      "level": "B1",
+      "topic": "travel",
+      "tags": [
+        "task1"
+      ],
+      "source": "Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "border",
+      "type": "noun",
+      "meaning": "the line between two countries",
+      "spellings": [
+        "border"
+      ],
+      "synonyms": [
+        {
+          "text": "frontier"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-dream-journeys-058",
+        "s:b1-dream-journeys-059"
+      ]
+    },
+    {
+      "id": "w:remote:adjective",
+      "level": "B1",
+      "topic": "travel",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "remote",
+      "type": "adjective",
+      "meaning": "far away from towns and people",
+      "spellings": [
+        "remote"
+      ],
+      "synonyms": [
+        {
+          "text": "isolated"
+        },
+        {
+          "text": "distant"
+        }
+      ],
+      "family": [
+        "remotely",
+        "remoteness"
+      ],
+      "examples": [
+        "s:b1-dream-journeys-060",
+        "s:b1-dream-journeys-061"
+      ]
+    },
+    {
+      "id": "w:relaxing:adjective",
+      "level": "B1",
+      "topic": "travel",
+      "tags": [
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "relaxing",
+      "type": "adjective",
+      "meaning": "making you feel calm and less tired",
+      "spellings": [
+        "relaxing"
+      ],
+      "synonyms": [
+        {
+          "text": "restful"
+        },
+        {
+          "text": "calming"
+        }
+      ],
+      "family": [
+        "relax",
+        "relaxed",
+        "relaxation"
+      ],
+      "examples": [
+        "s:b1-dream-journeys-062",
+        "s:b1-dream-journeys-063"
+      ]
+    },
+    {
+      "id": "w:play-it-by-ear:phrase",
+      "level": "B1",
+      "topic": "travel",
+      "tags": [
+        "speaking",
+        "idiom"
+      ],
+      "source": "IDIOMS FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "play it by ear",
+      "type": "phrase",
+      "meaning": "to decide what to do as things happen, without a plan",
+      "spellings": [
+        "play it by ear"
+      ],
+      "synonyms": [
+        {
+          "text": "decide as you go"
+        },
+        {
+          "text": "improvise"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-dream-journeys-064",
+        "s:b1-dream-journeys-065"
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "id": "c:tourist-attraction",
+      "level": "B1",
+      "topic": "travel",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Collocation.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "tourist attraction",
+      "meaning": "a place that many visitors like to see",
+      "gap": "tourist",
+      "accepted": [],
+      "wrongPartners": [
+        "travel",
+        "visit",
+        "holiday"
+      ],
+      "pattern": "adj+noun",
+      "examples": [
+        "s:b1-dream-journeys-024",
+        "s:b1-dream-journeys-025"
+      ]
+    },
+    {
+      "id": "c:go-sightseeing",
+      "level": "B1",
+      "topic": "travel",
+      "tags": [
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "go sightseeing",
+      "meaning": "to visit famous places in a city",
+      "gap": "go",
+      "accepted": [],
+      "wrongPartners": [
+        "do",
+        "make",
+        "take"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b1-dream-journeys-026",
+        "s:b1-dream-journeys-027"
+      ]
+    },
+    {
+      "id": "c:local-people",
+      "level": "B1",
+      "topic": "travel",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "local people",
+      "meaning": "the people who live in a place",
+      "gap": "local",
+      "accepted": [],
+      "wrongPartners": [
+        "near",
+        "close",
+        "area"
+      ],
+      "pattern": "adj+noun",
+      "examples": [
+        "s:b1-dream-journeys-038",
+        "s:b1-dream-journeys-039"
+      ]
+    },
+    {
+      "id": "c:book-in-advance",
+      "level": "B1",
+      "topic": "travel",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "book in advance",
+      "meaning": "to pay for or choose something before you need it",
+      "gap": "in advance",
+      "accepted": [
+        "early",
+        "ahead"
+      ],
+      "wrongPartners": [
+        "in front",
+        "forward",
+        "at first"
+      ],
+      "pattern": "verb+adv",
+      "examples": [
+        "s:b1-dream-journeys-040",
+        "s:b1-dream-journeys-041"
+      ]
+    },
+    {
+      "id": "c:arrive-in",
+      "level": "B1",
+      "topic": "travel",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "arrive in",
+      "meaning": "to get to a city or country",
+      "gap": "in",
+      "accepted": [],
+      "wrongPartners": [
+        "to",
+        "on",
+        "into"
+      ],
+      "pattern": "verb+prep",
+      "examples": [
+        "s:b1-dream-journeys-052",
+        "s:b1-dream-journeys-053"
+      ]
+    },
+    {
+      "id": "c:valuable-experience",
+      "level": "B1",
+      "topic": "travel",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "valuable experience",
+      "meaning": "something you do that teaches you a lot",
+      "gap": "valuable",
+      "accepted": [
+        "useful",
+        "important"
+      ],
+      "wrongPartners": [
+        "expensive",
+        "dear",
+        "rich"
+      ],
+      "pattern": "adj+noun",
+      "examples": [
+        "s:b1-dream-journeys-054",
+        "s:b1-dream-journeys-055"
+      ]
+    },
+    {
+      "id": "c:absolutely-beautiful",
+      "level": "B1",
+      "topic": "travel",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "absolutely beautiful",
+      "meaning": "very, very beautiful",
+      "gap": "absolutely",
+      "accepted": [
+        "really",
+        "truly"
+      ],
+      "wrongPartners": [
+        "very much",
+        "highly",
+        "strongly"
+      ],
+      "pattern": "adv+adj",
+      "examples": [
+        "s:b1-dream-journeys-066",
+        "s:b1-dream-journeys-067"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s:b1-dream-journeys-001",
+      "text": "If I had a car, I would drive to work.",
+      "grammar": "g:second-conditional",
+      "uses": [
+        "g:second-conditional"
+      ],
+      "blanks": [
+        {
+          "item": "g:second-conditional",
+          "answer": "had",
+          "accepted": [],
+          "cue": "(have)",
+          "wrong": [
+            "would have",
+            "will have",
+            "having"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-002",
+      "text": "If she knew the answer, she would tell us.",
+      "grammar": "g:second-conditional",
+      "uses": [
+        "g:second-conditional"
+      ],
+      "blanks": [
+        {
+          "item": "g:second-conditional",
+          "answer": "would tell",
+          "accepted": [],
+          "cue": "(would / tell)",
+          "wrong": [
+            "would telling",
+            "would to tell",
+            "would told"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-003",
+      "text": "I would help you if I were not so busy.",
+      "grammar": "g:second-conditional",
+      "uses": [
+        "g:second-conditional"
+      ],
+      "blanks": [
+        {
+          "item": "g:second-conditional",
+          "answer": "were",
+          "accepted": [
+            "was"
+          ],
+          "cue": "(be)",
+          "wrong": [
+            "would be",
+            "will be",
+            "being"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-004",
+      "text": "If we lived by the sea, we would swim every day.",
+      "grammar": "g:second-conditional",
+      "uses": [
+        "g:second-conditional"
+      ],
+      "blanks": [
+        {
+          "item": "g:second-conditional",
+          "answer": "lived",
+          "accepted": [],
+          "cue": "(live)",
+          "wrong": [
+            "would live",
+            "will live",
+            "living"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-005",
+      "text": "If I won a million dollars, I would buy a house.",
+      "grammar": "g:second-conditional",
+      "uses": [
+        "g:second-conditional"
+      ],
+      "blanks": [
+        {
+          "item": "g:second-conditional",
+          "answer": "would buy",
+          "accepted": [],
+          "cue": "(would / buy)",
+          "wrong": [
+            "would buying",
+            "would to buy",
+            "would bought"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-006",
+      "text": "He would be happier if he worked less.",
+      "grammar": "g:second-conditional",
+      "uses": [
+        "g:second-conditional"
+      ],
+      "blanks": [
+        {
+          "item": "g:second-conditional",
+          "answer": "worked",
+          "accepted": [],
+          "cue": "(work)",
+          "wrong": [
+            "would work",
+            "will work",
+            "working"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-007",
+      "text": "If you asked her, she would say yes.",
+      "grammar": "g:second-conditional",
+      "uses": [
+        "g:second-conditional"
+      ],
+      "blanks": [
+        {
+          "item": "g:second-conditional",
+          "answer": "asked",
+          "accepted": [],
+          "cue": "(ask)",
+          "wrong": [
+            "would ask",
+            "will ask",
+            "asking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-008",
+      "text": "I would go to bed if I were you.",
+      "grammar": "g:second-conditional",
+      "uses": [
+        "g:second-conditional"
+      ],
+      "blanks": [
+        {
+          "item": "g:second-conditional",
+          "answer": "would go",
+          "accepted": [],
+          "cue": "(would / go)",
+          "wrong": [
+            "would going",
+            "would to go",
+            "would went"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-009",
+      "text": "If they spoke English, I would talk to them.",
+      "grammar": "g:second-conditional",
+      "uses": [
+        "g:second-conditional"
+      ],
+      "blanks": [
+        {
+          "item": "g:second-conditional",
+          "answer": "spoke",
+          "accepted": [],
+          "cue": "(speak)",
+          "wrong": [
+            "would speak",
+            "will speak",
+            "speaking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-010",
+      "text": "If it stopped raining, we would play outside.",
+      "grammar": "g:second-conditional",
+      "uses": [
+        "g:second-conditional"
+      ],
+      "blanks": [
+        {
+          "item": "g:second-conditional",
+          "answer": "would play",
+          "accepted": [],
+          "cue": "(would / play)",
+          "wrong": [
+            "would playing",
+            "would to play",
+            "would played"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-011",
+      "text": "What would you do if you lost your phone?",
+      "grammar": "g:second-conditional",
+      "uses": [
+        "g:second-conditional"
+      ],
+      "blanks": [
+        {
+          "item": "g:second-conditional",
+          "answer": "lost",
+          "accepted": [],
+          "cue": "(lose)",
+          "wrong": [
+            "would lose",
+            "will lose",
+            "losing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-012",
+      "text": "She would eat more if the food were good.",
+      "grammar": "g:second-conditional",
+      "uses": [
+        "g:second-conditional"
+      ],
+      "blanks": [
+        {
+          "item": "g:second-conditional",
+          "answer": "would eat",
+          "accepted": [],
+          "cue": "(would / eat)",
+          "wrong": [
+            "would eating",
+            "would to eat",
+            "would ate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-013",
+      "text": "If I knew his number, I would call him.",
+      "grammar": "g:second-conditional",
+      "uses": [
+        "g:second-conditional"
+      ],
+      "blanks": [
+        {
+          "item": "g:second-conditional",
+          "answer": "knew",
+          "accepted": [],
+          "cue": "(know)",
+          "wrong": [
+            "would know",
+            "will know",
+            "knowing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-014",
+      "text": "If I had more time, I would choose a destination far away.",
+      "grammar": "g:second-conditional",
+      "uses": [
+        "g:second-conditional",
+        "w:destination:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:destination:noun",
+          "answer": "destination",
+          "accepted": [],
+          "cue": "(the place you are going to)",
+          "wrong": [
+            "ticket",
+            "driver",
+            "luggage"
+          ]
+        },
+        {
+          "item": "g:second-conditional",
+          "answer": "had",
+          "accepted": [],
+          "cue": "(have)",
+          "wrong": [
+            "would have",
+            "will have",
+            "having"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-015",
+      "text": "Our final destination was a small island.",
+      "uses": [
+        "w:destination:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:destination:noun",
+          "answer": "destination",
+          "accepted": [],
+          "cue": "(the place you are going to)",
+          "wrong": [
+            "ticket",
+            "driver",
+            "luggage"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-016",
+      "text": "If the accommodation were cheaper, we would stay longer.",
+      "grammar": "g:second-conditional",
+      "uses": [
+        "g:second-conditional",
+        "w:accommodation:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:accommodation:noun",
+          "answer": "accommodation",
+          "accepted": [],
+          "cue": "(a place to stay)",
+          "wrong": [
+            "transport",
+            "food",
+            "weather"
+          ]
+        },
+        {
+          "item": "g:second-conditional",
+          "answer": "were",
+          "accepted": [
+            "was"
+          ],
+          "cue": "(be)",
+          "wrong": [
+            "would be",
+            "will be",
+            "being"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-017",
+      "text": "The price includes flights and accommodation.",
+      "uses": [
+        "w:accommodation:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:accommodation:noun",
+          "answer": "accommodation",
+          "accepted": [],
+          "cue": "(a place to stay)",
+          "wrong": [
+            "transport",
+            "food",
+            "weather"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-018",
+      "text": "If I found a good job, I would move abroad.",
+      "grammar": "g:second-conditional",
+      "uses": [
+        "g:second-conditional",
+        "w:abroad:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:abroad:adverb",
+          "answer": "abroad",
+          "accepted": [],
+          "cue": "(to another country)",
+          "wrong": [
+            "downstairs",
+            "at home",
+            "nearby"
+          ]
+        },
+        {
+          "item": "g:second-conditional",
+          "answer": "found",
+          "accepted": [],
+          "cue": "(find)",
+          "wrong": [
+            "would find",
+            "will find",
+            "finding"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-019",
+      "text": "She studied abroad for a year.",
+      "uses": [
+        "w:abroad:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:abroad:adverb",
+          "answer": "abroad",
+          "accepted": [],
+          "cue": "(to another country)",
+          "wrong": [
+            "downstairs",
+            "at home",
+            "nearby"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-020",
+      "text": "If the journey were shorter, I would visit you more often.",
+      "grammar": "g:second-conditional",
+      "uses": [
+        "g:second-conditional",
+        "w:journey:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:journey:noun",
+          "answer": "journey",
+          "accepted": [],
+          "cue": "(travelling from one place to another)",
+          "wrong": [
+            "hotel",
+            "country",
+            "ticket"
+          ]
+        },
+        {
+          "item": "g:second-conditional",
+          "answer": "would visit",
+          "accepted": [],
+          "cue": "(would / visit)",
+          "wrong": [
+            "would visiting",
+            "would to visit",
+            "would visited"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-021",
+      "text": "The journey takes three hours by train.",
+      "uses": [
+        "w:journey:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:journey:noun",
+          "answer": "journey",
+          "accepted": [],
+          "cue": "(travelling from one place to another)",
+          "wrong": [
+            "hotel",
+            "country",
+            "ticket"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-022",
+      "text": "If we had a map, we would explore the old town.",
+      "grammar": "g:second-conditional",
+      "uses": [
+        "g:second-conditional",
+        "w:explore:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:explore:verb",
+          "answer": "explore",
+          "accepted": [],
+          "cue": "(travel around to learn about)",
+          "wrong": [
+            "leave",
+            "clean",
+            "paint"
+          ]
+        },
+        {
+          "item": "g:second-conditional",
+          "answer": "would explore",
+          "accepted": [],
+          "cue": "(would / explore)",
+          "wrong": [
+            "would exploring",
+            "would to explore",
+            "would explored"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-023",
+      "text": "They explored the island by bike.",
+      "uses": [
+        "w:explore:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:explore:verb",
+          "answer": "explored",
+          "accepted": [],
+          "cue": "(travel around to learn about)",
+          "wrong": [
+            "left",
+            "cleaned",
+            "painted"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-024",
+      "text": "The palace is the city’s biggest tourist attraction.",
+      "uses": [
+        "w:attraction:noun",
+        "c:tourist-attraction"
+      ],
+      "blanks": [
+        {
+          "item": "c:tourist-attraction",
+          "answer": "tourist",
+          "accepted": [],
+          "cue": "(for visitors)",
+          "wrong": [
+            "travel",
+            "visit",
+            "holiday"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-025",
+      "text": "If the zoo were a tourist attraction, it would make more money.",
+      "grammar": "g:second-conditional",
+      "uses": [
+        "g:second-conditional",
+        "w:attraction:noun",
+        "c:tourist-attraction"
+      ],
+      "blanks": [
+        {
+          "item": "c:tourist-attraction",
+          "answer": "tourist",
+          "accepted": [],
+          "cue": "(for visitors)",
+          "wrong": [
+            "travel",
+            "visit",
+            "holiday"
+          ]
+        },
+        {
+          "item": "g:second-conditional",
+          "answer": "would make",
+          "accepted": [],
+          "cue": "(would / make)",
+          "wrong": [
+            "would making",
+            "would to make",
+            "would made"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-026",
+      "text": "We went sightseeing on our first day in Rome.",
+      "uses": [
+        "c:go-sightseeing"
+      ],
+      "blanks": [
+        {
+          "item": "c:go-sightseeing",
+          "answer": "went",
+          "accepted": [],
+          "cue": "(visit famous places)",
+          "wrong": [
+            "did",
+            "made",
+            "took"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-027",
+      "text": "If it were not so hot, we would go sightseeing.",
+      "grammar": "g:second-conditional",
+      "uses": [
+        "g:second-conditional",
+        "c:go-sightseeing"
+      ],
+      "blanks": [
+        {
+          "item": "c:go-sightseeing",
+          "answer": "go",
+          "accepted": [],
+          "cue": "(visit famous places)",
+          "wrong": [
+            "do",
+            "make",
+            "take"
+          ]
+        },
+        {
+          "item": "g:second-conditional",
+          "answer": "would go",
+          "accepted": [],
+          "cue": "(would / go)",
+          "wrong": [
+            "would going",
+            "would to go",
+            "would went"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-028",
+      "text": "If flights were more affordable, I would travel every month.",
+      "grammar": "g:second-conditional",
+      "uses": [
+        "g:second-conditional",
+        "w:affordable:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:affordable:adjective",
+          "answer": "affordable",
+          "accepted": [],
+          "cue": "(not too expensive)",
+          "wrong": [
+            "crowded",
+            "famous",
+            "distant"
+          ]
+        },
+        {
+          "item": "g:second-conditional",
+          "answer": "were",
+          "accepted": [],
+          "cue": "(be)",
+          "wrong": [
+            "would be",
+            "will be",
+            "being"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-029",
+      "text": "We found an affordable hotel near the beach.",
+      "uses": [
+        "w:affordable:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:affordable:adjective",
+          "answer": "affordable",
+          "accepted": [],
+          "cue": "(not too expensive)",
+          "wrong": [
+            "crowded",
+            "famous",
+            "distant"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-030",
+      "text": "If you carried less luggage, you would walk faster.",
+      "grammar": "g:second-conditional",
+      "uses": [
+        "g:second-conditional",
+        "w:luggage:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:luggage:noun",
+          "answer": "luggage",
+          "accepted": [],
+          "cue": "(your travel bags)",
+          "wrong": [
+            "ticket",
+            "passport",
+            "hotel"
+          ]
+        },
+        {
+          "item": "g:second-conditional",
+          "answer": "carried",
+          "accepted": [],
+          "cue": "(carry)",
+          "wrong": [
+            "would carry",
+            "will carry",
+            "carrying"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-031",
+      "text": "My luggage did not arrive with the plane.",
+      "uses": [
+        "w:luggage:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:luggage:noun",
+          "answer": "luggage",
+          "accepted": [],
+          "cue": "(your travel bags)",
+          "wrong": [
+            "ticket",
+            "passport",
+            "hotel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-032",
+      "text": "If I lived there, I would paint the scenery.",
+      "grammar": "g:second-conditional",
+      "uses": [
+        "g:second-conditional",
+        "w:scenery:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:scenery:noun",
+          "answer": "scenery",
+          "accepted": [],
+          "cue": "(the mountains and trees you see)",
+          "wrong": [
+            "food",
+            "traffic",
+            "weather"
+          ]
+        },
+        {
+          "item": "g:second-conditional",
+          "answer": "lived",
+          "accepted": [],
+          "cue": "(live)",
+          "wrong": [
+            "would live",
+            "will live",
+            "living"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-033",
+      "text": "The scenery in Norway is beautiful.",
+      "uses": [
+        "w:scenery:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:scenery:noun",
+          "answer": "scenery",
+          "accepted": [],
+          "cue": "(the mountains and trees you see)",
+          "wrong": [
+            "food",
+            "traffic",
+            "weather"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-034",
+      "text": "If you tried the local food, you would love it.",
+      "grammar": "g:second-conditional",
+      "uses": [
+        "g:second-conditional",
+        "w:local:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:local:adjective",
+          "answer": "local",
+          "accepted": [],
+          "cue": "(from this area)",
+          "wrong": [
+            "foreign",
+            "strange",
+            "huge"
+          ]
+        },
+        {
+          "item": "g:second-conditional",
+          "answer": "tried",
+          "accepted": [],
+          "cue": "(try)",
+          "wrong": [
+            "would try",
+            "will try",
+            "trying"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-035",
+      "text": "We bought fruit at the local market.",
+      "uses": [
+        "w:local:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:local:adjective",
+          "answer": "local",
+          "accepted": [],
+          "cue": "(from this area)",
+          "wrong": [
+            "foreign",
+            "strange",
+            "huge"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-036",
+      "text": "If you stayed longer, you would learn more about the culture.",
+      "grammar": "g:second-conditional",
+      "uses": [
+        "g:second-conditional",
+        "w:culture:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:culture:noun",
+          "answer": "culture",
+          "accepted": [],
+          "cue": "(way of life and ideas)",
+          "wrong": [
+            "weather",
+            "traffic",
+            "money"
+          ]
+        },
+        {
+          "item": "g:second-conditional",
+          "answer": "would learn",
+          "accepted": [],
+          "cue": "(would / learn)",
+          "wrong": [
+            "would learning",
+            "would to learn",
+            "would learned"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-037",
+      "text": "Food is an important part of our culture.",
+      "uses": [
+        "w:culture:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:culture:noun",
+          "answer": "culture",
+          "accepted": [],
+          "cue": "(way of life and ideas)",
+          "wrong": [
+            "weather",
+            "traffic",
+            "money"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-038",
+      "text": "Local people know the best places to eat.",
+      "uses": [
+        "w:local:adjective",
+        "c:local-people"
+      ],
+      "blanks": [
+        {
+          "item": "c:local-people",
+          "answer": "Local",
+          "accepted": [],
+          "cue": "(from the area)",
+          "wrong": [
+            "Near",
+            "Close",
+            "Area"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-039",
+      "text": "If you asked the local people, they would help you.",
+      "grammar": "g:second-conditional",
+      "uses": [
+        "g:second-conditional",
+        "w:local:adjective",
+        "c:local-people"
+      ],
+      "blanks": [
+        {
+          "item": "c:local-people",
+          "answer": "local",
+          "accepted": [],
+          "cue": "(from the area)",
+          "wrong": [
+            "near",
+            "close",
+            "area"
+          ]
+        },
+        {
+          "item": "g:second-conditional",
+          "answer": "would help",
+          "accepted": [],
+          "cue": "(would / help)",
+          "wrong": [
+            "would helping",
+            "would to help",
+            "would helped"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-040",
+      "text": "If we booked in advance, we would get a better room.",
+      "grammar": "g:second-conditional",
+      "uses": [
+        "g:second-conditional",
+        "c:book-in-advance"
+      ],
+      "blanks": [
+        {
+          "item": "c:book-in-advance",
+          "answer": "in advance",
+          "accepted": [
+            "early",
+            "ahead"
+          ],
+          "cue": "(before the time you need it)",
+          "wrong": [
+            "in front",
+            "forward",
+            "at first"
+          ]
+        },
+        {
+          "item": "g:second-conditional",
+          "answer": "booked",
+          "accepted": [],
+          "cue": "(book)",
+          "wrong": [
+            "would book",
+            "will book",
+            "booking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-041",
+      "text": "You should book your tickets in advance.",
+      "uses": [
+        "c:book-in-advance"
+      ],
+      "blanks": [
+        {
+          "item": "c:book-in-advance",
+          "answer": "in advance",
+          "accepted": [
+            "early",
+            "ahead"
+          ],
+          "cue": "(before the time you need it)",
+          "wrong": [
+            "in front",
+            "forward",
+            "at first"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-042",
+      "text": "If we saw a lion, it would be unforgettable.",
+      "grammar": "g:second-conditional",
+      "uses": [
+        "g:second-conditional",
+        "w:unforgettable:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:unforgettable:adjective",
+          "answer": "unforgettable",
+          "accepted": [],
+          "cue": "(you will always remember it)",
+          "wrong": [
+            "ordinary",
+            "cheap",
+            "short"
+          ]
+        },
+        {
+          "item": "g:second-conditional",
+          "answer": "saw",
+          "accepted": [],
+          "cue": "(see)",
+          "wrong": [
+            "would see",
+            "will see",
+            "seeing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-043",
+      "text": "We spent an unforgettable week in Africa.",
+      "uses": [
+        "w:unforgettable:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:unforgettable:adjective",
+          "answer": "unforgettable",
+          "accepted": [],
+          "cue": "(you will always remember it)",
+          "wrong": [
+            "ordinary",
+            "cheap",
+            "short"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-044",
+      "text": "If I were younger, I would look for adventure.",
+      "grammar": "g:second-conditional",
+      "uses": [
+        "g:second-conditional",
+        "w:adventure:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:adventure:noun",
+          "answer": "adventure",
+          "accepted": [],
+          "cue": "(an exciting experience)",
+          "wrong": [
+            "problem",
+            "lesson",
+            "rest"
+          ]
+        },
+        {
+          "item": "g:second-conditional",
+          "answer": "would look",
+          "accepted": [],
+          "cue": "(would / look)",
+          "wrong": [
+            "would looking",
+            "would to look",
+            "would looked"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-045",
+      "text": "Crossing the desert was a real adventure.",
+      "uses": [
+        "w:adventure:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:adventure:noun",
+          "answer": "adventure",
+          "accepted": [],
+          "cue": "(an exciting experience)",
+          "wrong": [
+            "problem",
+            "lesson",
+            "rest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-046",
+      "text": "If we had a guide, we would not get lost.",
+      "grammar": "g:second-conditional",
+      "uses": [
+        "g:second-conditional",
+        "w:guide:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:guide:noun",
+          "answer": "guide",
+          "accepted": [],
+          "cue": "(a person who shows you around)",
+          "wrong": [
+            "pilot",
+            "waiter",
+            "guest"
+          ]
+        },
+        {
+          "item": "g:second-conditional",
+          "answer": "would not get",
+          "accepted": [],
+          "cue": "(would not / get)",
+          "wrong": [
+            "would not getting",
+            "would not to get",
+            "would not got"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-047",
+      "text": "The guide told us about the old church.",
+      "uses": [
+        "w:guide:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:guide:noun",
+          "answer": "guide",
+          "accepted": [],
+          "cue": "(a person who shows you around)",
+          "wrong": [
+            "pilot",
+            "waiter",
+            "guest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-048",
+      "text": "If there were a delay, we would miss the boat.",
+      "grammar": "g:second-conditional",
+      "uses": [
+        "g:second-conditional",
+        "w:delay:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:delay:noun",
+          "answer": "delay",
+          "accepted": [],
+          "cue": "(when something is late)",
+          "wrong": [
+            "ticket",
+            "trip",
+            "visit"
+          ]
+        },
+        {
+          "item": "g:second-conditional",
+          "answer": "were",
+          "accepted": [
+            "was"
+          ],
+          "cue": "(be)",
+          "wrong": [
+            "would be",
+            "will be",
+            "being"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-049",
+      "text": "There was a two-hour delay at the airport.",
+      "uses": [
+        "w:delay:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:delay:noun",
+          "answer": "delay",
+          "accepted": [],
+          "cue": "(when something is late)",
+          "wrong": [
+            "ticket",
+            "trip",
+            "visit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-050",
+      "text": "If the weather got worse, they would cancel the flight.",
+      "grammar": "g:second-conditional",
+      "uses": [
+        "g:second-conditional",
+        "w:cancel:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:cancel:verb",
+          "answer": "cancel",
+          "accepted": [],
+          "cue": "(say it will not happen)",
+          "wrong": [
+            "book",
+            "enjoy",
+            "explore"
+          ]
+        },
+        {
+          "item": "g:second-conditional",
+          "answer": "would cancel",
+          "accepted": [],
+          "cue": "(would / cancel)",
+          "wrong": [
+            "would cancelling",
+            "would to cancel",
+            "would cancelled"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-051",
+      "text": "We cancelled our trip because I was ill.",
+      "uses": [
+        "w:cancel:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:cancel:verb",
+          "answer": "cancelled",
+          "accepted": [],
+          "cue": "(say it will not happen)",
+          "wrong": [
+            "booked",
+            "enjoyed",
+            "explored"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-052",
+      "text": "We arrive in Tokyo at noon.",
+      "uses": [
+        "c:arrive-in"
+      ],
+      "blanks": [
+        {
+          "item": "c:arrive-in",
+          "answer": "in",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "to",
+            "on",
+            "into"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-053",
+      "text": "If you arrived in Paris at night, how would you get home?",
+      "grammar": "g:second-conditional",
+      "uses": [
+        "g:second-conditional",
+        "c:arrive-in"
+      ],
+      "blanks": [
+        {
+          "item": "c:arrive-in",
+          "answer": "in",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "to",
+            "on",
+            "into"
+          ]
+        },
+        {
+          "item": "g:second-conditional",
+          "answer": "would you get",
+          "accepted": [],
+          "cue": "(would / you / get)",
+          "wrong": [
+            "will you got",
+            "would you got",
+            "would you getting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-054",
+      "text": "Living abroad is a valuable experience.",
+      "uses": [
+        "w:experience:noun",
+        "w:abroad:adverb",
+        "c:valuable-experience"
+      ],
+      "blanks": [
+        {
+          "item": "c:valuable-experience",
+          "answer": "valuable",
+          "accepted": [
+            "useful",
+            "important"
+          ],
+          "cue": "(very useful)",
+          "wrong": [
+            "expensive",
+            "dear",
+            "rich"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-055",
+      "text": "If you worked there, it would be a valuable experience.",
+      "grammar": "g:second-conditional",
+      "uses": [
+        "g:second-conditional",
+        "w:experience:noun",
+        "c:valuable-experience"
+      ],
+      "blanks": [
+        {
+          "item": "c:valuable-experience",
+          "answer": "valuable",
+          "accepted": [
+            "useful",
+            "important"
+          ],
+          "cue": "(very useful)",
+          "wrong": [
+            "expensive",
+            "dear",
+            "rich"
+          ]
+        },
+        {
+          "item": "g:second-conditional",
+          "answer": "would be",
+          "accepted": [],
+          "cue": "(be)",
+          "wrong": [
+            "would being",
+            "would to be",
+            "would been"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-056",
+      "text": "If I spoke a foreign language, I would travel alone.",
+      "grammar": "g:second-conditional",
+      "uses": [
+        "g:second-conditional",
+        "w:foreign:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:foreign:adjective",
+          "answer": "foreign",
+          "accepted": [],
+          "cue": "(from another country)",
+          "wrong": [
+            "local",
+            "honest",
+            "modern"
+          ]
+        },
+        {
+          "item": "g:second-conditional",
+          "answer": "spoke",
+          "accepted": [],
+          "cue": "(speak)",
+          "wrong": [
+            "would speak",
+            "will speak",
+            "speaking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-057",
+      "text": "She works for a foreign company.",
+      "uses": [
+        "w:foreign:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:foreign:adjective",
+          "answer": "foreign",
+          "accepted": [],
+          "cue": "(from another country)",
+          "wrong": [
+            "local",
+            "honest",
+            "modern"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-058",
+      "text": "If the border were open, we would drive to Spain.",
+      "grammar": "g:second-conditional",
+      "uses": [
+        "g:second-conditional",
+        "w:border:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:border:noun",
+          "answer": "border",
+          "accepted": [],
+          "cue": "(the line between two countries)",
+          "wrong": [
+            "road",
+            "river",
+            "coast"
+          ]
+        },
+        {
+          "item": "g:second-conditional",
+          "answer": "were",
+          "accepted": [
+            "was"
+          ],
+          "cue": "(be)",
+          "wrong": [
+            "would be",
+            "will be",
+            "being"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-059",
+      "text": "They crossed the border at night.",
+      "uses": [
+        "w:border:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:border:noun",
+          "answer": "border",
+          "accepted": [],
+          "cue": "(the line between two countries)",
+          "wrong": [
+            "road",
+            "river",
+            "coast"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-060",
+      "text": "If the island were less remote, more people would visit it.",
+      "grammar": "g:second-conditional",
+      "uses": [
+        "g:second-conditional",
+        "w:remote:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:remote:adjective",
+          "answer": "remote",
+          "accepted": [],
+          "cue": "(far from towns)",
+          "wrong": [
+            "crowded",
+            "lively",
+            "noisy"
+          ]
+        },
+        {
+          "item": "g:second-conditional",
+          "answer": "would visit",
+          "accepted": [],
+          "cue": "(would / visit)",
+          "wrong": [
+            "would visiting",
+            "would to visit",
+            "would visited"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-061",
+      "text": "They live in a remote village in the mountains.",
+      "uses": [
+        "w:village:noun",
+        "w:remote:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:remote:adjective",
+          "answer": "remote",
+          "accepted": [],
+          "cue": "(far from towns)",
+          "wrong": [
+            "crowded",
+            "lively",
+            "noisy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-062",
+      "text": "If we turned off our phones, the holiday would be more relaxing.",
+      "grammar": "g:second-conditional",
+      "uses": [
+        "g:second-conditional",
+        "w:relaxing:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:relaxing:adjective",
+          "answer": "relaxing",
+          "accepted": [],
+          "cue": "(making you feel calm)",
+          "wrong": [
+            "tiring",
+            "noisy",
+            "dangerous"
+          ]
+        },
+        {
+          "item": "g:second-conditional",
+          "answer": "would be",
+          "accepted": [],
+          "cue": "(be)",
+          "wrong": [
+            "would being",
+            "would to be",
+            "would been"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-063",
+      "text": "I had a relaxing weekend at the beach.",
+      "uses": [
+        "w:relaxing:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:relaxing:adjective",
+          "answer": "relaxing",
+          "accepted": [],
+          "cue": "(making you feel calm)",
+          "wrong": [
+            "tiring",
+            "noisy",
+            "dangerous"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-064",
+      "text": "If we had no plan, we would play it by ear.",
+      "grammar": "g:second-conditional",
+      "uses": [
+        "g:second-conditional",
+        "w:play-it-by-ear:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:play-it-by-ear:phrase",
+          "answer": "play it by ear",
+          "accepted": [],
+          "cue": "(decide as things happen)",
+          "wrong": [
+            "book in advance",
+            "make a list",
+            "ask for help"
+          ]
+        },
+        {
+          "item": "g:second-conditional",
+          "answer": "would play it by ear",
+          "accepted": [],
+          "cue": "(would / play it by ear)",
+          "wrong": [
+            "would playing it by ear",
+            "would to play it by ear",
+            "would played it by ear"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-065",
+      "text": "We have no hotel yet, so we will play it by ear.",
+      "uses": [
+        "w:play-it-by-ear:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:play-it-by-ear:phrase",
+          "answer": "play it by ear",
+          "accepted": [],
+          "cue": "(decide as things happen)",
+          "wrong": [
+            "book in advance",
+            "make a list",
+            "ask for help"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-066",
+      "text": "The beach was absolutely beautiful.",
+      "uses": [
+        "c:absolutely-beautiful"
+      ],
+      "blanks": [
+        {
+          "item": "c:absolutely-beautiful",
+          "answer": "absolutely",
+          "accepted": [
+            "really",
+            "truly"
+          ],
+          "cue": "(completely)",
+          "wrong": [
+            "very much",
+            "highly",
+            "strongly"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-dream-journeys-067",
+      "text": "You would love the lake, because it is absolutely beautiful.",
+      "grammar": "g:second-conditional",
+      "uses": [
+        "g:second-conditional",
+        "c:absolutely-beautiful"
+      ],
+      "blanks": [
+        {
+          "item": "c:absolutely-beautiful",
+          "answer": "absolutely",
+          "accepted": [
+            "really",
+            "truly"
+          ],
+          "cue": "(completely)",
+          "wrong": [
+            "very much",
+            "highly",
+            "strongly"
+          ]
+        },
+        {
+          "item": "g:second-conditional",
+          "answer": "would love",
+          "accepted": [],
+          "cue": "(would / love)",
+          "wrong": [
+            "would loving",
+            "would to love",
+            "would loved"
+          ]
+        }
+      ]
+    }
+  ]
+}

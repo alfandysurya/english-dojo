@@ -1,0 +1,2838 @@
+{
+  "unit": {
+    "id": "b1-shopping-and-spending",
+    "title": "Shopping and spending",
+    "level": "B1",
+    "order": 10,
+    "topic": "shopping",
+    "grammar": "g:countable-nouns-and-quantifiers",
+    "lessons": [
+      {
+        "id": "b1-shopping-and-spending-l1",
+        "newItems": [
+          "g:countable-nouns-and-quantifiers"
+        ],
+        "sentences": [
+          "s:b1-shopping-and-spending-001",
+          "s:b1-shopping-and-spending-002",
+          "s:b1-shopping-and-spending-003",
+          "s:b1-shopping-and-spending-004",
+          "s:b1-shopping-and-spending-005",
+          "s:b1-shopping-and-spending-006",
+          "s:b1-shopping-and-spending-007",
+          "s:b1-shopping-and-spending-008",
+          "s:b1-shopping-and-spending-009",
+          "s:b1-shopping-and-spending-010",
+          "s:b1-shopping-and-spending-011",
+          "s:b1-shopping-and-spending-012",
+          "s:b1-shopping-and-spending-013"
+        ]
+      },
+      {
+        "id": "b1-shopping-and-spending-l2",
+        "newItems": [
+          "w:customer:noun",
+          "w:product:noun",
+          "w:amount:noun",
+          "w:brand:noun",
+          "w:discount:noun",
+          "c:limited-budget",
+          "c:pay-for"
+        ],
+        "sentences": [
+          "s:b1-shopping-and-spending-014",
+          "s:b1-shopping-and-spending-015",
+          "s:b1-shopping-and-spending-016",
+          "s:b1-shopping-and-spending-017",
+          "s:b1-shopping-and-spending-018",
+          "s:b1-shopping-and-spending-019",
+          "s:b1-shopping-and-spending-020",
+          "s:b1-shopping-and-spending-021",
+          "s:b1-shopping-and-spending-022",
+          "s:b1-shopping-and-spending-023",
+          "s:b1-shopping-and-spending-024",
+          "s:b1-shopping-and-spending-025",
+          "s:b1-shopping-and-spending-026",
+          "s:b1-shopping-and-spending-027"
+        ]
+      },
+      {
+        "id": "b1-shopping-and-spending-l3",
+        "newItems": [
+          "w:advertisement:noun",
+          "w:demand:noun",
+          "w:available:adjective",
+          "w:necessary:adjective",
+          "w:waste:verb",
+          "c:save-money",
+          "c:spend-freely"
+        ],
+        "sentences": [
+          "s:b1-shopping-and-spending-028",
+          "s:b1-shopping-and-spending-029",
+          "s:b1-shopping-and-spending-030",
+          "s:b1-shopping-and-spending-031",
+          "s:b1-shopping-and-spending-032",
+          "s:b1-shopping-and-spending-033",
+          "s:b1-shopping-and-spending-034",
+          "s:b1-shopping-and-spending-035",
+          "s:b1-shopping-and-spending-036",
+          "s:b1-shopping-and-spending-037",
+          "s:b1-shopping-and-spending-038",
+          "s:b1-shopping-and-spending-039",
+          "s:b1-shopping-and-spending-040",
+          "s:b1-shopping-and-spending-041"
+        ]
+      },
+      {
+        "id": "b1-shopping-and-spending-l4",
+        "newItems": [
+          "w:quantity:noun",
+          "w:receipt:noun",
+          "w:bargain:noun",
+          "w:luxury:noun",
+          "w:option:noun",
+          "c:reasonably-priced",
+          "c:the-cost-of"
+        ],
+        "sentences": [
+          "s:b1-shopping-and-spending-042",
+          "s:b1-shopping-and-spending-043",
+          "s:b1-shopping-and-spending-044",
+          "s:b1-shopping-and-spending-045",
+          "s:b1-shopping-and-spending-046",
+          "s:b1-shopping-and-spending-047",
+          "s:b1-shopping-and-spending-048",
+          "s:b1-shopping-and-spending-049",
+          "s:b1-shopping-and-spending-050",
+          "s:b1-shopping-and-spending-051",
+          "s:b1-shopping-and-spending-052",
+          "s:b1-shopping-and-spending-053",
+          "s:b1-shopping-and-spending-054",
+          "s:b1-shopping-and-spending-055"
+        ]
+      },
+      {
+        "id": "b1-shopping-and-spending-l5",
+        "newItems": [
+          "w:afford:verb",
+          "w:several:adjective",
+          "w:choice:noun",
+          "w:for-instance:phrase",
+          "w:cost-an-arm-and-a-leg:phrase",
+          "c:make-a-choice"
+        ],
+        "sentences": [
+          "s:b1-shopping-and-spending-056",
+          "s:b1-shopping-and-spending-057",
+          "s:b1-shopping-and-spending-058",
+          "s:b1-shopping-and-spending-059",
+          "s:b1-shopping-and-spending-060",
+          "s:b1-shopping-and-spending-061",
+          "s:b1-shopping-and-spending-062",
+          "s:b1-shopping-and-spending-063",
+          "s:b1-shopping-and-spending-064",
+          "s:b1-shopping-and-spending-065",
+          "s:b1-shopping-and-spending-066",
+          "s:b1-shopping-and-spending-067"
+        ]
+      },
+      {
+        "id": "b1-shopping-and-spending-l6",
+        "newItems": [],
+        "sentences": [
+          "s:b1-shopping-and-spending-014",
+          "s:b1-shopping-and-spending-018",
+          "s:b1-shopping-and-spending-025",
+          "s:b1-shopping-and-spending-030",
+          "s:b1-shopping-and-spending-036",
+          "s:b1-shopping-and-spending-042",
+          "s:b1-shopping-and-spending-048",
+          "s:b1-shopping-and-spending-055",
+          "s:b1-shopping-and-spending-060",
+          "s:b1-maps-and-places-053",
+          "s:b1-school-and-study-014",
+          "s:b1-work-and-jobs-028"
+        ]
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g:countable-nouns-and-quantifiers",
+      "level": "B1",
+      "topic": "shopping",
+      "tags": [
+        "task1",
+        "task2",
+        "speaking"
+      ],
+      "source": "Grammar list in the PRD; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "grammar",
+      "title": "Countable nouns and quantifiers",
+      "rule": "Use many and a few with things you can count, and much and a little with things you cannot count.",
+      "form": "many/a few + plural; much/a little + uncountable",
+      "area": "nouns",
+      "mistake": {
+        "wrong": "I do not have many money.",
+        "right": "I do not have much money.",
+        "why": "You cannot count “money”, so it needs “much”, not “many”."
+      },
+      "examples": [
+        "s:b1-shopping-and-spending-001",
+        "s:b1-shopping-and-spending-002",
+        "s:b1-shopping-and-spending-003"
+      ],
+      "practice": [
+        "s:b1-shopping-and-spending-004",
+        "s:b1-shopping-and-spending-005",
+        "s:b1-shopping-and-spending-006",
+        "s:b1-shopping-and-spending-007",
+        "s:b1-shopping-and-spending-008",
+        "s:b1-shopping-and-spending-009",
+        "s:b1-shopping-and-spending-010",
+        "s:b1-shopping-and-spending-011",
+        "s:b1-shopping-and-spending-012",
+        "s:b1-shopping-and-spending-013",
+        "s:b1-shopping-and-spending-014",
+        "s:b1-shopping-and-spending-016",
+        "s:b1-shopping-and-spending-018",
+        "s:b1-shopping-and-spending-020",
+        "s:b1-shopping-and-spending-022",
+        "s:b1-shopping-and-spending-025",
+        "s:b1-shopping-and-spending-027",
+        "s:b1-shopping-and-spending-028",
+        "s:b1-shopping-and-spending-030",
+        "s:b1-shopping-and-spending-032",
+        "s:b1-shopping-and-spending-034",
+        "s:b1-shopping-and-spending-036",
+        "s:b1-shopping-and-spending-039",
+        "s:b1-shopping-and-spending-041",
+        "s:b1-shopping-and-spending-042",
+        "s:b1-shopping-and-spending-044",
+        "s:b1-shopping-and-spending-046",
+        "s:b1-shopping-and-spending-048",
+        "s:b1-shopping-and-spending-050",
+        "s:b1-shopping-and-spending-053",
+        "s:b1-shopping-and-spending-055",
+        "s:b1-shopping-and-spending-056",
+        "s:b1-shopping-and-spending-058",
+        "s:b1-shopping-and-spending-060",
+        "s:b1-shopping-and-spending-062",
+        "s:b1-shopping-and-spending-064",
+        "s:b1-shopping-and-spending-067"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "id": "w:customer:noun",
+      "level": "B1",
+      "topic": "shopping",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Academic collocation.pdf, Collocation.pdf, Linking words for IELTS.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "customer",
+      "type": "noun",
+      "meaning": "a person who buys something from a shop",
+      "spellings": [
+        "customer"
+      ],
+      "synonyms": [
+        {
+          "text": "shopper"
+        },
+        {
+          "text": "buyer"
+        }
+      ],
+      "family": [
+        "custom"
+      ],
+      "examples": [
+        "s:b1-shopping-and-spending-014",
+        "s:b1-shopping-and-spending-015"
+      ]
+    },
+    {
+      "id": "w:product:noun",
+      "level": "B1",
+      "topic": "shopping",
+      "tags": [
+        "task1",
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "product",
+      "type": "noun",
+      "meaning": "something that is made or grown to be sold",
+      "spellings": [
+        "product"
+      ],
+      "synonyms": [
+        {
+          "text": "goods",
+          "note": "plural"
+        },
+        {
+          "text": "item"
+        }
+      ],
+      "family": [
+        "produce",
+        "production"
+      ],
+      "examples": [
+        "s:b1-shopping-and-spending-016",
+        "s:b1-shopping-and-spending-017"
+      ]
+    },
+    {
+      "id": "w:amount:noun",
+      "level": "B1",
+      "topic": "shopping",
+      "tags": [
+        "task1",
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "amount",
+      "type": "noun",
+      "meaning": "how much of something there is",
+      "spellings": [
+        "amount"
+      ],
+      "synonyms": [
+        {
+          "text": "quantity"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-shopping-and-spending-018",
+        "s:b1-shopping-and-spending-019"
+      ]
+    },
+    {
+      "id": "w:brand:noun",
+      "level": "B1",
+      "topic": "shopping",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "brand",
+      "type": "noun",
+      "meaning": "the name of a company that makes a product",
+      "spellings": [
+        "brand"
+      ],
+      "synonyms": [
+        {
+          "text": "make"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-shopping-and-spending-020",
+        "s:b1-shopping-and-spending-021"
+      ]
+    },
+    {
+      "id": "w:discount:noun",
+      "level": "B1",
+      "topic": "shopping",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "discount",
+      "type": "noun",
+      "meaning": "money taken off the usual price",
+      "spellings": [
+        "discount"
+      ],
+      "synonyms": [
+        {
+          "text": "price cut"
+        },
+        {
+          "text": "reduction"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-shopping-and-spending-022",
+        "s:b1-shopping-and-spending-023"
+      ]
+    },
+    {
+      "id": "w:advertisement:noun",
+      "level": "B1",
+      "topic": "shopping",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "advertisement",
+      "type": "noun",
+      "meaning": "a picture, film or text that tries to sell you something",
+      "spellings": [
+        "advertisement"
+      ],
+      "synonyms": [
+        {
+          "text": "advert"
+        },
+        {
+          "text": "ad"
+        }
+      ],
+      "family": [
+        "advertise",
+        "advertising"
+      ],
+      "examples": [
+        "s:b1-shopping-and-spending-028",
+        "s:b1-shopping-and-spending-029"
+      ]
+    },
+    {
+      "id": "w:demand:noun",
+      "level": "B1",
+      "topic": "shopping",
+      "tags": [
+        "task1",
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "demand",
+      "type": "noun",
+      "meaning": "how much people want to buy something",
+      "spellings": [
+        "demand"
+      ],
+      "synonyms": [
+        {
+          "text": "need"
+        },
+        {
+          "text": "desire"
+        }
+      ],
+      "family": [
+        "demand (verb)",
+        "demanding"
+      ],
+      "examples": [
+        "s:b1-shopping-and-spending-030",
+        "s:b1-shopping-and-spending-031"
+      ]
+    },
+    {
+      "id": "w:available:adjective",
+      "level": "B1",
+      "topic": "shopping",
+      "tags": [
+        "task1",
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "available",
+      "type": "adjective",
+      "meaning": "able to be bought, used or found",
+      "spellings": [
+        "available"
+      ],
+      "synonyms": [
+        {
+          "text": "for sale"
+        },
+        {
+          "text": "obtainable"
+        }
+      ],
+      "family": [
+        "availability",
+        "unavailable"
+      ],
+      "examples": [
+        "s:b1-shopping-and-spending-032",
+        "s:b1-shopping-and-spending-033"
+      ]
+    },
+    {
+      "id": "w:necessary:adjective",
+      "level": "B1",
+      "topic": "shopping",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "necessary",
+      "type": "adjective",
+      "meaning": "needed",
+      "spellings": [
+        "necessary"
+      ],
+      "synonyms": [
+        {
+          "text": "essential"
+        },
+        {
+          "text": "needed"
+        }
+      ],
+      "family": [
+        "necessarily",
+        "necessity",
+        "unnecessary"
+      ],
+      "examples": [
+        "s:b1-shopping-and-spending-034",
+        "s:b1-shopping-and-spending-035"
+      ]
+    },
+    {
+      "id": "w:waste:verb",
+      "level": "B1",
+      "topic": "shopping",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "waste",
+      "type": "verb",
+      "meaning": "to use too much of something, or use it badly",
+      "verb": {
+        "v1": "waste",
+        "v2": [
+          "wasted"
+        ],
+        "v3": [
+          "wasted"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "waste"
+      ],
+      "synonyms": [
+        {
+          "text": "throw away"
+        },
+        {
+          "text": "misuse"
+        }
+      ],
+      "family": [
+        "waste (noun)",
+        "wasteful"
+      ],
+      "examples": [
+        "s:b1-shopping-and-spending-036",
+        "s:b1-shopping-and-spending-037"
+      ]
+    },
+    {
+      "id": "w:quantity:noun",
+      "level": "B1",
+      "topic": "shopping",
+      "tags": [
+        "task1",
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "quantity",
+      "type": "noun",
+      "meaning": "the number or amount of something",
+      "spellings": [
+        "quantity"
+      ],
+      "synonyms": [
+        {
+          "text": "amount"
+        },
+        {
+          "text": "number"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-shopping-and-spending-042",
+        "s:b1-shopping-and-spending-043"
+      ]
+    },
+    {
+      "id": "w:receipt:noun",
+      "level": "B1",
+      "topic": "shopping",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "receipt",
+      "type": "noun",
+      "meaning": "a piece of paper that shows what you paid",
+      "spellings": [
+        "receipt"
+      ],
+      "synonyms": [
+        {
+          "text": "bill",
+          "note": "before you pay"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-shopping-and-spending-044",
+        "s:b1-shopping-and-spending-045"
+      ]
+    },
+    {
+      "id": "w:bargain:noun",
+      "level": "B1",
+      "topic": "shopping",
+      "tags": [
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "bargain",
+      "type": "noun",
+      "meaning": "something that costs less than usual",
+      "spellings": [
+        "bargain"
+      ],
+      "synonyms": [
+        {
+          "text": "good deal"
+        }
+      ],
+      "family": [
+        "bargain (verb)"
+      ],
+      "examples": [
+        "s:b1-shopping-and-spending-046",
+        "s:b1-shopping-and-spending-047"
+      ]
+    },
+    {
+      "id": "w:luxury:noun",
+      "level": "B1",
+      "topic": "shopping",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "luxury",
+      "type": "noun",
+      "meaning": "something expensive that you like but do not need",
+      "spellings": [
+        "luxury"
+      ],
+      "synonyms": [
+        {
+          "text": "extravagance"
+        },
+        {
+          "text": "treat"
+        }
+      ],
+      "family": [
+        "luxurious"
+      ],
+      "examples": [
+        "s:b1-shopping-and-spending-048",
+        "s:b1-shopping-and-spending-049"
+      ]
+    },
+    {
+      "id": "w:option:noun",
+      "level": "B1",
+      "topic": "shopping",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "option",
+      "type": "noun",
+      "meaning": "something you can choose",
+      "spellings": [
+        "option"
+      ],
+      "synonyms": [
+        {
+          "text": "choice"
+        },
+        {
+          "text": "alternative"
+        }
+      ],
+      "family": [
+        "optional",
+        "opt"
+      ],
+      "examples": [
+        "s:b1-shopping-and-spending-050",
+        "s:b1-shopping-and-spending-051"
+      ]
+    },
+    {
+      "id": "w:afford:verb",
+      "level": "B1",
+      "topic": "shopping",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "afford",
+      "type": "verb",
+      "meaning": "to have enough money for something",
+      "verb": {
+        "v1": "afford",
+        "v2": [
+          "afforded"
+        ],
+        "v3": [
+          "afforded"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "afford"
+      ],
+      "synonyms": [
+        {
+          "text": "have enough money for"
+        }
+      ],
+      "family": [
+        "affordable"
+      ],
+      "examples": [
+        "s:b1-shopping-and-spending-056",
+        "s:b1-shopping-and-spending-057"
+      ]
+    },
+    {
+      "id": "w:several:adjective",
+      "level": "B1",
+      "topic": "shopping",
+      "tags": [
+        "task1",
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "several",
+      "type": "adjective",
+      "meaning": "more than two but not very many",
+      "spellings": [
+        "several"
+      ],
+      "synonyms": [
+        {
+          "text": "a number of"
+        },
+        {
+          "text": "some"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-shopping-and-spending-058",
+        "s:b1-shopping-and-spending-059"
+      ]
+    },
+    {
+      "id": "w:choice:noun",
+      "level": "B1",
+      "topic": "shopping",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Academic collocation.pdf, Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "choice",
+      "type": "noun",
+      "meaning": "the things you can choose from, or the act of choosing",
+      "spellings": [
+        "choice"
+      ],
+      "synonyms": [
+        {
+          "text": "selection"
+        },
+        {
+          "text": "option"
+        }
+      ],
+      "family": [
+        "choose",
+        "choosy"
+      ],
+      "examples": [
+        "s:b1-shopping-and-spending-060",
+        "s:b1-shopping-and-spending-061"
+      ]
+    },
+    {
+      "id": "w:for-instance:phrase",
+      "level": "B1",
+      "topic": "shopping",
+      "tags": [
+        "task2",
+        "linking"
+      ],
+      "source": "Linking words for IELTS.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "for instance",
+      "type": "phrase",
+      "meaning": "used to give an example",
+      "spellings": [
+        "for instance"
+      ],
+      "synonyms": [
+        {
+          "text": "for example"
+        }
+      ],
+      "family": [
+        "instance"
+      ],
+      "examples": [
+        "s:b1-shopping-and-spending-062",
+        "s:b1-shopping-and-spending-063"
+      ]
+    },
+    {
+      "id": "w:cost-an-arm-and-a-leg:phrase",
+      "level": "B1",
+      "topic": "shopping",
+      "tags": [
+        "speaking",
+        "idiom"
+      ],
+      "source": "IDIOMS FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "cost an arm and a leg",
+      "type": "phrase",
+      "meaning": "to be very expensive",
+      "spellings": [
+        "cost an arm and a leg"
+      ],
+      "synonyms": [
+        {
+          "text": "cost a lot"
+        },
+        {
+          "text": "be very expensive"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-shopping-and-spending-064",
+        "s:b1-shopping-and-spending-065"
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "id": "c:limited-budget",
+      "level": "B1",
+      "topic": "shopping",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "limited budget",
+      "meaning": "only a small amount of money to use",
+      "gap": "limited",
+      "accepted": [
+        "tight",
+        "small"
+      ],
+      "wrongPartners": [
+        "short",
+        "few",
+        "closed"
+      ],
+      "pattern": "adj+noun",
+      "examples": [
+        "s:b1-shopping-and-spending-024",
+        "s:b1-shopping-and-spending-025"
+      ]
+    },
+    {
+      "id": "c:pay-for",
+      "level": "B1",
+      "topic": "shopping",
+      "tags": [
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "pay for",
+      "meaning": "to give money to get something",
+      "gap": "for",
+      "accepted": [],
+      "wrongPartners": [
+        "at",
+        "on",
+        "to"
+      ],
+      "pattern": "verb+prep",
+      "examples": [
+        "s:b1-shopping-and-spending-026",
+        "s:b1-shopping-and-spending-027"
+      ]
+    },
+    {
+      "id": "c:save-money",
+      "level": "B1",
+      "topic": "shopping",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "save money",
+      "meaning": "to keep money and not spend it",
+      "gap": "save",
+      "accepted": [],
+      "wrongPartners": [
+        "win",
+        "store",
+        "hold"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b1-shopping-and-spending-038",
+        "s:b1-shopping-and-spending-039"
+      ]
+    },
+    {
+      "id": "c:spend-freely",
+      "level": "B1",
+      "topic": "shopping",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "spend freely",
+      "meaning": "to spend without thinking about the cost",
+      "gap": "freely",
+      "accepted": [
+        "a lot",
+        "easily"
+      ],
+      "wrongPartners": [
+        "highly",
+        "strongly",
+        "openly"
+      ],
+      "pattern": "verb+adv",
+      "examples": [
+        "s:b1-shopping-and-spending-040",
+        "s:b1-shopping-and-spending-041"
+      ]
+    },
+    {
+      "id": "c:reasonably-priced",
+      "level": "B1",
+      "topic": "shopping",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "reasonably priced",
+      "meaning": "not too expensive",
+      "gap": "reasonably",
+      "accepted": [
+        "fairly",
+        "moderately"
+      ],
+      "wrongPartners": [
+        "usually",
+        "strongly",
+        "cheaply"
+      ],
+      "pattern": "adv+adj",
+      "examples": [
+        "s:b1-shopping-and-spending-052",
+        "s:b1-shopping-and-spending-053"
+      ]
+    },
+    {
+      "id": "c:the-cost-of",
+      "level": "B1",
+      "topic": "shopping",
+      "tags": [
+        "task1",
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Collocation.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "the cost of",
+      "meaning": "how much something costs",
+      "gap": "of",
+      "accepted": [],
+      "wrongPartners": [
+        "for",
+        "from",
+        "on"
+      ],
+      "pattern": "noun+prep",
+      "examples": [
+        "s:b1-shopping-and-spending-054",
+        "s:b1-shopping-and-spending-055"
+      ]
+    },
+    {
+      "id": "c:make-a-choice",
+      "level": "B1",
+      "topic": "shopping",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "make a choice",
+      "meaning": "to choose",
+      "gap": "make",
+      "accepted": [],
+      "wrongPartners": [
+        "do",
+        "give",
+        "put"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b1-shopping-and-spending-066",
+        "s:b1-shopping-and-spending-067"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s:b1-shopping-and-spending-001",
+      "text": "There are too many cars in the city.",
+      "grammar": "g:countable-nouns-and-quantifiers",
+      "uses": [
+        "g:countable-nouns-and-quantifiers"
+      ],
+      "blanks": [
+        {
+          "item": "g:countable-nouns-and-quantifiers",
+          "answer": "many",
+          "accepted": [],
+          "cue": "(a large number of)",
+          "wrong": [
+            "much",
+            "a little",
+            "a lot"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-002",
+      "text": "We do not have much time.",
+      "grammar": "g:countable-nouns-and-quantifiers",
+      "uses": [
+        "g:countable-nouns-and-quantifiers"
+      ],
+      "blanks": [
+        {
+          "item": "g:countable-nouns-and-quantifiers",
+          "answer": "much",
+          "accepted": [],
+          "cue": "(a large amount of)",
+          "wrong": [
+            "many",
+            "a few",
+            "few"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-003",
+      "text": "I have a few friends in London.",
+      "grammar": "g:countable-nouns-and-quantifiers",
+      "uses": [
+        "g:countable-nouns-and-quantifiers"
+      ],
+      "blanks": [
+        {
+          "item": "g:countable-nouns-and-quantifiers",
+          "answer": "a few",
+          "accepted": [
+            "some"
+          ],
+          "cue": "(a small number of)",
+          "wrong": [
+            "a little",
+            "much",
+            "little"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-004",
+      "text": "How many brothers do you have?",
+      "grammar": "g:countable-nouns-and-quantifiers",
+      "uses": [
+        "g:countable-nouns-and-quantifiers"
+      ],
+      "blanks": [
+        {
+          "item": "g:countable-nouns-and-quantifiers",
+          "answer": "many",
+          "accepted": [],
+          "cue": "(asking about the number)",
+          "wrong": [
+            "much",
+            "long",
+            "few"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-005",
+      "text": "How much milk do you want?",
+      "grammar": "g:countable-nouns-and-quantifiers",
+      "uses": [
+        "g:countable-nouns-and-quantifiers"
+      ],
+      "blanks": [
+        {
+          "item": "g:countable-nouns-and-quantifiers",
+          "answer": "much",
+          "accepted": [],
+          "cue": "(asking about the amount)",
+          "wrong": [
+            "many",
+            "few",
+            "long"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-006",
+      "text": "There is a little sugar in the bowl.",
+      "grammar": "g:countable-nouns-and-quantifiers",
+      "uses": [
+        "g:countable-nouns-and-quantifiers"
+      ],
+      "blanks": [
+        {
+          "item": "g:countable-nouns-and-quantifiers",
+          "answer": "a little",
+          "accepted": [
+            "some"
+          ],
+          "cue": "(a small amount of)",
+          "wrong": [
+            "a few",
+            "many",
+            "few"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-007",
+      "text": "She bought a few books yesterday.",
+      "grammar": "g:countable-nouns-and-quantifiers",
+      "uses": [
+        "g:countable-nouns-and-quantifiers"
+      ],
+      "blanks": [
+        {
+          "item": "g:countable-nouns-and-quantifiers",
+          "answer": "a few",
+          "accepted": [
+            "some"
+          ],
+          "cue": "(a small number of)",
+          "wrong": [
+            "a little",
+            "much",
+            "little"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-008",
+      "text": "I did not eat much bread.",
+      "grammar": "g:countable-nouns-and-quantifiers",
+      "uses": [
+        "g:countable-nouns-and-quantifiers"
+      ],
+      "blanks": [
+        {
+          "item": "g:countable-nouns-and-quantifiers",
+          "answer": "much",
+          "accepted": [],
+          "cue": "(a large amount of)",
+          "wrong": [
+            "many",
+            "a few",
+            "few"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-009",
+      "text": "There were not many people on the bus.",
+      "grammar": "g:countable-nouns-and-quantifiers",
+      "uses": [
+        "g:countable-nouns-and-quantifiers"
+      ],
+      "blanks": [
+        {
+          "item": "g:countable-nouns-and-quantifiers",
+          "answer": "many",
+          "accepted": [],
+          "cue": "(a large number of)",
+          "wrong": [
+            "much",
+            "a little",
+            "little"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-010",
+      "text": "He gave me some advice.",
+      "grammar": "g:countable-nouns-and-quantifiers",
+      "uses": [
+        "g:countable-nouns-and-quantifiers"
+      ],
+      "blanks": [
+        {
+          "item": "g:countable-nouns-and-quantifiers",
+          "answer": "advice",
+          "accepted": [],
+          "cue": "(advise, noun)",
+          "wrong": [
+            "advices",
+            "an advice",
+            "advises"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-011",
+      "text": "We need a little more water.",
+      "grammar": "g:countable-nouns-and-quantifiers",
+      "uses": [
+        "g:countable-nouns-and-quantifiers"
+      ],
+      "blanks": [
+        {
+          "item": "g:countable-nouns-and-quantifiers",
+          "answer": "a little",
+          "accepted": [
+            "some"
+          ],
+          "cue": "(a small amount of)",
+          "wrong": [
+            "a few",
+            "many",
+            "few"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-012",
+      "text": "There are too many chairs in this room.",
+      "grammar": "g:countable-nouns-and-quantifiers",
+      "uses": [
+        "g:countable-nouns-and-quantifiers"
+      ],
+      "blanks": [
+        {
+          "item": "g:countable-nouns-and-quantifiers",
+          "answer": "many",
+          "accepted": [],
+          "cue": "(a large number of)",
+          "wrong": [
+            "much",
+            "a little",
+            "a lot"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-013",
+      "text": "I do not drink much coffee.",
+      "grammar": "g:countable-nouns-and-quantifiers",
+      "uses": [
+        "g:countable-nouns-and-quantifiers"
+      ],
+      "blanks": [
+        {
+          "item": "g:countable-nouns-and-quantifiers",
+          "answer": "much",
+          "accepted": [],
+          "cue": "(a large amount of)",
+          "wrong": [
+            "many",
+            "a few",
+            "few"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-014",
+      "text": "There were not many customers in the shop.",
+      "grammar": "g:countable-nouns-and-quantifiers",
+      "uses": [
+        "g:countable-nouns-and-quantifiers",
+        "w:customer:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:customer:noun",
+          "answer": "customers",
+          "accepted": [],
+          "cue": "(a person who buys from a shop)",
+          "wrong": [
+            "managers",
+            "sellers",
+            "drivers"
+          ]
+        },
+        {
+          "item": "g:countable-nouns-and-quantifiers",
+          "answer": "many",
+          "accepted": [],
+          "cue": "(a large number of)",
+          "wrong": [
+            "much",
+            "a little",
+            "little"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-015",
+      "text": "The customer asked for a bigger size.",
+      "uses": [
+        "w:customer:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:customer:noun",
+          "answer": "customer",
+          "accepted": [],
+          "cue": "(a person who buys from a shop)",
+          "wrong": [
+            "manager",
+            "seller",
+            "driver"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-016",
+      "text": "The shop sells only a few products.",
+      "grammar": "g:countable-nouns-and-quantifiers",
+      "uses": [
+        "g:countable-nouns-and-quantifiers",
+        "w:product:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:product:noun",
+          "answer": "products",
+          "accepted": [],
+          "cue": "(something made to be sold)",
+          "wrong": [
+            "shops",
+            "prices",
+            "services"
+          ]
+        },
+        {
+          "item": "g:countable-nouns-and-quantifiers",
+          "answer": "a few",
+          "accepted": [],
+          "cue": "(a small number of)",
+          "wrong": [
+            "a little",
+            "much",
+            "little"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-017",
+      "text": "This product is made from milk.",
+      "uses": [
+        "w:product:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:product:noun",
+          "answer": "product",
+          "accepted": [],
+          "cue": "(something made to be sold)",
+          "wrong": [
+            "shop",
+            "price",
+            "service"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-018",
+      "text": "She drinks a small amount of coffee and a little tea.",
+      "grammar": "g:countable-nouns-and-quantifiers",
+      "uses": [
+        "g:countable-nouns-and-quantifiers",
+        "w:amount:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:amount:noun",
+          "answer": "amount",
+          "accepted": [],
+          "cue": "(how much there is)",
+          "wrong": [
+            "number plate",
+            "colour",
+            "price"
+          ]
+        },
+        {
+          "item": "g:countable-nouns-and-quantifiers",
+          "answer": "a little",
+          "accepted": [
+            "some"
+          ],
+          "cue": "(a small amount of)",
+          "wrong": [
+            "a few",
+            "many",
+            "few"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-019",
+      "text": "He spent a large amount of money on clothes.",
+      "uses": [
+        "w:amount:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:amount:noun",
+          "answer": "amount",
+          "accepted": [],
+          "cue": "(how much there is)",
+          "wrong": [
+            "number plate",
+            "colour",
+            "price"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-020",
+      "text": "How many brands of tea do they sell?",
+      "grammar": "g:countable-nouns-and-quantifiers",
+      "uses": [
+        "g:countable-nouns-and-quantifiers",
+        "w:brand:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:brand:noun",
+          "answer": "brands",
+          "accepted": [],
+          "cue": "(the company name on a product)",
+          "wrong": [
+            "sizes",
+            "shelfs",
+            "receipts"
+          ]
+        },
+        {
+          "item": "g:countable-nouns-and-quantifiers",
+          "answer": "many",
+          "accepted": [],
+          "cue": "(asking about the number)",
+          "wrong": [
+            "much",
+            "little",
+            "long"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-021",
+      "text": "This is a famous brand of shoes.",
+      "uses": [
+        "w:brand:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:brand:noun",
+          "answer": "brand",
+          "accepted": [],
+          "cue": "(the company name on a product)",
+          "wrong": [
+            "size",
+            "shelf",
+            "receipt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-022",
+      "text": "A few shops give students a discount.",
+      "grammar": "g:countable-nouns-and-quantifiers",
+      "uses": [
+        "g:countable-nouns-and-quantifiers",
+        "w:discount:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:discount:noun",
+          "answer": "discount",
+          "accepted": [],
+          "cue": "(money taken off the price)",
+          "wrong": [
+            "tax",
+            "queue",
+            "present"
+          ]
+        },
+        {
+          "item": "g:countable-nouns-and-quantifiers",
+          "answer": "A few",
+          "accepted": [
+            "Some"
+          ],
+          "cue": "(a small number of)",
+          "wrong": [
+            "A little",
+            "Much",
+            "Little"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-023",
+      "text": "I got a 20 per cent discount on this coat.",
+      "uses": [
+        "w:discount:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:discount:noun",
+          "answer": "discount",
+          "accepted": [],
+          "cue": "(money taken off the price)",
+          "wrong": [
+            "tax",
+            "queue",
+            "present"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-024",
+      "text": "We are travelling on a limited budget.",
+      "uses": [
+        "c:limited-budget"
+      ],
+      "blanks": [
+        {
+          "item": "c:limited-budget",
+          "answer": "limited",
+          "accepted": [
+            "tight",
+            "small"
+          ],
+          "cue": "(not large)",
+          "wrong": [
+            "short",
+            "few",
+            "closed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-025",
+      "text": "With a limited budget, I cannot buy many things.",
+      "grammar": "g:countable-nouns-and-quantifiers",
+      "uses": [
+        "g:countable-nouns-and-quantifiers",
+        "c:limited-budget"
+      ],
+      "blanks": [
+        {
+          "item": "c:limited-budget",
+          "answer": "limited",
+          "accepted": [
+            "tight",
+            "small"
+          ],
+          "cue": "(not large)",
+          "wrong": [
+            "short",
+            "few",
+            "closed"
+          ]
+        },
+        {
+          "item": "g:countable-nouns-and-quantifiers",
+          "answer": "many",
+          "accepted": [],
+          "cue": "(a large number of)",
+          "wrong": [
+            "much",
+            "a little",
+            "little"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-026",
+      "text": "I will pay for the coffee.",
+      "uses": [
+        "c:pay-for"
+      ],
+      "blanks": [
+        {
+          "item": "c:pay-for",
+          "answer": "for",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "at",
+            "on",
+            "to"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-027",
+      "text": "How much did you pay for that bag?",
+      "grammar": "g:countable-nouns-and-quantifiers",
+      "uses": [
+        "g:countable-nouns-and-quantifiers",
+        "c:pay-for"
+      ],
+      "blanks": [
+        {
+          "item": "c:pay-for",
+          "answer": "for",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "at",
+            "on",
+            "to"
+          ]
+        },
+        {
+          "item": "g:countable-nouns-and-quantifiers",
+          "answer": "much",
+          "accepted": [],
+          "cue": "(asking about the price)",
+          "wrong": [
+            "many",
+            "few",
+            "long"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-028",
+      "text": "There are too many advertisements on TV.",
+      "grammar": "g:countable-nouns-and-quantifiers",
+      "uses": [
+        "g:countable-nouns-and-quantifiers",
+        "w:advertisement:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:advertisement:noun",
+          "answer": "advertisements",
+          "accepted": [],
+          "cue": "(it tries to sell you something)",
+          "wrong": [
+            "newspapers",
+            "letters",
+            "discounts"
+          ]
+        },
+        {
+          "item": "g:countable-nouns-and-quantifiers",
+          "answer": "many",
+          "accepted": [],
+          "cue": "(a large number of)",
+          "wrong": [
+            "much",
+            "a little",
+            "a lot"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-029",
+      "text": "I saw an advertisement for a new phone.",
+      "uses": [
+        "w:advertisement:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:advertisement:noun",
+          "answer": "advertisement",
+          "accepted": [],
+          "cue": "(it tries to sell you something)",
+          "wrong": [
+            "newspaper",
+            "letter",
+            "discount"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-030",
+      "text": "There is not much demand for winter coats in May.",
+      "grammar": "g:countable-nouns-and-quantifiers",
+      "uses": [
+        "g:countable-nouns-and-quantifiers",
+        "w:demand:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:demand:noun",
+          "answer": "demand",
+          "accepted": [],
+          "cue": "(how much people want something)",
+          "wrong": [
+            "offer",
+            "price",
+            "answer"
+          ]
+        },
+        {
+          "item": "g:countable-nouns-and-quantifiers",
+          "answer": "much",
+          "accepted": [],
+          "cue": "(a large amount of)",
+          "wrong": [
+            "many",
+            "a few",
+            "few"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-031",
+      "text": "Demand for electric bikes is growing.",
+      "uses": [
+        "w:demand:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:demand:noun",
+          "answer": "Demand",
+          "accepted": [],
+          "cue": "(how much people want something)",
+          "wrong": [
+            "Offer",
+            "Price",
+            "Answer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-032",
+      "text": "There are only a few seats available.",
+      "grammar": "g:countable-nouns-and-quantifiers",
+      "uses": [
+        "g:countable-nouns-and-quantifiers",
+        "w:available:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:available:adjective",
+          "answer": "available",
+          "accepted": [],
+          "cue": "(you can get it)",
+          "wrong": [
+            "finished",
+            "secret",
+            "broken"
+          ]
+        },
+        {
+          "item": "g:countable-nouns-and-quantifiers",
+          "answer": "a few",
+          "accepted": [],
+          "cue": "(a small number of)",
+          "wrong": [
+            "a little",
+            "much",
+            "little"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-033",
+      "text": "This shirt is available in three colours.",
+      "uses": [
+        "w:available:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:available:adjective",
+          "answer": "available",
+          "accepted": [],
+          "cue": "(you can get it)",
+          "wrong": [
+            "finished",
+            "secret",
+            "broken"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-034",
+      "text": "I had a little money and bought only necessary things.",
+      "grammar": "g:countable-nouns-and-quantifiers",
+      "uses": [
+        "g:countable-nouns-and-quantifiers",
+        "w:necessary:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:necessary:adjective",
+          "answer": "necessary",
+          "accepted": [],
+          "cue": "(needed)",
+          "wrong": [
+            "extra",
+            "cheap",
+            "strange"
+          ]
+        },
+        {
+          "item": "g:countable-nouns-and-quantifiers",
+          "answer": "a little",
+          "accepted": [
+            "some"
+          ],
+          "cue": "(a small amount of)",
+          "wrong": [
+            "a few",
+            "many",
+            "few"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-035",
+      "text": "It is not necessary to pay today.",
+      "uses": [
+        "w:necessary:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:necessary:adjective",
+          "answer": "necessary",
+          "accepted": [],
+          "cue": "(needed)",
+          "wrong": [
+            "extra",
+            "cheap",
+            "strange"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-036",
+      "text": "Do not waste much time on small problems.",
+      "grammar": "g:countable-nouns-and-quantifiers",
+      "uses": [
+        "g:countable-nouns-and-quantifiers",
+        "w:waste:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:waste:verb",
+          "answer": "waste",
+          "accepted": [],
+          "cue": "(use badly)",
+          "wrong": [
+            "save",
+            "earn",
+            "share"
+          ]
+        },
+        {
+          "item": "g:countable-nouns-and-quantifiers",
+          "answer": "much",
+          "accepted": [],
+          "cue": "(a large amount of)",
+          "wrong": [
+            "many",
+            "a few",
+            "few"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-037",
+      "text": "We waste too much food.",
+      "uses": [
+        "w:waste:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:waste:verb",
+          "answer": "waste",
+          "accepted": [],
+          "cue": "(use badly)",
+          "wrong": [
+            "save",
+            "earn",
+            "share"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-038",
+      "text": "We cook at home to save money.",
+      "uses": [
+        "c:save-money"
+      ],
+      "blanks": [
+        {
+          "item": "c:save-money",
+          "answer": "save",
+          "accepted": [],
+          "cue": "(keep, not spend)",
+          "wrong": [
+            "win",
+            "store",
+            "hold"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-039",
+      "text": "I can save a little money every month.",
+      "grammar": "g:countable-nouns-and-quantifiers",
+      "uses": [
+        "g:countable-nouns-and-quantifiers",
+        "c:save-money"
+      ],
+      "blanks": [
+        {
+          "item": "c:save-money",
+          "answer": "save",
+          "accepted": [],
+          "cue": "(keep, not spend)",
+          "wrong": [
+            "win",
+            "store",
+            "hold"
+          ]
+        },
+        {
+          "item": "g:countable-nouns-and-quantifiers",
+          "answer": "a little",
+          "accepted": [
+            "some"
+          ],
+          "cue": "(a small amount of)",
+          "wrong": [
+            "a few",
+            "many",
+            "few"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-040",
+      "text": "Tourists often spend freely on holiday.",
+      "uses": [
+        "c:spend-freely"
+      ],
+      "blanks": [
+        {
+          "item": "c:spend-freely",
+          "answer": "freely",
+          "accepted": [
+            "a lot",
+            "easily"
+          ],
+          "cue": "(without limits)",
+          "wrong": [
+            "highly",
+            "strongly",
+            "openly"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-041",
+      "text": "Not many families can spend freely.",
+      "grammar": "g:countable-nouns-and-quantifiers",
+      "uses": [
+        "g:countable-nouns-and-quantifiers",
+        "c:spend-freely"
+      ],
+      "blanks": [
+        {
+          "item": "c:spend-freely",
+          "answer": "freely",
+          "accepted": [
+            "a lot",
+            "easily"
+          ],
+          "cue": "(without limits)",
+          "wrong": [
+            "highly",
+            "strongly",
+            "openly"
+          ]
+        },
+        {
+          "item": "g:countable-nouns-and-quantifiers",
+          "answer": "many",
+          "accepted": [],
+          "cue": "(a large number of)",
+          "wrong": [
+            "much",
+            "a little",
+            "little"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-042",
+      "text": "We have a small quantity of rice and a few eggs.",
+      "grammar": "g:countable-nouns-and-quantifiers",
+      "uses": [
+        "g:countable-nouns-and-quantifiers",
+        "w:quantity:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:quantity:noun",
+          "answer": "quantity",
+          "accepted": [],
+          "cue": "(how many or how much)",
+          "wrong": [
+            "quality",
+            "colour",
+            "reason"
+          ]
+        },
+        {
+          "item": "g:countable-nouns-and-quantifiers",
+          "answer": "a few",
+          "accepted": [
+            "some"
+          ],
+          "cue": "(a small number of)",
+          "wrong": [
+            "a little",
+            "much",
+            "little"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-043",
+      "text": "It is cheaper to buy a large quantity.",
+      "uses": [
+        "w:quantity:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:quantity:noun",
+          "answer": "quantity",
+          "accepted": [],
+          "cue": "(how many or how much)",
+          "wrong": [
+            "quality",
+            "colour",
+            "reason"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-044",
+      "text": "How many receipts did you keep?",
+      "grammar": "g:countable-nouns-and-quantifiers",
+      "uses": [
+        "g:countable-nouns-and-quantifiers",
+        "w:receipt:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:receipt:noun",
+          "answer": "receipts",
+          "accepted": [],
+          "cue": "(paper that shows what you paid)",
+          "wrong": [
+            "tickets",
+            "letters",
+            "menus"
+          ]
+        },
+        {
+          "item": "g:countable-nouns-and-quantifiers",
+          "answer": "many",
+          "accepted": [],
+          "cue": "(asking about the number)",
+          "wrong": [
+            "much",
+            "little",
+            "long"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-045",
+      "text": "Keep the receipt in case you want to change it.",
+      "uses": [
+        "w:receipt:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:receipt:noun",
+          "answer": "receipt",
+          "accepted": [],
+          "cue": "(paper that shows what you paid)",
+          "wrong": [
+            "ticket",
+            "letter",
+            "menu"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-046",
+      "text": "There were a few bargains at the market.",
+      "grammar": "g:countable-nouns-and-quantifiers",
+      "uses": [
+        "g:countable-nouns-and-quantifiers",
+        "w:bargain:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:bargain:noun",
+          "answer": "bargains",
+          "accepted": [],
+          "cue": "(something good at a low price)",
+          "wrong": [
+            "mistakes",
+            "luxuries",
+            "brands"
+          ]
+        },
+        {
+          "item": "g:countable-nouns-and-quantifiers",
+          "answer": "a few",
+          "accepted": [
+            "some"
+          ],
+          "cue": "(a small number of)",
+          "wrong": [
+            "a little",
+            "much",
+            "little"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-047",
+      "text": "This jacket was a bargain at ten pounds.",
+      "uses": [
+        "w:bargain:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:bargain:noun",
+          "answer": "bargain",
+          "accepted": [],
+          "cue": "(something good at a low price)",
+          "wrong": [
+            "mistake",
+            "luxury",
+            "brand"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-048",
+      "text": "Not many people can buy this kind of luxury.",
+      "grammar": "g:countable-nouns-and-quantifiers",
+      "uses": [
+        "g:countable-nouns-and-quantifiers",
+        "w:luxury:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:luxury:noun",
+          "answer": "luxury",
+          "accepted": [],
+          "cue": "(nice, expensive and not needed)",
+          "wrong": [
+            "bargain",
+            "need",
+            "duty"
+          ]
+        },
+        {
+          "item": "g:countable-nouns-and-quantifiers",
+          "answer": "many",
+          "accepted": [],
+          "cue": "(a large number of)",
+          "wrong": [
+            "much",
+            "a little",
+            "little"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-049",
+      "text": "A holiday abroad is a luxury for us.",
+      "uses": [
+        "w:abroad:adverb",
+        "w:luxury:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:luxury:noun",
+          "answer": "luxury",
+          "accepted": [],
+          "cue": "(nice, expensive and not needed)",
+          "wrong": [
+            "bargain",
+            "need",
+            "duty"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-050",
+      "text": "You have many options for lunch.",
+      "grammar": "g:countable-nouns-and-quantifiers",
+      "uses": [
+        "g:countable-nouns-and-quantifiers",
+        "w:option:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:option:noun",
+          "answer": "options",
+          "accepted": [],
+          "cue": "(something you can choose)",
+          "wrong": [
+            "answers",
+            "rules",
+            "questions"
+          ]
+        },
+        {
+          "item": "g:countable-nouns-and-quantifiers",
+          "answer": "many",
+          "accepted": [
+            "a lot of",
+            "lots of"
+          ],
+          "cue": "(a large number of)",
+          "wrong": [
+            "much",
+            "a little",
+            "little"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-051",
+      "text": "The cheapest option is to go by bus.",
+      "uses": [
+        "w:option:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:option:noun",
+          "answer": "option",
+          "accepted": [],
+          "cue": "(something you can choose)",
+          "wrong": [
+            "answer",
+            "rule",
+            "question"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-052",
+      "text": "The food here is good and reasonably priced.",
+      "uses": [
+        "c:reasonably-priced"
+      ],
+      "blanks": [
+        {
+          "item": "c:reasonably-priced",
+          "answer": "reasonably",
+          "accepted": [
+            "fairly",
+            "moderately"
+          ],
+          "cue": "(not too high)",
+          "wrong": [
+            "usually",
+            "strongly",
+            "cheaply"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-053",
+      "text": "There are a few reasonably priced shops near here.",
+      "grammar": "g:countable-nouns-and-quantifiers",
+      "uses": [
+        "g:countable-nouns-and-quantifiers",
+        "c:reasonably-priced"
+      ],
+      "blanks": [
+        {
+          "item": "c:reasonably-priced",
+          "answer": "reasonably",
+          "accepted": [
+            "fairly",
+            "moderately"
+          ],
+          "cue": "(not too high)",
+          "wrong": [
+            "usually",
+            "strongly",
+            "cheaply"
+          ]
+        },
+        {
+          "item": "g:countable-nouns-and-quantifiers",
+          "answer": "a few",
+          "accepted": [
+            "some"
+          ],
+          "cue": "(a small number of)",
+          "wrong": [
+            "a little",
+            "much",
+            "little"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-054",
+      "text": "The cost of a ticket is five pounds.",
+      "uses": [
+        "c:the-cost-of"
+      ],
+      "blanks": [
+        {
+          "item": "c:the-cost-of",
+          "answer": "of",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "for",
+            "from",
+            "on"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-055",
+      "text": "I spent a little money to cover the cost of petrol.",
+      "grammar": "g:countable-nouns-and-quantifiers",
+      "uses": [
+        "g:countable-nouns-and-quantifiers",
+        "c:the-cost-of"
+      ],
+      "blanks": [
+        {
+          "item": "c:the-cost-of",
+          "answer": "of",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "for",
+            "from",
+            "on"
+          ]
+        },
+        {
+          "item": "g:countable-nouns-and-quantifiers",
+          "answer": "a little",
+          "accepted": [
+            "some"
+          ],
+          "cue": "(a small amount of)",
+          "wrong": [
+            "a few",
+            "many",
+            "few"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-056",
+      "text": "We cannot afford many new clothes.",
+      "grammar": "g:countable-nouns-and-quantifiers",
+      "uses": [
+        "g:countable-nouns-and-quantifiers",
+        "w:afford:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:afford:verb",
+          "answer": "afford",
+          "accepted": [],
+          "cue": "(have enough money for)",
+          "wrong": [
+            "need",
+            "sell",
+            "choose"
+          ]
+        },
+        {
+          "item": "g:countable-nouns-and-quantifiers",
+          "answer": "many",
+          "accepted": [],
+          "cue": "(a large number of)",
+          "wrong": [
+            "much",
+            "a little",
+            "little"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-057",
+      "text": "I cannot afford a new car.",
+      "uses": [
+        "w:afford:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:afford:verb",
+          "answer": "afford",
+          "accepted": [],
+          "cue": "(have enough money for)",
+          "wrong": [
+            "need",
+            "sell",
+            "choose"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-058",
+      "text": "She has several bags but only a little money.",
+      "grammar": "g:countable-nouns-and-quantifiers",
+      "uses": [
+        "g:countable-nouns-and-quantifiers",
+        "w:several:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:several:adjective",
+          "answer": "several",
+          "accepted": [],
+          "cue": "(more than two)",
+          "wrong": [
+            "one",
+            "both",
+            "every"
+          ]
+        },
+        {
+          "item": "g:countable-nouns-and-quantifiers",
+          "answer": "a little",
+          "accepted": [],
+          "cue": "(a small amount of)",
+          "wrong": [
+            "a few",
+            "many",
+            "few"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-059",
+      "text": "I have visited this shop several times.",
+      "uses": [
+        "w:several:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:several:adjective",
+          "answer": "several",
+          "accepted": [],
+          "cue": "(more than two)",
+          "wrong": [
+            "one",
+            "both",
+            "every"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-060",
+      "text": "There is not much choice in this shop.",
+      "grammar": "g:countable-nouns-and-quantifiers",
+      "uses": [
+        "g:countable-nouns-and-quantifiers",
+        "w:choice:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:choice:noun",
+          "answer": "choice",
+          "accepted": [],
+          "cue": "(the things you can choose from)",
+          "wrong": [
+            "price",
+            "reason",
+            "answer"
+          ]
+        },
+        {
+          "item": "g:countable-nouns-and-quantifiers",
+          "answer": "much",
+          "accepted": [],
+          "cue": "(a large amount of)",
+          "wrong": [
+            "many",
+            "a few",
+            "few"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-061",
+      "text": "You made a good choice.",
+      "uses": [
+        "w:choice:noun",
+        "c:make-a-choice"
+      ],
+      "blanks": [
+        {
+          "item": "w:choice:noun",
+          "answer": "choice",
+          "accepted": [],
+          "cue": "(the things you can choose from)",
+          "wrong": [
+            "price",
+            "reason",
+            "answer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-062",
+      "text": "For instance, how many pairs of shoes do you need?",
+      "grammar": "g:countable-nouns-and-quantifiers",
+      "uses": [
+        "g:countable-nouns-and-quantifiers",
+        "w:for-instance:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:for-instance:phrase",
+          "answer": "For instance",
+          "accepted": [],
+          "cue": "(to give an example)",
+          "wrong": [
+            "In the end",
+            "At last",
+            "After all"
+          ]
+        },
+        {
+          "item": "g:countable-nouns-and-quantifiers",
+          "answer": "many",
+          "accepted": [],
+          "cue": "(asking about the number)",
+          "wrong": [
+            "much",
+            "little",
+            "long"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-063",
+      "text": "Some things are cheaper online, for instance books.",
+      "uses": [
+        "w:for-instance:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:for-instance:phrase",
+          "answer": "for instance",
+          "accepted": [],
+          "cue": "(to give an example)",
+          "wrong": [
+            "in the end",
+            "at last",
+            "after all"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-064",
+      "text": "A few days in that hotel cost an arm and a leg.",
+      "grammar": "g:countable-nouns-and-quantifiers",
+      "uses": [
+        "g:countable-nouns-and-quantifiers",
+        "w:cost-an-arm-and-a-leg:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:cost-an-arm-and-a-leg:phrase",
+          "answer": "cost an arm and a leg",
+          "accepted": [],
+          "cue": "(be very expensive)",
+          "wrong": [
+            "save the day",
+            "make a difference",
+            "be on sale"
+          ]
+        },
+        {
+          "item": "g:countable-nouns-and-quantifiers",
+          "answer": "A few",
+          "accepted": [],
+          "cue": "(a small number of)",
+          "wrong": [
+            "A little",
+            "Much",
+            "Little"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-065",
+      "text": "That watch must cost an arm and a leg.",
+      "uses": [
+        "w:cost-an-arm-and-a-leg:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:cost-an-arm-and-a-leg:phrase",
+          "answer": "cost an arm and a leg",
+          "accepted": [],
+          "cue": "(be very expensive)",
+          "wrong": [
+            "save the day",
+            "make a difference",
+            "be on sale"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-066",
+      "text": "It is time to make a choice.",
+      "uses": [
+        "w:choice:noun",
+        "c:make-a-choice"
+      ],
+      "blanks": [
+        {
+          "item": "c:make-a-choice",
+          "answer": "make",
+          "accepted": [],
+          "cue": "(choose)",
+          "wrong": [
+            "do",
+            "give",
+            "put"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-shopping-and-spending-067",
+      "text": "There are so many colours that I cannot make a choice.",
+      "grammar": "g:countable-nouns-and-quantifiers",
+      "uses": [
+        "g:countable-nouns-and-quantifiers",
+        "w:choice:noun",
+        "c:make-a-choice"
+      ],
+      "blanks": [
+        {
+          "item": "c:make-a-choice",
+          "answer": "make",
+          "accepted": [],
+          "cue": "(choose)",
+          "wrong": [
+            "do",
+            "give",
+            "put"
+          ]
+        },
+        {
+          "item": "g:countable-nouns-and-quantifiers",
+          "answer": "many",
+          "accepted": [],
+          "cue": "(a large number of)",
+          "wrong": [
+            "much",
+            "a little",
+            "little"
+          ]
+        }
+      ]
+    }
+  ]
+}

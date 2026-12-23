@@ -1,0 +1,2892 @@
+{
+  "unit": {
+    "id": "b1-work-and-jobs",
+    "title": "Work and jobs",
+    "level": "B1",
+    "order": 7,
+    "topic": "work",
+    "grammar": "g:defining-relative-clauses",
+    "lessons": [
+      {
+        "id": "b1-work-and-jobs-l1",
+        "newItems": [
+          "g:defining-relative-clauses"
+        ],
+        "sentences": [
+          "s:b1-work-and-jobs-001",
+          "s:b1-work-and-jobs-002",
+          "s:b1-work-and-jobs-003",
+          "s:b1-work-and-jobs-004",
+          "s:b1-work-and-jobs-005",
+          "s:b1-work-and-jobs-006",
+          "s:b1-work-and-jobs-007",
+          "s:b1-work-and-jobs-008",
+          "s:b1-work-and-jobs-009",
+          "s:b1-work-and-jobs-010",
+          "s:b1-work-and-jobs-011",
+          "s:b1-work-and-jobs-012",
+          "s:b1-work-and-jobs-013"
+        ]
+      },
+      {
+        "id": "b1-work-and-jobs-l2",
+        "newItems": [
+          "w:colleague:noun",
+          "w:employee:noun",
+          "w:skill:noun",
+          "w:career:noun",
+          "w:workplace:noun",
+          "c:full-time-job",
+          "c:apply-for"
+        ],
+        "sentences": [
+          "s:b1-work-and-jobs-014",
+          "s:b1-work-and-jobs-015",
+          "s:b1-work-and-jobs-016",
+          "s:b1-work-and-jobs-017",
+          "s:b1-work-and-jobs-018",
+          "s:b1-work-and-jobs-019",
+          "s:b1-work-and-jobs-020",
+          "s:b1-work-and-jobs-021",
+          "s:b1-work-and-jobs-022",
+          "s:b1-work-and-jobs-023",
+          "s:b1-work-and-jobs-024",
+          "s:b1-work-and-jobs-025",
+          "s:b1-work-and-jobs-026",
+          "s:b1-work-and-jobs-027"
+        ]
+      },
+      {
+        "id": "b1-work-and-jobs-l3",
+        "newItems": [
+          "w:responsible:adjective",
+          "w:achieve:verb",
+          "w:deadline:noun",
+          "w:manage:verb",
+          "w:professional:adjective",
+          "c:meet-a-deadline",
+          "c:work-effectively"
+        ],
+        "sentences": [
+          "s:b1-work-and-jobs-028",
+          "s:b1-work-and-jobs-029",
+          "s:b1-work-and-jobs-030",
+          "s:b1-work-and-jobs-031",
+          "s:b1-work-and-jobs-032",
+          "s:b1-work-and-jobs-033",
+          "s:b1-work-and-jobs-034",
+          "s:b1-work-and-jobs-035",
+          "s:b1-work-and-jobs-036",
+          "s:b1-work-and-jobs-037",
+          "s:b1-work-and-jobs-038",
+          "s:b1-work-and-jobs-039",
+          "s:b1-work-and-jobs-040",
+          "s:b1-work-and-jobs-041"
+        ]
+      },
+      {
+        "id": "b1-work-and-jobs-l4",
+        "newItems": [
+          "w:qualification:noun",
+          "w:interview:noun",
+          "w:temporary:adjective",
+          "w:permanent:adjective",
+          "w:challenge:noun",
+          "c:face-a-challenge",
+          "c:highly-skilled"
+        ],
+        "sentences": [
+          "s:b1-work-and-jobs-042",
+          "s:b1-work-and-jobs-043",
+          "s:b1-work-and-jobs-044",
+          "s:b1-work-and-jobs-045",
+          "s:b1-work-and-jobs-046",
+          "s:b1-work-and-jobs-047",
+          "s:b1-work-and-jobs-048",
+          "s:b1-work-and-jobs-049",
+          "s:b1-work-and-jobs-050",
+          "s:b1-work-and-jobs-051",
+          "s:b1-work-and-jobs-052",
+          "s:b1-work-and-jobs-053",
+          "s:b1-work-and-jobs-054",
+          "s:b1-work-and-jobs-055"
+        ]
+      },
+      {
+        "id": "b1-work-and-jobs-l5",
+        "newItems": [
+          "w:teamwork:noun",
+          "w:successful:adjective",
+          "w:promotion:noun",
+          "w:retire:verb",
+          "w:call-it-a-day:phrase",
+          "c:responsibility-for"
+        ],
+        "sentences": [
+          "s:b1-work-and-jobs-056",
+          "s:b1-work-and-jobs-057",
+          "s:b1-work-and-jobs-058",
+          "s:b1-work-and-jobs-059",
+          "s:b1-work-and-jobs-060",
+          "s:b1-work-and-jobs-061",
+          "s:b1-work-and-jobs-062",
+          "s:b1-work-and-jobs-063",
+          "s:b1-work-and-jobs-064",
+          "s:b1-work-and-jobs-065",
+          "s:b1-work-and-jobs-066",
+          "s:b1-work-and-jobs-067"
+        ]
+      },
+      {
+        "id": "b1-work-and-jobs-l6",
+        "newItems": [],
+        "sentences": [
+          "s:b1-work-and-jobs-014",
+          "s:b1-work-and-jobs-018",
+          "s:b1-work-and-jobs-025",
+          "s:b1-work-and-jobs-030",
+          "s:b1-work-and-jobs-036",
+          "s:b1-work-and-jobs-042",
+          "s:b1-work-and-jobs-048",
+          "s:b1-work-and-jobs-055",
+          "s:b1-work-and-jobs-060",
+          "s:b1-how-things-are-made-022",
+          "s:b1-dream-journeys-036",
+          "s:b1-staying-healthy-050"
+        ]
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g:defining-relative-clauses",
+      "level": "B1",
+      "topic": "work",
+      "tags": [
+        "task1",
+        "task2",
+        "speaking"
+      ],
+      "source": "Grammar list in the PRD; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "grammar",
+      "title": "Defining relative clauses",
+      "rule": "Use who for people, which for things and where for places, to say which one you mean.",
+      "form": "noun + who/which/that/where/whose + clause",
+      "area": "clauses",
+      "mistake": {
+        "wrong": "The man which lives here is a doctor.",
+        "right": "The man who lives here is a doctor.",
+        "why": "Use “who” or “that” for people, not “which”."
+      },
+      "examples": [
+        "s:b1-work-and-jobs-001",
+        "s:b1-work-and-jobs-002",
+        "s:b1-work-and-jobs-003"
+      ],
+      "practice": [
+        "s:b1-work-and-jobs-004",
+        "s:b1-work-and-jobs-005",
+        "s:b1-work-and-jobs-006",
+        "s:b1-work-and-jobs-007",
+        "s:b1-work-and-jobs-008",
+        "s:b1-work-and-jobs-009",
+        "s:b1-work-and-jobs-010",
+        "s:b1-work-and-jobs-011",
+        "s:b1-work-and-jobs-012",
+        "s:b1-work-and-jobs-013",
+        "s:b1-work-and-jobs-014",
+        "s:b1-work-and-jobs-016",
+        "s:b1-work-and-jobs-018",
+        "s:b1-work-and-jobs-020",
+        "s:b1-work-and-jobs-022",
+        "s:b1-work-and-jobs-025",
+        "s:b1-work-and-jobs-027",
+        "s:b1-work-and-jobs-028",
+        "s:b1-work-and-jobs-030",
+        "s:b1-work-and-jobs-032",
+        "s:b1-work-and-jobs-034",
+        "s:b1-work-and-jobs-036",
+        "s:b1-work-and-jobs-039",
+        "s:b1-work-and-jobs-041",
+        "s:b1-work-and-jobs-042",
+        "s:b1-work-and-jobs-044",
+        "s:b1-work-and-jobs-046",
+        "s:b1-work-and-jobs-048",
+        "s:b1-work-and-jobs-050",
+        "s:b1-work-and-jobs-053",
+        "s:b1-work-and-jobs-055",
+        "s:b1-work-and-jobs-056",
+        "s:b1-work-and-jobs-058",
+        "s:b1-work-and-jobs-060",
+        "s:b1-work-and-jobs-062",
+        "s:b1-work-and-jobs-064",
+        "s:b1-work-and-jobs-067"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "id": "w:colleague:noun",
+      "level": "B1",
+      "topic": "work",
+      "tags": [
+        "task2",
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "colleague",
+      "type": "noun",
+      "meaning": "a person you work with",
+      "spellings": [
+        "colleague"
+      ],
+      "synonyms": [
+        {
+          "text": "co-worker"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-work-and-jobs-014",
+        "s:b1-work-and-jobs-015"
+      ]
+    },
+    {
+      "id": "w:employee:noun",
+      "level": "B1",
+      "topic": "work",
+      "tags": [
+        "task2"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "employee",
+      "type": "noun",
+      "meaning": "a person who works for a company",
+      "spellings": [
+        "employee"
+      ],
+      "synonyms": [
+        {
+          "text": "worker"
+        },
+        {
+          "text": "staff member"
+        }
+      ],
+      "family": [
+        "employ",
+        "employer",
+        "employment"
+      ],
+      "examples": [
+        "s:b1-work-and-jobs-016",
+        "s:b1-work-and-jobs-017"
+      ]
+    },
+    {
+      "id": "w:skill:noun",
+      "level": "B1",
+      "topic": "work",
+      "tags": [
+        "task2",
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, Linking words for IELTS.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "skill",
+      "type": "noun",
+      "meaning": "something you can do well because you have learned it",
+      "spellings": [
+        "skill"
+      ],
+      "synonyms": [
+        {
+          "text": "ability"
+        }
+      ],
+      "family": [
+        "skilled",
+        "skilful"
+      ],
+      "examples": [
+        "s:b1-work-and-jobs-018",
+        "s:b1-work-and-jobs-019"
+      ]
+    },
+    {
+      "id": "w:career:noun",
+      "level": "B1",
+      "topic": "work",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Academic collocation.pdf, Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "career",
+      "type": "noun",
+      "meaning": "the jobs you do during your working life",
+      "spellings": [
+        "career"
+      ],
+      "synonyms": [
+        {
+          "text": "working life"
+        },
+        {
+          "text": "profession"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-work-and-jobs-020",
+        "s:b1-work-and-jobs-021"
+      ]
+    },
+    {
+      "id": "w:workplace:noun",
+      "level": "B1",
+      "topic": "work",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "workplace",
+      "type": "noun",
+      "meaning": "the building or room where people work",
+      "spellings": [
+        "workplace"
+      ],
+      "synonyms": [
+        {
+          "text": "place of work"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-work-and-jobs-022",
+        "s:b1-work-and-jobs-023"
+      ]
+    },
+    {
+      "id": "w:responsible:adjective",
+      "level": "B1",
+      "topic": "work",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Academic collocation.pdf, Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "responsible",
+      "type": "adjective",
+      "meaning": "having the job of looking after something or someone",
+      "spellings": [
+        "responsible"
+      ],
+      "synonyms": [
+        {
+          "text": "in charge"
+        }
+      ],
+      "family": [
+        "responsibility",
+        "irresponsible"
+      ],
+      "examples": [
+        "s:b1-work-and-jobs-028",
+        "s:b1-work-and-jobs-029"
+      ]
+    },
+    {
+      "id": "w:achieve:verb",
+      "level": "B1",
+      "topic": "work",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "achieve",
+      "type": "verb",
+      "meaning": "to succeed in doing something after working hard",
+      "verb": {
+        "v1": "achieve",
+        "v2": [
+          "achieved"
+        ],
+        "v3": [
+          "achieved"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "achieve"
+      ],
+      "synonyms": [
+        {
+          "text": "reach"
+        },
+        {
+          "text": "manage"
+        }
+      ],
+      "family": [
+        "achievement",
+        "achievable"
+      ],
+      "examples": [
+        "s:b1-work-and-jobs-030",
+        "s:b1-work-and-jobs-031"
+      ]
+    },
+    {
+      "id": "w:deadline:noun",
+      "level": "B1",
+      "topic": "work",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Linking words for IELTS.pdf, VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "deadline",
+      "type": "noun",
+      "meaning": "the last day or time to finish something",
+      "spellings": [
+        "deadline"
+      ],
+      "synonyms": [
+        {
+          "text": "time limit"
+        },
+        {
+          "text": "due date"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-work-and-jobs-032",
+        "s:b1-work-and-jobs-033"
+      ]
+    },
+    {
+      "id": "w:manage:verb",
+      "level": "B1",
+      "topic": "work",
+      "tags": [
+        "task2",
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, Linking words for IELTS.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "manage",
+      "type": "verb",
+      "meaning": "to control a business, a team or your time",
+      "verb": {
+        "v1": "manage",
+        "v2": [
+          "managed"
+        ],
+        "v3": [
+          "managed"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "manage"
+      ],
+      "synonyms": [
+        {
+          "text": "run"
+        },
+        {
+          "text": "be in charge of"
+        }
+      ],
+      "family": [
+        "manager",
+        "management"
+      ],
+      "examples": [
+        "s:b1-work-and-jobs-034",
+        "s:b1-work-and-jobs-035"
+      ]
+    },
+    {
+      "id": "w:professional:adjective",
+      "level": "B1",
+      "topic": "work",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "professional",
+      "type": "adjective",
+      "meaning": "about a job that needs special training, or very well done",
+      "spellings": [
+        "professional"
+      ],
+      "synonyms": [
+        {
+          "text": "expert"
+        },
+        {
+          "text": "skilled"
+        }
+      ],
+      "family": [
+        "profession",
+        "professionally"
+      ],
+      "examples": [
+        "s:b1-work-and-jobs-036",
+        "s:b1-work-and-jobs-037"
+      ]
+    },
+    {
+      "id": "w:qualification:noun",
+      "level": "B1",
+      "topic": "work",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "qualification",
+      "type": "noun",
+      "meaning": "an exam or course you have passed that shows you can do a job",
+      "spellings": [
+        "qualification"
+      ],
+      "synonyms": [
+        {
+          "text": "certificate"
+        },
+        {
+          "text": "diploma"
+        }
+      ],
+      "family": [
+        "qualify",
+        "qualified"
+      ],
+      "examples": [
+        "s:b1-work-and-jobs-042",
+        "s:b1-work-and-jobs-043"
+      ]
+    },
+    {
+      "id": "w:interview:noun",
+      "level": "B1",
+      "topic": "work",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "interview",
+      "type": "noun",
+      "meaning": "a meeting where someone asks you questions for a job",
+      "spellings": [
+        "interview"
+      ],
+      "synonyms": [
+        {
+          "text": "meeting"
+        }
+      ],
+      "family": [
+        "interview (verb)",
+        "interviewer"
+      ],
+      "examples": [
+        "s:b1-work-and-jobs-044",
+        "s:b1-work-and-jobs-045"
+      ]
+    },
+    {
+      "id": "w:temporary:adjective",
+      "level": "B1",
+      "topic": "work",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "temporary",
+      "type": "adjective",
+      "meaning": "lasting for only a short time",
+      "spellings": [
+        "temporary"
+      ],
+      "synonyms": [
+        {
+          "text": "short-term"
+        }
+      ],
+      "family": [
+        "temporarily"
+      ],
+      "examples": [
+        "s:b1-work-and-jobs-046",
+        "s:b1-work-and-jobs-047"
+      ]
+    },
+    {
+      "id": "w:permanent:adjective",
+      "level": "B1",
+      "topic": "work",
+      "tags": [
+        "task2"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Advanced Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "permanent",
+      "type": "adjective",
+      "meaning": "lasting for a long time or for ever",
+      "spellings": [
+        "permanent"
+      ],
+      "synonyms": [
+        {
+          "text": "long-term"
+        },
+        {
+          "text": "lasting"
+        }
+      ],
+      "family": [
+        "permanently"
+      ],
+      "examples": [
+        "s:b1-work-and-jobs-048",
+        "s:b1-work-and-jobs-049"
+      ]
+    },
+    {
+      "id": "w:challenge:noun",
+      "level": "B1",
+      "topic": "work",
+      "tags": [
+        "task2",
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "challenge",
+      "type": "noun",
+      "meaning": "something new and difficult that tests you",
+      "spellings": [
+        "challenge"
+      ],
+      "synonyms": [
+        {
+          "text": "difficulty"
+        },
+        {
+          "text": "test"
+        }
+      ],
+      "family": [
+        "challenging",
+        "challenge (verb)"
+      ],
+      "examples": [
+        "s:b1-work-and-jobs-050",
+        "s:b1-work-and-jobs-051"
+      ]
+    },
+    {
+      "id": "w:teamwork:noun",
+      "level": "B1",
+      "topic": "work",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "teamwork",
+      "type": "noun",
+      "meaning": "working well together as a group",
+      "spellings": [
+        "teamwork"
+      ],
+      "synonyms": [
+        {
+          "text": "working together"
+        },
+        {
+          "text": "cooperation"
+        }
+      ],
+      "family": [
+        "team"
+      ],
+      "examples": [
+        "s:b1-work-and-jobs-056",
+        "s:b1-work-and-jobs-057"
+      ]
+    },
+    {
+      "id": "w:successful:adjective",
+      "level": "B1",
+      "topic": "work",
+      "tags": [
+        "task2",
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, Linking words for IELTS.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "successful",
+      "type": "adjective",
+      "meaning": "doing well or getting the result you wanted",
+      "spellings": [
+        "successful"
+      ],
+      "synonyms": [
+        {
+          "text": "doing well"
+        },
+        {
+          "text": "effective"
+        }
+      ],
+      "family": [
+        "success",
+        "succeed",
+        "successfully"
+      ],
+      "examples": [
+        "s:b1-work-and-jobs-058",
+        "s:b1-work-and-jobs-059"
+      ]
+    },
+    {
+      "id": "w:promotion:noun",
+      "level": "B1",
+      "topic": "work",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "promotion",
+      "type": "noun",
+      "meaning": "a move to a better job in the same company",
+      "spellings": [
+        "promotion"
+      ],
+      "synonyms": [
+        {
+          "text": "step up"
+        }
+      ],
+      "family": [
+        "promote"
+      ],
+      "examples": [
+        "s:b1-work-and-jobs-060",
+        "s:b1-work-and-jobs-061"
+      ]
+    },
+    {
+      "id": "w:retire:verb",
+      "level": "B1",
+      "topic": "work",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "retire",
+      "type": "verb",
+      "meaning": "to stop working because you are old enough",
+      "verb": {
+        "v1": "retire",
+        "v2": [
+          "retired"
+        ],
+        "v3": [
+          "retired"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "retire"
+      ],
+      "synonyms": [
+        {
+          "text": "stop working"
+        },
+        {
+          "text": "finish work"
+        }
+      ],
+      "family": [
+        "retirement",
+        "retired"
+      ],
+      "examples": [
+        "s:b1-work-and-jobs-062",
+        "s:b1-work-and-jobs-063"
+      ]
+    },
+    {
+      "id": "w:call-it-a-day:phrase",
+      "level": "B1",
+      "topic": "work",
+      "tags": [
+        "speaking",
+        "idiom"
+      ],
+      "source": "IDIOMS FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "call it a day",
+      "type": "phrase",
+      "meaning": "to decide to stop working",
+      "spellings": [
+        "call it a day"
+      ],
+      "synonyms": [
+        {
+          "text": "stop work"
+        },
+        {
+          "text": "finish for the day"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-work-and-jobs-064",
+        "s:b1-work-and-jobs-065"
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "id": "c:full-time-job",
+      "level": "B1",
+      "topic": "work",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "full-time job",
+      "meaning": "a job for the whole working week",
+      "gap": "full-time",
+      "accepted": [],
+      "wrongPartners": [
+        "all-time",
+        "whole",
+        "complete"
+      ],
+      "pattern": "adj+noun",
+      "examples": [
+        "s:b1-work-and-jobs-024",
+        "s:b1-work-and-jobs-025"
+      ]
+    },
+    {
+      "id": "c:apply-for",
+      "level": "B1",
+      "topic": "work",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "apply for",
+      "meaning": "to ask for a job in writing",
+      "gap": "for",
+      "accepted": [],
+      "wrongPartners": [
+        "to",
+        "on",
+        "at"
+      ],
+      "pattern": "verb+prep",
+      "examples": [
+        "s:b1-work-and-jobs-026",
+        "s:b1-work-and-jobs-027"
+      ]
+    },
+    {
+      "id": "c:meet-a-deadline",
+      "level": "B1",
+      "topic": "work",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "meet a deadline",
+      "meaning": "to finish something in time",
+      "gap": "meet",
+      "accepted": [
+        "make"
+      ],
+      "wrongPartners": [
+        "catch",
+        "arrive",
+        "keep up"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b1-work-and-jobs-038",
+        "s:b1-work-and-jobs-039"
+      ]
+    },
+    {
+      "id": "c:work-effectively",
+      "level": "B1",
+      "topic": "work",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "work effectively",
+      "meaning": "to work in a way that gives good results",
+      "gap": "effectively",
+      "accepted": [
+        "well",
+        "efficiently"
+      ],
+      "wrongPartners": [
+        "highly",
+        "hardly",
+        "strongly"
+      ],
+      "pattern": "verb+adv",
+      "examples": [
+        "s:b1-work-and-jobs-040",
+        "s:b1-work-and-jobs-041"
+      ]
+    },
+    {
+      "id": "c:face-a-challenge",
+      "level": "B1",
+      "topic": "work",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "face a challenge",
+      "meaning": "to have to deal with something difficult",
+      "gap": "face",
+      "accepted": [
+        "meet",
+        "have"
+      ],
+      "wrongPartners": [
+        "look",
+        "do",
+        "see"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b1-work-and-jobs-052",
+        "s:b1-work-and-jobs-053"
+      ]
+    },
+    {
+      "id": "c:highly-skilled",
+      "level": "B1",
+      "topic": "work",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "highly skilled",
+      "meaning": "very good at a job",
+      "gap": "highly",
+      "accepted": [
+        "very",
+        "extremely"
+      ],
+      "wrongPartners": [
+        "strongly",
+        "heavily",
+        "much"
+      ],
+      "pattern": "adv+adj",
+      "examples": [
+        "s:b1-work-and-jobs-054",
+        "s:b1-work-and-jobs-055"
+      ]
+    },
+    {
+      "id": "c:responsibility-for",
+      "level": "B1",
+      "topic": "work",
+      "tags": [
+        "task2"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "responsibility for",
+      "meaning": "the job of looking after something",
+      "gap": "for",
+      "accepted": [],
+      "wrongPartners": [
+        "to",
+        "about",
+        "at"
+      ],
+      "pattern": "noun+prep",
+      "examples": [
+        "s:b1-work-and-jobs-066",
+        "s:b1-work-and-jobs-067"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s:b1-work-and-jobs-001",
+      "text": "The woman who called you is my boss.",
+      "grammar": "g:defining-relative-clauses",
+      "uses": [
+        "g:defining-relative-clauses"
+      ],
+      "blanks": [
+        {
+          "item": "g:defining-relative-clauses",
+          "answer": "who",
+          "accepted": [
+            "that"
+          ],
+          "cue": "(link word for a person)",
+          "wrong": [
+            "which",
+            "where",
+            "whose"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-002",
+      "text": "This is the book which I told you about.",
+      "grammar": "g:defining-relative-clauses",
+      "uses": [
+        "g:defining-relative-clauses"
+      ],
+      "blanks": [
+        {
+          "item": "g:defining-relative-clauses",
+          "answer": "which",
+          "accepted": [
+            "that"
+          ],
+          "cue": "(link word for a thing)",
+          "wrong": [
+            "who",
+            "where",
+            "whose"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-003",
+      "text": "That is the school where I learned to read.",
+      "grammar": "g:defining-relative-clauses",
+      "uses": [
+        "g:defining-relative-clauses"
+      ],
+      "blanks": [
+        {
+          "item": "g:defining-relative-clauses",
+          "answer": "where",
+          "accepted": [],
+          "cue": "(link word for a place)",
+          "wrong": [
+            "which",
+            "who",
+            "that"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-004",
+      "text": "The boy who sits next to me is from Peru.",
+      "grammar": "g:defining-relative-clauses",
+      "uses": [
+        "g:defining-relative-clauses"
+      ],
+      "blanks": [
+        {
+          "item": "g:defining-relative-clauses",
+          "answer": "who",
+          "accepted": [
+            "that"
+          ],
+          "cue": "(link word for a person)",
+          "wrong": [
+            "which",
+            "where",
+            "whose"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-005",
+      "text": "I need a bag which is not too heavy.",
+      "grammar": "g:defining-relative-clauses",
+      "uses": [
+        "g:defining-relative-clauses"
+      ],
+      "blanks": [
+        {
+          "item": "g:defining-relative-clauses",
+          "answer": "which",
+          "accepted": [
+            "that"
+          ],
+          "cue": "(link word for a thing)",
+          "wrong": [
+            "who",
+            "where",
+            "whose"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-006",
+      "text": "Is this the shop where you bought your shoes?",
+      "grammar": "g:defining-relative-clauses",
+      "uses": [
+        "g:defining-relative-clauses"
+      ],
+      "blanks": [
+        {
+          "item": "g:defining-relative-clauses",
+          "answer": "where",
+          "accepted": [],
+          "cue": "(link word for a place)",
+          "wrong": [
+            "which",
+            "who",
+            "that"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-007",
+      "text": "The girl whose phone is ringing is my sister.",
+      "grammar": "g:defining-relative-clauses",
+      "uses": [
+        "g:defining-relative-clauses"
+      ],
+      "blanks": [
+        {
+          "item": "g:defining-relative-clauses",
+          "answer": "whose",
+          "accepted": [],
+          "cue": "(the phone is hers)",
+          "wrong": [
+            "who",
+            "which",
+            "that"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-008",
+      "text": "The bus which goes to the airport is late.",
+      "grammar": "g:defining-relative-clauses",
+      "uses": [
+        "g:defining-relative-clauses"
+      ],
+      "blanks": [
+        {
+          "item": "g:defining-relative-clauses",
+          "answer": "which",
+          "accepted": [
+            "that"
+          ],
+          "cue": "(link word for a thing)",
+          "wrong": [
+            "who",
+            "where",
+            "whose"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-009",
+      "text": "I know a man who has ten cats.",
+      "grammar": "g:defining-relative-clauses",
+      "uses": [
+        "g:defining-relative-clauses"
+      ],
+      "blanks": [
+        {
+          "item": "g:defining-relative-clauses",
+          "answer": "who",
+          "accepted": [
+            "that"
+          ],
+          "cue": "(link word for a person)",
+          "wrong": [
+            "which",
+            "where",
+            "whose"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-010",
+      "text": "The hotel where we stayed was very clean.",
+      "grammar": "g:defining-relative-clauses",
+      "uses": [
+        "g:defining-relative-clauses"
+      ],
+      "blanks": [
+        {
+          "item": "g:defining-relative-clauses",
+          "answer": "where",
+          "accepted": [],
+          "cue": "(link word for a place)",
+          "wrong": [
+            "which",
+            "who",
+            "that"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-011",
+      "text": "The cake which she made was very good.",
+      "grammar": "g:defining-relative-clauses",
+      "uses": [
+        "g:defining-relative-clauses"
+      ],
+      "blanks": [
+        {
+          "item": "g:defining-relative-clauses",
+          "answer": "which",
+          "accepted": [
+            "that"
+          ],
+          "cue": "(link word for a thing)",
+          "wrong": [
+            "who",
+            "where",
+            "whose"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-012",
+      "text": "The people who live upstairs are very quiet.",
+      "grammar": "g:defining-relative-clauses",
+      "uses": [
+        "g:defining-relative-clauses"
+      ],
+      "blanks": [
+        {
+          "item": "g:defining-relative-clauses",
+          "answer": "who",
+          "accepted": [
+            "that"
+          ],
+          "cue": "(link word for people)",
+          "wrong": [
+            "which",
+            "where",
+            "whose"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-013",
+      "text": "I have a friend whose father is a pilot.",
+      "grammar": "g:defining-relative-clauses",
+      "uses": [
+        "g:defining-relative-clauses"
+      ],
+      "blanks": [
+        {
+          "item": "g:defining-relative-clauses",
+          "answer": "whose",
+          "accepted": [],
+          "cue": "(the father of my friend)",
+          "wrong": [
+            "who",
+            "which",
+            "that"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-014",
+      "text": "I have a colleague who speaks five languages.",
+      "grammar": "g:defining-relative-clauses",
+      "uses": [
+        "g:defining-relative-clauses",
+        "w:colleague:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:colleague:noun",
+          "answer": "colleague",
+          "accepted": [],
+          "cue": "(a person you work with)",
+          "wrong": [
+            "customer",
+            "teacher",
+            "neighbour"
+          ]
+        },
+        {
+          "item": "g:defining-relative-clauses",
+          "answer": "who",
+          "accepted": [
+            "that"
+          ],
+          "cue": "(link word for a person)",
+          "wrong": [
+            "which",
+            "where",
+            "whose"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-015",
+      "text": "My colleagues gave me a card on my birthday.",
+      "uses": [
+        "w:colleague:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:colleague:noun",
+          "answer": "colleagues",
+          "accepted": [],
+          "cue": "(a person you work with)",
+          "wrong": [
+            "customers",
+            "teachers",
+            "neighbours"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-016",
+      "text": "The company thanks every employee who works late.",
+      "grammar": "g:defining-relative-clauses",
+      "uses": [
+        "g:defining-relative-clauses",
+        "w:employee:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:employee:noun",
+          "answer": "employee",
+          "accepted": [],
+          "cue": "(a person who works for a company)",
+          "wrong": [
+            "customer",
+            "visitor",
+            "owner"
+          ]
+        },
+        {
+          "item": "g:defining-relative-clauses",
+          "answer": "who",
+          "accepted": [
+            "that"
+          ],
+          "cue": "(link word for a person)",
+          "wrong": [
+            "which",
+            "where",
+            "whose"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-017",
+      "text": "The factory has 300 employees.",
+      "uses": [
+        "w:employee:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:employee:noun",
+          "answer": "employees",
+          "accepted": [],
+          "cue": "(a person who works for a company)",
+          "wrong": [
+            "customers",
+            "visitors",
+            "owners"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-018",
+      "text": "Cooking is a skill which everyone should learn.",
+      "grammar": "g:defining-relative-clauses",
+      "uses": [
+        "g:defining-relative-clauses",
+        "w:skill:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:skill:noun",
+          "answer": "skill",
+          "accepted": [],
+          "cue": "(something you can do well)",
+          "wrong": [
+            "office",
+            "wage",
+            "problem"
+          ]
+        },
+        {
+          "item": "g:defining-relative-clauses",
+          "answer": "which",
+          "accepted": [
+            "that"
+          ],
+          "cue": "(link word for a thing)",
+          "wrong": [
+            "who",
+            "where",
+            "whose"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-019",
+      "text": "Good computer skills are important in this job.",
+      "uses": [
+        "w:skill:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:skill:noun",
+          "answer": "skills",
+          "accepted": [],
+          "cue": "(something you can do well)",
+          "wrong": [
+            "offices",
+            "wages",
+            "problems"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-020",
+      "text": "She wants a career which helps other people.",
+      "grammar": "g:defining-relative-clauses",
+      "uses": [
+        "g:defining-relative-clauses",
+        "w:career:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:career:noun",
+          "answer": "career",
+          "accepted": [],
+          "cue": "(the jobs in your working life)",
+          "wrong": [
+            "office",
+            "holiday",
+            "boss"
+          ]
+        },
+        {
+          "item": "g:defining-relative-clauses",
+          "answer": "which",
+          "accepted": [
+            "that"
+          ],
+          "cue": "(link word for a thing)",
+          "wrong": [
+            "who",
+            "where",
+            "whose"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-021",
+      "text": "He started his career as a waiter.",
+      "uses": [
+        "w:career:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:career:noun",
+          "answer": "career",
+          "accepted": [],
+          "cue": "(the jobs in your working life)",
+          "wrong": [
+            "office",
+            "holiday",
+            "boss"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-022",
+      "text": "A good workplace is one where people feel safe.",
+      "grammar": "g:defining-relative-clauses",
+      "uses": [
+        "g:defining-relative-clauses",
+        "w:workplace:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:workplace:noun",
+          "answer": "workplace",
+          "accepted": [],
+          "cue": "(where people work)",
+          "wrong": [
+            "kitchen",
+            "station",
+            "hotel"
+          ]
+        },
+        {
+          "item": "g:defining-relative-clauses",
+          "answer": "where",
+          "accepted": [],
+          "cue": "(link word for a place)",
+          "wrong": [
+            "which",
+            "who",
+            "that"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-023",
+      "text": "Do not smoke in the workplace.",
+      "uses": [
+        "w:workplace:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:workplace:noun",
+          "answer": "workplace",
+          "accepted": [],
+          "cue": "(where people work)",
+          "wrong": [
+            "kitchen",
+            "station",
+            "hotel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-024",
+      "text": "She has a full-time job in a bank.",
+      "uses": [
+        "c:full-time-job"
+      ],
+      "blanks": [
+        {
+          "item": "c:full-time-job",
+          "answer": "full-time",
+          "accepted": [],
+          "cue": "(all week)",
+          "wrong": [
+            "all-time",
+            "whole",
+            "complete"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-025",
+      "text": "I need a full-time job which pays well.",
+      "grammar": "g:defining-relative-clauses",
+      "uses": [
+        "g:defining-relative-clauses",
+        "c:full-time-job"
+      ],
+      "blanks": [
+        {
+          "item": "c:full-time-job",
+          "answer": "full-time",
+          "accepted": [],
+          "cue": "(all week)",
+          "wrong": [
+            "all-time",
+            "whole",
+            "complete"
+          ]
+        },
+        {
+          "item": "g:defining-relative-clauses",
+          "answer": "which",
+          "accepted": [
+            "that"
+          ],
+          "cue": "(link word for a thing)",
+          "wrong": [
+            "who",
+            "where",
+            "whose"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-026",
+      "text": "Fifty people applied for the same job.",
+      "uses": [
+        "c:apply-for"
+      ],
+      "blanks": [
+        {
+          "item": "c:apply-for",
+          "answer": "for",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "to",
+            "on",
+            "at"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-027",
+      "text": "The job which I applied for is in Rome.",
+      "grammar": "g:defining-relative-clauses",
+      "uses": [
+        "g:defining-relative-clauses",
+        "c:apply-for"
+      ],
+      "blanks": [
+        {
+          "item": "c:apply-for",
+          "answer": "for",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "to",
+            "on",
+            "at"
+          ]
+        },
+        {
+          "item": "g:defining-relative-clauses",
+          "answer": "which",
+          "accepted": [
+            "that"
+          ],
+          "cue": "(link word for a thing)",
+          "wrong": [
+            "who",
+            "where",
+            "whose"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-028",
+      "text": "The person who is responsible for the money is ill.",
+      "grammar": "g:defining-relative-clauses",
+      "uses": [
+        "g:defining-relative-clauses",
+        "w:responsible:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:responsible:adjective",
+          "answer": "responsible",
+          "accepted": [],
+          "cue": "(having the job of looking after something)",
+          "wrong": [
+            "patient",
+            "late",
+            "friendly"
+          ]
+        },
+        {
+          "item": "g:defining-relative-clauses",
+          "answer": "who",
+          "accepted": [
+            "that"
+          ],
+          "cue": "(link word for a person)",
+          "wrong": [
+            "which",
+            "where",
+            "whose"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-029",
+      "text": "I am responsible for opening the shop.",
+      "uses": [
+        "w:responsible:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:responsible:adjective",
+          "answer": "responsible",
+          "accepted": [],
+          "cue": "(having the job of looking after something)",
+          "wrong": [
+            "patient",
+            "late",
+            "friendly"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-030",
+      "text": "Everyone who works hard can achieve something.",
+      "grammar": "g:defining-relative-clauses",
+      "uses": [
+        "g:defining-relative-clauses",
+        "w:achieve:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:achieve:verb",
+          "answer": "achieve",
+          "accepted": [],
+          "cue": "(succeed in doing)",
+          "wrong": [
+            "lose",
+            "start",
+            "forget"
+          ]
+        },
+        {
+          "item": "g:defining-relative-clauses",
+          "answer": "who",
+          "accepted": [
+            "that"
+          ],
+          "cue": "(link word for people)",
+          "wrong": [
+            "which",
+            "where",
+            "whose"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-031",
+      "text": "She achieved her dream of becoming a doctor.",
+      "uses": [
+        "w:achieve:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:achieve:verb",
+          "answer": "achieved",
+          "accepted": [],
+          "cue": "(succeed in doing)",
+          "wrong": [
+            "lost",
+            "started",
+            "forgot"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-032",
+      "text": "Friday is a deadline which we cannot change.",
+      "grammar": "g:defining-relative-clauses",
+      "uses": [
+        "g:defining-relative-clauses",
+        "w:deadline:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:deadline:noun",
+          "answer": "deadline",
+          "accepted": [],
+          "cue": "(the last time to finish)",
+          "wrong": [
+            "break",
+            "meeting",
+            "holiday"
+          ]
+        },
+        {
+          "item": "g:defining-relative-clauses",
+          "answer": "which",
+          "accepted": [
+            "that"
+          ],
+          "cue": "(link word for a thing)",
+          "wrong": [
+            "who",
+            "where",
+            "whose"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-033",
+      "text": "The deadline for this work is Monday.",
+      "uses": [
+        "w:deadline:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:deadline:noun",
+          "answer": "deadline",
+          "accepted": [],
+          "cue": "(the last time to finish)",
+          "wrong": [
+            "break",
+            "meeting",
+            "holiday"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-034",
+      "text": "The woman who manages this team is only 25.",
+      "grammar": "g:defining-relative-clauses",
+      "uses": [
+        "g:defining-relative-clauses",
+        "w:manage:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:manage:verb",
+          "answer": "manages",
+          "accepted": [],
+          "cue": "(control a team or business)",
+          "wrong": [
+            "joins",
+            "leaves",
+            "meets"
+          ]
+        },
+        {
+          "item": "g:defining-relative-clauses",
+          "answer": "who",
+          "accepted": [
+            "that"
+          ],
+          "cue": "(link word for a person)",
+          "wrong": [
+            "which",
+            "where",
+            "whose"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-035",
+      "text": "He manages a small hotel in Wales.",
+      "uses": [
+        "w:manage:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:manage:verb",
+          "answer": "manages",
+          "accepted": [],
+          "cue": "(control a team or business)",
+          "wrong": [
+            "joins",
+            "leaves",
+            "meets"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-036",
+      "text": "We need a cook who has professional training.",
+      "grammar": "g:defining-relative-clauses",
+      "uses": [
+        "g:defining-relative-clauses",
+        "w:professional:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:professional:adjective",
+          "answer": "professional",
+          "accepted": [],
+          "cue": "(with special training)",
+          "wrong": [
+            "lazy",
+            "amateur",
+            "free"
+          ]
+        },
+        {
+          "item": "g:defining-relative-clauses",
+          "answer": "who",
+          "accepted": [
+            "that"
+          ],
+          "cue": "(link word for a person)",
+          "wrong": [
+            "which",
+            "where",
+            "whose"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-037",
+      "text": "The photos look very professional.",
+      "uses": [
+        "w:professional:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:professional:adjective",
+          "answer": "professional",
+          "accepted": [],
+          "cue": "(with special training)",
+          "wrong": [
+            "lazy",
+            "amateur",
+            "free"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-038",
+      "text": "We worked all night to meet the deadline.",
+      "uses": [
+        "w:deadline:noun",
+        "c:meet-a-deadline"
+      ],
+      "blanks": [
+        {
+          "item": "c:meet-a-deadline",
+          "answer": "meet",
+          "accepted": [
+            "make"
+          ],
+          "cue": "(finish in time)",
+          "wrong": [
+            "catch",
+            "arrive",
+            "keep up"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-039",
+      "text": "He is a worker who always meets his deadlines.",
+      "grammar": "g:defining-relative-clauses",
+      "uses": [
+        "g:defining-relative-clauses",
+        "w:deadline:noun",
+        "c:meet-a-deadline"
+      ],
+      "blanks": [
+        {
+          "item": "c:meet-a-deadline",
+          "answer": "meets",
+          "accepted": [
+            "makes"
+          ],
+          "cue": "(finish in time)",
+          "wrong": [
+            "catches",
+            "arrives",
+            "keeps up"
+          ]
+        },
+        {
+          "item": "g:defining-relative-clauses",
+          "answer": "who",
+          "accepted": [
+            "that"
+          ],
+          "cue": "(link word for a person)",
+          "wrong": [
+            "which",
+            "where",
+            "whose"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-040",
+      "text": "It is hard to work effectively in a noisy room.",
+      "uses": [
+        "c:work-effectively"
+      ],
+      "blanks": [
+        {
+          "item": "c:work-effectively",
+          "answer": "effectively",
+          "accepted": [
+            "well",
+            "efficiently"
+          ],
+          "cue": "(with good results)",
+          "wrong": [
+            "highly",
+            "hardly",
+            "strongly"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-041",
+      "text": "We need people who can work effectively in a team.",
+      "grammar": "g:defining-relative-clauses",
+      "uses": [
+        "g:defining-relative-clauses",
+        "c:work-effectively"
+      ],
+      "blanks": [
+        {
+          "item": "c:work-effectively",
+          "answer": "effectively",
+          "accepted": [
+            "well",
+            "efficiently"
+          ],
+          "cue": "(with good results)",
+          "wrong": [
+            "highly",
+            "hardly",
+            "strongly"
+          ]
+        },
+        {
+          "item": "g:defining-relative-clauses",
+          "answer": "who",
+          "accepted": [
+            "that"
+          ],
+          "cue": "(link word for people)",
+          "wrong": [
+            "which",
+            "where",
+            "whose"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-042",
+      "text": "Do you have a qualification which we can check?",
+      "grammar": "g:defining-relative-clauses",
+      "uses": [
+        "g:defining-relative-clauses",
+        "w:qualification:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:qualification:noun",
+          "answer": "qualification",
+          "accepted": [],
+          "cue": "(an exam you have passed)",
+          "wrong": [
+            "salary",
+            "uniform",
+            "contract"
+          ]
+        },
+        {
+          "item": "g:defining-relative-clauses",
+          "answer": "which",
+          "accepted": [
+            "that"
+          ],
+          "cue": "(link word for a thing)",
+          "wrong": [
+            "who",
+            "where",
+            "whose"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-043",
+      "text": "You need a teaching qualification for this job.",
+      "uses": [
+        "w:qualification:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:qualification:noun",
+          "answer": "qualification",
+          "accepted": [],
+          "cue": "(an exam you have passed)",
+          "wrong": [
+            "salary",
+            "uniform",
+            "contract"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-044",
+      "text": "The room where I had my interview was very cold.",
+      "grammar": "g:defining-relative-clauses",
+      "uses": [
+        "g:defining-relative-clauses",
+        "w:interview:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:interview:noun",
+          "answer": "interview",
+          "accepted": [],
+          "cue": "(a meeting to get a job)",
+          "wrong": [
+            "holiday",
+            "party",
+            "lesson"
+          ]
+        },
+        {
+          "item": "g:defining-relative-clauses",
+          "answer": "where",
+          "accepted": [],
+          "cue": "(link word for a place)",
+          "wrong": [
+            "which",
+            "who",
+            "that"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-045",
+      "text": "I have a job interview tomorrow.",
+      "uses": [
+        "w:interview:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:interview:noun",
+          "answer": "interview",
+          "accepted": [],
+          "cue": "(a meeting to get a job)",
+          "wrong": [
+            "holiday",
+            "party",
+            "lesson"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-046",
+      "text": "She has a job which is only temporary.",
+      "grammar": "g:defining-relative-clauses",
+      "uses": [
+        "g:defining-relative-clauses",
+        "w:temporary:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:temporary:adjective",
+          "answer": "temporary",
+          "accepted": [],
+          "cue": "(for a short time)",
+          "wrong": [
+            "full",
+            "permanent",
+            "daily"
+          ]
+        },
+        {
+          "item": "g:defining-relative-clauses",
+          "answer": "which",
+          "accepted": [
+            "that"
+          ],
+          "cue": "(link word for a thing)",
+          "wrong": [
+            "who",
+            "where",
+            "whose"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-047",
+      "text": "He found temporary work in a cafe.",
+      "uses": [
+        "w:temporary:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:temporary:adjective",
+          "answer": "temporary",
+          "accepted": [],
+          "cue": "(for a short time)",
+          "wrong": [
+            "full",
+            "permanent",
+            "daily"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-048",
+      "text": "He is the only cook who has a permanent job here.",
+      "grammar": "g:defining-relative-clauses",
+      "uses": [
+        "g:defining-relative-clauses",
+        "w:permanent:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:permanent:adjective",
+          "answer": "permanent",
+          "accepted": [],
+          "cue": "(for ever)",
+          "wrong": [
+            "short",
+            "temporary",
+            "early"
+          ]
+        },
+        {
+          "item": "g:defining-relative-clauses",
+          "answer": "who",
+          "accepted": [
+            "that"
+          ],
+          "cue": "(link word for a person)",
+          "wrong": [
+            "which",
+            "where",
+            "whose"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-049",
+      "text": "They are looking for a permanent home.",
+      "uses": [
+        "w:permanent:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:permanent:adjective",
+          "answer": "permanent",
+          "accepted": [],
+          "cue": "(for ever)",
+          "wrong": [
+            "short",
+            "temporary",
+            "early"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-050",
+      "text": "Running a shop is a challenge which I enjoy.",
+      "grammar": "g:defining-relative-clauses",
+      "uses": [
+        "g:defining-relative-clauses",
+        "w:challenge:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:challenge:noun",
+          "answer": "challenge",
+          "accepted": [],
+          "cue": "(something difficult that tests you)",
+          "wrong": [
+            "present",
+            "break",
+            "habit"
+          ]
+        },
+        {
+          "item": "g:defining-relative-clauses",
+          "answer": "which",
+          "accepted": [
+            "that"
+          ],
+          "cue": "(link word for a thing)",
+          "wrong": [
+            "who",
+            "where",
+            "whose"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-051",
+      "text": "Learning to drive was a big challenge.",
+      "uses": [
+        "w:challenge:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:challenge:noun",
+          "answer": "challenge",
+          "accepted": [],
+          "cue": "(something difficult that tests you)",
+          "wrong": [
+            "present",
+            "break",
+            "habit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-052",
+      "text": "Many small companies face a challenge this year.",
+      "uses": [
+        "w:challenge:noun",
+        "c:face-a-challenge"
+      ],
+      "blanks": [
+        {
+          "item": "c:face-a-challenge",
+          "answer": "face",
+          "accepted": [
+            "meet",
+            "have"
+          ],
+          "cue": "(have to deal with)",
+          "wrong": [
+            "look",
+            "do",
+            "see"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-053",
+      "text": "The workers who face the biggest challenge are the young ones.",
+      "grammar": "g:defining-relative-clauses",
+      "uses": [
+        "g:defining-relative-clauses",
+        "w:challenge:noun",
+        "c:face-a-challenge"
+      ],
+      "blanks": [
+        {
+          "item": "c:face-a-challenge",
+          "answer": "face",
+          "accepted": [
+            "meet",
+            "have"
+          ],
+          "cue": "(have to deal with)",
+          "wrong": [
+            "look",
+            "do",
+            "see"
+          ]
+        },
+        {
+          "item": "g:defining-relative-clauses",
+          "answer": "who",
+          "accepted": [
+            "that"
+          ],
+          "cue": "(link word for people)",
+          "wrong": [
+            "which",
+            "where",
+            "whose"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-054",
+      "text": "The hospital needs highly skilled nurses.",
+      "uses": [
+        "c:highly-skilled"
+      ],
+      "blanks": [
+        {
+          "item": "c:highly-skilled",
+          "answer": "highly",
+          "accepted": [
+            "very",
+            "extremely"
+          ],
+          "cue": "(to a high degree)",
+          "wrong": [
+            "strongly",
+            "heavily",
+            "much"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-055",
+      "text": "He is a highly skilled worker who trained in Germany.",
+      "grammar": "g:defining-relative-clauses",
+      "uses": [
+        "g:defining-relative-clauses",
+        "c:highly-skilled"
+      ],
+      "blanks": [
+        {
+          "item": "c:highly-skilled",
+          "answer": "highly",
+          "accepted": [
+            "very",
+            "extremely"
+          ],
+          "cue": "(to a high degree)",
+          "wrong": [
+            "strongly",
+            "heavily",
+            "much"
+          ]
+        },
+        {
+          "item": "g:defining-relative-clauses",
+          "answer": "who",
+          "accepted": [
+            "that"
+          ],
+          "cue": "(link word for a person)",
+          "wrong": [
+            "which",
+            "where",
+            "whose"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-056",
+      "text": "Football is a game which needs teamwork.",
+      "grammar": "g:defining-relative-clauses",
+      "uses": [
+        "g:defining-relative-clauses",
+        "w:teamwork:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:teamwork:noun",
+          "answer": "teamwork",
+          "accepted": [],
+          "cue": "(working well together)",
+          "wrong": [
+            "homework",
+            "housework",
+            "exercise"
+          ]
+        },
+        {
+          "item": "g:defining-relative-clauses",
+          "answer": "which",
+          "accepted": [
+            "that"
+          ],
+          "cue": "(link word for a thing)",
+          "wrong": [
+            "who",
+            "where",
+            "whose"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-057",
+      "text": "Good teamwork helps us finish faster.",
+      "uses": [
+        "w:teamwork:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:teamwork:noun",
+          "answer": "teamwork",
+          "accepted": [],
+          "cue": "(working well together)",
+          "wrong": [
+            "homework",
+            "housework",
+            "exercise"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-058",
+      "text": "I know a woman who runs a successful shop.",
+      "grammar": "g:defining-relative-clauses",
+      "uses": [
+        "g:defining-relative-clauses",
+        "w:successful:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:successful:adjective",
+          "answer": "successful",
+          "accepted": [],
+          "cue": "(doing well)",
+          "wrong": [
+            "unhappy",
+            "careful",
+            "unlucky"
+          ]
+        },
+        {
+          "item": "g:defining-relative-clauses",
+          "answer": "who",
+          "accepted": [
+            "that"
+          ],
+          "cue": "(link word for a person)",
+          "wrong": [
+            "which",
+            "where",
+            "whose"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-059",
+      "text": "The meeting was very successful.",
+      "uses": [
+        "w:successful:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:successful:adjective",
+          "answer": "successful",
+          "accepted": [],
+          "cue": "(doing well)",
+          "wrong": [
+            "unhappy",
+            "careful",
+            "unlucky"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-060",
+      "text": "The man who got the promotion is my friend.",
+      "grammar": "g:defining-relative-clauses",
+      "uses": [
+        "g:defining-relative-clauses",
+        "w:promotion:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:promotion:noun",
+          "answer": "promotion",
+          "accepted": [],
+          "cue": "(a move to a better job)",
+          "wrong": [
+            "interview",
+            "holiday",
+            "mistake"
+          ]
+        },
+        {
+          "item": "g:defining-relative-clauses",
+          "answer": "who",
+          "accepted": [
+            "that"
+          ],
+          "cue": "(link word for a person)",
+          "wrong": [
+            "which",
+            "where",
+            "whose"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-061",
+      "text": "She got a promotion after two years.",
+      "uses": [
+        "w:promotion:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:promotion:noun",
+          "answer": "promotion",
+          "accepted": [],
+          "cue": "(a move to a better job)",
+          "wrong": [
+            "interview",
+            "holiday",
+            "mistake"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-062",
+      "text": "My uncle is a teacher who retired last year.",
+      "grammar": "g:defining-relative-clauses",
+      "uses": [
+        "g:defining-relative-clauses",
+        "w:retire:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:retire:verb",
+          "answer": "retired",
+          "accepted": [],
+          "cue": "(stop working at an older age)",
+          "wrong": [
+            "began",
+            "learned",
+            "trained"
+          ]
+        },
+        {
+          "item": "g:defining-relative-clauses",
+          "answer": "who",
+          "accepted": [
+            "that"
+          ],
+          "cue": "(link word for a person)",
+          "wrong": [
+            "which",
+            "where",
+            "whose"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-063",
+      "text": "Most people retire at about 65.",
+      "uses": [
+        "w:retire:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:retire:verb",
+          "answer": "retire",
+          "accepted": [],
+          "cue": "(stop working at an older age)",
+          "wrong": [
+            "begin",
+            "learn",
+            "train"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-064",
+      "text": "The people who started at six called it a day at two.",
+      "grammar": "g:defining-relative-clauses",
+      "uses": [
+        "g:defining-relative-clauses",
+        "w:call-it-a-day:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:call-it-a-day:phrase",
+          "answer": "called it a day",
+          "accepted": [],
+          "cue": "(stop working)",
+          "wrong": [
+            "got a promotion",
+            "made a mistake",
+            "started again"
+          ]
+        },
+        {
+          "item": "g:defining-relative-clauses",
+          "answer": "who",
+          "accepted": [
+            "that"
+          ],
+          "cue": "(link word for people)",
+          "wrong": [
+            "which",
+            "where",
+            "whose"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-065",
+      "text": "It is late, so let us call it a day.",
+      "uses": [
+        "w:call-it-a-day:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:call-it-a-day:phrase",
+          "answer": "call it a day",
+          "accepted": [],
+          "cue": "(stop working)",
+          "wrong": [
+            "get a promotion",
+            "make a mistake",
+            "start again"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-066",
+      "text": "She has responsibility for ten workers.",
+      "uses": [
+        "c:responsibility-for"
+      ],
+      "blanks": [
+        {
+          "item": "c:responsibility-for",
+          "answer": "for",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "to",
+            "about",
+            "at"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-work-and-jobs-067",
+      "text": "The person who has responsibility for the keys is Ben.",
+      "grammar": "g:defining-relative-clauses",
+      "uses": [
+        "g:defining-relative-clauses",
+        "c:responsibility-for"
+      ],
+      "blanks": [
+        {
+          "item": "c:responsibility-for",
+          "answer": "for",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "to",
+            "about",
+            "at"
+          ]
+        },
+        {
+          "item": "g:defining-relative-clauses",
+          "answer": "who",
+          "accepted": [
+            "that"
+          ],
+          "cue": "(link word for a person)",
+          "wrong": [
+            "which",
+            "where",
+            "whose"
+          ]
+        }
+      ]
+    }
+  ]
+}

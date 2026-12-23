@@ -1,0 +1,2798 @@
+{
+  "unit": {
+    "id": "b1-maps-and-places",
+    "title": "Maps and places",
+    "level": "B1",
+    "order": 9,
+    "topic": "places",
+    "grammar": "g:articles",
+    "lessons": [
+      {
+        "id": "b1-maps-and-places-l1",
+        "newItems": [
+          "g:articles"
+        ],
+        "sentences": [
+          "s:b1-maps-and-places-001",
+          "s:b1-maps-and-places-002",
+          "s:b1-maps-and-places-003",
+          "s:b1-maps-and-places-004",
+          "s:b1-maps-and-places-005",
+          "s:b1-maps-and-places-006",
+          "s:b1-maps-and-places-007",
+          "s:b1-maps-and-places-008",
+          "s:b1-maps-and-places-009",
+          "s:b1-maps-and-places-010",
+          "s:b1-maps-and-places-011",
+          "s:b1-maps-and-places-012",
+          "s:b1-maps-and-places-013"
+        ]
+      },
+      {
+        "id": "b1-maps-and-places-l2",
+        "newItems": [
+          "w:location:noun",
+          "w:route:noun",
+          "w:path:noun",
+          "w:entrance:noun",
+          "w:nearby:adverb",
+          "c:located-in",
+          "c:main-road"
+        ],
+        "sentences": [
+          "s:b1-maps-and-places-014",
+          "s:b1-maps-and-places-015",
+          "s:b1-maps-and-places-016",
+          "s:b1-maps-and-places-017",
+          "s:b1-maps-and-places-018",
+          "s:b1-maps-and-places-019",
+          "s:b1-maps-and-places-020",
+          "s:b1-maps-and-places-021",
+          "s:b1-maps-and-places-022",
+          "s:b1-maps-and-places-023",
+          "s:b1-maps-and-places-024",
+          "s:b1-maps-and-places-025",
+          "s:b1-maps-and-places-026",
+          "s:b1-maps-and-places-027"
+        ]
+      },
+      {
+        "id": "b1-maps-and-places-l3",
+        "newItems": [
+          "w:coast:noun",
+          "w:surround:verb",
+          "w:expand:verb",
+          "w:construct:verb",
+          "w:residential:adjective",
+          "c:residential-area",
+          "c:completely-different"
+        ],
+        "sentences": [
+          "s:b1-maps-and-places-028",
+          "s:b1-maps-and-places-029",
+          "s:b1-maps-and-places-030",
+          "s:b1-maps-and-places-031",
+          "s:b1-maps-and-places-032",
+          "s:b1-maps-and-places-033",
+          "s:b1-maps-and-places-034",
+          "s:b1-maps-and-places-035",
+          "s:b1-maps-and-places-036",
+          "s:b1-maps-and-places-037",
+          "s:b1-maps-and-places-038",
+          "s:b1-maps-and-places-039",
+          "s:b1-maps-and-places-040",
+          "s:b1-maps-and-places-041"
+        ]
+      },
+      {
+        "id": "b1-maps-and-places-l4",
+        "newItems": [
+          "w:industrial:adjective",
+          "w:port:noun",
+          "w:boundary:noun",
+          "w:situated:adjective",
+          "w:southern:adjective",
+          "c:opposite-side",
+          "c:cross-the-street"
+        ],
+        "sentences": [
+          "s:b1-maps-and-places-042",
+          "s:b1-maps-and-places-043",
+          "s:b1-maps-and-places-044",
+          "s:b1-maps-and-places-045",
+          "s:b1-maps-and-places-046",
+          "s:b1-maps-and-places-047",
+          "s:b1-maps-and-places-048",
+          "s:b1-maps-and-places-049",
+          "s:b1-maps-and-places-050",
+          "s:b1-maps-and-places-051",
+          "s:b1-maps-and-places-052",
+          "s:b1-maps-and-places-053",
+          "s:b1-maps-and-places-054",
+          "s:b1-maps-and-places-055"
+        ]
+      },
+      {
+        "id": "b1-maps-and-places-l5",
+        "newItems": [
+          "w:monument:noun",
+          "w:roundabout:noun",
+          "w:commercial:adjective",
+          "w:zone:noun",
+          "w:go-round-in-circles:phrase",
+          "c:distance-between"
+        ],
+        "sentences": [
+          "s:b1-maps-and-places-056",
+          "s:b1-maps-and-places-057",
+          "s:b1-maps-and-places-058",
+          "s:b1-maps-and-places-059",
+          "s:b1-maps-and-places-060",
+          "s:b1-maps-and-places-061",
+          "s:b1-maps-and-places-062",
+          "s:b1-maps-and-places-063",
+          "s:b1-maps-and-places-064",
+          "s:b1-maps-and-places-065",
+          "s:b1-maps-and-places-066",
+          "s:b1-maps-and-places-067"
+        ]
+      },
+      {
+        "id": "b1-maps-and-places-l6",
+        "newItems": [],
+        "sentences": [
+          "s:b1-maps-and-places-014",
+          "s:b1-maps-and-places-018",
+          "s:b1-maps-and-places-025",
+          "s:b1-maps-and-places-030",
+          "s:b1-maps-and-places-036",
+          "s:b1-maps-and-places-042",
+          "s:b1-maps-and-places-048",
+          "s:b1-maps-and-places-055",
+          "s:b1-maps-and-places-060",
+          "s:b1-school-and-study-042",
+          "s:b1-work-and-jobs-056",
+          "s:b1-how-things-are-made-018"
+        ]
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g:articles",
+      "level": "B1",
+      "topic": "places",
+      "tags": [
+        "task1",
+        "task2",
+        "speaking"
+      ],
+      "source": "Grammar list in the PRD; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "grammar",
+      "title": "Articles",
+      "rule": "Use a or an the first time you talk about one thing, the when we know which one, and no article for things in general.",
+      "form": "a/an + one thing; the + known thing; no article + general",
+      "area": "nouns",
+      "mistake": {
+        "wrong": "She is teacher at the my school.",
+        "right": "She is a teacher at my school.",
+        "why": "A job needs “a” or “an”, and “my” never goes with “the”."
+      },
+      "examples": [
+        "s:b1-maps-and-places-001",
+        "s:b1-maps-and-places-002",
+        "s:b1-maps-and-places-003"
+      ],
+      "practice": [
+        "s:b1-maps-and-places-004",
+        "s:b1-maps-and-places-005",
+        "s:b1-maps-and-places-006",
+        "s:b1-maps-and-places-007",
+        "s:b1-maps-and-places-008",
+        "s:b1-maps-and-places-009",
+        "s:b1-maps-and-places-010",
+        "s:b1-maps-and-places-011",
+        "s:b1-maps-and-places-012",
+        "s:b1-maps-and-places-013",
+        "s:b1-maps-and-places-014",
+        "s:b1-maps-and-places-016",
+        "s:b1-maps-and-places-018",
+        "s:b1-maps-and-places-020",
+        "s:b1-maps-and-places-022",
+        "s:b1-maps-and-places-025",
+        "s:b1-maps-and-places-027",
+        "s:b1-maps-and-places-028",
+        "s:b1-maps-and-places-030",
+        "s:b1-maps-and-places-032",
+        "s:b1-maps-and-places-034",
+        "s:b1-maps-and-places-036",
+        "s:b1-maps-and-places-039",
+        "s:b1-maps-and-places-041",
+        "s:b1-maps-and-places-042",
+        "s:b1-maps-and-places-044",
+        "s:b1-maps-and-places-046",
+        "s:b1-maps-and-places-048",
+        "s:b1-maps-and-places-050",
+        "s:b1-maps-and-places-053",
+        "s:b1-maps-and-places-055",
+        "s:b1-maps-and-places-056",
+        "s:b1-maps-and-places-058",
+        "s:b1-maps-and-places-060",
+        "s:b1-maps-and-places-062",
+        "s:b1-maps-and-places-064",
+        "s:b1-maps-and-places-067"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "id": "w:location:noun",
+      "level": "B1",
+      "topic": "places",
+      "tags": [
+        "task1",
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "location",
+      "type": "noun",
+      "meaning": "the place where something is",
+      "spellings": [
+        "location"
+      ],
+      "synonyms": [
+        {
+          "text": "place"
+        },
+        {
+          "text": "position"
+        }
+      ],
+      "family": [
+        "locate",
+        "located"
+      ],
+      "examples": [
+        "s:b1-maps-and-places-014",
+        "s:b1-maps-and-places-015"
+      ]
+    },
+    {
+      "id": "w:route:noun",
+      "level": "B1",
+      "topic": "places",
+      "tags": [
+        "task1",
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "route",
+      "type": "noun",
+      "meaning": "the way from one place to another",
+      "spellings": [
+        "route"
+      ],
+      "synonyms": [
+        {
+          "text": "way"
+        },
+        {
+          "text": "path"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-maps-and-places-016",
+        "s:b1-maps-and-places-017"
+      ]
+    },
+    {
+      "id": "w:path:noun",
+      "level": "B1",
+      "topic": "places",
+      "tags": [
+        "task1"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "path",
+      "type": "noun",
+      "meaning": "a narrow way for people to walk on",
+      "spellings": [
+        "path"
+      ],
+      "synonyms": [
+        {
+          "text": "footpath"
+        },
+        {
+          "text": "track"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-maps-and-places-018",
+        "s:b1-maps-and-places-019"
+      ]
+    },
+    {
+      "id": "w:entrance:noun",
+      "level": "B1",
+      "topic": "places",
+      "tags": [
+        "task1"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "entrance",
+      "type": "noun",
+      "meaning": "the door or gate where you go in",
+      "spellings": [
+        "entrance"
+      ],
+      "synonyms": [
+        {
+          "text": "way in"
+        }
+      ],
+      "family": [
+        "enter"
+      ],
+      "examples": [
+        "s:b1-maps-and-places-020",
+        "s:b1-maps-and-places-021"
+      ]
+    },
+    {
+      "id": "w:nearby:adverb",
+      "level": "B1",
+      "topic": "places",
+      "tags": [
+        "task1",
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "nearby",
+      "type": "adverb",
+      "meaning": "not far away",
+      "spellings": [
+        "nearby"
+      ],
+      "synonyms": [
+        {
+          "text": "close by"
+        }
+      ],
+      "family": [
+        "nearby (adjective)"
+      ],
+      "examples": [
+        "s:b1-maps-and-places-022",
+        "s:b1-maps-and-places-023"
+      ]
+    },
+    {
+      "id": "w:coast:noun",
+      "level": "B1",
+      "topic": "places",
+      "tags": [
+        "task1",
+        "speaking"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "coast",
+      "type": "noun",
+      "meaning": "the land next to the sea",
+      "spellings": [
+        "coast"
+      ],
+      "synonyms": [
+        {
+          "text": "seaside"
+        },
+        {
+          "text": "shore"
+        }
+      ],
+      "family": [
+        "coastal"
+      ],
+      "examples": [
+        "s:b1-maps-and-places-028",
+        "s:b1-maps-and-places-029"
+      ]
+    },
+    {
+      "id": "w:surround:verb",
+      "level": "B1",
+      "topic": "places",
+      "tags": [
+        "task1"
+      ],
+      "source": "Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "surround",
+      "type": "verb",
+      "meaning": "to be all around something",
+      "verb": {
+        "v1": "surround",
+        "v2": [
+          "surrounded"
+        ],
+        "v3": [
+          "surrounded"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "surround"
+      ],
+      "synonyms": [
+        {
+          "text": "be all around"
+        },
+        {
+          "text": "enclose",
+          "note": "with a wall or fence"
+        }
+      ],
+      "family": [
+        "surroundings",
+        "surrounding"
+      ],
+      "examples": [
+        "s:b1-maps-and-places-030",
+        "s:b1-maps-and-places-031"
+      ]
+    },
+    {
+      "id": "w:expand:verb",
+      "level": "B1",
+      "topic": "places",
+      "tags": [
+        "task1",
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "expand",
+      "type": "verb",
+      "meaning": "to get bigger or make something bigger",
+      "verb": {
+        "v1": "expand",
+        "v2": [
+          "expanded"
+        ],
+        "v3": [
+          "expanded"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "expand"
+      ],
+      "synonyms": [
+        {
+          "text": "grow"
+        },
+        {
+          "text": "get bigger"
+        }
+      ],
+      "family": [
+        "expansion"
+      ],
+      "examples": [
+        "s:b1-maps-and-places-032",
+        "s:b1-maps-and-places-033"
+      ]
+    },
+    {
+      "id": "w:construct:verb",
+      "level": "B1",
+      "topic": "places",
+      "tags": [
+        "task1",
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "construct",
+      "type": "verb",
+      "meaning": "to build something large, such as a bridge or road",
+      "verb": {
+        "v1": "construct",
+        "v2": [
+          "constructed"
+        ],
+        "v3": [
+          "constructed"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "construct"
+      ],
+      "synonyms": [
+        {
+          "text": "build"
+        },
+        {
+          "text": "put up"
+        }
+      ],
+      "family": [
+        "construction"
+      ],
+      "examples": [
+        "s:b1-maps-and-places-034",
+        "s:b1-maps-and-places-035"
+      ]
+    },
+    {
+      "id": "w:residential:adjective",
+      "level": "B1",
+      "topic": "places",
+      "tags": [
+        "task1",
+        "task2"
+      ],
+      "source": "Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "residential",
+      "type": "adjective",
+      "meaning": "with houses, not offices or factories",
+      "spellings": [
+        "residential"
+      ],
+      "synonyms": [
+        {
+          "text": "with homes"
+        }
+      ],
+      "family": [
+        "resident",
+        "residence"
+      ],
+      "examples": [
+        "s:b1-maps-and-places-036",
+        "s:b1-maps-and-places-037"
+      ]
+    },
+    {
+      "id": "w:industrial:adjective",
+      "level": "B1",
+      "topic": "places",
+      "tags": [
+        "task1",
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Linking words for IELTS.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "industrial",
+      "type": "adjective",
+      "meaning": "with factories, or about making things in factories",
+      "spellings": [
+        "industrial"
+      ],
+      "synonyms": [
+        {
+          "text": "with factories"
+        }
+      ],
+      "family": [
+        "industry",
+        "industrialise"
+      ],
+      "examples": [
+        "s:b1-maps-and-places-042",
+        "s:b1-maps-and-places-043"
+      ]
+    },
+    {
+      "id": "w:port:noun",
+      "level": "B1",
+      "topic": "places",
+      "tags": [
+        "task1"
+      ],
+      "source": "Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "port",
+      "type": "noun",
+      "meaning": "a place where ships stop to load and unload",
+      "spellings": [
+        "port"
+      ],
+      "synonyms": [
+        {
+          "text": "harbour"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-maps-and-places-044",
+        "s:b1-maps-and-places-045"
+      ]
+    },
+    {
+      "id": "w:boundary:noun",
+      "level": "B1",
+      "topic": "places",
+      "tags": [
+        "task1"
+      ],
+      "source": "Academic collocation.pdf, Collocation.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "boundary",
+      "type": "noun",
+      "meaning": "the line where an area ends",
+      "spellings": [
+        "boundary"
+      ],
+      "synonyms": [
+        {
+          "text": "edge"
+        },
+        {
+          "text": "border",
+          "note": "often between countries"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-maps-and-places-046",
+        "s:b1-maps-and-places-047"
+      ]
+    },
+    {
+      "id": "w:situated:adjective",
+      "level": "B1",
+      "topic": "places",
+      "tags": [
+        "task1"
+      ],
+      "source": "Writing Task 1 Advanced Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "situated",
+      "type": "adjective",
+      "meaning": "in a particular place",
+      "spellings": [
+        "situated"
+      ],
+      "synonyms": [
+        {
+          "text": "located"
+        },
+        {
+          "text": "positioned"
+        }
+      ],
+      "family": [
+        "situation"
+      ],
+      "examples": [
+        "s:b1-maps-and-places-048",
+        "s:b1-maps-and-places-049"
+      ]
+    },
+    {
+      "id": "w:southern:adjective",
+      "level": "B1",
+      "topic": "places",
+      "tags": [
+        "task1"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "southern",
+      "type": "adjective",
+      "meaning": "in or from the south",
+      "spellings": [
+        "southern"
+      ],
+      "synonyms": [
+        {
+          "text": "in the south"
+        }
+      ],
+      "family": [
+        "south"
+      ],
+      "examples": [
+        "s:b1-maps-and-places-050",
+        "s:b1-maps-and-places-051"
+      ]
+    },
+    {
+      "id": "w:monument:noun",
+      "level": "B1",
+      "topic": "places",
+      "tags": [
+        "task1",
+        "speaking"
+      ],
+      "source": "Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "monument",
+      "type": "noun",
+      "meaning": "something built to remember a famous person or event",
+      "spellings": [
+        "monument"
+      ],
+      "synonyms": [
+        {
+          "text": "memorial"
+        },
+        {
+          "text": "statue"
+        }
+      ],
+      "family": [
+        "monumental"
+      ],
+      "examples": [
+        "s:b1-maps-and-places-056",
+        "s:b1-maps-and-places-057"
+      ]
+    },
+    {
+      "id": "w:roundabout:noun",
+      "level": "B1",
+      "topic": "places",
+      "tags": [
+        "task1"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "roundabout",
+      "type": "noun",
+      "meaning": "a round place in the road where cars go in a circle",
+      "spellings": [
+        "roundabout"
+      ],
+      "synonyms": [
+        {
+          "text": "traffic circle",
+          "note": "American"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-maps-and-places-058",
+        "s:b1-maps-and-places-059"
+      ]
+    },
+    {
+      "id": "w:commercial:adjective",
+      "level": "B1",
+      "topic": "places",
+      "tags": [
+        "task1",
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "commercial",
+      "type": "adjective",
+      "meaning": "about shops and business",
+      "spellings": [
+        "commercial"
+      ],
+      "synonyms": [
+        {
+          "text": "business"
+        }
+      ],
+      "family": [
+        "commerce",
+        "commercially"
+      ],
+      "examples": [
+        "s:b1-maps-and-places-060",
+        "s:b1-maps-and-places-061"
+      ]
+    },
+    {
+      "id": "w:zone:noun",
+      "level": "B1",
+      "topic": "places",
+      "tags": [
+        "task1"
+      ],
+      "source": "Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "zone",
+      "type": "noun",
+      "meaning": "an area used for one special thing",
+      "spellings": [
+        "zone"
+      ],
+      "synonyms": [
+        {
+          "text": "area"
+        },
+        {
+          "text": "district"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-maps-and-places-062",
+        "s:b1-maps-and-places-063"
+      ]
+    },
+    {
+      "id": "w:go-round-in-circles:phrase",
+      "level": "B1",
+      "topic": "places",
+      "tags": [
+        "speaking",
+        "idiom"
+      ],
+      "source": "IDIOMS FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "go round in circles",
+      "type": "phrase",
+      "meaning": "to do a lot but make no progress",
+      "spellings": [
+        "go round in circles"
+      ],
+      "synonyms": [
+        {
+          "text": "get nowhere"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-maps-and-places-064",
+        "s:b1-maps-and-places-065"
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "id": "c:located-in",
+      "level": "B1",
+      "topic": "places",
+      "tags": [
+        "task1"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "located in",
+      "meaning": "to be in a place",
+      "gap": "in",
+      "accepted": [],
+      "wrongPartners": [
+        "to",
+        "for",
+        "into"
+      ],
+      "pattern": "verb+prep",
+      "examples": [
+        "s:b1-maps-and-places-024",
+        "s:b1-maps-and-places-025"
+      ]
+    },
+    {
+      "id": "c:main-road",
+      "level": "B1",
+      "topic": "places",
+      "tags": [
+        "task1"
+      ],
+      "source": "Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "main road",
+      "meaning": "a big and important road",
+      "gap": "main",
+      "accepted": [],
+      "wrongPartners": [
+        "head",
+        "large",
+        "first"
+      ],
+      "pattern": "adj+noun",
+      "examples": [
+        "s:b1-maps-and-places-026",
+        "s:b1-maps-and-places-027"
+      ]
+    },
+    {
+      "id": "c:residential-area",
+      "level": "B1",
+      "topic": "places",
+      "tags": [
+        "task1"
+      ],
+      "source": "Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "residential area",
+      "meaning": "a part of a town where people live",
+      "gap": "residential",
+      "accepted": [
+        "housing"
+      ],
+      "wrongPartners": [
+        "living",
+        "home",
+        "private"
+      ],
+      "pattern": "adj+noun",
+      "examples": [
+        "s:b1-maps-and-places-038",
+        "s:b1-maps-and-places-039"
+      ]
+    },
+    {
+      "id": "c:completely-different",
+      "level": "B1",
+      "topic": "places",
+      "tags": [
+        "task1"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "completely different",
+      "meaning": "not the same in any way",
+      "gap": "completely",
+      "accepted": [
+        "totally",
+        "entirely",
+        "very"
+      ],
+      "wrongPartners": [
+        "strongly",
+        "highly",
+        "widely"
+      ],
+      "pattern": "adv+adj",
+      "examples": [
+        "s:b1-maps-and-places-040",
+        "s:b1-maps-and-places-041"
+      ]
+    },
+    {
+      "id": "c:opposite-side",
+      "level": "B1",
+      "topic": "places",
+      "tags": [
+        "task1"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "opposite side",
+      "meaning": "the other side of something",
+      "gap": "opposite",
+      "accepted": [
+        "other"
+      ],
+      "wrongPartners": [
+        "against",
+        "front",
+        "second"
+      ],
+      "pattern": "adj+noun",
+      "examples": [
+        "s:b1-maps-and-places-052",
+        "s:b1-maps-and-places-053"
+      ]
+    },
+    {
+      "id": "c:cross-the-street",
+      "level": "B1",
+      "topic": "places",
+      "tags": [
+        "task1",
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "cross the street",
+      "meaning": "to walk from one side of the street to the other",
+      "gap": "cross",
+      "accepted": [],
+      "wrongPartners": [
+        "pass away",
+        "jump",
+        "travel"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b1-maps-and-places-054",
+        "s:b1-maps-and-places-055"
+      ]
+    },
+    {
+      "id": "c:distance-between",
+      "level": "B1",
+      "topic": "places",
+      "tags": [
+        "task1"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "distance between",
+      "meaning": "how far one place is from another",
+      "gap": "between",
+      "accepted": [],
+      "wrongPartners": [
+        "from",
+        "of",
+        "with"
+      ],
+      "pattern": "noun+prep",
+      "examples": [
+        "s:b1-maps-and-places-066",
+        "s:b1-maps-and-places-067"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s:b1-maps-and-places-001",
+      "text": "She is a doctor.",
+      "grammar": "g:articles",
+      "uses": [
+        "g:articles"
+      ],
+      "blanks": [
+        {
+          "item": "g:articles",
+          "answer": "a",
+          "accepted": [],
+          "cue": "(a, an or the)",
+          "wrong": [
+            "an",
+            "some",
+            "any"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-002",
+      "text": "The sun is very hot today.",
+      "grammar": "g:articles",
+      "uses": [
+        "g:articles"
+      ],
+      "blanks": [
+        {
+          "item": "g:articles",
+          "answer": "The",
+          "accepted": [],
+          "cue": "(a, an or the)",
+          "wrong": [
+            "A",
+            "An",
+            "Some"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-003",
+      "text": "He ate an apple after lunch.",
+      "grammar": "g:articles",
+      "uses": [
+        "g:articles"
+      ],
+      "blanks": [
+        {
+          "item": "g:articles",
+          "answer": "an",
+          "accepted": [],
+          "cue": "(a, an or the)",
+          "wrong": [
+            "a",
+            "some",
+            "any"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-004",
+      "text": "My father is an engineer.",
+      "grammar": "g:articles",
+      "uses": [
+        "g:articles"
+      ],
+      "blanks": [
+        {
+          "item": "g:articles",
+          "answer": "an",
+          "accepted": [],
+          "cue": "(a, an or the)",
+          "wrong": [
+            "a",
+            "some",
+            "any"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-005",
+      "text": "We live near the sea.",
+      "grammar": "g:articles",
+      "uses": [
+        "g:articles"
+      ],
+      "blanks": [
+        {
+          "item": "g:articles",
+          "answer": "the",
+          "accepted": [],
+          "cue": "(a, an or the)",
+          "wrong": [
+            "a",
+            "an",
+            "some"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-006",
+      "text": "I waited for half an hour.",
+      "grammar": "g:articles",
+      "uses": [
+        "g:articles"
+      ],
+      "blanks": [
+        {
+          "item": "g:articles",
+          "answer": "an",
+          "accepted": [],
+          "cue": "(a, an or the)",
+          "wrong": [
+            "a",
+            "some",
+            "any"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-007",
+      "text": "The moon is bright tonight.",
+      "grammar": "g:articles",
+      "uses": [
+        "g:articles"
+      ],
+      "blanks": [
+        {
+          "item": "g:articles",
+          "answer": "The",
+          "accepted": [],
+          "cue": "(a, an or the)",
+          "wrong": [
+            "A",
+            "An",
+            "Some"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-008",
+      "text": "She has a new job.",
+      "grammar": "g:articles",
+      "uses": [
+        "g:articles"
+      ],
+      "blanks": [
+        {
+          "item": "g:articles",
+          "answer": "a",
+          "accepted": [],
+          "cue": "(a, an or the)",
+          "wrong": [
+            "an",
+            "some",
+            "any"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-009",
+      "text": "It is the best film of the year.",
+      "grammar": "g:articles",
+      "uses": [
+        "g:articles"
+      ],
+      "blanks": [
+        {
+          "item": "g:articles",
+          "answer": "the",
+          "accepted": [],
+          "cue": "(a, an or the)",
+          "wrong": [
+            "a",
+            "an",
+            "some"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-010",
+      "text": "I bought a shirt and a hat. The hat was cheap.",
+      "grammar": "g:articles",
+      "uses": [
+        "g:articles"
+      ],
+      "blanks": [
+        {
+          "item": "g:articles",
+          "answer": "The",
+          "accepted": [],
+          "cue": "(a, an or the)",
+          "wrong": [
+            "A",
+            "An",
+            "Some"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-011",
+      "text": "He plays the piano every evening.",
+      "grammar": "g:articles",
+      "uses": [
+        "g:articles"
+      ],
+      "blanks": [
+        {
+          "item": "g:articles",
+          "answer": "the",
+          "accepted": [],
+          "cue": "(a, an or the)",
+          "wrong": [
+            "an",
+            "some",
+            "any"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-012",
+      "text": "Dogs are friendly animals.",
+      "grammar": "g:articles",
+      "uses": [
+        "g:articles"
+      ],
+      "blanks": [
+        {
+          "item": "g:articles",
+          "answer": "Dogs",
+          "accepted": [],
+          "cue": "(dogs in general)",
+          "wrong": [
+            "The dog",
+            "A dog",
+            "Dog"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-013",
+      "text": "This is the first time I have seen snow.",
+      "grammar": "g:articles",
+      "uses": [
+        "g:articles"
+      ],
+      "blanks": [
+        {
+          "item": "g:articles",
+          "answer": "the",
+          "accepted": [],
+          "cue": "(a, an or the)",
+          "wrong": [
+            "a",
+            "an",
+            "some"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-014",
+      "text": "The hotel is in an excellent location.",
+      "grammar": "g:articles",
+      "uses": [
+        "g:articles",
+        "w:location:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:location:noun",
+          "answer": "location",
+          "accepted": [],
+          "cue": "(the place where something is)",
+          "wrong": [
+            "price",
+            "size",
+            "name"
+          ]
+        },
+        {
+          "item": "g:articles",
+          "answer": "an",
+          "accepted": [],
+          "cue": "(a, an or the)",
+          "wrong": [
+            "a",
+            "some",
+            "any"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-015",
+      "text": "This is a good location for a new school.",
+      "uses": [
+        "w:location:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:location:noun",
+          "answer": "location",
+          "accepted": [],
+          "cue": "(the place where something is)",
+          "wrong": [
+            "price",
+            "size",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-016",
+      "text": "This is the shortest route to the station.",
+      "grammar": "g:articles",
+      "uses": [
+        "g:articles",
+        "w:route:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:route:noun",
+          "answer": "route",
+          "accepted": [],
+          "cue": "(the way from place to place)",
+          "wrong": [
+            "street name",
+            "station",
+            "village"
+          ]
+        },
+        {
+          "item": "g:articles",
+          "answer": "the",
+          "accepted": [],
+          "cue": "(a, an or the)",
+          "wrong": [
+            "a",
+            "an",
+            "some"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-017",
+      "text": "We took a different route home.",
+      "uses": [
+        "w:route:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:route:noun",
+          "answer": "route",
+          "accepted": [],
+          "cue": "(the way from place to place)",
+          "wrong": [
+            "street name",
+            "station",
+            "village"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-018",
+      "text": "There is a path behind the house.",
+      "grammar": "g:articles",
+      "uses": [
+        "g:articles",
+        "w:path:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:path:noun",
+          "answer": "path",
+          "accepted": [],
+          "cue": "(a narrow way for walking)",
+          "wrong": [
+            "motorway",
+            "wall",
+            "roof"
+          ]
+        },
+        {
+          "item": "g:articles",
+          "answer": "a",
+          "accepted": [],
+          "cue": "(a, an or the)",
+          "wrong": [
+            "an",
+            "some",
+            "any"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-019",
+      "text": "The path goes through the forest.",
+      "uses": [
+        "w:path:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:path:noun",
+          "answer": "path",
+          "accepted": [],
+          "cue": "(a narrow way for walking)",
+          "wrong": [
+            "motorway",
+            "wall",
+            "roof"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-020",
+      "text": "The main entrance to the park is on this street.",
+      "grammar": "g:articles",
+      "uses": [
+        "g:articles",
+        "w:entrance:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:entrance:noun",
+          "answer": "entrance",
+          "accepted": [],
+          "cue": "(the way in)",
+          "wrong": [
+            "exit",
+            "corner",
+            "floor"
+          ]
+        },
+        {
+          "item": "g:articles",
+          "answer": "The",
+          "accepted": [],
+          "cue": "(a, an or the)",
+          "wrong": [
+            "An",
+            "Many",
+            "These"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-021",
+      "text": "Meet me at the entrance of the museum.",
+      "uses": [
+        "w:entrance:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:entrance:noun",
+          "answer": "entrance",
+          "accepted": [],
+          "cue": "(the way in)",
+          "wrong": [
+            "exit",
+            "corner",
+            "floor"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-022",
+      "text": "There is an old church nearby.",
+      "grammar": "g:articles",
+      "uses": [
+        "g:articles",
+        "w:nearby:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:nearby:adverb",
+          "answer": "nearby",
+          "accepted": [],
+          "cue": "(not far away)",
+          "wrong": [
+            "abroad",
+            "upstairs",
+            "early"
+          ]
+        },
+        {
+          "item": "g:articles",
+          "answer": "an",
+          "accepted": [],
+          "cue": "(a, an or the)",
+          "wrong": [
+            "a",
+            "some",
+            "any"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-023",
+      "text": "We live nearby, so we can walk.",
+      "uses": [
+        "w:nearby:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:nearby:adverb",
+          "answer": "nearby",
+          "accepted": [],
+          "cue": "(not far away)",
+          "wrong": [
+            "abroad",
+            "upstairs",
+            "early"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-024",
+      "text": "The school is located in the north of the town.",
+      "uses": [
+        "c:located-in"
+      ],
+      "blanks": [
+        {
+          "item": "c:located-in",
+          "answer": "in",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "to",
+            "for",
+            "into"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-025",
+      "text": "The office is located in the centre of the city.",
+      "grammar": "g:articles",
+      "uses": [
+        "g:articles",
+        "c:located-in"
+      ],
+      "blanks": [
+        {
+          "item": "c:located-in",
+          "answer": "in",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "to",
+            "for",
+            "into"
+          ]
+        },
+        {
+          "item": "g:articles",
+          "answer": "the",
+          "accepted": [],
+          "cue": "(a, an or the)",
+          "wrong": [
+            "a",
+            "an",
+            "some"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-026",
+      "text": "The main road goes along the river.",
+      "uses": [
+        "c:main-road"
+      ],
+      "blanks": [
+        {
+          "item": "c:main-road",
+          "answer": "main",
+          "accepted": [],
+          "cue": "(most important)",
+          "wrong": [
+            "head",
+            "large",
+            "first"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-027",
+      "text": "There is a main road next to our school.",
+      "grammar": "g:articles",
+      "uses": [
+        "g:articles",
+        "c:main-road"
+      ],
+      "blanks": [
+        {
+          "item": "c:main-road",
+          "answer": "main",
+          "accepted": [],
+          "cue": "(most important)",
+          "wrong": [
+            "head",
+            "large",
+            "first"
+          ]
+        },
+        {
+          "item": "g:articles",
+          "answer": "a",
+          "accepted": [],
+          "cue": "(a, an or the)",
+          "wrong": [
+            "an",
+            "some",
+            "any"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-028",
+      "text": "We drove along the coast to Spain.",
+      "grammar": "g:articles",
+      "uses": [
+        "g:articles",
+        "w:coast:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:coast:noun",
+          "answer": "coast",
+          "accepted": [],
+          "cue": "(land next to the sea)",
+          "wrong": [
+            "mountain",
+            "lake",
+            "desert"
+          ]
+        },
+        {
+          "item": "g:articles",
+          "answer": "the",
+          "accepted": [],
+          "cue": "(a, an or the)",
+          "wrong": [
+            "an",
+            "some",
+            "any"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-029",
+      "text": "There are many hotels on the coast.",
+      "uses": [
+        "w:coast:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:coast:noun",
+          "answer": "coast",
+          "accepted": [],
+          "cue": "(land next to the sea)",
+          "wrong": [
+            "mountain",
+            "lake",
+            "desert"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-030",
+      "text": "The house is surrounded by an orange wall.",
+      "grammar": "g:articles",
+      "uses": [
+        "g:articles",
+        "w:surround:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:surround:verb",
+          "answer": "surrounded",
+          "accepted": [],
+          "cue": "(be all around)",
+          "wrong": [
+            "crossed",
+            "opened",
+            "followed"
+          ]
+        },
+        {
+          "item": "g:articles",
+          "answer": "an",
+          "accepted": [],
+          "cue": "(a, an or the)",
+          "wrong": [
+            "a",
+            "some",
+            "any"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-031",
+      "text": "High mountains surround the village.",
+      "uses": [
+        "w:village:noun",
+        "w:surround:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:surround:verb",
+          "answer": "surround",
+          "accepted": [],
+          "cue": "(be all around)",
+          "wrong": [
+            "cross",
+            "open",
+            "follow"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-032",
+      "text": "The town expanded after the new station opened.",
+      "grammar": "g:articles",
+      "uses": [
+        "g:articles",
+        "w:expand:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:expand:verb",
+          "answer": "expanded",
+          "accepted": [],
+          "cue": "(get bigger)",
+          "wrong": [
+            "closed",
+            "moved",
+            "shrank"
+          ]
+        },
+        {
+          "item": "g:articles",
+          "answer": "the",
+          "accepted": [],
+          "cue": "(a, an or the)",
+          "wrong": [
+            "a",
+            "an",
+            "any"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-033",
+      "text": "The company wants to expand its offices.",
+      "uses": [
+        "w:expand:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:expand:verb",
+          "answer": "expand",
+          "accepted": [],
+          "cue": "(get bigger)",
+          "wrong": [
+            "close",
+            "move",
+            "shrink"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-034",
+      "text": "They constructed an airport outside the city.",
+      "grammar": "g:articles",
+      "uses": [
+        "g:articles",
+        "w:construct:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:construct:verb",
+          "answer": "constructed",
+          "accepted": [],
+          "cue": "(build)",
+          "wrong": [
+            "crossed",
+            "visited",
+            "destroyed"
+          ]
+        },
+        {
+          "item": "g:articles",
+          "answer": "an",
+          "accepted": [],
+          "cue": "(a, an or the)",
+          "wrong": [
+            "a",
+            "some",
+            "any"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-035",
+      "text": "The city will construct a new bridge.",
+      "uses": [
+        "w:construct:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:construct:verb",
+          "answer": "construct",
+          "accepted": [],
+          "cue": "(build)",
+          "wrong": [
+            "cross",
+            "visit",
+            "destroy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-036",
+      "text": "It is a quiet residential street.",
+      "grammar": "g:articles",
+      "uses": [
+        "g:articles",
+        "w:residential:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:residential:adjective",
+          "answer": "residential",
+          "accepted": [],
+          "cue": "(with houses)",
+          "wrong": [
+            "industrial",
+            "empty",
+            "rural"
+          ]
+        },
+        {
+          "item": "g:articles",
+          "answer": "a",
+          "accepted": [],
+          "cue": "(a, an or the)",
+          "wrong": [
+            "an",
+            "some",
+            "any"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-037",
+      "text": "The residential area is south of the river.",
+      "uses": [
+        "w:area:noun",
+        "w:residential:adjective",
+        "c:residential-area"
+      ],
+      "blanks": [
+        {
+          "item": "w:residential:adjective",
+          "answer": "residential",
+          "accepted": [],
+          "cue": "(with houses)",
+          "wrong": [
+            "industrial",
+            "empty",
+            "rural"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-038",
+      "text": "There are two schools in this residential area.",
+      "uses": [
+        "w:area:noun",
+        "w:residential:adjective",
+        "c:residential-area"
+      ],
+      "blanks": [
+        {
+          "item": "c:residential-area",
+          "answer": "residential",
+          "accepted": [
+            "housing"
+          ],
+          "cue": "(with houses)",
+          "wrong": [
+            "living",
+            "home",
+            "private"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-039",
+      "text": "The new residential area is near the lake.",
+      "grammar": "g:articles",
+      "uses": [
+        "g:articles",
+        "w:area:noun",
+        "w:residential:adjective",
+        "c:residential-area"
+      ],
+      "blanks": [
+        {
+          "item": "c:residential-area",
+          "answer": "residential",
+          "accepted": [
+            "housing"
+          ],
+          "cue": "(with houses)",
+          "wrong": [
+            "living",
+            "home",
+            "private"
+          ]
+        },
+        {
+          "item": "g:articles",
+          "answer": "The",
+          "accepted": [],
+          "cue": "(a, an or the)",
+          "wrong": [
+            "An",
+            "Many",
+            "These"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-040",
+      "text": "The town looks completely different now.",
+      "uses": [
+        "c:completely-different"
+      ],
+      "blanks": [
+        {
+          "item": "c:completely-different",
+          "answer": "completely",
+          "accepted": [
+            "totally",
+            "entirely",
+            "very"
+          ],
+          "cue": "(in every way)",
+          "wrong": [
+            "strongly",
+            "highly",
+            "widely"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-041",
+      "text": "The second map shows a completely different town.",
+      "grammar": "g:articles",
+      "uses": [
+        "g:articles",
+        "c:completely-different"
+      ],
+      "blanks": [
+        {
+          "item": "c:completely-different",
+          "answer": "completely",
+          "accepted": [
+            "totally",
+            "entirely",
+            "very"
+          ],
+          "cue": "(in every way)",
+          "wrong": [
+            "strongly",
+            "highly",
+            "widely"
+          ]
+        },
+        {
+          "item": "g:articles",
+          "answer": "a",
+          "accepted": [],
+          "cue": "(a, an or the)",
+          "wrong": [
+            "an",
+            "some",
+            "any"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-042",
+      "text": "This was an industrial town 50 years ago.",
+      "grammar": "g:articles",
+      "uses": [
+        "g:articles",
+        "w:industrial:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:industrial:adjective",
+          "answer": "industrial",
+          "accepted": [],
+          "cue": "(with factories)",
+          "wrong": [
+            "residential",
+            "quiet",
+            "natural"
+          ]
+        },
+        {
+          "item": "g:articles",
+          "answer": "an",
+          "accepted": [],
+          "cue": "(a, an or the)",
+          "wrong": [
+            "a",
+            "some",
+            "many"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-043",
+      "text": "The industrial area is next to the port.",
+      "uses": [
+        "w:area:noun",
+        "w:industrial:adjective",
+        "w:port:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:industrial:adjective",
+          "answer": "industrial",
+          "accepted": [],
+          "cue": "(with factories)",
+          "wrong": [
+            "residential",
+            "quiet",
+            "natural"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-044",
+      "text": "The ship left the port at night.",
+      "grammar": "g:articles",
+      "uses": [
+        "g:articles",
+        "w:port:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:port:noun",
+          "answer": "port",
+          "accepted": [],
+          "cue": "(a place for ships)",
+          "wrong": [
+            "airport",
+            "station",
+            "farm"
+          ]
+        },
+        {
+          "item": "g:articles",
+          "answer": "The",
+          "accepted": [],
+          "cue": "(a, an or the)",
+          "wrong": [
+            "A few",
+            "An",
+            "Any"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-045",
+      "text": "Fish is sold every morning at the port.",
+      "uses": [
+        "w:port:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:port:noun",
+          "answer": "port",
+          "accepted": [],
+          "cue": "(a place for ships)",
+          "wrong": [
+            "airport",
+            "station",
+            "farm"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-046",
+      "text": "The river is the northern boundary of the town.",
+      "grammar": "g:articles",
+      "uses": [
+        "g:articles",
+        "w:boundary:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:boundary:noun",
+          "answer": "boundary",
+          "accepted": [],
+          "cue": "(the line where an area ends)",
+          "wrong": [
+            "centre",
+            "entrance",
+            "road"
+          ]
+        },
+        {
+          "item": "g:articles",
+          "answer": "the",
+          "accepted": [],
+          "cue": "(a, an or the)",
+          "wrong": [
+            "an",
+            "some",
+            "any"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-047",
+      "text": "There is a fence on the boundary of the farm.",
+      "uses": [
+        "w:boundary:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:boundary:noun",
+          "answer": "boundary",
+          "accepted": [],
+          "cue": "(the line where an area ends)",
+          "wrong": [
+            "centre",
+            "entrance",
+            "road"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-048",
+      "text": "The library is situated on the left of the school.",
+      "grammar": "g:articles",
+      "uses": [
+        "g:articles",
+        "w:situated:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:situated:adjective",
+          "answer": "situated",
+          "accepted": [],
+          "cue": "(in a place)",
+          "wrong": [
+            "built",
+            "open",
+            "painted"
+          ]
+        },
+        {
+          "item": "g:articles",
+          "answer": "the",
+          "accepted": [],
+          "cue": "(a, an or the)",
+          "wrong": [
+            "a",
+            "an",
+            "some"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-049",
+      "text": "Our hotel is situated near the lake.",
+      "uses": [
+        "w:situated:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:situated:adjective",
+          "answer": "situated",
+          "accepted": [],
+          "cue": "(in a place)",
+          "wrong": [
+            "built",
+            "open",
+            "painted"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-050",
+      "text": "They live in a small town in southern Italy.",
+      "grammar": "g:articles",
+      "uses": [
+        "g:articles",
+        "w:southern:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:southern:adjective",
+          "answer": "southern",
+          "accepted": [],
+          "cue": "(in the south)",
+          "wrong": [
+            "central",
+            "northern",
+            "tall"
+          ]
+        },
+        {
+          "item": "g:articles",
+          "answer": "a",
+          "accepted": [],
+          "cue": "(a, an or the)",
+          "wrong": [
+            "an",
+            "some",
+            "any"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-051",
+      "text": "The southern part of the island is warmer.",
+      "uses": [
+        "w:southern:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:southern:adjective",
+          "answer": "southern",
+          "accepted": [],
+          "cue": "(in the south)",
+          "wrong": [
+            "central",
+            "northern",
+            "tall"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-052",
+      "text": "The bank is on the opposite side of the street.",
+      "uses": [
+        "c:opposite-side"
+      ],
+      "blanks": [
+        {
+          "item": "c:opposite-side",
+          "answer": "opposite",
+          "accepted": [
+            "other"
+          ],
+          "cue": "(facing, across from here)",
+          "wrong": [
+            "against",
+            "front",
+            "second"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-053",
+      "text": "He lives on the opposite side of the river.",
+      "grammar": "g:articles",
+      "uses": [
+        "g:articles",
+        "c:opposite-side"
+      ],
+      "blanks": [
+        {
+          "item": "c:opposite-side",
+          "answer": "opposite",
+          "accepted": [
+            "other"
+          ],
+          "cue": "(facing, across from here)",
+          "wrong": [
+            "against",
+            "front",
+            "second"
+          ]
+        },
+        {
+          "item": "g:articles",
+          "answer": "the",
+          "accepted": [],
+          "cue": "(a, an or the)",
+          "wrong": [
+            "a",
+            "an",
+            "some"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-054",
+      "text": "Look both ways before you cross the street.",
+      "uses": [
+        "c:cross-the-street"
+      ],
+      "blanks": [
+        {
+          "item": "c:cross-the-street",
+          "answer": "cross",
+          "accepted": [],
+          "cue": "(go to the other side)",
+          "wrong": [
+            "pass away",
+            "jump",
+            "travel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-055",
+      "text": "An old man was crossing the street.",
+      "grammar": "g:articles",
+      "uses": [
+        "g:articles",
+        "c:cross-the-street"
+      ],
+      "blanks": [
+        {
+          "item": "c:cross-the-street",
+          "answer": "crossing",
+          "accepted": [],
+          "cue": "(go to the other side)",
+          "wrong": [
+            "passing away",
+            "jumping",
+            "travelling"
+          ]
+        },
+        {
+          "item": "g:articles",
+          "answer": "An",
+          "accepted": [],
+          "cue": "(a, an or the)",
+          "wrong": [
+            "A",
+            "The most",
+            "Any"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-056",
+      "text": "There is a monument in the middle of the square.",
+      "grammar": "g:articles",
+      "uses": [
+        "g:articles",
+        "w:monument:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:monument:noun",
+          "answer": "monument",
+          "accepted": [],
+          "cue": "(built to remember someone)",
+          "wrong": [
+            "shop",
+            "bridge",
+            "garden"
+          ]
+        },
+        {
+          "item": "g:articles",
+          "answer": "a",
+          "accepted": [],
+          "cue": "(a, an or the)",
+          "wrong": [
+            "an",
+            "some",
+            "any"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-057",
+      "text": "Tourists take photos of the monument.",
+      "uses": [
+        "w:monument:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:monument:noun",
+          "answer": "monument",
+          "accepted": [],
+          "cue": "(built to remember someone)",
+          "wrong": [
+            "shop",
+            "bridge",
+            "garden"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-058",
+      "text": "Turn left at the second roundabout.",
+      "grammar": "g:articles",
+      "uses": [
+        "g:articles",
+        "w:roundabout:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:roundabout:noun",
+          "answer": "roundabout",
+          "accepted": [],
+          "cue": "(cars go around it in a circle)",
+          "wrong": [
+            "bridge",
+            "car park",
+            "pavement"
+          ]
+        },
+        {
+          "item": "g:articles",
+          "answer": "the",
+          "accepted": [],
+          "cue": "(a, an or the)",
+          "wrong": [
+            "an",
+            "some",
+            "any"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-059",
+      "text": "The accident happened on a busy roundabout.",
+      "uses": [
+        "w:roundabout:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:roundabout:noun",
+          "answer": "roundabout",
+          "accepted": [],
+          "cue": "(cars go around it in a circle)",
+          "wrong": [
+            "bridge",
+            "car park",
+            "pavement"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-060",
+      "text": "The commercial centre of the city is full of banks.",
+      "grammar": "g:articles",
+      "uses": [
+        "g:articles",
+        "w:commercial:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:commercial:adjective",
+          "answer": "commercial",
+          "accepted": [],
+          "cue": "(about shops and business)",
+          "wrong": [
+            "private",
+            "religious",
+            "wild"
+          ]
+        },
+        {
+          "item": "g:articles",
+          "answer": "The",
+          "accepted": [],
+          "cue": "(a, an or the)",
+          "wrong": [
+            "A",
+            "An",
+            "Some"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-061",
+      "text": "This is a commercial street with a lot of shops.",
+      "uses": [
+        "w:commercial:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:commercial:adjective",
+          "answer": "commercial",
+          "accepted": [],
+          "cue": "(about shops and business)",
+          "wrong": [
+            "private",
+            "religious",
+            "wild"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-062",
+      "text": "This is a car-free zone.",
+      "grammar": "g:articles",
+      "uses": [
+        "g:articles",
+        "w:zone:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:zone:noun",
+          "answer": "zone",
+          "accepted": [],
+          "cue": "(an area for one special use)",
+          "wrong": [
+            "building",
+            "road",
+            "wall"
+          ]
+        },
+        {
+          "item": "g:articles",
+          "answer": "a",
+          "accepted": [],
+          "cue": "(a, an or the)",
+          "wrong": [
+            "an",
+            "some",
+            "any"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-063",
+      "text": "You cannot park in this zone.",
+      "uses": [
+        "w:zone:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:zone:noun",
+          "answer": "zone",
+          "accepted": [],
+          "cue": "(an area for one special use)",
+          "wrong": [
+            "building",
+            "road",
+            "wall"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-064",
+      "text": "We talked for an hour but went round in circles.",
+      "grammar": "g:articles",
+      "uses": [
+        "g:articles",
+        "w:go-round-in-circles:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:go-round-in-circles:phrase",
+          "answer": "went round in circles",
+          "accepted": [],
+          "cue": "(make no progress)",
+          "wrong": [
+            "saved time",
+            "went straight ahead",
+            "found the answer"
+          ]
+        },
+        {
+          "item": "g:articles",
+          "answer": "an",
+          "accepted": [],
+          "cue": "(a, an or the)",
+          "wrong": [
+            "a",
+            "some",
+            "any"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-065",
+      "text": "Without a plan, we will go round in circles.",
+      "uses": [
+        "w:go-round-in-circles:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:go-round-in-circles:phrase",
+          "answer": "go round in circles",
+          "accepted": [],
+          "cue": "(make no progress)",
+          "wrong": [
+            "save time",
+            "go straight ahead",
+            "find the answer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-066",
+      "text": "The distance between the two towns is ten miles.",
+      "uses": [
+        "c:distance-between"
+      ],
+      "blanks": [
+        {
+          "item": "c:distance-between",
+          "answer": "between",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "from",
+            "of",
+            "with"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-maps-and-places-067",
+      "text": "The distance between the school and the park is short.",
+      "grammar": "g:articles",
+      "uses": [
+        "g:articles",
+        "c:distance-between"
+      ],
+      "blanks": [
+        {
+          "item": "c:distance-between",
+          "answer": "between",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "from",
+            "of",
+            "with"
+          ]
+        },
+        {
+          "item": "g:articles",
+          "answer": "The",
+          "accepted": [],
+          "cue": "(a, an or the)",
+          "wrong": [
+            "A",
+            "An",
+            "Some"
+          ]
+        }
+      ]
+    }
+  ]
+}

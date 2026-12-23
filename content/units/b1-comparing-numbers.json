@@ -1,0 +1,2914 @@
+{
+  "unit": {
+    "id": "b1-comparing-numbers",
+    "title": "Comparing numbers",
+    "level": "B1",
+    "order": 11,
+    "topic": "data",
+    "grammar": "g:comparatives-and-superlatives",
+    "lessons": [
+      {
+        "id": "b1-comparing-numbers-l1",
+        "newItems": [
+          "g:comparatives-and-superlatives"
+        ],
+        "sentences": [
+          "s:b1-comparing-numbers-001",
+          "s:b1-comparing-numbers-002",
+          "s:b1-comparing-numbers-003",
+          "s:b1-comparing-numbers-004",
+          "s:b1-comparing-numbers-005",
+          "s:b1-comparing-numbers-006",
+          "s:b1-comparing-numbers-007",
+          "s:b1-comparing-numbers-008",
+          "s:b1-comparing-numbers-009",
+          "s:b1-comparing-numbers-010",
+          "s:b1-comparing-numbers-011",
+          "s:b1-comparing-numbers-012",
+          "s:b1-comparing-numbers-013"
+        ]
+      },
+      {
+        "id": "b1-comparing-numbers-l2",
+        "newItems": [
+          "w:percentage:noun",
+          "w:figure:noun",
+          "w:average:adjective",
+          "w:compare:verb",
+          "w:similar:adjective",
+          "c:reach-a-peak",
+          "c:the-number-of"
+        ],
+        "sentences": [
+          "s:b1-comparing-numbers-014",
+          "s:b1-comparing-numbers-015",
+          "s:b1-comparing-numbers-016",
+          "s:b1-comparing-numbers-017",
+          "s:b1-comparing-numbers-018",
+          "s:b1-comparing-numbers-019",
+          "s:b1-comparing-numbers-020",
+          "s:b1-comparing-numbers-021",
+          "s:b1-comparing-numbers-022",
+          "s:b1-comparing-numbers-023",
+          "s:b1-comparing-numbers-024",
+          "s:b1-comparing-numbers-025",
+          "s:b1-comparing-numbers-026",
+          "s:b1-comparing-numbers-027"
+        ]
+      },
+      {
+        "id": "b1-comparing-numbers-l3",
+        "newItems": [
+          "w:increase:verb",
+          "w:decrease:verb",
+          "w:slightly:adverb",
+          "w:rapidly:adverb",
+          "w:remain:verb",
+          "c:increase-significantly",
+          "c:a-large-proportion"
+        ],
+        "sentences": [
+          "s:b1-comparing-numbers-028",
+          "s:b1-comparing-numbers-029",
+          "s:b1-comparing-numbers-030",
+          "s:b1-comparing-numbers-031",
+          "s:b1-comparing-numbers-032",
+          "s:b1-comparing-numbers-033",
+          "s:b1-comparing-numbers-034",
+          "s:b1-comparing-numbers-035",
+          "s:b1-comparing-numbers-036",
+          "s:b1-comparing-numbers-037",
+          "s:b1-comparing-numbers-038",
+          "s:b1-comparing-numbers-039",
+          "s:b1-comparing-numbers-040",
+          "s:b1-comparing-numbers-041"
+        ]
+      },
+      {
+        "id": "b1-comparing-numbers-l4",
+        "newItems": [
+          "w:double:verb",
+          "w:majority:noun",
+          "w:approximately:adverb",
+          "w:overall:adverb",
+          "w:trend:noun",
+          "c:show-a-trend",
+          "c:remain-stable"
+        ],
+        "sentences": [
+          "s:b1-comparing-numbers-042",
+          "s:b1-comparing-numbers-043",
+          "s:b1-comparing-numbers-044",
+          "s:b1-comparing-numbers-045",
+          "s:b1-comparing-numbers-046",
+          "s:b1-comparing-numbers-047",
+          "s:b1-comparing-numbers-048",
+          "s:b1-comparing-numbers-049",
+          "s:b1-comparing-numbers-050",
+          "s:b1-comparing-numbers-051",
+          "s:b1-comparing-numbers-052",
+          "s:b1-comparing-numbers-053",
+          "s:b1-comparing-numbers-054",
+          "s:b1-comparing-numbers-055"
+        ]
+      },
+      {
+        "id": "b1-comparing-numbers-l5",
+        "newItems": [
+          "w:peak:noun",
+          "w:category:noun",
+          "w:minority:noun",
+          "w:in-contrast:phrase",
+          "w:win-hands-down:phrase",
+          "c:significantly-higher"
+        ],
+        "sentences": [
+          "s:b1-comparing-numbers-056",
+          "s:b1-comparing-numbers-057",
+          "s:b1-comparing-numbers-058",
+          "s:b1-comparing-numbers-059",
+          "s:b1-comparing-numbers-060",
+          "s:b1-comparing-numbers-061",
+          "s:b1-comparing-numbers-062",
+          "s:b1-comparing-numbers-063",
+          "s:b1-comparing-numbers-064",
+          "s:b1-comparing-numbers-065",
+          "s:b1-comparing-numbers-066",
+          "s:b1-comparing-numbers-067"
+        ]
+      },
+      {
+        "id": "b1-comparing-numbers-l6",
+        "newItems": [],
+        "sentences": [
+          "s:b1-comparing-numbers-014",
+          "s:b1-comparing-numbers-018",
+          "s:b1-comparing-numbers-025",
+          "s:b1-comparing-numbers-030",
+          "s:b1-comparing-numbers-036",
+          "s:b1-comparing-numbers-042",
+          "s:b1-comparing-numbers-048",
+          "s:b1-comparing-numbers-055",
+          "s:b1-comparing-numbers-060",
+          "s:b1-shopping-and-spending-062",
+          "s:b1-maps-and-places-025",
+          "s:b1-school-and-study-039"
+        ]
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g:comparatives-and-superlatives",
+      "level": "B1",
+      "topic": "data",
+      "tags": [
+        "task1",
+        "task2",
+        "speaking"
+      ],
+      "source": "Grammar list in the PRD; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "grammar",
+      "title": "Comparatives, superlatives and as … as",
+      "rule": "Use -er or more to compare two things, the -est or the most for one in a group, and as … as when two things are equal.",
+      "form": "-er/more + than; the -est/the most; as + adjective + as",
+      "area": "comparing",
+      "mistake": {
+        "wrong": "The red line is more higher than the blue line.",
+        "right": "The red line is higher than the blue line.",
+        "why": "Short adjectives take -er alone, never “more” as well."
+      },
+      "examples": [
+        "s:b1-comparing-numbers-001",
+        "s:b1-comparing-numbers-002",
+        "s:b1-comparing-numbers-003"
+      ],
+      "practice": [
+        "s:b1-comparing-numbers-004",
+        "s:b1-comparing-numbers-005",
+        "s:b1-comparing-numbers-006",
+        "s:b1-comparing-numbers-007",
+        "s:b1-comparing-numbers-008",
+        "s:b1-comparing-numbers-009",
+        "s:b1-comparing-numbers-010",
+        "s:b1-comparing-numbers-011",
+        "s:b1-comparing-numbers-012",
+        "s:b1-comparing-numbers-013",
+        "s:b1-comparing-numbers-014",
+        "s:b1-comparing-numbers-016",
+        "s:b1-comparing-numbers-018",
+        "s:b1-comparing-numbers-020",
+        "s:b1-comparing-numbers-022",
+        "s:b1-comparing-numbers-025",
+        "s:b1-comparing-numbers-027",
+        "s:b1-comparing-numbers-028",
+        "s:b1-comparing-numbers-030",
+        "s:b1-comparing-numbers-032",
+        "s:b1-comparing-numbers-034",
+        "s:b1-comparing-numbers-036",
+        "s:b1-comparing-numbers-039",
+        "s:b1-comparing-numbers-041",
+        "s:b1-comparing-numbers-042",
+        "s:b1-comparing-numbers-044",
+        "s:b1-comparing-numbers-046",
+        "s:b1-comparing-numbers-048",
+        "s:b1-comparing-numbers-050",
+        "s:b1-comparing-numbers-053",
+        "s:b1-comparing-numbers-055",
+        "s:b1-comparing-numbers-056",
+        "s:b1-comparing-numbers-058",
+        "s:b1-comparing-numbers-060",
+        "s:b1-comparing-numbers-062",
+        "s:b1-comparing-numbers-064",
+        "s:b1-comparing-numbers-067"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "id": "w:percentage:noun",
+      "level": "B1",
+      "topic": "data",
+      "tags": [
+        "task1"
+      ],
+      "source": "Academic collocation.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "percentage",
+      "type": "noun",
+      "meaning": "an amount shown as a part of 100",
+      "spellings": [
+        "percentage"
+      ],
+      "synonyms": [
+        {
+          "text": "per cent"
+        },
+        {
+          "text": "proportion"
+        }
+      ],
+      "family": [
+        "per cent"
+      ],
+      "examples": [
+        "s:b1-comparing-numbers-014",
+        "s:b1-comparing-numbers-015"
+      ]
+    },
+    {
+      "id": "w:figure:noun",
+      "level": "B1",
+      "topic": "data",
+      "tags": [
+        "task1",
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "figure",
+      "type": "noun",
+      "meaning": "a number that shows an amount",
+      "spellings": [
+        "figure"
+      ],
+      "synonyms": [
+        {
+          "text": "number"
+        },
+        {
+          "text": "statistic"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-comparing-numbers-016",
+        "s:b1-comparing-numbers-017"
+      ]
+    },
+    {
+      "id": "w:average:adjective",
+      "level": "B1",
+      "topic": "data",
+      "tags": [
+        "task1",
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Collocation.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "average",
+      "type": "adjective",
+      "meaning": "worked out by adding numbers together and dividing the total",
+      "spellings": [
+        "average"
+      ],
+      "synonyms": [
+        {
+          "text": "mean"
+        },
+        {
+          "text": "typical",
+          "note": "usual for a group"
+        }
+      ],
+      "family": [
+        "average (noun)"
+      ],
+      "examples": [
+        "s:b1-comparing-numbers-018",
+        "s:b1-comparing-numbers-019"
+      ]
+    },
+    {
+      "id": "w:compare:verb",
+      "level": "B1",
+      "topic": "data",
+      "tags": [
+        "task1",
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, Linking words for IELTS.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "compare",
+      "type": "verb",
+      "meaning": "to look at how two things are the same or different",
+      "verb": {
+        "v1": "compare",
+        "v2": [
+          "compared"
+        ],
+        "v3": [
+          "compared"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "compare"
+      ],
+      "synonyms": [
+        {
+          "text": "contrast",
+          "note": "look only at the differences"
+        }
+      ],
+      "family": [
+        "comparison",
+        "comparable"
+      ],
+      "examples": [
+        "s:b1-comparing-numbers-020",
+        "s:b1-comparing-numbers-021"
+      ]
+    },
+    {
+      "id": "w:similar:adjective",
+      "level": "B1",
+      "topic": "data",
+      "tags": [
+        "task1",
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, Linking words for IELTS.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "similar",
+      "type": "adjective",
+      "meaning": "almost the same",
+      "spellings": [
+        "similar"
+      ],
+      "synonyms": [
+        {
+          "text": "alike"
+        },
+        {
+          "text": "close"
+        }
+      ],
+      "family": [
+        "similarity",
+        "similarly"
+      ],
+      "examples": [
+        "s:b1-comparing-numbers-022",
+        "s:b1-comparing-numbers-023"
+      ]
+    },
+    {
+      "id": "w:increase:verb",
+      "level": "B1",
+      "topic": "data",
+      "tags": [
+        "task1",
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, Linking words for IELTS.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "increase",
+      "type": "verb",
+      "meaning": "to become more, or to make something more",
+      "verb": {
+        "v1": "increase",
+        "v2": [
+          "increased"
+        ],
+        "v3": [
+          "increased"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "increase"
+      ],
+      "synonyms": [
+        {
+          "text": "go up"
+        },
+        {
+          "text": "rise"
+        },
+        {
+          "text": "grow"
+        }
+      ],
+      "family": [
+        "increase (noun)",
+        "increasingly"
+      ],
+      "examples": [
+        "s:b1-comparing-numbers-028",
+        "s:b1-comparing-numbers-029"
+      ]
+    },
+    {
+      "id": "w:decrease:verb",
+      "level": "B1",
+      "topic": "data",
+      "tags": [
+        "task1"
+      ],
+      "source": "Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "decrease",
+      "type": "verb",
+      "meaning": "to become less, or to make something less",
+      "verb": {
+        "v1": "decrease",
+        "v2": [
+          "decreased"
+        ],
+        "v3": [
+          "decreased"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "decrease"
+      ],
+      "synonyms": [
+        {
+          "text": "go down"
+        },
+        {
+          "text": "fall"
+        },
+        {
+          "text": "drop"
+        }
+      ],
+      "family": [
+        "decrease (noun)"
+      ],
+      "examples": [
+        "s:b1-comparing-numbers-030",
+        "s:b1-comparing-numbers-031"
+      ]
+    },
+    {
+      "id": "w:slightly:adverb",
+      "level": "B1",
+      "topic": "data",
+      "tags": [
+        "task1",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Linking words for IELTS.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "slightly",
+      "type": "adverb",
+      "meaning": "a little",
+      "spellings": [
+        "slightly"
+      ],
+      "synonyms": [
+        {
+          "text": "a little"
+        },
+        {
+          "text": "a bit",
+          "note": "less formal"
+        }
+      ],
+      "family": [
+        "slight"
+      ],
+      "examples": [
+        "s:b1-comparing-numbers-032",
+        "s:b1-comparing-numbers-033"
+      ]
+    },
+    {
+      "id": "w:rapidly:adverb",
+      "level": "B1",
+      "topic": "data",
+      "tags": [
+        "task1"
+      ],
+      "source": "Academic collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "rapidly",
+      "type": "adverb",
+      "meaning": "very quickly",
+      "spellings": [
+        "rapidly"
+      ],
+      "synonyms": [
+        {
+          "text": "quickly"
+        },
+        {
+          "text": "fast"
+        }
+      ],
+      "family": [
+        "rapid"
+      ],
+      "examples": [
+        "s:b1-comparing-numbers-034",
+        "s:b1-comparing-numbers-035"
+      ]
+    },
+    {
+      "id": "w:remain:verb",
+      "level": "B1",
+      "topic": "data",
+      "tags": [
+        "task1"
+      ],
+      "source": "Academic collocation.pdf, Collocation.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "remain",
+      "type": "verb",
+      "meaning": "to stay the same",
+      "verb": {
+        "v1": "remain",
+        "v2": [
+          "remained"
+        ],
+        "v3": [
+          "remained"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "remain"
+      ],
+      "synonyms": [
+        {
+          "text": "stay"
+        },
+        {
+          "text": "continue to be"
+        }
+      ],
+      "family": [
+        "remaining",
+        "remainder"
+      ],
+      "examples": [
+        "s:b1-comparing-numbers-036",
+        "s:b1-comparing-numbers-037"
+      ]
+    },
+    {
+      "id": "w:double:verb",
+      "level": "B1",
+      "topic": "data",
+      "tags": [
+        "task1"
+      ],
+      "source": "Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "double",
+      "type": "verb",
+      "meaning": "to become twice as big",
+      "verb": {
+        "v1": "double",
+        "v2": [
+          "doubled"
+        ],
+        "v3": [
+          "doubled"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "double"
+      ],
+      "synonyms": [
+        {
+          "text": "increase twofold"
+        },
+        {
+          "text": "grow by 100 per cent"
+        }
+      ],
+      "family": [
+        "double (adjective)"
+      ],
+      "examples": [
+        "s:b1-comparing-numbers-042",
+        "s:b1-comparing-numbers-043"
+      ]
+    },
+    {
+      "id": "w:majority:noun",
+      "level": "B1",
+      "topic": "data",
+      "tags": [
+        "task1",
+        "task2"
+      ],
+      "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "majority",
+      "type": "noun",
+      "meaning": "more than half of a group",
+      "spellings": [
+        "majority"
+      ],
+      "synonyms": [
+        {
+          "text": "most"
+        },
+        {
+          "text": "more than half"
+        }
+      ],
+      "family": [
+        "major"
+      ],
+      "examples": [
+        "s:b1-comparing-numbers-044",
+        "s:b1-comparing-numbers-045"
+      ]
+    },
+    {
+      "id": "w:approximately:adverb",
+      "level": "B1",
+      "topic": "data",
+      "tags": [
+        "task1",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "approximately",
+      "type": "adverb",
+      "meaning": "a little more or less than a number",
+      "spellings": [
+        "approximately"
+      ],
+      "synonyms": [
+        {
+          "text": "about"
+        },
+        {
+          "text": "around"
+        },
+        {
+          "text": "roughly"
+        }
+      ],
+      "family": [
+        "approximate"
+      ],
+      "examples": [
+        "s:b1-comparing-numbers-046",
+        "s:b1-comparing-numbers-047"
+      ]
+    },
+    {
+      "id": "w:overall:adverb",
+      "level": "B1",
+      "topic": "data",
+      "tags": [
+        "task1",
+        "linking",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, Linking words for IELTS.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "overall",
+      "type": "adverb",
+      "meaning": "thinking about everything together",
+      "spellings": [
+        "overall"
+      ],
+      "synonyms": [
+        {
+          "text": "in general"
+        },
+        {
+          "text": "on the whole"
+        }
+      ],
+      "family": [
+        "overall (adjective)"
+      ],
+      "examples": [
+        "s:b1-comparing-numbers-048",
+        "s:b1-comparing-numbers-049"
+      ]
+    },
+    {
+      "id": "w:trend:noun",
+      "level": "B1",
+      "topic": "data",
+      "tags": [
+        "task1",
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "trend",
+      "type": "noun",
+      "meaning": "a general change over time",
+      "spellings": [
+        "trend"
+      ],
+      "synonyms": [
+        {
+          "text": "tendency"
+        },
+        {
+          "text": "pattern"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-comparing-numbers-050",
+        "s:b1-comparing-numbers-051"
+      ]
+    },
+    {
+      "id": "w:peak:noun",
+      "level": "B1",
+      "topic": "data",
+      "tags": [
+        "task1"
+      ],
+      "source": "Academic collocation.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "peak",
+      "type": "noun",
+      "meaning": "the highest point or number",
+      "spellings": [
+        "peak"
+      ],
+      "synonyms": [
+        {
+          "text": "highest point"
+        },
+        {
+          "text": "top"
+        }
+      ],
+      "family": [
+        "peak (verb)"
+      ],
+      "examples": [
+        "s:b1-comparing-numbers-056",
+        "s:b1-comparing-numbers-057"
+      ]
+    },
+    {
+      "id": "w:category:noun",
+      "level": "B1",
+      "topic": "data",
+      "tags": [
+        "task1",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Linking words for IELTS.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "category",
+      "type": "noun",
+      "meaning": "a group of things that are the same in some way",
+      "spellings": [
+        "category"
+      ],
+      "synonyms": [
+        {
+          "text": "group"
+        },
+        {
+          "text": "type"
+        },
+        {
+          "text": "class"
+        }
+      ],
+      "family": [
+        "categorise"
+      ],
+      "examples": [
+        "s:b1-comparing-numbers-058",
+        "s:b1-comparing-numbers-059"
+      ]
+    },
+    {
+      "id": "w:minority:noun",
+      "level": "B1",
+      "topic": "data",
+      "tags": [
+        "task1",
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "minority",
+      "type": "noun",
+      "meaning": "less than half of a group",
+      "spellings": [
+        "minority"
+      ],
+      "synonyms": [
+        {
+          "text": "smaller part"
+        }
+      ],
+      "family": [
+        "minor"
+      ],
+      "examples": [
+        "s:b1-comparing-numbers-060",
+        "s:b1-comparing-numbers-061"
+      ]
+    },
+    {
+      "id": "w:in-contrast:phrase",
+      "level": "B1",
+      "topic": "data",
+      "tags": [
+        "task1",
+        "linking"
+      ],
+      "source": "Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "in contrast",
+      "type": "phrase",
+      "meaning": "used to show that something is very different",
+      "spellings": [
+        "in contrast"
+      ],
+      "synonyms": [
+        {
+          "text": "on the other hand"
+        },
+        {
+          "text": "by comparison"
+        }
+      ],
+      "family": [
+        "contrast"
+      ],
+      "examples": [
+        "s:b1-comparing-numbers-062",
+        "s:b1-comparing-numbers-063"
+      ]
+    },
+    {
+      "id": "w:win-hands-down:phrase",
+      "level": "B1",
+      "topic": "data",
+      "tags": [
+        "speaking",
+        "idiom"
+      ],
+      "source": "IDIOMS FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "win hands down",
+      "type": "phrase",
+      "meaning": "to win very easily",
+      "spellings": [
+        "win hands down"
+      ],
+      "synonyms": [
+        {
+          "text": "win easily"
+        },
+        {
+          "text": "beat everyone"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-comparing-numbers-064",
+        "s:b1-comparing-numbers-065"
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "id": "c:reach-a-peak",
+      "level": "B1",
+      "topic": "data",
+      "tags": [
+        "task1"
+      ],
+      "source": "Academic collocation.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "reach a peak",
+      "meaning": "to get to the highest point",
+      "gap": "reach",
+      "accepted": [
+        "hit"
+      ],
+      "wrongPartners": [
+        "touch",
+        "arrive",
+        "climb up"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b1-comparing-numbers-024",
+        "s:b1-comparing-numbers-025"
+      ]
+    },
+    {
+      "id": "c:the-number-of",
+      "level": "B1",
+      "topic": "data",
+      "tags": [
+        "task1",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "the number of",
+      "meaning": "how many people or things there are",
+      "gap": "of",
+      "accepted": [],
+      "wrongPartners": [
+        "for",
+        "from",
+        "in"
+      ],
+      "pattern": "noun+prep",
+      "examples": [
+        "s:b1-comparing-numbers-026",
+        "s:b1-comparing-numbers-027"
+      ]
+    },
+    {
+      "id": "c:increase-significantly",
+      "level": "B1",
+      "topic": "data",
+      "tags": [
+        "task1"
+      ],
+      "source": "Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "increase significantly",
+      "meaning": "to go up by a lot",
+      "gap": "significantly",
+      "accepted": [
+        "greatly",
+        "a lot",
+        "sharply",
+        "rapidly"
+      ],
+      "wrongPartners": [
+        "strongly",
+        "hardly",
+        "deeply"
+      ],
+      "pattern": "verb+adv",
+      "examples": [
+        "s:b1-comparing-numbers-038",
+        "s:b1-comparing-numbers-039"
+      ]
+    },
+    {
+      "id": "c:a-large-proportion",
+      "level": "B1",
+      "topic": "data",
+      "tags": [
+        "task1",
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "a large proportion",
+      "meaning": "a big part of a group or an amount",
+      "gap": "large",
+      "accepted": [
+        "high",
+        "big",
+        "great"
+      ],
+      "wrongPartners": [
+        "long",
+        "heavy",
+        "strong"
+      ],
+      "pattern": "adj+noun",
+      "examples": [
+        "s:b1-comparing-numbers-040",
+        "s:b1-comparing-numbers-041"
+      ]
+    },
+    {
+      "id": "c:show-a-trend",
+      "level": "B1",
+      "topic": "data",
+      "tags": [
+        "task1"
+      ],
+      "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "show a trend",
+      "meaning": "to make a general change easy to see",
+      "gap": "show",
+      "accepted": [
+        "reveal",
+        "display"
+      ],
+      "wrongPartners": [
+        "look",
+        "watch",
+        "see"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b1-comparing-numbers-052",
+        "s:b1-comparing-numbers-053"
+      ]
+    },
+    {
+      "id": "c:remain-stable",
+      "level": "B1",
+      "topic": "data",
+      "tags": [
+        "task1"
+      ],
+      "source": "Academic collocation.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "remain stable",
+      "meaning": "to stay at the same level",
+      "gap": "stable",
+      "accepted": [
+        "steady",
+        "constant",
+        "unchanged"
+      ],
+      "wrongPartners": [
+        "strong",
+        "hard",
+        "quiet"
+      ],
+      "pattern": "verb+adv",
+      "examples": [
+        "s:b1-comparing-numbers-054",
+        "s:b1-comparing-numbers-055"
+      ]
+    },
+    {
+      "id": "c:significantly-higher",
+      "level": "B1",
+      "topic": "data",
+      "tags": [
+        "task1",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "significantly higher",
+      "meaning": "higher by a large amount",
+      "gap": "significantly",
+      "accepted": [
+        "much",
+        "considerably",
+        "far",
+        "a lot"
+      ],
+      "wrongPartners": [
+        "highly",
+        "strongly",
+        "very"
+      ],
+      "pattern": "adv+adj",
+      "examples": [
+        "s:b1-comparing-numbers-066",
+        "s:b1-comparing-numbers-067"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s:b1-comparing-numbers-001",
+      "text": "My brother is taller than me.",
+      "grammar": "g:comparatives-and-superlatives",
+      "uses": [
+        "g:comparatives-and-superlatives"
+      ],
+      "blanks": [
+        {
+          "item": "g:comparatives-and-superlatives",
+          "answer": "taller",
+          "accepted": [],
+          "cue": "(tall)",
+          "wrong": [
+            "more taller",
+            "tall",
+            "most tall"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-002",
+      "text": "This is the cheapest hotel in town.",
+      "grammar": "g:comparatives-and-superlatives",
+      "uses": [
+        "g:comparatives-and-superlatives"
+      ],
+      "blanks": [
+        {
+          "item": "g:comparatives-and-superlatives",
+          "answer": "the cheapest",
+          "accepted": [],
+          "cue": "(cheap)",
+          "wrong": [
+            "the most cheapest",
+            "cheapest",
+            "most cheap"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-003",
+      "text": "My bag is as heavy as yours.",
+      "grammar": "g:comparatives-and-superlatives",
+      "uses": [
+        "g:comparatives-and-superlatives"
+      ],
+      "blanks": [
+        {
+          "item": "g:comparatives-and-superlatives",
+          "answer": "as heavy as",
+          "accepted": [],
+          "cue": "(as … as / heavy)",
+          "wrong": [
+            "as heavy than",
+            "more heavy as",
+            "as heavy that"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-004",
+      "text": "Today is colder than yesterday.",
+      "grammar": "g:comparatives-and-superlatives",
+      "uses": [
+        "g:comparatives-and-superlatives"
+      ],
+      "blanks": [
+        {
+          "item": "g:comparatives-and-superlatives",
+          "answer": "colder",
+          "accepted": [],
+          "cue": "(cold)",
+          "wrong": [
+            "more colder",
+            "cold",
+            "most cold"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-005",
+      "text": "This book is more interesting than that one.",
+      "grammar": "g:comparatives-and-superlatives",
+      "uses": [
+        "g:comparatives-and-superlatives"
+      ],
+      "blanks": [
+        {
+          "item": "g:comparatives-and-superlatives",
+          "answer": "more interesting",
+          "accepted": [],
+          "cue": "(interesting)",
+          "wrong": [
+            "more interestinger",
+            "interesting",
+            "most interesting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-006",
+      "text": "She is the youngest child in the family.",
+      "grammar": "g:comparatives-and-superlatives",
+      "uses": [
+        "g:comparatives-and-superlatives"
+      ],
+      "blanks": [
+        {
+          "item": "g:comparatives-and-superlatives",
+          "answer": "the youngest",
+          "accepted": [],
+          "cue": "(young)",
+          "wrong": [
+            "the most youngest",
+            "youngest",
+            "most young"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-007",
+      "text": "This was the most expensive meal of the week.",
+      "grammar": "g:comparatives-and-superlatives",
+      "uses": [
+        "g:comparatives-and-superlatives"
+      ],
+      "blanks": [
+        {
+          "item": "g:comparatives-and-superlatives",
+          "answer": "the most expensive",
+          "accepted": [],
+          "cue": "(expensive)",
+          "wrong": [
+            "the more expensive",
+            "most expensive",
+            "the expensive"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-008",
+      "text": "His car is as old as mine.",
+      "grammar": "g:comparatives-and-superlatives",
+      "uses": [
+        "g:comparatives-and-superlatives"
+      ],
+      "blanks": [
+        {
+          "item": "g:comparatives-and-superlatives",
+          "answer": "as old as",
+          "accepted": [],
+          "cue": "(as … as / old)",
+          "wrong": [
+            "as old than",
+            "more old as",
+            "as old that"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-009",
+      "text": "The train is faster than the bus.",
+      "grammar": "g:comparatives-and-superlatives",
+      "uses": [
+        "g:comparatives-and-superlatives"
+      ],
+      "blanks": [
+        {
+          "item": "g:comparatives-and-superlatives",
+          "answer": "faster",
+          "accepted": [],
+          "cue": "(fast)",
+          "wrong": [
+            "more faster",
+            "fast",
+            "most fast"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-010",
+      "text": "Health is more important than money.",
+      "grammar": "g:comparatives-and-superlatives",
+      "uses": [
+        "g:comparatives-and-superlatives"
+      ],
+      "blanks": [
+        {
+          "item": "g:comparatives-and-superlatives",
+          "answer": "more important",
+          "accepted": [],
+          "cue": "(important)",
+          "wrong": [
+            "more importanter",
+            "important",
+            "most important"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-011",
+      "text": "It is the longest river in the country.",
+      "grammar": "g:comparatives-and-superlatives",
+      "uses": [
+        "g:comparatives-and-superlatives"
+      ],
+      "blanks": [
+        {
+          "item": "g:comparatives-and-superlatives",
+          "answer": "the longest",
+          "accepted": [],
+          "cue": "(long)",
+          "wrong": [
+            "the most longest",
+            "longest",
+            "most long"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-012",
+      "text": "Your idea is better than mine.",
+      "grammar": "g:comparatives-and-superlatives",
+      "uses": [
+        "g:comparatives-and-superlatives"
+      ],
+      "blanks": [
+        {
+          "item": "g:comparatives-and-superlatives",
+          "answer": "better",
+          "accepted": [],
+          "cue": "(good)",
+          "wrong": [
+            "more better",
+            "gooder",
+            "most good"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-013",
+      "text": "Her hair is not as short as her sister’s.",
+      "grammar": "g:comparatives-and-superlatives",
+      "uses": [
+        "g:comparatives-and-superlatives"
+      ],
+      "blanks": [
+        {
+          "item": "g:comparatives-and-superlatives",
+          "answer": "as short as",
+          "accepted": [],
+          "cue": "(as … as / short)",
+          "wrong": [
+            "as short than",
+            "more short as",
+            "as short that"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-014",
+      "text": "The percentage of women was higher than before.",
+      "grammar": "g:comparatives-and-superlatives",
+      "uses": [
+        "g:comparatives-and-superlatives",
+        "w:percentage:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:percentage:noun",
+          "answer": "percentage",
+          "accepted": [],
+          "cue": "(a part of 100)",
+          "wrong": [
+            "date",
+            "price",
+            "person"
+          ]
+        },
+        {
+          "item": "g:comparatives-and-superlatives",
+          "answer": "higher",
+          "accepted": [],
+          "cue": "(high)",
+          "wrong": [
+            "more higher",
+            "high",
+            "most high"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-015",
+      "text": "A small percentage of students walk to school.",
+      "uses": [
+        "w:percentage:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:percentage:noun",
+          "answer": "percentage",
+          "accepted": [],
+          "cue": "(a part of 100)",
+          "wrong": [
+            "date",
+            "price",
+            "person"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-016",
+      "text": "The figure for May was the lowest of the year.",
+      "grammar": "g:comparatives-and-superlatives",
+      "uses": [
+        "g:comparatives-and-superlatives",
+        "w:figure:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:figure:noun",
+          "answer": "figure",
+          "accepted": [],
+          "cue": "(a number that shows an amount)",
+          "wrong": [
+            "letter",
+            "question",
+            "line"
+          ]
+        },
+        {
+          "item": "g:comparatives-and-superlatives",
+          "answer": "the lowest",
+          "accepted": [],
+          "cue": "(low)",
+          "wrong": [
+            "the most lowest",
+            "lowest",
+            "most low"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-017",
+      "text": "The sales figures are on page two.",
+      "uses": [
+        "w:figure:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:figure:noun",
+          "answer": "figures",
+          "accepted": [],
+          "cue": "(a number that shows an amount)",
+          "wrong": [
+            "letters",
+            "questions",
+            "lines"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-018",
+      "text": "The average price was lower than last year.",
+      "grammar": "g:comparatives-and-superlatives",
+      "uses": [
+        "g:comparatives-and-superlatives",
+        "w:average:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:average:adjective",
+          "answer": "average",
+          "accepted": [],
+          "cue": "(usual for a group of numbers)",
+          "wrong": [
+            "extra",
+            "exact",
+            "wrong"
+          ]
+        },
+        {
+          "item": "g:comparatives-and-superlatives",
+          "answer": "lower",
+          "accepted": [],
+          "cue": "(low)",
+          "wrong": [
+            "more lower",
+            "low",
+            "most low"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-019",
+      "text": "The average age in our class is 25.",
+      "uses": [
+        "w:average:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:average:adjective",
+          "answer": "average",
+          "accepted": [],
+          "cue": "(usual for a group of numbers)",
+          "wrong": [
+            "extra",
+            "exact",
+            "wrong"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-020",
+      "text": "If you compare the two cities, Rome is older.",
+      "grammar": "g:comparatives-and-superlatives",
+      "uses": [
+        "g:comparatives-and-superlatives",
+        "w:compare:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:compare:verb",
+          "answer": "compare",
+          "accepted": [],
+          "cue": "(look at how things are different)",
+          "wrong": [
+            "paint",
+            "count",
+            "repeat"
+          ]
+        },
+        {
+          "item": "g:comparatives-and-superlatives",
+          "answer": "older",
+          "accepted": [],
+          "cue": "(old)",
+          "wrong": [
+            "more older",
+            "most older",
+            "most old"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-021",
+      "text": "The chart compares sales in three countries.",
+      "uses": [
+        "w:compare:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:compare:verb",
+          "answer": "compares",
+          "accepted": [],
+          "cue": "(look at how things are different)",
+          "wrong": [
+            "paints",
+            "counts",
+            "repeats"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-022",
+      "text": "The two numbers are similar, but the first is bigger.",
+      "grammar": "g:comparatives-and-superlatives",
+      "uses": [
+        "g:comparatives-and-superlatives",
+        "w:similar:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:similar:adjective",
+          "answer": "similar",
+          "accepted": [],
+          "cue": "(almost the same)",
+          "wrong": [
+            "different",
+            "opposite",
+            "empty"
+          ]
+        },
+        {
+          "item": "g:comparatives-and-superlatives",
+          "answer": "bigger",
+          "accepted": [],
+          "cue": "((big))",
+          "wrong": [
+            "more bigger",
+            "most big",
+            "most bigger"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-023",
+      "text": "My shoes are similar to yours.",
+      "uses": [
+        "w:similar:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:similar:adjective",
+          "answer": "similar",
+          "accepted": [],
+          "cue": "(almost the same)",
+          "wrong": [
+            "different",
+            "opposite",
+            "empty"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-024",
+      "text": "Sales reached a peak in December.",
+      "uses": [
+        "c:reach-a-peak"
+      ],
+      "blanks": [
+        {
+          "item": "c:reach-a-peak",
+          "answer": "reached",
+          "accepted": [
+            "hit"
+          ],
+          "cue": "(get to)",
+          "wrong": [
+            "touched",
+            "arrived",
+            "climbed up"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-025",
+      "text": "The number reached a peak on the hottest day of the year.",
+      "grammar": "g:comparatives-and-superlatives",
+      "uses": [
+        "g:comparatives-and-superlatives",
+        "c:reach-a-peak"
+      ],
+      "blanks": [
+        {
+          "item": "c:reach-a-peak",
+          "answer": "reached",
+          "accepted": [
+            "hit"
+          ],
+          "cue": "(get to)",
+          "wrong": [
+            "touched",
+            "arrived",
+            "climbed up"
+          ]
+        },
+        {
+          "item": "g:comparatives-and-superlatives",
+          "answer": "the hottest",
+          "accepted": [],
+          "cue": "((hot))",
+          "wrong": [
+            "the most hottest",
+            "hottest",
+            "most hot"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-026",
+      "text": "The number of visitors was low in winter.",
+      "uses": [
+        "c:the-number-of"
+      ],
+      "blanks": [
+        {
+          "item": "c:the-number-of",
+          "answer": "of",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "for",
+            "from",
+            "in"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-027",
+      "text": "The number of cars is higher than the number of bikes.",
+      "grammar": "g:comparatives-and-superlatives",
+      "uses": [
+        "g:comparatives-and-superlatives",
+        "c:the-number-of"
+      ],
+      "blanks": [
+        {
+          "item": "c:the-number-of",
+          "answer": "of",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "for",
+            "from",
+            "in"
+          ]
+        },
+        {
+          "item": "g:comparatives-and-superlatives",
+          "answer": "higher",
+          "accepted": [],
+          "cue": "(high)",
+          "wrong": [
+            "more higher",
+            "high",
+            "most high"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-028",
+      "text": "The number of tourists increased and was higher than in 2010.",
+      "grammar": "g:comparatives-and-superlatives",
+      "uses": [
+        "g:comparatives-and-superlatives",
+        "w:increase:verb",
+        "c:the-number-of"
+      ],
+      "blanks": [
+        {
+          "item": "w:increase:verb",
+          "answer": "increased",
+          "accepted": [],
+          "cue": "(become more)",
+          "wrong": [
+            "fell",
+            "stopped",
+            "began"
+          ]
+        },
+        {
+          "item": "g:comparatives-and-superlatives",
+          "answer": "higher",
+          "accepted": [],
+          "cue": "(high)",
+          "wrong": [
+            "more higher",
+            "high",
+            "most high"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-029",
+      "text": "The price of milk increased last year.",
+      "uses": [
+        "w:increase:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:increase:verb",
+          "answer": "increased",
+          "accepted": [],
+          "cue": "(become more)",
+          "wrong": [
+            "fell",
+            "stopped",
+            "began"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-030",
+      "text": "Sales decreased in the coldest months.",
+      "grammar": "g:comparatives-and-superlatives",
+      "uses": [
+        "g:comparatives-and-superlatives",
+        "w:decrease:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:decrease:verb",
+          "answer": "decreased",
+          "accepted": [],
+          "cue": "(become less)",
+          "wrong": [
+            "grew",
+            "rose",
+            "opened"
+          ]
+        },
+        {
+          "item": "g:comparatives-and-superlatives",
+          "answer": "the coldest",
+          "accepted": [],
+          "cue": "(cold)",
+          "wrong": [
+            "the most coldest",
+            "coldest",
+            "most cold"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-031",
+      "text": "The number of smokers decreased after 2005.",
+      "uses": [
+        "w:decrease:verb",
+        "c:the-number-of"
+      ],
+      "blanks": [
+        {
+          "item": "w:decrease:verb",
+          "answer": "decreased",
+          "accepted": [],
+          "cue": "(become less)",
+          "wrong": [
+            "grew",
+            "rose",
+            "opened"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-032",
+      "text": "The blue line is slightly higher than the red line.",
+      "grammar": "g:comparatives-and-superlatives",
+      "uses": [
+        "g:comparatives-and-superlatives",
+        "w:slightly:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:slightly:adverb",
+          "answer": "slightly",
+          "accepted": [],
+          "cue": "(a little)",
+          "wrong": [
+            "greatly",
+            "always",
+            "never"
+          ]
+        },
+        {
+          "item": "g:comparatives-and-superlatives",
+          "answer": "higher",
+          "accepted": [],
+          "cue": "(high)",
+          "wrong": [
+            "more higher",
+            "high",
+            "most high"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-033",
+      "text": "Prices went up slightly in March.",
+      "uses": [
+        "w:slightly:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:slightly:adverb",
+          "answer": "slightly",
+          "accepted": [],
+          "cue": "(a little)",
+          "wrong": [
+            "greatly",
+            "always",
+            "never"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-034",
+      "text": "The city expanded rapidly and became the largest in the country.",
+      "grammar": "g:comparatives-and-superlatives",
+      "uses": [
+        "g:comparatives-and-superlatives",
+        "w:expand:verb",
+        "w:rapidly:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:rapidly:adverb",
+          "answer": "rapidly",
+          "accepted": [],
+          "cue": "(very quickly)",
+          "wrong": [
+            "slowly",
+            "slightly",
+            "rarely"
+          ]
+        },
+        {
+          "item": "g:comparatives-and-superlatives",
+          "answer": "the largest",
+          "accepted": [],
+          "cue": "(large)",
+          "wrong": [
+            "the most largest",
+            "largest",
+            "most large"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-035",
+      "text": "The number of users rose rapidly.",
+      "uses": [
+        "w:rapidly:adverb",
+        "c:the-number-of"
+      ],
+      "blanks": [
+        {
+          "item": "w:rapidly:adverb",
+          "answer": "rapidly",
+          "accepted": [],
+          "cue": "(very quickly)",
+          "wrong": [
+            "slowly",
+            "slightly",
+            "rarely"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-036",
+      "text": "The price remained as high as before.",
+      "grammar": "g:comparatives-and-superlatives",
+      "uses": [
+        "g:comparatives-and-superlatives",
+        "w:remain:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:remain:verb",
+          "answer": "remained",
+          "accepted": [],
+          "cue": "(stay the same)",
+          "wrong": [
+            "changed",
+            "grew",
+            "began"
+          ]
+        },
+        {
+          "item": "g:comparatives-and-superlatives",
+          "answer": "as high as",
+          "accepted": [],
+          "cue": "(as … as / high)",
+          "wrong": [
+            "as high than",
+            "more high as",
+            "as high that"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-037",
+      "text": "The number remained at 500 for two years.",
+      "uses": [
+        "w:remain:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:remain:verb",
+          "answer": "remained",
+          "accepted": [],
+          "cue": "(stay the same)",
+          "wrong": [
+            "changed",
+            "grew",
+            "began"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-038",
+      "text": "Sales increased significantly in summer.",
+      "uses": [
+        "w:increase:verb",
+        "c:increase-significantly"
+      ],
+      "blanks": [
+        {
+          "item": "c:increase-significantly",
+          "answer": "significantly",
+          "accepted": [
+            "greatly",
+            "a lot",
+            "sharply",
+            "rapidly"
+          ],
+          "cue": "(by a lot)",
+          "wrong": [
+            "strongly",
+            "hardly",
+            "deeply"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-039",
+      "text": "The number increased significantly and was higher than in 2015.",
+      "grammar": "g:comparatives-and-superlatives",
+      "uses": [
+        "g:comparatives-and-superlatives",
+        "w:increase:verb",
+        "c:increase-significantly"
+      ],
+      "blanks": [
+        {
+          "item": "c:increase-significantly",
+          "answer": "significantly",
+          "accepted": [
+            "greatly",
+            "a lot",
+            "sharply",
+            "rapidly"
+          ],
+          "cue": "(by a lot)",
+          "wrong": [
+            "strongly",
+            "hardly",
+            "deeply"
+          ]
+        },
+        {
+          "item": "g:comparatives-and-superlatives",
+          "answer": "higher",
+          "accepted": [],
+          "cue": "(high)",
+          "wrong": [
+            "more higher",
+            "high",
+            "most high"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-040",
+      "text": "A large proportion of visitors come from China.",
+      "uses": [
+        "c:a-large-proportion"
+      ],
+      "blanks": [
+        {
+          "item": "c:a-large-proportion",
+          "answer": "large",
+          "accepted": [
+            "high",
+            "big",
+            "great"
+          ],
+          "cue": "(not small)",
+          "wrong": [
+            "long",
+            "heavy",
+            "strong"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-041",
+      "text": "The oldest group spent a large proportion of its money on food.",
+      "grammar": "g:comparatives-and-superlatives",
+      "uses": [
+        "g:comparatives-and-superlatives",
+        "c:a-large-proportion"
+      ],
+      "blanks": [
+        {
+          "item": "c:a-large-proportion",
+          "answer": "large",
+          "accepted": [
+            "high",
+            "big",
+            "great"
+          ],
+          "cue": "(not small)",
+          "wrong": [
+            "long",
+            "heavy",
+            "strong"
+          ]
+        },
+        {
+          "item": "g:comparatives-and-superlatives",
+          "answer": "The oldest",
+          "accepted": [],
+          "cue": "(old)",
+          "wrong": [
+            "The most oldest",
+            "Oldest",
+            "Most old"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-042",
+      "text": "The price doubled and was the highest in ten years.",
+      "grammar": "g:comparatives-and-superlatives",
+      "uses": [
+        "g:comparatives-and-superlatives",
+        "w:double:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:double:verb",
+          "answer": "doubled",
+          "accepted": [],
+          "cue": "(become twice as big)",
+          "wrong": [
+            "fell",
+            "cut",
+            "dropped"
+          ]
+        },
+        {
+          "item": "g:comparatives-and-superlatives",
+          "answer": "the highest",
+          "accepted": [],
+          "cue": "(high)",
+          "wrong": [
+            "the most highest",
+            "highest",
+            "most high"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-043",
+      "text": "The number of students doubled from 100 to 200.",
+      "uses": [
+        "w:double:verb",
+        "c:the-number-of"
+      ],
+      "blanks": [
+        {
+          "item": "w:double:verb",
+          "answer": "doubled",
+          "accepted": [],
+          "cue": "(become twice as big)",
+          "wrong": [
+            "fell",
+            "cut",
+            "dropped"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-044",
+      "text": "The majority of people think cars are more useful than bikes.",
+      "grammar": "g:comparatives-and-superlatives",
+      "uses": [
+        "g:comparatives-and-superlatives",
+        "w:majority:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:majority:noun",
+          "answer": "majority",
+          "accepted": [],
+          "cue": "(more than half)",
+          "wrong": [
+            "minority",
+            "average",
+            "pair"
+          ]
+        },
+        {
+          "item": "g:comparatives-and-superlatives",
+          "answer": "more useful",
+          "accepted": [],
+          "cue": "(useful)",
+          "wrong": [
+            "more usefuler",
+            "useful",
+            "most useful"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-045",
+      "text": "The majority of the workers are women.",
+      "uses": [
+        "w:majority:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:majority:noun",
+          "answer": "majority",
+          "accepted": [],
+          "cue": "(more than half)",
+          "wrong": [
+            "minority",
+            "average",
+            "pair"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-046",
+      "text": "It is approximately as big as a football field.",
+      "grammar": "g:comparatives-and-superlatives",
+      "uses": [
+        "g:comparatives-and-superlatives",
+        "w:approximately:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:approximately:adverb",
+          "answer": "approximately",
+          "accepted": [],
+          "cue": "(about)",
+          "wrong": [
+            "exactly",
+            "never",
+            "only"
+          ]
+        },
+        {
+          "item": "g:comparatives-and-superlatives",
+          "answer": "as big as",
+          "accepted": [],
+          "cue": "(as … as / big)",
+          "wrong": [
+            "as big than",
+            "more big as",
+            "as big that"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-047",
+      "text": "Approximately 300 people came to the show.",
+      "uses": [
+        "w:approximately:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:approximately:adverb",
+          "answer": "Approximately",
+          "accepted": [],
+          "cue": "(about)",
+          "wrong": [
+            "Exactly",
+            "Never",
+            "Only"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-048",
+      "text": "Overall, food was cheaper in 2010.",
+      "grammar": "g:comparatives-and-superlatives",
+      "uses": [
+        "g:comparatives-and-superlatives",
+        "w:overall:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:overall:adverb",
+          "answer": "Overall",
+          "accepted": [],
+          "cue": "(thinking about everything)",
+          "wrong": [
+            "Firstly",
+            "Suddenly",
+            "Nearby"
+          ]
+        },
+        {
+          "item": "g:comparatives-and-superlatives",
+          "answer": "cheaper",
+          "accepted": [],
+          "cue": "(cheap)",
+          "wrong": [
+            "more cheaper",
+            "most cheaper",
+            "most cheap"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-049",
+      "text": "Overall, more people travel by train now.",
+      "uses": [
+        "w:overall:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:overall:adverb",
+          "answer": "Overall",
+          "accepted": [],
+          "cue": "(thinking about everything)",
+          "wrong": [
+            "Firstly",
+            "Suddenly",
+            "Nearby"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-050",
+      "text": "The trend was the same as in other countries.",
+      "grammar": "g:comparatives-and-superlatives",
+      "uses": [
+        "g:comparatives-and-superlatives",
+        "w:trend:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:trend:noun",
+          "answer": "trend",
+          "accepted": [],
+          "cue": "(a general change over time)",
+          "wrong": [
+            "moment",
+            "mistake",
+            "reason"
+          ]
+        },
+        {
+          "item": "g:comparatives-and-superlatives",
+          "answer": "the same as",
+          "accepted": [],
+          "cue": "(same as)",
+          "wrong": [
+            "as same as",
+            "the same than",
+            "same like"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-051",
+      "text": "There is a trend towards smaller families.",
+      "uses": [
+        "w:trend:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:trend:noun",
+          "answer": "trend",
+          "accepted": [],
+          "cue": "(a general change over time)",
+          "wrong": [
+            "moment",
+            "mistake",
+            "reason"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-052",
+      "text": "The graph shows a clear trend.",
+      "uses": [
+        "w:trend:noun",
+        "c:show-a-trend"
+      ],
+      "blanks": [
+        {
+          "item": "c:show-a-trend",
+          "answer": "shows",
+          "accepted": [
+            "reveals",
+            "displays"
+          ],
+          "cue": "(make clear)",
+          "wrong": [
+            "looks",
+            "watches",
+            "sees"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-053",
+      "text": "The second chart shows a stronger trend than the first.",
+      "grammar": "g:comparatives-and-superlatives",
+      "uses": [
+        "g:comparatives-and-superlatives",
+        "w:trend:noun",
+        "c:show-a-trend"
+      ],
+      "blanks": [
+        {
+          "item": "c:show-a-trend",
+          "answer": "shows",
+          "accepted": [
+            "reveals",
+            "displays"
+          ],
+          "cue": "(make clear)",
+          "wrong": [
+            "looks",
+            "watches",
+            "sees"
+          ]
+        },
+        {
+          "item": "g:comparatives-and-superlatives",
+          "answer": "stronger",
+          "accepted": [],
+          "cue": "(strong)",
+          "wrong": [
+            "more stronger",
+            "strong",
+            "most strong"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-054",
+      "text": "The price of bread remained stable for a year.",
+      "uses": [
+        "w:remain:verb",
+        "c:remain-stable"
+      ],
+      "blanks": [
+        {
+          "item": "c:remain-stable",
+          "answer": "stable",
+          "accepted": [
+            "steady",
+            "constant",
+            "unchanged"
+          ],
+          "cue": "(at the same level)",
+          "wrong": [
+            "strong",
+            "hard",
+            "quiet"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-055",
+      "text": "The number remained stable and was as low as before.",
+      "grammar": "g:comparatives-and-superlatives",
+      "uses": [
+        "g:comparatives-and-superlatives",
+        "w:remain:verb",
+        "c:remain-stable"
+      ],
+      "blanks": [
+        {
+          "item": "c:remain-stable",
+          "answer": "stable",
+          "accepted": [
+            "steady",
+            "constant",
+            "unchanged"
+          ],
+          "cue": "(at the same level)",
+          "wrong": [
+            "strong",
+            "hard",
+            "quiet"
+          ]
+        },
+        {
+          "item": "g:comparatives-and-superlatives",
+          "answer": "as low as",
+          "accepted": [],
+          "cue": "(as … as / low)",
+          "wrong": [
+            "as low than",
+            "more low as",
+            "as low that"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-056",
+      "text": "The peak was higher than in other years.",
+      "grammar": "g:comparatives-and-superlatives",
+      "uses": [
+        "g:comparatives-and-superlatives",
+        "w:peak:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:peak:noun",
+          "answer": "peak",
+          "accepted": [],
+          "cue": "(the highest point)",
+          "wrong": [
+            "start",
+            "middle",
+            "end"
+          ]
+        },
+        {
+          "item": "g:comparatives-and-superlatives",
+          "answer": "higher",
+          "accepted": [],
+          "cue": "(high)",
+          "wrong": [
+            "more higher",
+            "high",
+            "most high"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-057",
+      "text": "Prices were at their peak in August.",
+      "uses": [
+        "w:peak:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:peak:noun",
+          "answer": "peak",
+          "accepted": [],
+          "cue": "(the highest point)",
+          "wrong": [
+            "start",
+            "middle",
+            "end"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-058",
+      "text": "Food was the largest category in both years.",
+      "grammar": "g:comparatives-and-superlatives",
+      "uses": [
+        "g:comparatives-and-superlatives",
+        "w:category:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:category:noun",
+          "answer": "category",
+          "accepted": [],
+          "cue": "(a group of the same type)",
+          "wrong": [
+            "number",
+            "total",
+            "price"
+          ]
+        },
+        {
+          "item": "g:comparatives-and-superlatives",
+          "answer": "the largest",
+          "accepted": [],
+          "cue": "(large)",
+          "wrong": [
+            "the most largest",
+            "largest",
+            "most large"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-059",
+      "text": "The books are in four categories.",
+      "uses": [
+        "w:category:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:category:noun",
+          "answer": "categories",
+          "accepted": [],
+          "cue": "(a group of the same type)",
+          "wrong": [
+            "numbers",
+            "totals",
+            "prices"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-060",
+      "text": "Only a minority of people think trains are more expensive.",
+      "grammar": "g:comparatives-and-superlatives",
+      "uses": [
+        "g:comparatives-and-superlatives",
+        "w:minority:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:minority:noun",
+          "answer": "minority",
+          "accepted": [],
+          "cue": "(less than half)",
+          "wrong": [
+            "majority",
+            "total",
+            "family"
+          ]
+        },
+        {
+          "item": "g:comparatives-and-superlatives",
+          "answer": "more expensive",
+          "accepted": [],
+          "cue": "(expensive)",
+          "wrong": [
+            "more expensiver",
+            "more most expensive",
+            "most expensive"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-061",
+      "text": "A small minority of students live alone.",
+      "uses": [
+        "w:minority:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:minority:noun",
+          "answer": "minority",
+          "accepted": [],
+          "cue": "(less than half)",
+          "wrong": [
+            "majority",
+            "total",
+            "family"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-062",
+      "text": "Tea was cheap. In contrast, coffee was more expensive.",
+      "grammar": "g:comparatives-and-superlatives",
+      "uses": [
+        "g:comparatives-and-superlatives",
+        "w:in-contrast:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:in-contrast:phrase",
+          "answer": "In contrast",
+          "accepted": [],
+          "cue": "(to show a difference)",
+          "wrong": [
+            "For example",
+            "In addition",
+            "At once"
+          ]
+        },
+        {
+          "item": "g:comparatives-and-superlatives",
+          "answer": "more expensive",
+          "accepted": [],
+          "cue": "(expensive)",
+          "wrong": [
+            "more expensiver",
+            "more most expensive",
+            "most expensive"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-063",
+      "text": "The north is wet. In contrast, the south is dry.",
+      "uses": [
+        "w:in-contrast:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:in-contrast:phrase",
+          "answer": "In contrast",
+          "accepted": [],
+          "cue": "(to show a difference)",
+          "wrong": [
+            "For example",
+            "In addition",
+            "At once"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-064",
+      "text": "For price, the cheapest shop wins hands down.",
+      "grammar": "g:comparatives-and-superlatives",
+      "uses": [
+        "g:comparatives-and-superlatives",
+        "w:win-hands-down:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:win-hands-down:phrase",
+          "answer": "wins hands down",
+          "accepted": [],
+          "cue": "(win very easily)",
+          "wrong": [
+            "loses touch",
+            "gives up",
+            "comes second"
+          ]
+        },
+        {
+          "item": "g:comparatives-and-superlatives",
+          "answer": "cheapest",
+          "accepted": [],
+          "cue": "(cheap)",
+          "wrong": [
+            "most cheap",
+            "more cheap",
+            "most cheapest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-065",
+      "text": "Our team won hands down last night.",
+      "uses": [
+        "w:win-hands-down:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:win-hands-down:phrase",
+          "answer": "won hands down",
+          "accepted": [],
+          "cue": "(win very easily)",
+          "wrong": [
+            "lost touch",
+            "gave up",
+            "came second"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-066",
+      "text": "The number of accidents is significantly higher in winter.",
+      "uses": [
+        "c:the-number-of",
+        "c:significantly-higher"
+      ],
+      "blanks": [
+        {
+          "item": "c:significantly-higher",
+          "answer": "significantly",
+          "accepted": [
+            "much",
+            "considerably",
+            "far",
+            "a lot"
+          ],
+          "cue": "(by a lot)",
+          "wrong": [
+            "highly",
+            "strongly",
+            "very"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-comparing-numbers-067",
+      "text": "Rents are significantly higher here than in the cheapest areas.",
+      "grammar": "g:comparatives-and-superlatives",
+      "uses": [
+        "g:comparatives-and-superlatives",
+        "w:area:noun",
+        "c:significantly-higher"
+      ],
+      "blanks": [
+        {
+          "item": "c:significantly-higher",
+          "answer": "significantly",
+          "accepted": [
+            "much",
+            "considerably",
+            "far",
+            "a lot"
+          ],
+          "cue": "(by a lot)",
+          "wrong": [
+            "highly",
+            "strongly",
+            "very"
+          ]
+        },
+        {
+          "item": "g:comparatives-and-superlatives",
+          "answer": "the cheapest",
+          "accepted": [],
+          "cue": "(cheap)",
+          "wrong": [
+            "the most cheapest",
+            "cheapest",
+            "most cheap"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2797 @@
+{
+  "unit": {
+    "id": "b2-education-choices",
+    "title": "Education choices",
+    "level": "B2",
+    "order": 6,
+    "topic": "education",
+    "grammar": "g:mixed-conditional",
+    "lessons": [
+      {
+        "id": "b2-education-choices-l1",
+        "newItems": [
+          "g:mixed-conditional"
+        ],
+        "sentences": [
+          "s:b2-education-choices-001",
+          "s:b2-education-choices-002",
+          "s:b2-education-choices-003",
+          "s:b2-education-choices-004",
+          "s:b2-education-choices-005",
+          "s:b2-education-choices-006",
+          "s:b2-education-choices-007",
+          "s:b2-education-choices-008",
+          "s:b2-education-choices-009",
+          "s:b2-education-choices-010",
+          "s:b2-education-choices-011",
+          "s:b2-education-choices-012",
+          "s:b2-education-choices-013"
+        ]
+      },
+      {
+        "id": "b2-education-choices-l2",
+        "newItems": [
+          "w:curriculum:noun",
+          "w:scholarship:noun",
+          "w:enrol:verb",
+          "w:undergraduate:noun",
+          "w:vocational:adjective",
+          "c:acquire-knowledge",
+          "c:extracurricular-activities"
+        ],
+        "sentences": [
+          "s:b2-education-choices-014",
+          "s:b2-education-choices-015",
+          "s:b2-education-choices-016",
+          "s:b2-education-choices-017",
+          "s:b2-education-choices-018",
+          "s:b2-education-choices-019",
+          "s:b2-education-choices-020",
+          "s:b2-education-choices-021",
+          "s:b2-education-choices-022",
+          "s:b2-education-choices-023",
+          "s:b2-education-choices-024",
+          "s:b2-education-choices-025",
+          "s:b2-education-choices-026",
+          "s:b2-education-choices-027"
+        ]
+      },
+      {
+        "id": "b2-education-choices-l3",
+        "newItems": [
+          "w:apprenticeship:noun",
+          "w:acquire:verb",
+          "w:potential:noun",
+          "w:evaluate:verb",
+          "w:guidance:noun",
+          "c:realise-your-potential",
+          "c:an-alternative-to"
+        ],
+        "sentences": [
+          "s:b2-education-choices-028",
+          "s:b2-education-choices-029",
+          "s:b2-education-choices-030",
+          "s:b2-education-choices-031",
+          "s:b2-education-choices-032",
+          "s:b2-education-choices-033",
+          "s:b2-education-choices-034",
+          "s:b2-education-choices-035",
+          "s:b2-education-choices-036",
+          "s:b2-education-choices-037",
+          "s:b2-education-choices-038",
+          "s:b2-education-choices-039",
+          "s:b2-education-choices-040",
+          "s:b2-education-choices-041"
+        ]
+      },
+      {
+        "id": "b2-education-choices-l4",
+        "newItems": [
+          "w:theoretical:adjective",
+          "w:practical:adjective",
+          "w:pursue:verb",
+          "w:mature:adjective",
+          "w:plagiarism:noun",
+          "c:pursue-a-career"
+        ],
+        "sentences": [
+          "s:b2-education-choices-042",
+          "s:b2-education-choices-043",
+          "s:b2-education-choices-044",
+          "s:b2-education-choices-045",
+          "s:b2-education-choices-046",
+          "s:b2-education-choices-047",
+          "s:b2-education-choices-048",
+          "s:b2-education-choices-049",
+          "s:b2-education-choices-050",
+          "s:b2-education-choices-051",
+          "s:b2-education-choices-052",
+          "s:b2-education-choices-053"
+        ]
+      },
+      {
+        "id": "b2-education-choices-l5",
+        "newItems": [
+          "w:prospect:noun",
+          "w:intellectual:adjective",
+          "w:assess:verb",
+          "w:drop-out:verb",
+          "w:with-flying-colours:phrase",
+          "c:academically-gifted"
+        ],
+        "sentences": [
+          "s:b2-education-choices-054",
+          "s:b2-education-choices-055",
+          "s:b2-education-choices-056",
+          "s:b2-education-choices-057",
+          "s:b2-education-choices-058",
+          "s:b2-education-choices-059",
+          "s:b2-education-choices-060",
+          "s:b2-education-choices-061",
+          "s:b2-education-choices-062",
+          "s:b2-education-choices-063",
+          "s:b2-education-choices-064",
+          "s:b2-education-choices-065"
+        ]
+      },
+      {
+        "id": "b2-education-choices-l6",
+        "newItems": [],
+        "sentences": [
+          "s:b2-education-choices-014",
+          "s:b2-education-choices-018",
+          "s:b2-education-choices-025",
+          "s:b2-education-choices-030",
+          "s:b2-education-choices-036",
+          "s:b2-education-choices-041",
+          "s:b2-education-choices-046",
+          "s:b2-education-choices-053",
+          "s:b2-education-choices-058",
+          "s:b2-public-health-058",
+          "s:b2-cities-of-the-future-020",
+          "s:b2-history-and-heritage-034"
+        ]
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g:mixed-conditional",
+      "level": "B2",
+      "topic": "education",
+      "tags": [
+        "task1",
+        "task2",
+        "speaking"
+      ],
+      "source": "Grammar list in the PRD; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "grammar",
+      "title": "Mixed conditional",
+      "rule": "Use it when a different past would change the present, or a different present would have changed the past.",
+      "form": "If + had + V3, would + V1 now; If + V2, would have + V3",
+      "area": "conditionals",
+      "mistake": {
+        "wrong": "If I had studied medicine, I would have been a doctor now.",
+        "right": "If I had studied medicine, I would be a doctor now.",
+        "why": "The result is about now, so it needs would + V1."
+      },
+      "examples": [
+        "s:b2-education-choices-001",
+        "s:b2-education-choices-002",
+        "s:b2-education-choices-003"
+      ],
+      "practice": [
+        "s:b2-education-choices-004",
+        "s:b2-education-choices-005",
+        "s:b2-education-choices-006",
+        "s:b2-education-choices-007",
+        "s:b2-education-choices-008",
+        "s:b2-education-choices-009",
+        "s:b2-education-choices-010",
+        "s:b2-education-choices-011",
+        "s:b2-education-choices-012",
+        "s:b2-education-choices-013",
+        "s:b2-education-choices-014",
+        "s:b2-education-choices-016",
+        "s:b2-education-choices-018",
+        "s:b2-education-choices-020",
+        "s:b2-education-choices-022",
+        "s:b2-education-choices-025",
+        "s:b2-education-choices-027",
+        "s:b2-education-choices-028",
+        "s:b2-education-choices-030",
+        "s:b2-education-choices-032",
+        "s:b2-education-choices-034",
+        "s:b2-education-choices-036",
+        "s:b2-education-choices-039",
+        "s:b2-education-choices-041",
+        "s:b2-education-choices-042",
+        "s:b2-education-choices-044",
+        "s:b2-education-choices-046",
+        "s:b2-education-choices-048",
+        "s:b2-education-choices-050",
+        "s:b2-education-choices-053",
+        "s:b2-education-choices-054",
+        "s:b2-education-choices-056",
+        "s:b2-education-choices-058",
+        "s:b2-education-choices-060",
+        "s:b2-education-choices-062",
+        "s:b2-education-choices-065"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "id": "w:curriculum:noun",
+      "level": "B2",
+      "topic": "education",
+      "tags": [
+        "task2"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "curriculum",
+      "type": "noun",
+      "meaning": "the subjects taught in a school or course",
+      "spellings": [
+        "curriculum"
+      ],
+      "synonyms": [
+        {
+          "text": "course of study"
+        },
+        {
+          "text": "syllabus",
+          "note": "for one subject"
+        }
+      ],
+      "family": [
+        "curricular"
+      ],
+      "examples": [
+        "s:b2-education-choices-014",
+        "s:b2-education-choices-015"
+      ]
+    },
+    {
+      "id": "w:scholarship:noun",
+      "level": "B2",
+      "topic": "education",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "scholarship",
+      "type": "noun",
+      "meaning": "money given to a good student to pay for study",
+      "spellings": [
+        "scholarship"
+      ],
+      "synonyms": [
+        {
+          "text": "grant"
+        },
+        {
+          "text": "funding"
+        }
+      ],
+      "family": [
+        "scholar"
+      ],
+      "examples": [
+        "s:b2-education-choices-016",
+        "s:b2-education-choices-017"
+      ]
+    },
+    {
+      "id": "w:enrol:verb",
+      "level": "B2",
+      "topic": "education",
+      "tags": [
+        "task2"
+      ],
+      "source": "Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "enrol",
+      "type": "verb",
+      "meaning": "to join a school or course officially",
+      "verb": {
+        "v1": "enrol",
+        "v2": [
+          "enrolled"
+        ],
+        "v3": [
+          "enrolled"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "enrol",
+        "enroll"
+      ],
+      "synonyms": [
+        {
+          "text": "sign up"
+        },
+        {
+          "text": "register"
+        }
+      ],
+      "family": [
+        "enrolment"
+      ],
+      "examples": [
+        "s:b2-education-choices-018",
+        "s:b2-education-choices-019"
+      ]
+    },
+    {
+      "id": "w:undergraduate:noun",
+      "level": "B2",
+      "topic": "education",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "undergraduate",
+      "type": "noun",
+      "meaning": "a student who is studying for a first degree",
+      "spellings": [
+        "undergraduate"
+      ],
+      "synonyms": [
+        {
+          "text": "degree student"
+        }
+      ],
+      "family": [
+        "graduate"
+      ],
+      "examples": [
+        "s:b2-education-choices-020",
+        "s:b2-education-choices-021"
+      ]
+    },
+    {
+      "id": "w:vocational:adjective",
+      "level": "B2",
+      "topic": "education",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "vocational",
+      "type": "adjective",
+      "meaning": "teaching the skills you need for a job",
+      "spellings": [
+        "vocational"
+      ],
+      "synonyms": [
+        {
+          "text": "job-related"
+        },
+        {
+          "text": "practical"
+        }
+      ],
+      "family": [
+        "vocation"
+      ],
+      "examples": [
+        "s:b2-education-choices-022",
+        "s:b2-education-choices-023"
+      ]
+    },
+    {
+      "id": "w:apprenticeship:noun",
+      "level": "B2",
+      "topic": "education",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "apprenticeship",
+      "type": "noun",
+      "meaning": "a time when you learn a job by working with a skilled person",
+      "spellings": [
+        "apprenticeship"
+      ],
+      "synonyms": [
+        {
+          "text": "job training"
+        }
+      ],
+      "family": [
+        "apprentice"
+      ],
+      "examples": [
+        "s:b2-education-choices-028",
+        "s:b2-education-choices-029"
+      ]
+    },
+    {
+      "id": "w:acquire:verb",
+      "level": "B2",
+      "topic": "education",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "acquire",
+      "type": "verb",
+      "meaning": "to get or learn something",
+      "verb": {
+        "v1": "acquire",
+        "v2": [
+          "acquired"
+        ],
+        "v3": [
+          "acquired"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "acquire"
+      ],
+      "synonyms": [
+        {
+          "text": "gain"
+        },
+        {
+          "text": "obtain"
+        }
+      ],
+      "family": [
+        "acquisition"
+      ],
+      "examples": [
+        "s:b2-education-choices-030",
+        "s:b2-education-choices-031"
+      ]
+    },
+    {
+      "id": "w:potential:noun",
+      "level": "B2",
+      "topic": "education",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, Linking words for IELTS.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "potential",
+      "type": "noun",
+      "meaning": "the ability to become good or successful in the future",
+      "spellings": [
+        "potential"
+      ],
+      "synonyms": [
+        {
+          "text": "promise"
+        },
+        {
+          "text": "possibilities"
+        }
+      ],
+      "family": [
+        "potential (adjective)",
+        "potentially"
+      ],
+      "examples": [
+        "s:b2-education-choices-032",
+        "s:b2-education-choices-033"
+      ]
+    },
+    {
+      "id": "w:evaluate:verb",
+      "level": "B2",
+      "topic": "education",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "evaluate",
+      "type": "verb",
+      "meaning": "to decide how good or useful something is",
+      "verb": {
+        "v1": "evaluate",
+        "v2": [
+          "evaluated"
+        ],
+        "v3": [
+          "evaluated"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "evaluate"
+      ],
+      "synonyms": [
+        {
+          "text": "assess"
+        },
+        {
+          "text": "judge"
+        }
+      ],
+      "family": [
+        "evaluation"
+      ],
+      "examples": [
+        "s:b2-education-choices-034",
+        "s:b2-education-choices-035"
+      ]
+    },
+    {
+      "id": "w:guidance:noun",
+      "level": "B2",
+      "topic": "education",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "guidance",
+      "type": "noun",
+      "meaning": "help and advice about what to do",
+      "spellings": [
+        "guidance"
+      ],
+      "synonyms": [
+        {
+          "text": "advice"
+        },
+        {
+          "text": "direction"
+        }
+      ],
+      "family": [
+        "guide"
+      ],
+      "examples": [
+        "s:b2-education-choices-036",
+        "s:b2-education-choices-037"
+      ]
+    },
+    {
+      "id": "w:theoretical:adjective",
+      "level": "B2",
+      "topic": "education",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "theoretical",
+      "type": "adjective",
+      "meaning": "about ideas, not practice",
+      "spellings": [
+        "theoretical"
+      ],
+      "synonyms": [
+        {
+          "text": "abstract"
+        }
+      ],
+      "family": [
+        "theory",
+        "theoretically"
+      ],
+      "examples": [
+        "s:b2-education-choices-042",
+        "s:b2-education-choices-043"
+      ]
+    },
+    {
+      "id": "w:practical:adjective",
+      "level": "B2",
+      "topic": "education",
+      "tags": [
+        "task2",
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "practical",
+      "type": "adjective",
+      "meaning": "about doing real things, not only ideas",
+      "spellings": [
+        "practical"
+      ],
+      "synonyms": [
+        {
+          "text": "hands-on"
+        }
+      ],
+      "family": [
+        "practice",
+        "practically"
+      ],
+      "examples": [
+        "s:b2-education-choices-044",
+        "s:b2-education-choices-045"
+      ]
+    },
+    {
+      "id": "w:pursue:verb",
+      "level": "B2",
+      "topic": "education",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "pursue",
+      "type": "verb",
+      "meaning": "to try to achieve something over a long time",
+      "verb": {
+        "v1": "pursue",
+        "v2": [
+          "pursued"
+        ],
+        "v3": [
+          "pursued"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "pursue"
+      ],
+      "synonyms": [
+        {
+          "text": "follow"
+        },
+        {
+          "text": "aim for"
+        }
+      ],
+      "family": [
+        "pursuit"
+      ],
+      "examples": [
+        "s:b2-education-choices-046",
+        "s:b2-education-choices-047"
+      ]
+    },
+    {
+      "id": "w:mature:adjective",
+      "level": "B2",
+      "topic": "education",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "mature",
+      "type": "adjective",
+      "meaning": "sensible and behaving like an adult",
+      "spellings": [
+        "mature"
+      ],
+      "synonyms": [
+        {
+          "text": "grown-up"
+        },
+        {
+          "text": "sensible"
+        }
+      ],
+      "family": [
+        "maturity",
+        "immature"
+      ],
+      "examples": [
+        "s:b2-education-choices-048",
+        "s:b2-education-choices-049"
+      ]
+    },
+    {
+      "id": "w:plagiarism:noun",
+      "level": "B2",
+      "topic": "education",
+      "tags": [
+        "task2"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "plagiarism",
+      "type": "noun",
+      "meaning": "using another person’s words or ideas as if they were yours",
+      "spellings": [
+        "plagiarism"
+      ],
+      "synonyms": [
+        {
+          "text": "copying"
+        }
+      ],
+      "family": [
+        "plagiarise"
+      ],
+      "examples": [
+        "s:b2-education-choices-050",
+        "s:b2-education-choices-051"
+      ]
+    },
+    {
+      "id": "w:prospect:noun",
+      "level": "B2",
+      "topic": "education",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "prospect",
+      "type": "noun",
+      "meaning": "the chance of future success",
+      "spellings": [
+        "prospect"
+      ],
+      "synonyms": [
+        {
+          "text": "chance"
+        },
+        {
+          "text": "outlook"
+        }
+      ],
+      "family": [
+        "prospective"
+      ],
+      "examples": [
+        "s:b2-education-choices-054",
+        "s:b2-education-choices-055"
+      ]
+    },
+    {
+      "id": "w:intellectual:adjective",
+      "level": "B2",
+      "topic": "education",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "intellectual",
+      "type": "adjective",
+      "meaning": "about thinking and understanding",
+      "spellings": [
+        "intellectual"
+      ],
+      "synonyms": [
+        {
+          "text": "mental"
+        },
+        {
+          "text": "academic"
+        }
+      ],
+      "family": [
+        "intellect",
+        "intellectually"
+      ],
+      "examples": [
+        "s:b2-education-choices-056",
+        "s:b2-education-choices-057"
+      ]
+    },
+    {
+      "id": "w:assess:verb",
+      "level": "B2",
+      "topic": "education",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "assess",
+      "type": "verb",
+      "meaning": "to judge how good, big or important something is",
+      "verb": {
+        "v1": "assess",
+        "v2": [
+          "assessed"
+        ],
+        "v3": [
+          "assessed"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "assess"
+      ],
+      "synonyms": [
+        {
+          "text": "evaluate"
+        },
+        {
+          "text": "measure"
+        }
+      ],
+      "family": [
+        "assessment"
+      ],
+      "examples": [
+        "s:b2-education-choices-058",
+        "s:b2-education-choices-059"
+      ]
+    },
+    {
+      "id": "w:drop-out:verb",
+      "level": "B2",
+      "topic": "education",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "drop out",
+      "type": "verb",
+      "meaning": "to leave school or a course before the end",
+      "verb": {
+        "v1": "drop out",
+        "v2": [
+          "dropped out"
+        ],
+        "v3": [
+          "dropped out"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "drop out"
+      ],
+      "synonyms": [
+        {
+          "text": "leave early"
+        },
+        {
+          "text": "quit"
+        }
+      ],
+      "family": [
+        "dropout"
+      ],
+      "examples": [
+        "s:b2-education-choices-060",
+        "s:b2-education-choices-061"
+      ]
+    },
+    {
+      "id": "w:with-flying-colours:phrase",
+      "level": "B2",
+      "topic": "education",
+      "tags": [
+        "speaking",
+        "idiom"
+      ],
+      "source": "IDIOMS FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "with flying colours",
+      "type": "phrase",
+      "meaning": "very easily and with a high result",
+      "spellings": [
+        "with flying colours"
+      ],
+      "synonyms": [
+        {
+          "text": "very successfully"
+        },
+        {
+          "text": "easily"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-education-choices-062",
+        "s:b2-education-choices-063"
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "id": "c:acquire-knowledge",
+      "level": "B2",
+      "topic": "education",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "acquire knowledge",
+      "meaning": "to get knowledge by learning",
+      "gap": "acquire",
+      "accepted": [
+        "gain",
+        "obtain"
+      ],
+      "wrongPartners": [
+        "win",
+        "do",
+        "earn"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b2-education-choices-024",
+        "s:b2-education-choices-025"
+      ]
+    },
+    {
+      "id": "c:extracurricular-activities",
+      "level": "B2",
+      "topic": "education",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "extracurricular activities",
+      "meaning": "clubs, sports and other things done outside lessons",
+      "gap": "extracurricular",
+      "accepted": [],
+      "wrongPartners": [
+        "overtime",
+        "extra lesson",
+        "outsider"
+      ],
+      "pattern": "adj+noun",
+      "examples": [
+        "s:b2-education-choices-026",
+        "s:b2-education-choices-027"
+      ]
+    },
+    {
+      "id": "c:realise-your-potential",
+      "level": "B2",
+      "topic": "education",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "realise your potential",
+      "meaning": "to do as well as you are able to",
+      "gap": "realise",
+      "accepted": [
+        "reach",
+        "fulfil",
+        "achieve"
+      ],
+      "wrongPartners": [
+        "know",
+        "notice",
+        "see"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b2-education-choices-038",
+        "s:b2-education-choices-039"
+      ]
+    },
+    {
+      "id": "c:an-alternative-to",
+      "level": "B2",
+      "topic": "education",
+      "tags": [
+        "task2"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "an alternative to",
+      "meaning": "something you can choose instead of another thing",
+      "gap": "to",
+      "accepted": [],
+      "wrongPartners": [
+        "of",
+        "from",
+        "for"
+      ],
+      "pattern": "noun+prep",
+      "examples": [
+        "s:b2-education-choices-040",
+        "s:b2-education-choices-041"
+      ]
+    },
+    {
+      "id": "c:pursue-a-career",
+      "level": "B2",
+      "topic": "education",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "pursue a career",
+      "meaning": "to work in a job you want to do for a long time",
+      "gap": "pursue",
+      "accepted": [
+        "follow",
+        "build"
+      ],
+      "wrongPartners": [
+        "make",
+        "drive",
+        "go"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b2-education-choices-052",
+        "s:b2-education-choices-053"
+      ]
+    },
+    {
+      "id": "c:academically-gifted",
+      "level": "B2",
+      "topic": "education",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "academically gifted",
+      "meaning": "very good at school subjects",
+      "gap": "academically",
+      "accepted": [
+        "intellectually"
+      ],
+      "wrongPartners": [
+        "educationally",
+        "schoolly",
+        "hardly"
+      ],
+      "pattern": "adv+adj",
+      "examples": [
+        "s:b2-education-choices-064",
+        "s:b2-education-choices-065"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s:b2-education-choices-001",
+      "text": "If I had slept, I would not be tired now.",
+      "grammar": "g:mixed-conditional",
+      "uses": [
+        "g:mixed-conditional"
+      ],
+      "blanks": [
+        {
+          "item": "g:mixed-conditional",
+          "answer": "would not be",
+          "accepted": [],
+          "cue": "((would not / be))",
+          "wrong": [
+            "would not being",
+            "would not have been",
+            "will not be"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-002",
+      "text": "If she had taken the job, she would live in Paris now.",
+      "grammar": "g:mixed-conditional",
+      "uses": [
+        "g:mixed-conditional"
+      ],
+      "blanks": [
+        {
+          "item": "g:mixed-conditional",
+          "answer": "had taken",
+          "accepted": [],
+          "cue": "(take, past perfect)",
+          "wrong": [
+            "would have taken",
+            "has taken",
+            "had taking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-003",
+      "text": "If he were careful, he would not have broken it.",
+      "grammar": "g:mixed-conditional",
+      "uses": [
+        "g:mixed-conditional"
+      ],
+      "blanks": [
+        {
+          "item": "g:mixed-conditional",
+          "answer": "would not have broken",
+          "accepted": [],
+          "cue": "(would not have / break)",
+          "wrong": [
+            "would not had broken",
+            "would not have break",
+            "will not have broken"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-004",
+      "text": "If we had bought that house, we would live by the sea now.",
+      "grammar": "g:mixed-conditional",
+      "uses": [
+        "g:mixed-conditional"
+      ],
+      "blanks": [
+        {
+          "item": "g:mixed-conditional",
+          "answer": "would live",
+          "accepted": [],
+          "cue": "(would / live)",
+          "wrong": [
+            "would living",
+            "would to live",
+            "would lived"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-005",
+      "text": "If you had eaten breakfast, you would not be hungry now.",
+      "grammar": "g:mixed-conditional",
+      "uses": [
+        "g:mixed-conditional"
+      ],
+      "blanks": [
+        {
+          "item": "g:mixed-conditional",
+          "answer": "had eaten",
+          "accepted": [],
+          "cue": "(eat, past perfect)",
+          "wrong": [
+            "would have eaten",
+            "has eaten",
+            "had eating"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-006",
+      "text": "If I had saved money, I would have a car now.",
+      "grammar": "g:mixed-conditional",
+      "uses": [
+        "g:mixed-conditional",
+        "c:save-money"
+      ],
+      "blanks": [
+        {
+          "item": "g:mixed-conditional",
+          "answer": "would have",
+          "accepted": [],
+          "cue": "(would / have)",
+          "wrong": [
+            "would having",
+            "would to have",
+            "would had"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-007",
+      "text": "If he had learned to drive, he would not need a bus today.",
+      "grammar": "g:mixed-conditional",
+      "uses": [
+        "g:mixed-conditional"
+      ],
+      "blanks": [
+        {
+          "item": "g:mixed-conditional",
+          "answer": "had learned",
+          "accepted": [],
+          "cue": "(learn, past perfect)",
+          "wrong": [
+            "would have learned",
+            "has learned",
+            "had learning"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-008",
+      "text": "If she were taller, she would have reached the box.",
+      "grammar": "g:mixed-conditional",
+      "uses": [
+        "g:mixed-conditional"
+      ],
+      "blanks": [
+        {
+          "item": "g:mixed-conditional",
+          "answer": "would have reached",
+          "accepted": [],
+          "cue": "(would have / reach)",
+          "wrong": [
+            "would had reached",
+            "would have reach",
+            "would reached"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-009",
+      "text": "If they had left at six, they would be here now.",
+      "grammar": "g:mixed-conditional",
+      "uses": [
+        "g:mixed-conditional"
+      ],
+      "blanks": [
+        {
+          "item": "g:mixed-conditional",
+          "answer": "would be",
+          "accepted": [],
+          "cue": "((would / be))",
+          "wrong": [
+            "would being",
+            "would have been",
+            "will be"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-010",
+      "text": "If I spoke Spanish, I would have understood her yesterday.",
+      "grammar": "g:mixed-conditional",
+      "uses": [
+        "g:mixed-conditional"
+      ],
+      "blanks": [
+        {
+          "item": "g:mixed-conditional",
+          "answer": "would have understood",
+          "accepted": [],
+          "cue": "(would have / understand)",
+          "wrong": [
+            "would had understood",
+            "would have understand",
+            "would understood"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-011",
+      "text": "If it had snowed last night, the garden would be white now.",
+      "grammar": "g:mixed-conditional",
+      "uses": [
+        "g:mixed-conditional"
+      ],
+      "blanks": [
+        {
+          "item": "g:mixed-conditional",
+          "answer": "had snowed",
+          "accepted": [],
+          "cue": "(snow, past perfect)",
+          "wrong": [
+            "would have snowed",
+            "has snowed",
+            "had snowing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-012",
+      "text": "If you had worn a coat, you would feel warmer now.",
+      "grammar": "g:mixed-conditional",
+      "uses": [
+        "g:mixed-conditional"
+      ],
+      "blanks": [
+        {
+          "item": "g:mixed-conditional",
+          "answer": "would feel",
+          "accepted": [],
+          "cue": "(would / feel)",
+          "wrong": [
+            "would feeling",
+            "would to feel",
+            "would felt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-013",
+      "text": "If I had brought my glasses, I could read this now.",
+      "grammar": "g:mixed-conditional",
+      "uses": [
+        "g:mixed-conditional"
+      ],
+      "blanks": [
+        {
+          "item": "g:mixed-conditional",
+          "answer": "had brought",
+          "accepted": [],
+          "cue": "(bring, past perfect)",
+          "wrong": [
+            "would have brought",
+            "has brought",
+            "had bringing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-014",
+      "text": "If they had changed the curriculum, children would know more about money now.",
+      "grammar": "g:mixed-conditional",
+      "uses": [
+        "g:mixed-conditional",
+        "w:curriculum:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:curriculum:noun",
+          "answer": "curriculum",
+          "accepted": [],
+          "cue": "(the subjects taught in a school)",
+          "wrong": [
+            "timetable",
+            "classroom",
+            "exam"
+          ]
+        },
+        {
+          "item": "g:mixed-conditional",
+          "answer": "had changed",
+          "accepted": [],
+          "cue": "(change, past perfect)",
+          "wrong": [
+            "would have changed",
+            "has changed",
+            "had changing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-015",
+      "text": "Music is part of the curriculum.",
+      "uses": [
+        "w:curriculum:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:curriculum:noun",
+          "answer": "curriculum",
+          "accepted": [],
+          "cue": "(the subjects taught in a school)",
+          "wrong": [
+            "timetable",
+            "classroom",
+            "exam"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-016",
+      "text": "If she had won the scholarship, she would be at Oxford now.",
+      "grammar": "g:mixed-conditional",
+      "uses": [
+        "g:mixed-conditional",
+        "w:scholarship:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:scholarship:noun",
+          "answer": "scholarship",
+          "accepted": [],
+          "cue": "(money for a good student)",
+          "wrong": [
+            "degree",
+            "loan",
+            "prize money"
+          ]
+        },
+        {
+          "item": "g:mixed-conditional",
+          "answer": "would be",
+          "accepted": [],
+          "cue": "((would / be))",
+          "wrong": [
+            "would being",
+            "would have been",
+            "will be"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-017",
+      "text": "He got a scholarship to study in Canada.",
+      "uses": [
+        "w:scholarship:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:scholarship:noun",
+          "answer": "scholarship",
+          "accepted": [],
+          "cue": "(money for a good student)",
+          "wrong": [
+            "degree",
+            "loan",
+            "prize money"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-018",
+      "text": "If I had enrolled last year, I would have a certificate now.",
+      "grammar": "g:mixed-conditional",
+      "uses": [
+        "g:mixed-conditional",
+        "w:enrol:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:enrol:verb",
+          "answer": "enrolled",
+          "accepted": [],
+          "cue": "(join a course)",
+          "wrong": [
+            "graduated",
+            "dropped",
+            "taught"
+          ]
+        },
+        {
+          "item": "g:mixed-conditional",
+          "answer": "had enrolled",
+          "accepted": [],
+          "cue": "(enrol, past perfect)",
+          "wrong": [
+            "would have enrolled",
+            "has enrolled",
+            "had enrolling"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-019",
+      "text": "More than 500 students enrolled on the course.",
+      "uses": [
+        "w:enrol:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:enrol:verb",
+          "answer": "enrolled",
+          "accepted": [],
+          "cue": "(join a course)",
+          "wrong": [
+            "graduated",
+            "dropped",
+            "taught"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-020",
+      "text": "If he had passed, he would be an undergraduate now.",
+      "grammar": "g:mixed-conditional",
+      "uses": [
+        "g:mixed-conditional",
+        "w:undergraduate:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:undergraduate:noun",
+          "answer": "undergraduate",
+          "accepted": [],
+          "cue": "(a student doing a first degree)",
+          "wrong": [
+            "lecturer",
+            "schoolchild",
+            "applicant"
+          ]
+        },
+        {
+          "item": "g:mixed-conditional",
+          "answer": "would be",
+          "accepted": [],
+          "cue": "((would / be))",
+          "wrong": [
+            "would being",
+            "would have been",
+            "will be"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-021",
+      "text": "The library is open to every undergraduate.",
+      "uses": [
+        "w:undergraduate:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:undergraduate:noun",
+          "answer": "undergraduate",
+          "accepted": [],
+          "cue": "(a student doing a first degree)",
+          "wrong": [
+            "lecturer",
+            "schoolchild",
+            "applicant"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-022",
+      "text": "If I had chosen a vocational course, I would have a trade now.",
+      "grammar": "g:mixed-conditional",
+      "uses": [
+        "g:mixed-conditional",
+        "w:vocational:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:vocational:adjective",
+          "answer": "vocational",
+          "accepted": [],
+          "cue": "(teaching job skills)",
+          "wrong": [
+            "academic",
+            "classical",
+            "physical"
+          ]
+        },
+        {
+          "item": "g:mixed-conditional",
+          "answer": "would have",
+          "accepted": [],
+          "cue": "(would / have)",
+          "wrong": [
+            "would having",
+            "would to have",
+            "would had"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-023",
+      "text": "The college offers vocational courses in cooking.",
+      "uses": [
+        "w:vocational:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:vocational:adjective",
+          "answer": "vocational",
+          "accepted": [],
+          "cue": "(teaching job skills)",
+          "wrong": [
+            "academic",
+            "classical",
+            "physical"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-024",
+      "text": "Children acquire knowledge through play.",
+      "uses": [
+        "w:knowledge:noun",
+        "c:acquire-knowledge"
+      ],
+      "blanks": [
+        {
+          "item": "c:acquire-knowledge",
+          "answer": "acquire",
+          "accepted": [
+            "gain",
+            "obtain"
+          ],
+          "cue": "(get by learning)",
+          "wrong": [
+            "win",
+            "do",
+            "earn"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-025",
+      "text": "If you had acquired more knowledge at school, this test would be easy.",
+      "grammar": "g:mixed-conditional",
+      "uses": [
+        "g:mixed-conditional",
+        "w:knowledge:noun",
+        "c:acquire-knowledge"
+      ],
+      "blanks": [
+        {
+          "item": "c:acquire-knowledge",
+          "answer": "acquired",
+          "accepted": [
+            "gained",
+            "obtained"
+          ],
+          "cue": "(get by learning)",
+          "wrong": [
+            "won",
+            "done",
+            "earned"
+          ]
+        },
+        {
+          "item": "g:mixed-conditional",
+          "answer": "had acquired",
+          "accepted": [],
+          "cue": "(acquire, past perfect)",
+          "wrong": [
+            "would have acquired",
+            "has acquired",
+            "had acquiring"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-026",
+      "text": "The school offers many extracurricular activities.",
+      "uses": [
+        "c:extracurricular-activities"
+      ],
+      "blanks": [
+        {
+          "item": "c:extracurricular-activities",
+          "answer": "extracurricular",
+          "accepted": [],
+          "cue": "(outside normal lessons)",
+          "wrong": [
+            "overtime",
+            "extra lesson",
+            "outsider"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-027",
+      "text": "If I had done more extracurricular activities, I would be more confident now.",
+      "grammar": "g:mixed-conditional",
+      "uses": [
+        "g:mixed-conditional",
+        "w:confident:adjective",
+        "c:extracurricular-activities"
+      ],
+      "blanks": [
+        {
+          "item": "c:extracurricular-activities",
+          "answer": "extracurricular",
+          "accepted": [],
+          "cue": "(outside normal lessons)",
+          "wrong": [
+            "overtime",
+            "extra lesson",
+            "outsider"
+          ]
+        },
+        {
+          "item": "g:mixed-conditional",
+          "answer": "had done",
+          "accepted": [],
+          "cue": "(do, past perfect)",
+          "wrong": [
+            "would have done",
+            "has done",
+            "had doing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-028",
+      "text": "If he had finished his apprenticeship, he would earn more now.",
+      "grammar": "g:mixed-conditional",
+      "uses": [
+        "g:mixed-conditional",
+        "w:apprenticeship:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:apprenticeship:noun",
+          "answer": "apprenticeship",
+          "accepted": [],
+          "cue": "(learning a job by doing it)",
+          "wrong": [
+            "scholarship",
+            "interview",
+            "retirement"
+          ]
+        },
+        {
+          "item": "g:mixed-conditional",
+          "answer": "had finished",
+          "accepted": [],
+          "cue": "(finish, past perfect)",
+          "wrong": [
+            "would have finished",
+            "has finished",
+            "had finishing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-029",
+      "text": "She started an apprenticeship with a builder.",
+      "uses": [
+        "w:apprenticeship:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:apprenticeship:noun",
+          "answer": "apprenticeship",
+          "accepted": [],
+          "cue": "(learning a job by doing it)",
+          "wrong": [
+            "scholarship",
+            "interview",
+            "retirement"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-030",
+      "text": "If I had acquired these skills earlier, I would be a chef now.",
+      "grammar": "g:mixed-conditional",
+      "uses": [
+        "g:mixed-conditional",
+        "w:skill:noun",
+        "w:acquire:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:acquire:verb",
+          "answer": "acquired",
+          "accepted": [],
+          "cue": "(get or learn)",
+          "wrong": [
+            "lost",
+            "taught",
+            "forgotten"
+          ]
+        },
+        {
+          "item": "g:mixed-conditional",
+          "answer": "would be",
+          "accepted": [],
+          "cue": "((would / be))",
+          "wrong": [
+            "would being",
+            "would have been",
+            "will be"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-031",
+      "text": "She acquired a good knowledge of French.",
+      "uses": [
+        "w:knowledge:noun",
+        "w:acquire:verb",
+        "c:acquire-knowledge"
+      ],
+      "blanks": [
+        {
+          "item": "w:acquire:verb",
+          "answer": "acquired",
+          "accepted": [],
+          "cue": "(get or learn)",
+          "wrong": [
+            "lost",
+            "taught",
+            "forgot"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-032",
+      "text": "If teachers had seen his potential, he would be at university now.",
+      "grammar": "g:mixed-conditional",
+      "uses": [
+        "g:mixed-conditional",
+        "w:potential:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:potential:noun",
+          "answer": "potential",
+          "accepted": [],
+          "cue": "(ability to do well in the future)",
+          "wrong": [
+            "experience",
+            "failure",
+            "result"
+          ]
+        },
+        {
+          "item": "g:mixed-conditional",
+          "answer": "had seen",
+          "accepted": [],
+          "cue": "(see, past perfect)",
+          "wrong": [
+            "would have seen",
+            "has seen",
+            "had seeing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-033",
+      "text": "This young player has great potential.",
+      "uses": [
+        "w:potential:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:potential:noun",
+          "answer": "potential",
+          "accepted": [],
+          "cue": "(ability to do well in the future)",
+          "wrong": [
+            "experience",
+            "failure",
+            "result"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-034",
+      "text": "If they had evaluated the course, it would be better today.",
+      "grammar": "g:mixed-conditional",
+      "uses": [
+        "g:mixed-conditional",
+        "w:evaluate:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:evaluate:verb",
+          "answer": "evaluated",
+          "accepted": [],
+          "cue": "(judge how good something is)",
+          "wrong": [
+            "enrolled",
+            "copied",
+            "memorised"
+          ]
+        },
+        {
+          "item": "g:mixed-conditional",
+          "answer": "had evaluated",
+          "accepted": [],
+          "cue": "(evaluate, past perfect)",
+          "wrong": [
+            "would have evaluated",
+            "has evaluated",
+            "had evaluating"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-035",
+      "text": "Teachers evaluate each project at the end of term.",
+      "uses": [
+        "w:evaluate:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:evaluate:verb",
+          "answer": "evaluate",
+          "accepted": [],
+          "cue": "(judge how good something is)",
+          "wrong": [
+            "enrol",
+            "copy",
+            "memorise"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-036",
+      "text": "If I had received more guidance, I would not be in the wrong job now.",
+      "grammar": "g:mixed-conditional",
+      "uses": [
+        "g:mixed-conditional",
+        "w:guidance:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:guidance:noun",
+          "answer": "guidance",
+          "accepted": [],
+          "cue": "(help and advice)",
+          "wrong": [
+            "punishment",
+            "homework",
+            "permission"
+          ]
+        },
+        {
+          "item": "g:mixed-conditional",
+          "answer": "had received",
+          "accepted": [],
+          "cue": "(receive, past perfect)",
+          "wrong": [
+            "would have received",
+            "has received",
+            "had receiving"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-037",
+      "text": "The school gives guidance on careers.",
+      "uses": [
+        "w:career:noun",
+        "w:guidance:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:guidance:noun",
+          "answer": "guidance",
+          "accepted": [],
+          "cue": "(help and advice)",
+          "wrong": [
+            "punishment",
+            "homework",
+            "permission"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-038",
+      "text": "Good teachers help you to realise your potential.",
+      "uses": [
+        "w:realise:verb",
+        "w:potential:noun",
+        "c:realise-your-potential"
+      ],
+      "blanks": [
+        {
+          "item": "c:realise-your-potential",
+          "answer": "realise",
+          "accepted": [
+            "reach",
+            "fulfil",
+            "achieve"
+          ],
+          "cue": "(make real)",
+          "wrong": [
+            "know",
+            "notice",
+            "see"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-039",
+      "text": "If she had worked harder, she would have realised her potential by now.",
+      "grammar": "g:mixed-conditional",
+      "uses": [
+        "g:mixed-conditional",
+        "w:realise:verb",
+        "w:potential:noun",
+        "c:realise-your-potential"
+      ],
+      "blanks": [
+        {
+          "item": "c:realise-your-potential",
+          "answer": "realised",
+          "accepted": [
+            "reached",
+            "fulfiled",
+            "achieved"
+          ],
+          "cue": "(make real)",
+          "wrong": [
+            "known",
+            "noticed",
+            "seen"
+          ]
+        },
+        {
+          "item": "g:mixed-conditional",
+          "answer": "would have realised",
+          "accepted": [],
+          "cue": "(would have / realise)",
+          "wrong": [
+            "would had realised",
+            "would have realise",
+            "would realised"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-040",
+      "text": "Online study is an alternative to university.",
+      "uses": [
+        "c:an-alternative-to"
+      ],
+      "blanks": [
+        {
+          "item": "c:an-alternative-to",
+          "answer": "to",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "of",
+            "from",
+            "for"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-041",
+      "text": "If there had been an alternative to college, he would be happier now.",
+      "grammar": "g:mixed-conditional",
+      "uses": [
+        "g:mixed-conditional",
+        "c:an-alternative-to"
+      ],
+      "blanks": [
+        {
+          "item": "c:an-alternative-to",
+          "answer": "to",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "of",
+            "from",
+            "for"
+          ]
+        },
+        {
+          "item": "g:mixed-conditional",
+          "answer": "had been",
+          "accepted": [],
+          "cue": "((be, past perfect))",
+          "wrong": [
+            "would have been",
+            "has been",
+            "had being"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-042",
+      "text": "If the course were less theoretical, I would have enjoyed it.",
+      "grammar": "g:mixed-conditional",
+      "uses": [
+        "g:mixed-conditional",
+        "w:theoretical:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:theoretical:adjective",
+          "answer": "theoretical",
+          "accepted": [],
+          "cue": "(about ideas, not practice)",
+          "wrong": [
+            "manual",
+            "practical",
+            "recent"
+          ]
+        },
+        {
+          "item": "g:mixed-conditional",
+          "answer": "would have enjoyed",
+          "accepted": [],
+          "cue": "(would have / enjoy)",
+          "wrong": [
+            "would had enjoyed",
+            "would have enjoy",
+            "would enjoyed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-043",
+      "text": "The first year is mostly theoretical.",
+      "uses": [
+        "w:theoretical:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:theoretical:adjective",
+          "answer": "theoretical",
+          "accepted": [],
+          "cue": "(about ideas, not practice)",
+          "wrong": [
+            "manual",
+            "practical",
+            "recent"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-044",
+      "text": "If I had learned more practical skills, I would have a better job now.",
+      "grammar": "g:mixed-conditional",
+      "uses": [
+        "g:mixed-conditional",
+        "w:skill:noun",
+        "w:practical:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:practical:adjective",
+          "answer": "practical",
+          "accepted": [],
+          "cue": "(about doing real things)",
+          "wrong": [
+            "theoretical",
+            "imaginary",
+            "ancient"
+          ]
+        },
+        {
+          "item": "g:mixed-conditional",
+          "answer": "would have",
+          "accepted": [],
+          "cue": "(would / have)",
+          "wrong": [
+            "would having",
+            "would to have",
+            "would had"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-045",
+      "text": "The course gives you practical experience.",
+      "uses": [
+        "w:experience:noun",
+        "w:practical:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:practical:adjective",
+          "answer": "practical",
+          "accepted": [],
+          "cue": "(about doing real things)",
+          "wrong": [
+            "theoretical",
+            "imaginary",
+            "ancient"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-046",
+      "text": "If he had pursued music, he would be famous now.",
+      "grammar": "g:mixed-conditional",
+      "uses": [
+        "g:mixed-conditional",
+        "w:pursue:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:pursue:verb",
+          "answer": "pursued",
+          "accepted": [],
+          "cue": "(try to achieve over time)",
+          "wrong": [
+            "abandoned",
+            "delayed",
+            "finished"
+          ]
+        },
+        {
+          "item": "g:mixed-conditional",
+          "answer": "had pursued",
+          "accepted": [],
+          "cue": "(pursue, past perfect)",
+          "wrong": [
+            "would have pursued",
+            "has pursued",
+            "had pursuing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-047",
+      "text": "She wants to pursue a degree in law.",
+      "uses": [
+        "w:law:noun",
+        "w:pursue:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:pursue:verb",
+          "answer": "pursue",
+          "accepted": [],
+          "cue": "(try to achieve over time)",
+          "wrong": [
+            "abandon",
+            "delay",
+            "finish"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-048",
+      "text": "If he were more mature, he would have said sorry yesterday.",
+      "grammar": "g:mixed-conditional",
+      "uses": [
+        "g:mixed-conditional",
+        "w:mature:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:mature:adjective",
+          "answer": "mature",
+          "accepted": [],
+          "cue": "(behaving like an adult)",
+          "wrong": [
+            "childish",
+            "nervous",
+            "young"
+          ]
+        },
+        {
+          "item": "g:mixed-conditional",
+          "answer": "would have said",
+          "accepted": [],
+          "cue": "(would have / say)",
+          "wrong": [
+            "would had said",
+            "would have say",
+            "would said"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-049",
+      "text": "She is very mature for her age.",
+      "uses": [
+        "w:mature:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:mature:adjective",
+          "answer": "mature",
+          "accepted": [],
+          "cue": "(behaving like an adult)",
+          "wrong": [
+            "childish",
+            "nervous",
+            "young"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-050",
+      "text": "If he had known about plagiarism, he would still be at college.",
+      "grammar": "g:mixed-conditional",
+      "uses": [
+        "g:mixed-conditional",
+        "w:plagiarism:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:plagiarism:noun",
+          "answer": "plagiarism",
+          "accepted": [],
+          "cue": "(copying someone’s work)",
+          "wrong": [
+            "research",
+            "revision",
+            "translation"
+          ]
+        },
+        {
+          "item": "g:mixed-conditional",
+          "answer": "had known",
+          "accepted": [],
+          "cue": "(know, past perfect)",
+          "wrong": [
+            "would have known",
+            "has known",
+            "had knowing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-051",
+      "text": "Plagiarism is not allowed in any essay.",
+      "uses": [
+        "w:allow:verb",
+        "w:plagiarism:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:plagiarism:noun",
+          "answer": "Plagiarism",
+          "accepted": [],
+          "cue": "(copying someone’s work)",
+          "wrong": [
+            "Research",
+            "Revision",
+            "Translation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-052",
+      "text": "She moved to Milan to pursue a career in fashion.",
+      "uses": [
+        "w:career:noun",
+        "w:pursue:verb",
+        "c:pursue-a-career"
+      ],
+      "blanks": [
+        {
+          "item": "c:pursue-a-career",
+          "answer": "pursue",
+          "accepted": [
+            "follow",
+            "build"
+          ],
+          "cue": "(work towards)",
+          "wrong": [
+            "make",
+            "drive",
+            "go"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-053",
+      "text": "If I had pursued a career in law, I would be rich now.",
+      "grammar": "g:mixed-conditional",
+      "uses": [
+        "g:mixed-conditional",
+        "w:career:noun",
+        "w:law:noun",
+        "w:pursue:verb",
+        "c:pursue-a-career"
+      ],
+      "blanks": [
+        {
+          "item": "c:pursue-a-career",
+          "answer": "pursued",
+          "accepted": [
+            "followed",
+            "built"
+          ],
+          "cue": "(work towards)",
+          "wrong": [
+            "made",
+            "driven",
+            "gone"
+          ]
+        },
+        {
+          "item": "g:mixed-conditional",
+          "answer": "had pursued",
+          "accepted": [],
+          "cue": "(pursue, past perfect)",
+          "wrong": [
+            "would have pursued",
+            "has pursued",
+            "had pursuing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-054",
+      "text": "If she had finished her degree, her job prospects would be better now.",
+      "grammar": "g:mixed-conditional",
+      "uses": [
+        "g:mixed-conditional",
+        "w:prospect:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:prospect:noun",
+          "answer": "prospects",
+          "accepted": [],
+          "cue": "(a chance of future success)",
+          "wrong": [
+            "memories",
+            "mistakes",
+            "experiences"
+          ]
+        },
+        {
+          "item": "g:mixed-conditional",
+          "answer": "would be",
+          "accepted": [],
+          "cue": "((would / be))",
+          "wrong": [
+            "would being",
+            "would have been",
+            "will be"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-055",
+      "text": "The prospects for new teachers are good.",
+      "uses": [
+        "w:prospect:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:prospect:noun",
+          "answer": "prospects",
+          "accepted": [],
+          "cue": "(a chance of future success)",
+          "wrong": [
+            "memories",
+            "mistakes",
+            "experiences"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-056",
+      "text": "If he had had more intellectual challenges, he would not be bored now.",
+      "grammar": "g:mixed-conditional",
+      "uses": [
+        "g:mixed-conditional",
+        "w:challenge:noun",
+        "w:intellectual:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:intellectual:adjective",
+          "answer": "intellectual",
+          "accepted": [],
+          "cue": "(about thinking)",
+          "wrong": [
+            "physical",
+            "manual",
+            "emotional"
+          ]
+        },
+        {
+          "item": "g:mixed-conditional",
+          "answer": "had had",
+          "accepted": [],
+          "cue": "((have, past perfect))",
+          "wrong": [
+            "would have had",
+            "has had",
+            "had having"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-057",
+      "text": "Chess is an intellectual game.",
+      "uses": [
+        "w:intellectual:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:intellectual:adjective",
+          "answer": "intellectual",
+          "accepted": [],
+          "cue": "(about thinking)",
+          "wrong": [
+            "physical",
+            "manual",
+            "emotional"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-058",
+      "text": "If they had assessed me fairly, I would be in a higher class now.",
+      "grammar": "g:mixed-conditional",
+      "uses": [
+        "g:mixed-conditional",
+        "w:assess:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:assess:verb",
+          "answer": "assessed",
+          "accepted": [],
+          "cue": "(judge)",
+          "wrong": [
+            "taught",
+            "admired",
+            "repeated"
+          ]
+        },
+        {
+          "item": "g:mixed-conditional",
+          "answer": "would be",
+          "accepted": [],
+          "cue": "((would / be))",
+          "wrong": [
+            "would being",
+            "would have been",
+            "will be"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-059",
+      "text": "The exam assesses four skills.",
+      "uses": [
+        "w:skill:noun",
+        "w:assess:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:assess:verb",
+          "answer": "assesses",
+          "accepted": [],
+          "cue": "(judge)",
+          "wrong": [
+            "teaches",
+            "admires",
+            "repeats"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-060",
+      "text": "If I had not dropped out, I would be a nurse now.",
+      "grammar": "g:mixed-conditional",
+      "uses": [
+        "g:mixed-conditional",
+        "w:drop-out:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:drop-out:verb",
+          "answer": "dropped out",
+          "accepted": [],
+          "cue": "(leave before the end)",
+          "wrong": [
+            "enrolled",
+            "graduated",
+            "passed"
+          ]
+        },
+        {
+          "item": "g:mixed-conditional",
+          "answer": "had not dropped out",
+          "accepted": [],
+          "cue": "(not / drop out, past perfect)",
+          "wrong": [
+            "would not have dropped out",
+            "has not dropped out",
+            "had not dropping out"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-061",
+      "text": "One in ten students drops out in the first year.",
+      "uses": [
+        "w:drop-out:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:drop-out:verb",
+          "answer": "drops out",
+          "accepted": [],
+          "cue": "(leave before the end)",
+          "wrong": [
+            "enrols",
+            "graduates",
+            "passes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-062",
+      "text": "If you had passed with flying colours, you would be on the list now.",
+      "grammar": "g:mixed-conditional",
+      "uses": [
+        "g:mixed-conditional",
+        "w:with-flying-colours:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:with-flying-colours:phrase",
+          "answer": "with flying colours",
+          "accepted": [],
+          "cue": "(very successfully)",
+          "wrong": [
+            "by accident",
+            "at short notice",
+            "in the dark"
+          ]
+        },
+        {
+          "item": "g:mixed-conditional",
+          "answer": "had passed",
+          "accepted": [],
+          "cue": "(pass, past perfect)",
+          "wrong": [
+            "would have passed",
+            "has passed",
+            "had passing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-063",
+      "text": "She passed her exam with flying colours.",
+      "uses": [
+        "w:with-flying-colours:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:with-flying-colours:phrase",
+          "answer": "with flying colours",
+          "accepted": [],
+          "cue": "(very successfully)",
+          "wrong": [
+            "by accident",
+            "at short notice",
+            "in the dark"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-064",
+      "text": "The school is for academically gifted children.",
+      "uses": [
+        "c:academically-gifted"
+      ],
+      "blanks": [
+        {
+          "item": "c:academically-gifted",
+          "answer": "academically",
+          "accepted": [
+            "intellectually"
+          ],
+          "cue": "(in school subjects)",
+          "wrong": [
+            "educationally",
+            "schoolly",
+            "hardly"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-education-choices-065",
+      "text": "If he were academically gifted, he would have got better marks.",
+      "grammar": "g:mixed-conditional",
+      "uses": [
+        "g:mixed-conditional",
+        "c:academically-gifted"
+      ],
+      "blanks": [
+        {
+          "item": "c:academically-gifted",
+          "answer": "academically",
+          "accepted": [
+            "intellectually"
+          ],
+          "cue": "(in school subjects)",
+          "wrong": [
+            "educationally",
+            "schoolly",
+            "hardly"
+          ]
+        },
+        {
+          "item": "g:mixed-conditional",
+          "answer": "would have got",
+          "accepted": [],
+          "cue": "((would have / get))",
+          "wrong": [
+            "would had got",
+            "would have get",
+            "will have got"
+          ]
+        }
+      ]
+    }
+  ]
+}

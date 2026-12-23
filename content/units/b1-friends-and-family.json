@@ -1,0 +1,2868 @@
+{
+  "unit": {
+    "id": "b1-friends-and-family",
+    "title": "Friends and family",
+    "level": "B1",
+    "order": 1,
+    "topic": "family",
+    "grammar": "g:present-perfect",
+    "lessons": [
+      {
+        "id": "b1-friends-and-family-l1",
+        "newItems": [
+          "g:present-perfect"
+        ],
+        "sentences": [
+          "s:b1-friends-and-family-001",
+          "s:b1-friends-and-family-002",
+          "s:b1-friends-and-family-003",
+          "s:b1-friends-and-family-004",
+          "s:b1-friends-and-family-005",
+          "s:b1-friends-and-family-006",
+          "s:b1-friends-and-family-007",
+          "s:b1-friends-and-family-008",
+          "s:b1-friends-and-family-009",
+          "s:b1-friends-and-family-010",
+          "s:b1-friends-and-family-011",
+          "s:b1-friends-and-family-012",
+          "s:b1-friends-and-family-013"
+        ]
+      },
+      {
+        "id": "b1-friends-and-family-l2",
+        "newItems": [
+          "w:relative:noun",
+          "w:relationship:noun",
+          "w:trust:verb",
+          "w:support:verb",
+          "w:recently:adverb",
+          "c:close-relationship",
+          "c:maintain-contact"
+        ],
+        "sentences": [
+          "s:b1-friends-and-family-014",
+          "s:b1-friends-and-family-015",
+          "s:b1-friends-and-family-016",
+          "s:b1-friends-and-family-017",
+          "s:b1-friends-and-family-018",
+          "s:b1-friends-and-family-019",
+          "s:b1-friends-and-family-020",
+          "s:b1-friends-and-family-021",
+          "s:b1-friends-and-family-022",
+          "s:b1-friends-and-family-023",
+          "s:b1-friends-and-family-024",
+          "s:b1-friends-and-family-025",
+          "s:b1-friends-and-family-026",
+          "s:b1-friends-and-family-027"
+        ]
+      },
+      {
+        "id": "b1-friends-and-family-l3",
+        "newItems": [
+          "w:childhood:noun",
+          "w:contact:verb",
+          "w:share:verb",
+          "w:honest:adjective",
+          "w:reliable:adjective",
+          "c:lose-touch",
+          "c:rely-heavily"
+        ],
+        "sentences": [
+          "s:b1-friends-and-family-028",
+          "s:b1-friends-and-family-029",
+          "s:b1-friends-and-family-030",
+          "s:b1-friends-and-family-031",
+          "s:b1-friends-and-family-032",
+          "s:b1-friends-and-family-033",
+          "s:b1-friends-and-family-034",
+          "s:b1-friends-and-family-035",
+          "s:b1-friends-and-family-036",
+          "s:b1-friends-and-family-037",
+          "s:b1-friends-and-family-038",
+          "s:b1-friends-and-family-039",
+          "s:b1-friends-and-family-040",
+          "s:b1-friends-and-family-041"
+        ]
+      },
+      {
+        "id": "b1-friends-and-family-l4",
+        "newItems": [
+          "w:generous:adjective",
+          "w:considerate:adjective",
+          "w:confident:adjective",
+          "w:respect:verb",
+          "w:rarely:adverb",
+          "c:mutual-respect",
+          "c:make-an-effort"
+        ],
+        "sentences": [
+          "s:b1-friends-and-family-042",
+          "s:b1-friends-and-family-043",
+          "s:b1-friends-and-family-044",
+          "s:b1-friends-and-family-045",
+          "s:b1-friends-and-family-046",
+          "s:b1-friends-and-family-047",
+          "s:b1-friends-and-family-048",
+          "s:b1-friends-and-family-049",
+          "s:b1-friends-and-family-050",
+          "s:b1-friends-and-family-051",
+          "s:b1-friends-and-family-052",
+          "s:b1-friends-and-family-053",
+          "s:b1-friends-and-family-054",
+          "s:b1-friends-and-family-055"
+        ]
+      },
+      {
+        "id": "b1-friends-and-family-l5",
+        "newItems": [
+          "w:personality:noun",
+          "w:celebrate:verb",
+          "w:lifelong:adjective",
+          "w:moody:adjective",
+          "w:hit-it-off:phrase",
+          "c:depend-on"
+        ],
+        "sentences": [
+          "s:b1-friends-and-family-056",
+          "s:b1-friends-and-family-057",
+          "s:b1-friends-and-family-058",
+          "s:b1-friends-and-family-059",
+          "s:b1-friends-and-family-060",
+          "s:b1-friends-and-family-061",
+          "s:b1-friends-and-family-062",
+          "s:b1-friends-and-family-063",
+          "s:b1-friends-and-family-064",
+          "s:b1-friends-and-family-065",
+          "s:b1-friends-and-family-066",
+          "s:b1-friends-and-family-067"
+        ]
+      },
+      {
+        "id": "b1-friends-and-family-l6",
+        "newItems": [],
+        "sentences": [
+          "s:b1-friends-and-family-014",
+          "s:b1-friends-and-family-018",
+          "s:b1-friends-and-family-022",
+          "s:b1-friends-and-family-027",
+          "s:b1-friends-and-family-030",
+          "s:b1-friends-and-family-034",
+          "s:b1-friends-and-family-041",
+          "s:b1-friends-and-family-044",
+          "s:b1-friends-and-family-048",
+          "s:b1-friends-and-family-053",
+          "s:b1-friends-and-family-056",
+          "s:b1-friends-and-family-060"
+        ]
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g:present-perfect",
+      "level": "B1",
+      "topic": "family",
+      "tags": [
+        "task1",
+        "task2",
+        "speaking"
+      ],
+      "source": "Grammar list in the PRD; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "grammar",
+      "title": "Present perfect",
+      "rule": "Use it for something that started in the past and is still true, or for a past action with no exact time.",
+      "form": "have/has + V3",
+      "area": "tenses",
+      "mistake": {
+        "wrong": "I know her since 2015.",
+        "right": "I have known her since 2015.",
+        "why": "With “for” or “since”, something that is still true now needs have/has + V3."
+      },
+      "examples": [
+        "s:b1-friends-and-family-001",
+        "s:b1-friends-and-family-002",
+        "s:b1-friends-and-family-003"
+      ],
+      "practice": [
+        "s:b1-friends-and-family-004",
+        "s:b1-friends-and-family-005",
+        "s:b1-friends-and-family-006",
+        "s:b1-friends-and-family-007",
+        "s:b1-friends-and-family-008",
+        "s:b1-friends-and-family-009",
+        "s:b1-friends-and-family-010",
+        "s:b1-friends-and-family-011",
+        "s:b1-friends-and-family-012",
+        "s:b1-friends-and-family-013",
+        "s:b1-friends-and-family-014",
+        "s:b1-friends-and-family-016",
+        "s:b1-friends-and-family-018",
+        "s:b1-friends-and-family-020",
+        "s:b1-friends-and-family-022",
+        "s:b1-friends-and-family-025",
+        "s:b1-friends-and-family-027",
+        "s:b1-friends-and-family-028",
+        "s:b1-friends-and-family-030",
+        "s:b1-friends-and-family-032",
+        "s:b1-friends-and-family-034",
+        "s:b1-friends-and-family-036",
+        "s:b1-friends-and-family-039",
+        "s:b1-friends-and-family-041",
+        "s:b1-friends-and-family-042",
+        "s:b1-friends-and-family-044",
+        "s:b1-friends-and-family-046",
+        "s:b1-friends-and-family-048",
+        "s:b1-friends-and-family-050",
+        "s:b1-friends-and-family-053",
+        "s:b1-friends-and-family-055",
+        "s:b1-friends-and-family-056",
+        "s:b1-friends-and-family-058",
+        "s:b1-friends-and-family-060",
+        "s:b1-friends-and-family-062",
+        "s:b1-friends-and-family-064",
+        "s:b1-friends-and-family-067"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "id": "w:relative:noun",
+      "level": "B1",
+      "topic": "family",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Academic collocation.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "relative",
+      "type": "noun",
+      "meaning": "a member of your family",
+      "spellings": [
+        "relative"
+      ],
+      "synonyms": [
+        {
+          "text": "family member"
+        }
+      ],
+      "family": [
+        "relate",
+        "relation"
+      ],
+      "examples": [
+        "s:b1-friends-and-family-014",
+        "s:b1-friends-and-family-015"
+      ]
+    },
+    {
+      "id": "w:relationship:noun",
+      "level": "B1",
+      "topic": "family",
+      "tags": [
+        "task2",
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "relationship",
+      "type": "noun",
+      "meaning": "the way two people or groups feel and act towards each other",
+      "spellings": [
+        "relationship"
+      ],
+      "synonyms": [
+        {
+          "text": "connection"
+        }
+      ],
+      "family": [
+        "relate",
+        "relation"
+      ],
+      "examples": [
+        "s:b1-friends-and-family-016",
+        "s:b1-friends-and-family-017"
+      ]
+    },
+    {
+      "id": "w:trust:verb",
+      "level": "B1",
+      "topic": "family",
+      "tags": [
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "trust",
+      "type": "verb",
+      "meaning": "to believe that someone is honest and will not hurt you",
+      "verb": {
+        "v1": "trust",
+        "v2": [
+          "trusted"
+        ],
+        "v3": [
+          "trusted"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "trust"
+      ],
+      "synonyms": [
+        {
+          "text": "believe in"
+        },
+        {
+          "text": "have faith in"
+        }
+      ],
+      "family": [
+        "trust (noun)",
+        "trustworthy"
+      ],
+      "examples": [
+        "s:b1-friends-and-family-018",
+        "s:b1-friends-and-family-019"
+      ]
+    },
+    {
+      "id": "w:support:verb",
+      "level": "B1",
+      "topic": "family",
+      "tags": [
+        "task2",
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Linking words for IELTS.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "support",
+      "type": "verb",
+      "meaning": "to help someone, especially in a difficult time",
+      "verb": {
+        "v1": "support",
+        "v2": [
+          "supported"
+        ],
+        "v3": [
+          "supported"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "support"
+      ],
+      "synonyms": [
+        {
+          "text": "help"
+        },
+        {
+          "text": "encourage",
+          "note": "to give someone hope"
+        }
+      ],
+      "family": [
+        "support (noun)",
+        "supportive"
+      ],
+      "examples": [
+        "s:b1-friends-and-family-020",
+        "s:b1-friends-and-family-021"
+      ]
+    },
+    {
+      "id": "w:recently:adverb",
+      "level": "B1",
+      "topic": "family",
+      "tags": [
+        "task1",
+        "speaking"
+      ],
+      "source": "Collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "recently",
+      "type": "adverb",
+      "meaning": "not long ago",
+      "spellings": [
+        "recently"
+      ],
+      "synonyms": [
+        {
+          "text": "lately"
+        },
+        {
+          "text": "not long ago"
+        }
+      ],
+      "family": [
+        "recent"
+      ],
+      "examples": [
+        "s:b1-friends-and-family-022",
+        "s:b1-friends-and-family-023"
+      ]
+    },
+    {
+      "id": "w:childhood:noun",
+      "level": "B1",
+      "topic": "family",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "childhood",
+      "type": "noun",
+      "meaning": "the time when you are a child",
+      "spellings": [
+        "childhood"
+      ],
+      "synonyms": [
+        {
+          "text": "early years"
+        }
+      ],
+      "family": [
+        "child"
+      ],
+      "examples": [
+        "s:b1-friends-and-family-028",
+        "s:b1-friends-and-family-029"
+      ]
+    },
+    {
+      "id": "w:contact:verb",
+      "level": "B1",
+      "topic": "family",
+      "tags": [
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "contact",
+      "type": "verb",
+      "meaning": "to write to or call someone",
+      "verb": {
+        "v1": "contact",
+        "v2": [
+          "contacted"
+        ],
+        "v3": [
+          "contacted"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "contact"
+      ],
+      "synonyms": [
+        {
+          "text": "get in touch with"
+        }
+      ],
+      "family": [
+        "contact (noun)"
+      ],
+      "examples": [
+        "s:b1-friends-and-family-030",
+        "s:b1-friends-and-family-031"
+      ]
+    },
+    {
+      "id": "w:share:verb",
+      "level": "B1",
+      "topic": "family",
+      "tags": [
+        "task2",
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "share",
+      "type": "verb",
+      "meaning": "to have or use something together with other people",
+      "verb": {
+        "v1": "share",
+        "v2": [
+          "shared"
+        ],
+        "v3": [
+          "shared"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "share"
+      ],
+      "synonyms": [
+        {
+          "text": "divide",
+          "note": "to give parts to different people"
+        }
+      ],
+      "family": [
+        "share (noun)"
+      ],
+      "examples": [
+        "s:b1-friends-and-family-032",
+        "s:b1-friends-and-family-033"
+      ]
+    },
+    {
+      "id": "w:honest:adjective",
+      "level": "B1",
+      "topic": "family",
+      "tags": [
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "honest",
+      "type": "adjective",
+      "meaning": "telling the truth and not hiding things",
+      "spellings": [
+        "honest"
+      ],
+      "synonyms": [
+        {
+          "text": "truthful"
+        }
+      ],
+      "family": [
+        "honesty",
+        "dishonest",
+        "honestly"
+      ],
+      "examples": [
+        "s:b1-friends-and-family-034",
+        "s:b1-friends-and-family-035"
+      ]
+    },
+    {
+      "id": "w:reliable:adjective",
+      "level": "B1",
+      "topic": "family",
+      "tags": [
+        "speaking",
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "reliable",
+      "type": "adjective",
+      "meaning": "able to be trusted to do what you expect",
+      "spellings": [
+        "reliable"
+      ],
+      "synonyms": [
+        {
+          "text": "dependable"
+        },
+        {
+          "text": "trustworthy"
+        }
+      ],
+      "family": [
+        "rely",
+        "reliability",
+        "unreliable"
+      ],
+      "examples": [
+        "s:b1-friends-and-family-036",
+        "s:b1-friends-and-family-037"
+      ]
+    },
+    {
+      "id": "w:generous:adjective",
+      "level": "B1",
+      "topic": "family",
+      "tags": [
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "generous",
+      "type": "adjective",
+      "meaning": "happy to give money, help or time to other people",
+      "spellings": [
+        "generous"
+      ],
+      "synonyms": [
+        {
+          "text": "kind",
+          "note": "being nice and helpful in any way"
+        }
+      ],
+      "family": [
+        "generosity",
+        "generously"
+      ],
+      "examples": [
+        "s:b1-friends-and-family-042",
+        "s:b1-friends-and-family-043"
+      ]
+    },
+    {
+      "id": "w:considerate:adjective",
+      "level": "B1",
+      "topic": "family",
+      "tags": [
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "considerate",
+      "type": "adjective",
+      "meaning": "thinking about what other people need or feel",
+      "spellings": [
+        "considerate"
+      ],
+      "synonyms": [
+        {
+          "text": "thoughtful"
+        },
+        {
+          "text": "kind"
+        }
+      ],
+      "family": [
+        "consideration",
+        "inconsiderate"
+      ],
+      "examples": [
+        "s:b1-friends-and-family-044",
+        "s:b1-friends-and-family-045"
+      ]
+    },
+    {
+      "id": "w:confident:adjective",
+      "level": "B1",
+      "topic": "family",
+      "tags": [
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "confident",
+      "type": "adjective",
+      "meaning": "sure that you can do something well",
+      "spellings": [
+        "confident"
+      ],
+      "synonyms": [
+        {
+          "text": "sure of yourself"
+        },
+        {
+          "text": "self-assured"
+        }
+      ],
+      "family": [
+        "confidence",
+        "confidently"
+      ],
+      "examples": [
+        "s:b1-friends-and-family-046",
+        "s:b1-friends-and-family-047"
+      ]
+    },
+    {
+      "id": "w:respect:verb",
+      "level": "B1",
+      "topic": "family",
+      "tags": [
+        "task2",
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "respect",
+      "type": "verb",
+      "meaning": "to think well of someone because of who they are or what they do",
+      "verb": {
+        "v1": "respect",
+        "v2": [
+          "respected"
+        ],
+        "v3": [
+          "respected"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "respect"
+      ],
+      "synonyms": [
+        {
+          "text": "admire"
+        },
+        {
+          "text": "look up to"
+        }
+      ],
+      "family": [
+        "respect (noun)",
+        "respectful"
+      ],
+      "examples": [
+        "s:b1-friends-and-family-048",
+        "s:b1-friends-and-family-049"
+      ]
+    },
+    {
+      "id": "w:rarely:adverb",
+      "level": "B1",
+      "topic": "family",
+      "tags": [
+        "task1",
+        "speaking"
+      ],
+      "source": "Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "rarely",
+      "type": "adverb",
+      "meaning": "not often",
+      "spellings": [
+        "rarely"
+      ],
+      "synonyms": [
+        {
+          "text": "seldom"
+        },
+        {
+          "text": "hardly ever"
+        }
+      ],
+      "family": [
+        "rare"
+      ],
+      "examples": [
+        "s:b1-friends-and-family-050",
+        "s:b1-friends-and-family-051"
+      ]
+    },
+    {
+      "id": "w:personality:noun",
+      "level": "B1",
+      "topic": "family",
+      "tags": [
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "personality",
+      "type": "noun",
+      "meaning": "what a person is like: how they think, feel and act",
+      "spellings": [
+        "personality"
+      ],
+      "synonyms": [
+        {
+          "text": "character"
+        }
+      ],
+      "family": [
+        "personal"
+      ],
+      "examples": [
+        "s:b1-friends-and-family-056",
+        "s:b1-friends-and-family-057"
+      ]
+    },
+    {
+      "id": "w:celebrate:verb",
+      "level": "B1",
+      "topic": "family",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "celebrate",
+      "type": "verb",
+      "meaning": "to do something special because it is a happy day",
+      "verb": {
+        "v1": "celebrate",
+        "v2": [
+          "celebrated"
+        ],
+        "v3": [
+          "celebrated"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "celebrate"
+      ],
+      "synonyms": [
+        {
+          "text": "mark",
+          "note": "more formal"
+        }
+      ],
+      "family": [
+        "celebration"
+      ],
+      "examples": [
+        "s:b1-friends-and-family-058",
+        "s:b1-friends-and-family-059"
+      ]
+    },
+    {
+      "id": "w:lifelong:adjective",
+      "level": "B1",
+      "topic": "family",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Academic collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "lifelong",
+      "type": "adjective",
+      "meaning": "lasting for all of your life",
+      "spellings": [
+        "lifelong"
+      ],
+      "synonyms": [
+        {
+          "text": "permanent",
+          "note": "lasting for ever"
+        }
+      ],
+      "family": [
+        "life"
+      ],
+      "examples": [
+        "s:b1-friends-and-family-060",
+        "s:b1-friends-and-family-061"
+      ]
+    },
+    {
+      "id": "w:moody:adjective",
+      "level": "B1",
+      "topic": "family",
+      "tags": [
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "moody",
+      "type": "adjective",
+      "meaning": "often becoming sad or angry for no clear reason",
+      "spellings": [
+        "moody"
+      ],
+      "synonyms": [
+        {
+          "text": "bad-tempered",
+          "note": "often angry"
+        }
+      ],
+      "family": [
+        "mood"
+      ],
+      "examples": [
+        "s:b1-friends-and-family-062",
+        "s:b1-friends-and-family-063"
+      ]
+    },
+    {
+      "id": "w:hit-it-off:phrase",
+      "level": "B1",
+      "topic": "family",
+      "tags": [
+        "speaking",
+        "idiom"
+      ],
+      "source": "IDIOMS FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "hit it off",
+      "type": "phrase",
+      "meaning": "to like each other from the first time you meet",
+      "spellings": [
+        "hit it off"
+      ],
+      "synonyms": [
+        {
+          "text": "get on well from the start"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-friends-and-family-064",
+        "s:b1-friends-and-family-065"
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "id": "c:close-relationship",
+      "level": "B1",
+      "topic": "family",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "close relationship",
+      "meaning": "a strong feeling between people who know each other well",
+      "gap": "close",
+      "accepted": [
+        "strong",
+        "good"
+      ],
+      "wrongPartners": [
+        "near",
+        "thick",
+        "short"
+      ],
+      "pattern": "adj+noun",
+      "examples": [
+        "s:b1-friends-and-family-024",
+        "s:b1-friends-and-family-025"
+      ]
+    },
+    {
+      "id": "c:maintain-contact",
+      "level": "B1",
+      "topic": "family",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Academic collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "maintain contact",
+      "meaning": "to keep writing or talking to someone",
+      "gap": "maintain",
+      "accepted": [
+        "keep up",
+        "stay in"
+      ],
+      "wrongPartners": [
+        "hold on",
+        "save",
+        "do"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b1-friends-and-family-026",
+        "s:b1-friends-and-family-027"
+      ]
+    },
+    {
+      "id": "c:lose-touch",
+      "level": "B1",
+      "topic": "family",
+      "tags": [
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "lose touch",
+      "meaning": "to stop writing or talking to someone you knew",
+      "gap": "touch",
+      "accepted": [
+        "contact"
+      ],
+      "wrongPartners": [
+        "hand",
+        "talk",
+        "meeting"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b1-friends-and-family-038",
+        "s:b1-friends-and-family-039"
+      ]
+    },
+    {
+      "id": "c:rely-heavily",
+      "level": "B1",
+      "topic": "family",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "rely heavily",
+      "meaning": "to need someone or something very much",
+      "gap": "heavily",
+      "accepted": [
+        "strongly",
+        "greatly",
+        "completely",
+        "a lot"
+      ],
+      "wrongPartners": [
+        "hardly",
+        "highly",
+        "heavy"
+      ],
+      "pattern": "verb+adv",
+      "examples": [
+        "s:b1-friends-and-family-040",
+        "s:b1-friends-and-family-041"
+      ]
+    },
+    {
+      "id": "c:mutual-respect",
+      "level": "B1",
+      "topic": "family",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "mutual respect",
+      "meaning": "when two people think well of each other",
+      "gap": "mutual",
+      "accepted": [
+        "shared"
+      ],
+      "wrongPartners": [
+        "double",
+        "both",
+        "together"
+      ],
+      "pattern": "adj+noun",
+      "examples": [
+        "s:b1-friends-and-family-052",
+        "s:b1-friends-and-family-053"
+      ]
+    },
+    {
+      "id": "c:make-an-effort",
+      "level": "B1",
+      "topic": "family",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "make an effort",
+      "meaning": "to try hard to do something",
+      "gap": "make",
+      "accepted": [],
+      "wrongPartners": [
+        "do",
+        "take",
+        "give"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b1-friends-and-family-054",
+        "s:b1-friends-and-family-055"
+      ]
+    },
+    {
+      "id": "c:depend-on",
+      "level": "B1",
+      "topic": "family",
+      "tags": [
+        "task2",
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "depend on",
+      "meaning": "to need someone or something",
+      "gap": "on",
+      "accepted": [
+        "upon"
+      ],
+      "wrongPartners": [
+        "in",
+        "from",
+        "at"
+      ],
+      "pattern": "verb+prep",
+      "examples": [
+        "s:b1-friends-and-family-066",
+        "s:b1-friends-and-family-067"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s:b1-friends-and-family-001",
+      "text": "I have known her for ten years.",
+      "grammar": "g:present-perfect",
+      "uses": [
+        "g:present-perfect"
+      ],
+      "blanks": [
+        {
+          "item": "g:present-perfect",
+          "answer": "have known",
+          "accepted": [],
+          "cue": "(know)",
+          "wrong": [
+            "has known",
+            "have know",
+            "have knowing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-002",
+      "text": "She has lived in Paris since 2019.",
+      "grammar": "g:present-perfect",
+      "uses": [
+        "g:present-perfect"
+      ],
+      "blanks": [
+        {
+          "item": "g:present-perfect",
+          "answer": "has lived",
+          "accepted": [],
+          "cue": "(live)",
+          "wrong": [
+            "have lived",
+            "has live",
+            "has living"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-003",
+      "text": "We have seen this film before.",
+      "grammar": "g:present-perfect",
+      "uses": [
+        "g:present-perfect"
+      ],
+      "blanks": [
+        {
+          "item": "g:present-perfect",
+          "answer": "have seen",
+          "accepted": [],
+          "cue": "(see)",
+          "wrong": [
+            "has seen",
+            "have see",
+            "have seeing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-004",
+      "text": "They have been married for six years.",
+      "grammar": "g:present-perfect",
+      "uses": [
+        "g:present-perfect"
+      ],
+      "blanks": [
+        {
+          "item": "g:present-perfect",
+          "answer": "have been",
+          "accepted": [],
+          "cue": "((be))",
+          "wrong": [
+            "has been",
+            "have be",
+            "have being"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-005",
+      "text": "My sister has bought a new car.",
+      "grammar": "g:present-perfect",
+      "uses": [
+        "g:present-perfect"
+      ],
+      "blanks": [
+        {
+          "item": "g:present-perfect",
+          "answer": "has bought",
+          "accepted": [],
+          "cue": "(buy)",
+          "wrong": [
+            "have bought",
+            "has buy",
+            "has buying"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-006",
+      "text": "I have lost my keys again.",
+      "grammar": "g:present-perfect",
+      "uses": [
+        "g:present-perfect"
+      ],
+      "blanks": [
+        {
+          "item": "g:present-perfect",
+          "answer": "have lost",
+          "accepted": [],
+          "cue": "(lose)",
+          "wrong": [
+            "has lost",
+            "have lose",
+            "have losing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-007",
+      "text": "He has not eaten anything today.",
+      "grammar": "g:present-perfect",
+      "uses": [
+        "g:present-perfect"
+      ],
+      "blanks": [
+        {
+          "item": "g:present-perfect",
+          "answer": "has not eaten",
+          "accepted": [],
+          "cue": "(not / eat)",
+          "wrong": [
+            "have not eaten",
+            "has not eat",
+            "has not eating"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-008",
+      "text": "We have had this dog since May.",
+      "grammar": "g:present-perfect",
+      "uses": [
+        "g:present-perfect"
+      ],
+      "blanks": [
+        {
+          "item": "g:present-perfect",
+          "answer": "have had",
+          "accepted": [],
+          "cue": "(have)",
+          "wrong": [
+            "has had",
+            "have have",
+            "have having"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-009",
+      "text": "The train has left already.",
+      "grammar": "g:present-perfect",
+      "uses": [
+        "g:present-perfect"
+      ],
+      "blanks": [
+        {
+          "item": "g:present-perfect",
+          "answer": "has left",
+          "accepted": [],
+          "cue": "(leave)",
+          "wrong": [
+            "have left",
+            "has leave",
+            "has leaving"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-010",
+      "text": "You have grown a lot since last year.",
+      "grammar": "g:present-perfect",
+      "uses": [
+        "g:present-perfect"
+      ],
+      "blanks": [
+        {
+          "item": "g:present-perfect",
+          "answer": "have grown",
+          "accepted": [],
+          "cue": "(grow)",
+          "wrong": [
+            "has grown",
+            "have grow",
+            "have growing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-011",
+      "text": "She has never been to Japan.",
+      "grammar": "g:present-perfect",
+      "uses": [
+        "g:present-perfect"
+      ],
+      "blanks": [
+        {
+          "item": "g:present-perfect",
+          "answer": "has never been",
+          "accepted": [],
+          "cue": "(be, never)",
+          "wrong": [
+            "have never been",
+            "has never be",
+            "has never being"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-012",
+      "text": "I have read this book three times.",
+      "grammar": "g:present-perfect",
+      "uses": [
+        "g:present-perfect"
+      ],
+      "blanks": [
+        {
+          "item": "g:present-perfect",
+          "answer": "have read",
+          "accepted": [],
+          "cue": "(read)",
+          "wrong": [
+            "has read",
+            "have reading",
+            "have reads"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-013",
+      "text": "Our friends have moved to another city.",
+      "grammar": "g:present-perfect",
+      "uses": [
+        "g:present-perfect"
+      ],
+      "blanks": [
+        {
+          "item": "g:present-perfect",
+          "answer": "have moved",
+          "accepted": [],
+          "cue": "(move)",
+          "wrong": [
+            "has moved",
+            "have move",
+            "have moving"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-014",
+      "text": "Some of my relatives have moved to Canada.",
+      "grammar": "g:present-perfect",
+      "uses": [
+        "g:present-perfect",
+        "w:relative:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:relative:noun",
+          "answer": "relatives",
+          "accepted": [],
+          "cue": "(a person in your family)",
+          "wrong": [
+            "strangers",
+            "teachers",
+            "doctors"
+          ]
+        },
+        {
+          "item": "g:present-perfect",
+          "answer": "have moved",
+          "accepted": [],
+          "cue": "(move)",
+          "wrong": [
+            "has moved",
+            "have move",
+            "have moving"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-015",
+      "text": "An aunt is a close relative.",
+      "uses": [
+        "w:relative:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:relative:noun",
+          "answer": "relative",
+          "accepted": [],
+          "cue": "(a person in your family)",
+          "wrong": [
+            "stranger",
+            "teacher",
+            "doctor"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-016",
+      "text": "Their relationship has become much better.",
+      "grammar": "g:present-perfect",
+      "uses": [
+        "g:present-perfect",
+        "w:relationship:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:relationship:noun",
+          "answer": "relationship",
+          "accepted": [],
+          "cue": "(how people are with each other)",
+          "wrong": [
+            "birthday",
+            "address",
+            "visit"
+          ]
+        },
+        {
+          "item": "g:present-perfect",
+          "answer": "has become",
+          "accepted": [],
+          "cue": "(become)",
+          "wrong": [
+            "have become",
+            "has being become",
+            "has becoming"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-017",
+      "text": "She has a good relationship with her brother.",
+      "uses": [
+        "w:relationship:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:relationship:noun",
+          "answer": "relationship",
+          "accepted": [],
+          "cue": "(how people are with each other)",
+          "wrong": [
+            "birthday",
+            "address",
+            "visit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-018",
+      "text": "I have always trusted my best friend.",
+      "grammar": "g:present-perfect",
+      "uses": [
+        "g:present-perfect",
+        "w:trust:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:trust:verb",
+          "answer": "trusted",
+          "accepted": [],
+          "cue": "(believe someone is honest)",
+          "wrong": [
+            "forgot",
+            "missed",
+            "visited"
+          ]
+        },
+        {
+          "item": "g:present-perfect",
+          "answer": "have always trusted",
+          "accepted": [],
+          "cue": "(trust, always)",
+          "wrong": [
+            "has always trusted",
+            "have always trust",
+            "have always trusting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-019",
+      "text": "You can trust him with your keys.",
+      "uses": [
+        "w:trust:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:trust:verb",
+          "answer": "trust",
+          "accepted": [],
+          "cue": "(believe someone is honest)",
+          "wrong": [
+            "forget",
+            "miss",
+            "visit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-020",
+      "text": "My parents have supported me all my life.",
+      "grammar": "g:present-perfect",
+      "uses": [
+        "g:present-perfect",
+        "w:support:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:support:verb",
+          "answer": "supported",
+          "accepted": [],
+          "cue": "(help)",
+          "wrong": [
+            "forgotten",
+            "visited",
+            "followed"
+          ]
+        },
+        {
+          "item": "g:present-perfect",
+          "answer": "have supported",
+          "accepted": [],
+          "cue": "(support)",
+          "wrong": [
+            "has supported",
+            "have support",
+            "have supporting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-021",
+      "text": "Good friends support each other.",
+      "uses": [
+        "w:support:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:support:verb",
+          "answer": "support",
+          "accepted": [],
+          "cue": "(help)",
+          "wrong": [
+            "forget",
+            "visit",
+            "follow"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-022",
+      "text": "We have recently moved to a bigger flat.",
+      "grammar": "g:present-perfect",
+      "uses": [
+        "g:present-perfect",
+        "w:recently:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:recently:adverb",
+          "answer": "recently",
+          "accepted": [],
+          "cue": "(not long ago)",
+          "wrong": [
+            "slowly",
+            "often",
+            "early"
+          ]
+        },
+        {
+          "item": "g:present-perfect",
+          "answer": "have recently moved",
+          "accepted": [],
+          "cue": "(move, recently)",
+          "wrong": [
+            "has recently moved",
+            "have recently move",
+            "have recently moving"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-023",
+      "text": "I saw my cousin recently.",
+      "uses": [
+        "w:recently:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:recently:adverb",
+          "answer": "recently",
+          "accepted": [],
+          "cue": "(not long ago)",
+          "wrong": [
+            "slowly",
+            "often",
+            "early"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-024",
+      "text": "They have a close relationship with their aunt.",
+      "uses": [
+        "w:relationship:noun",
+        "c:close-relationship"
+      ],
+      "blanks": [
+        {
+          "item": "c:close-relationship",
+          "answer": "close",
+          "accepted": [
+            "strong",
+            "good"
+          ],
+          "cue": "(knowing and liking each other very well)",
+          "wrong": [
+            "near",
+            "thick",
+            "short"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-025",
+      "text": "I have always had a close relationship with my sister.",
+      "grammar": "g:present-perfect",
+      "uses": [
+        "g:present-perfect",
+        "w:relationship:noun",
+        "c:close-relationship"
+      ],
+      "blanks": [
+        {
+          "item": "c:close-relationship",
+          "answer": "close",
+          "accepted": [
+            "strong",
+            "good"
+          ],
+          "cue": "(knowing and liking each other very well)",
+          "wrong": [
+            "near",
+            "thick",
+            "short"
+          ]
+        },
+        {
+          "item": "g:present-perfect",
+          "answer": "have always had",
+          "accepted": [],
+          "cue": "(have, always)",
+          "wrong": [
+            "has always had",
+            "have always have",
+            "have always having"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-026",
+      "text": "It is hard to maintain contact with old school friends.",
+      "uses": [
+        "c:maintain-contact"
+      ],
+      "blanks": [
+        {
+          "item": "c:maintain-contact",
+          "answer": "maintain",
+          "accepted": [
+            "keep up",
+            "stay in"
+          ],
+          "cue": "(keep)",
+          "wrong": [
+            "hold on",
+            "save",
+            "do"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-027",
+      "text": "We have maintained contact since we left school.",
+      "grammar": "g:present-perfect",
+      "uses": [
+        "g:present-perfect",
+        "c:maintain-contact"
+      ],
+      "blanks": [
+        {
+          "item": "c:maintain-contact",
+          "answer": "maintained",
+          "accepted": [
+            "kept up",
+            "stayed in"
+          ],
+          "cue": "(keep)",
+          "wrong": [
+            "held on",
+            "saved",
+            "done"
+          ]
+        },
+        {
+          "item": "g:present-perfect",
+          "answer": "have maintained",
+          "accepted": [],
+          "cue": "(maintain)",
+          "wrong": [
+            "has maintained",
+            "have maintain",
+            "have maintaining"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-028",
+      "text": "We have been friends since childhood.",
+      "grammar": "g:present-perfect",
+      "uses": [
+        "g:present-perfect",
+        "w:childhood:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:childhood:noun",
+          "answer": "childhood",
+          "accepted": [],
+          "cue": "(the time when you are a child)",
+          "wrong": [
+            "birthday",
+            "holiday",
+            "weekend"
+          ]
+        },
+        {
+          "item": "g:present-perfect",
+          "answer": "have been",
+          "accepted": [],
+          "cue": "(be)",
+          "wrong": [
+            "has been",
+            "have be",
+            "have being"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-029",
+      "text": "He had a happy childhood by the sea.",
+      "uses": [
+        "w:childhood:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:childhood:noun",
+          "answer": "childhood",
+          "accepted": [],
+          "cue": "(the time when you are a child)",
+          "wrong": [
+            "birthday",
+            "holiday",
+            "weekend"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-030",
+      "text": "She has not contacted me since June.",
+      "grammar": "g:present-perfect",
+      "uses": [
+        "g:present-perfect",
+        "w:contact:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:contact:verb",
+          "answer": "contacted",
+          "accepted": [],
+          "cue": "(write to or call)",
+          "wrong": [
+            "visited",
+            "invited",
+            "met"
+          ]
+        },
+        {
+          "item": "g:present-perfect",
+          "answer": "has not contacted",
+          "accepted": [],
+          "cue": "(not / contact)",
+          "wrong": [
+            "have not contacted",
+            "has not contact",
+            "has not contacting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-031",
+      "text": "Please contact me if you have a question.",
+      "uses": [
+        "w:contact:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:contact:verb",
+          "answer": "contact",
+          "accepted": [],
+          "cue": "(write to or call)",
+          "wrong": [
+            "visit",
+            "invite",
+            "meet"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-032",
+      "text": "I have shared a room with my brother for years.",
+      "grammar": "g:present-perfect",
+      "uses": [
+        "g:present-perfect",
+        "w:share:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:share:verb",
+          "answer": "shared",
+          "accepted": [],
+          "cue": "(use together)",
+          "wrong": [
+            "lost",
+            "bought",
+            "cleaned"
+          ]
+        },
+        {
+          "item": "g:present-perfect",
+          "answer": "have shared",
+          "accepted": [],
+          "cue": "(share)",
+          "wrong": [
+            "has shared",
+            "have share",
+            "have sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-033",
+      "text": "The two friends share a small flat.",
+      "uses": [
+        "w:share:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:share:verb",
+          "answer": "share",
+          "accepted": [],
+          "cue": "(use together)",
+          "wrong": [
+            "lose",
+            "buy",
+            "clean"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-034",
+      "text": "He has always been honest with me.",
+      "grammar": "g:present-perfect",
+      "uses": [
+        "g:present-perfect",
+        "w:honest:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:honest:adjective",
+          "answer": "honest",
+          "accepted": [],
+          "cue": "(telling the truth)",
+          "wrong": [
+            "tired",
+            "famous",
+            "busy"
+          ]
+        },
+        {
+          "item": "g:present-perfect",
+          "answer": "has always been",
+          "accepted": [],
+          "cue": "(be, always)",
+          "wrong": [
+            "have always been",
+            "has always be",
+            "has always being"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-035",
+      "text": "She gave me an honest answer.",
+      "uses": [
+        "w:honest:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:honest:adjective",
+          "answer": "honest",
+          "accepted": [],
+          "cue": "(telling the truth)",
+          "wrong": [
+            "tired",
+            "famous",
+            "busy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-036",
+      "text": "This old car has been very reliable.",
+      "grammar": "g:present-perfect",
+      "uses": [
+        "g:present-perfect",
+        "w:reliable:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:reliable:adjective",
+          "answer": "reliable",
+          "accepted": [],
+          "cue": "(you can trust it)",
+          "wrong": [
+            "noisy",
+            "expensive",
+            "strange"
+          ]
+        },
+        {
+          "item": "g:present-perfect",
+          "answer": "has been",
+          "accepted": [],
+          "cue": "(be)",
+          "wrong": [
+            "have been",
+            "has be",
+            "has being"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-037",
+      "text": "A reliable friend is always on time.",
+      "uses": [
+        "w:reliable:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:reliable:adjective",
+          "answer": "reliable",
+          "accepted": [],
+          "cue": "(you can trust it)",
+          "wrong": [
+            "noisy",
+            "expensive",
+            "strange"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-038",
+      "text": "We lost touch after school.",
+      "uses": [
+        "c:lose-touch"
+      ],
+      "blanks": [
+        {
+          "item": "c:lose-touch",
+          "answer": "touch",
+          "accepted": [
+            "contact"
+          ],
+          "cue": "(stop talking to someone)",
+          "wrong": [
+            "hand",
+            "talk",
+            "meeting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-039",
+      "text": "I have lost touch with most of my old friends.",
+      "grammar": "g:present-perfect",
+      "uses": [
+        "g:present-perfect",
+        "c:lose-touch"
+      ],
+      "blanks": [
+        {
+          "item": "c:lose-touch",
+          "answer": "touch",
+          "accepted": [
+            "contact"
+          ],
+          "cue": "(stop talking to someone)",
+          "wrong": [
+            "hand",
+            "talk",
+            "meeting"
+          ]
+        },
+        {
+          "item": "g:present-perfect",
+          "answer": "have lost",
+          "accepted": [],
+          "cue": "(lose)",
+          "wrong": [
+            "has lost",
+            "have lose",
+            "have losing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-040",
+      "text": "Many old people rely heavily on their children.",
+      "uses": [
+        "c:rely-heavily"
+      ],
+      "blanks": [
+        {
+          "item": "c:rely-heavily",
+          "answer": "heavily",
+          "accepted": [
+            "strongly",
+            "greatly",
+            "completely",
+            "a lot"
+          ],
+          "cue": "(very much)",
+          "wrong": [
+            "hardly",
+            "highly",
+            "heavy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-041",
+      "text": "She has relied heavily on her family this year.",
+      "grammar": "g:present-perfect",
+      "uses": [
+        "g:present-perfect",
+        "c:rely-heavily"
+      ],
+      "blanks": [
+        {
+          "item": "c:rely-heavily",
+          "answer": "heavily",
+          "accepted": [
+            "strongly",
+            "greatly",
+            "completely",
+            "a lot"
+          ],
+          "cue": "(very much)",
+          "wrong": [
+            "hardly",
+            "highly",
+            "heavy"
+          ]
+        },
+        {
+          "item": "g:present-perfect",
+          "answer": "has relied",
+          "accepted": [],
+          "cue": "(rely)",
+          "wrong": [
+            "have relied",
+            "has rely",
+            "has relying"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-042",
+      "text": "My uncle has always been generous to us.",
+      "grammar": "g:present-perfect",
+      "uses": [
+        "g:present-perfect",
+        "w:generous:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:generous:adjective",
+          "answer": "generous",
+          "accepted": [],
+          "cue": "(happy to give)",
+          "wrong": [
+            "angry",
+            "lazy",
+            "quiet"
+          ]
+        },
+        {
+          "item": "g:present-perfect",
+          "answer": "has always been",
+          "accepted": [],
+          "cue": "(be, always)",
+          "wrong": [
+            "have always been",
+            "has always be",
+            "has always being"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-043",
+      "text": "It was generous of you to buy dinner.",
+      "uses": [
+        "w:generous:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:generous:adjective",
+          "answer": "generous",
+          "accepted": [],
+          "cue": "(happy to give)",
+          "wrong": [
+            "angry",
+            "lazy",
+            "quiet"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-044",
+      "text": "She has never been very considerate.",
+      "grammar": "g:present-perfect",
+      "uses": [
+        "g:present-perfect",
+        "w:considerate:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:considerate:adjective",
+          "answer": "considerate",
+          "accepted": [],
+          "cue": "(thinking of others)",
+          "wrong": [
+            "lazy",
+            "loud",
+            "hungry"
+          ]
+        },
+        {
+          "item": "g:present-perfect",
+          "answer": "has never been",
+          "accepted": [],
+          "cue": "(be, never)",
+          "wrong": [
+            "have never been",
+            "has never be",
+            "has never being"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-045",
+      "text": "A considerate neighbour does not play loud music.",
+      "uses": [
+        "w:considerate:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:considerate:adjective",
+          "answer": "considerate",
+          "accepted": [],
+          "cue": "(thinking of others)",
+          "wrong": [
+            "lazy",
+            "loud",
+            "hungry"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-046",
+      "text": "He has become more confident since he changed schools.",
+      "grammar": "g:present-perfect",
+      "uses": [
+        "g:present-perfect",
+        "w:confident:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:confident:adjective",
+          "answer": "confident",
+          "accepted": [],
+          "cue": "(sure of yourself)",
+          "wrong": [
+            "afraid",
+            "tired",
+            "bored"
+          ]
+        },
+        {
+          "item": "g:present-perfect",
+          "answer": "has become",
+          "accepted": [],
+          "cue": "(become)",
+          "wrong": [
+            "have become",
+            "has being become",
+            "has becoming"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-047",
+      "text": "She is confident when she speaks English.",
+      "uses": [
+        "w:confident:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:confident:adjective",
+          "answer": "confident",
+          "accepted": [],
+          "cue": "(sure of yourself)",
+          "wrong": [
+            "afraid",
+            "tired",
+            "bored"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-048",
+      "text": "I have always respected my grandfather.",
+      "grammar": "g:present-perfect",
+      "uses": [
+        "g:present-perfect",
+        "w:respect:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:respect:verb",
+          "answer": "respected",
+          "accepted": [],
+          "cue": "(think well of)",
+          "wrong": [
+            "forgot",
+            "followed",
+            "invited"
+          ]
+        },
+        {
+          "item": "g:present-perfect",
+          "answer": "have always respected",
+          "accepted": [],
+          "cue": "(respect, always)",
+          "wrong": [
+            "has always respected",
+            "have always respect",
+            "have always respecting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-049",
+      "text": "Children should respect their teachers.",
+      "uses": [
+        "w:respect:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:respect:verb",
+          "answer": "respect",
+          "accepted": [],
+          "cue": "(think well of)",
+          "wrong": [
+            "forget",
+            "follow",
+            "invite"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-050",
+      "text": "They have rarely argued since they met.",
+      "grammar": "g:present-perfect",
+      "uses": [
+        "g:present-perfect",
+        "w:rarely:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:rarely:adverb",
+          "answer": "rarely",
+          "accepted": [],
+          "cue": "(not often)",
+          "wrong": [
+            "always",
+            "usually",
+            "already"
+          ]
+        },
+        {
+          "item": "g:present-perfect",
+          "answer": "have rarely argued",
+          "accepted": [],
+          "cue": "(argue, rarely)",
+          "wrong": [
+            "has rarely argued",
+            "have rarely argue",
+            "have rarely arguing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-051",
+      "text": "We rarely see our neighbours.",
+      "uses": [
+        "w:rarely:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:rarely:adverb",
+          "answer": "rarely",
+          "accepted": [],
+          "cue": "(not often)",
+          "wrong": [
+            "always",
+            "usually",
+            "already"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-052",
+      "text": "A good marriage needs mutual respect.",
+      "uses": [
+        "w:respect:verb",
+        "c:mutual-respect"
+      ],
+      "blanks": [
+        {
+          "item": "c:mutual-respect",
+          "answer": "mutual",
+          "accepted": [
+            "shared"
+          ],
+          "cue": "(from both sides)",
+          "wrong": [
+            "double",
+            "both",
+            "together"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-053",
+      "text": "The two teams have shown mutual respect.",
+      "grammar": "g:present-perfect",
+      "uses": [
+        "g:present-perfect",
+        "w:respect:verb",
+        "c:mutual-respect"
+      ],
+      "blanks": [
+        {
+          "item": "c:mutual-respect",
+          "answer": "mutual",
+          "accepted": [
+            "shared"
+          ],
+          "cue": "(from both sides)",
+          "wrong": [
+            "double",
+            "both",
+            "together"
+          ]
+        },
+        {
+          "item": "g:present-perfect",
+          "answer": "have shown",
+          "accepted": [],
+          "cue": "(show)",
+          "wrong": [
+            "has showed",
+            "have show",
+            "have showing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-054",
+      "text": "You should make an effort to call your parents.",
+      "uses": [
+        "c:make-an-effort"
+      ],
+      "blanks": [
+        {
+          "item": "c:make-an-effort",
+          "answer": "make",
+          "accepted": [],
+          "cue": "(try hard)",
+          "wrong": [
+            "do",
+            "take",
+            "give"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-055",
+      "text": "He has made an effort to be on time.",
+      "grammar": "g:present-perfect",
+      "uses": [
+        "g:present-perfect",
+        "c:make-an-effort"
+      ],
+      "blanks": [
+        {
+          "item": "c:make-an-effort",
+          "answer": "made",
+          "accepted": [],
+          "cue": "(try hard)",
+          "wrong": [
+            "done",
+            "taken",
+            "given"
+          ]
+        },
+        {
+          "item": "g:present-perfect",
+          "answer": "has made",
+          "accepted": [],
+          "cue": "(make)",
+          "wrong": [
+            "have made",
+            "has make",
+            "has making"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-056",
+      "text": "Her personality has not changed since school.",
+      "grammar": "g:present-perfect",
+      "uses": [
+        "g:present-perfect",
+        "w:personality:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:personality:noun",
+          "answer": "personality",
+          "accepted": [],
+          "cue": "(what a person is like)",
+          "wrong": [
+            "face",
+            "age",
+            "job"
+          ]
+        },
+        {
+          "item": "g:present-perfect",
+          "answer": "has not changed",
+          "accepted": [],
+          "cue": "(not / change)",
+          "wrong": [
+            "have not changed",
+            "has not change",
+            "has not changing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-057",
+      "text": "My brother has a very quiet personality.",
+      "uses": [
+        "w:personality:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:personality:noun",
+          "answer": "personality",
+          "accepted": [],
+          "cue": "(what a person is like)",
+          "wrong": [
+            "face",
+            "age",
+            "job"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-058",
+      "text": "We have just celebrated our tenth year together.",
+      "grammar": "g:present-perfect",
+      "uses": [
+        "g:present-perfect",
+        "w:celebrate:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:celebrate:verb",
+          "answer": "celebrated",
+          "accepted": [],
+          "cue": "(do something special on a happy day)",
+          "wrong": [
+            "forgotten",
+            "missed",
+            "finished"
+          ]
+        },
+        {
+          "item": "g:present-perfect",
+          "answer": "have just celebrated",
+          "accepted": [],
+          "cue": "(celebrate, just)",
+          "wrong": [
+            "has just celebrated",
+            "have just celebrate",
+            "have just celebrating"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-059",
+      "text": "They celebrate the new year with a big meal.",
+      "uses": [
+        "w:celebrate:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:celebrate:verb",
+          "answer": "celebrate",
+          "accepted": [],
+          "cue": "(do something special on a happy day)",
+          "wrong": [
+            "forget",
+            "miss",
+            "finish"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-060",
+      "text": "They have been lifelong friends.",
+      "grammar": "g:present-perfect",
+      "uses": [
+        "g:present-perfect",
+        "w:lifelong:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:lifelong:adjective",
+          "answer": "lifelong",
+          "accepted": [],
+          "cue": "(for all your life)",
+          "wrong": [
+            "recent",
+            "early",
+            "modern"
+          ]
+        },
+        {
+          "item": "g:present-perfect",
+          "answer": "have been",
+          "accepted": [],
+          "cue": "(be)",
+          "wrong": [
+            "has been",
+            "have be",
+            "have being"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-061",
+      "text": "Reading became his lifelong hobby.",
+      "uses": [
+        "w:lifelong:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:lifelong:adjective",
+          "answer": "lifelong",
+          "accepted": [],
+          "cue": "(for all your life)",
+          "wrong": [
+            "recent",
+            "early",
+            "modern"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-062",
+      "text": "My son has been moody all week.",
+      "grammar": "g:present-perfect",
+      "uses": [
+        "g:present-perfect",
+        "w:moody:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:moody:adjective",
+          "answer": "moody",
+          "accepted": [],
+          "cue": "(often sad or angry)",
+          "wrong": [
+            "honest",
+            "funny",
+            "polite"
+          ]
+        },
+        {
+          "item": "g:present-perfect",
+          "answer": "has been",
+          "accepted": [],
+          "cue": "(be)",
+          "wrong": [
+            "have been",
+            "has be",
+            "has being"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-063",
+      "text": "He is moody in the morning.",
+      "uses": [
+        "w:moody:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:moody:adjective",
+          "answer": "moody",
+          "accepted": [],
+          "cue": "(often sad or angry)",
+          "wrong": [
+            "honest",
+            "funny",
+            "polite"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-064",
+      "text": "My two cousins have hit it off from the first day.",
+      "grammar": "g:present-perfect",
+      "uses": [
+        "g:present-perfect",
+        "w:hit-it-off:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:hit-it-off:phrase",
+          "answer": "hit it off",
+          "accepted": [],
+          "cue": "(like each other at once)",
+          "wrong": [
+            "break the news",
+            "catch a cold",
+            "change your mind"
+          ]
+        },
+        {
+          "item": "g:present-perfect",
+          "answer": "have hit it off",
+          "accepted": [],
+          "cue": "((hit it off))",
+          "wrong": [
+            "has hit it off",
+            "have hits it off",
+            "have hitting it off"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-065",
+      "text": "We met at a party and hit it off.",
+      "uses": [
+        "w:hit-it-off:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:hit-it-off:phrase",
+          "answer": "hit it off",
+          "accepted": [],
+          "cue": "(like each other at once)",
+          "wrong": [
+            "break the news",
+            "catch a cold",
+            "change your mind"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-066",
+      "text": "Small children depend on their parents.",
+      "uses": [
+        "c:depend-on"
+      ],
+      "blanks": [
+        {
+          "item": "c:depend-on",
+          "answer": "on",
+          "accepted": [
+            "upon"
+          ],
+          "cue": "(preposition)",
+          "wrong": [
+            "in",
+            "from",
+            "at"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-friends-and-family-067",
+      "text": "She has depended on her sister for help.",
+      "grammar": "g:present-perfect",
+      "uses": [
+        "g:present-perfect",
+        "c:depend-on"
+      ],
+      "blanks": [
+        {
+          "item": "c:depend-on",
+          "answer": "on",
+          "accepted": [
+            "upon"
+          ],
+          "cue": "(preposition)",
+          "wrong": [
+            "in",
+            "from",
+            "at"
+          ]
+        },
+        {
+          "item": "g:present-perfect",
+          "answer": "has depended",
+          "accepted": [],
+          "cue": "(depend)",
+          "wrong": [
+            "have depended",
+            "has depend",
+            "has depending"
+          ]
+        }
+      ]
+    }
+  ]
+}

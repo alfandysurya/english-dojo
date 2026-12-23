@@ -1,0 +1,2788 @@
+{
+  "unit": {
+    "id": "b1-free-time-and-the-arts",
+    "title": "Free time and the arts",
+    "level": "B1",
+    "order": 14,
+    "topic": "leisure",
+    "grammar": "g:gerund-or-infinitive",
+    "lessons": [
+      {
+        "id": "b1-free-time-and-the-arts-l1",
+        "newItems": [
+          "g:gerund-or-infinitive"
+        ],
+        "sentences": [
+          "s:b1-free-time-and-the-arts-001",
+          "s:b1-free-time-and-the-arts-002",
+          "s:b1-free-time-and-the-arts-003",
+          "s:b1-free-time-and-the-arts-004",
+          "s:b1-free-time-and-the-arts-005",
+          "s:b1-free-time-and-the-arts-006",
+          "s:b1-free-time-and-the-arts-007",
+          "s:b1-free-time-and-the-arts-008",
+          "s:b1-free-time-and-the-arts-009",
+          "s:b1-free-time-and-the-arts-010",
+          "s:b1-free-time-and-the-arts-011",
+          "s:b1-free-time-and-the-arts-012",
+          "s:b1-free-time-and-the-arts-013"
+        ]
+      },
+      {
+        "id": "b1-free-time-and-the-arts-l2",
+        "newItems": [
+          "w:performance:noun",
+          "w:audience:noun",
+          "w:exhibition:noun",
+          "w:entertainment:noun",
+          "w:perform:verb",
+          "c:leisure-time",
+          "c:take-part-in"
+        ],
+        "sentences": [
+          "s:b1-free-time-and-the-arts-014",
+          "s:b1-free-time-and-the-arts-015",
+          "s:b1-free-time-and-the-arts-016",
+          "s:b1-free-time-and-the-arts-017",
+          "s:b1-free-time-and-the-arts-018",
+          "s:b1-free-time-and-the-arts-019",
+          "s:b1-free-time-and-the-arts-020",
+          "s:b1-free-time-and-the-arts-021",
+          "s:b1-free-time-and-the-arts-022",
+          "s:b1-free-time-and-the-arts-023",
+          "s:b1-free-time-and-the-arts-024",
+          "s:b1-free-time-and-the-arts-025",
+          "s:b1-free-time-and-the-arts-026",
+          "s:b1-free-time-and-the-arts-027"
+        ]
+      },
+      {
+        "id": "b1-free-time-and-the-arts-l3",
+        "newItems": [
+          "w:character:noun",
+          "w:review:noun",
+          "w:recommend:verb",
+          "w:prefer:verb",
+          "w:original:adjective",
+          "c:work-of-art",
+          "c:highly-recommend"
+        ],
+        "sentences": [
+          "s:b1-free-time-and-the-arts-028",
+          "s:b1-free-time-and-the-arts-029",
+          "s:b1-free-time-and-the-arts-030",
+          "s:b1-free-time-and-the-arts-031",
+          "s:b1-free-time-and-the-arts-032",
+          "s:b1-free-time-and-the-arts-033",
+          "s:b1-free-time-and-the-arts-034",
+          "s:b1-free-time-and-the-arts-035",
+          "s:b1-free-time-and-the-arts-036",
+          "s:b1-free-time-and-the-arts-037",
+          "s:b1-free-time-and-the-arts-038",
+          "s:b1-free-time-and-the-arts-039",
+          "s:b1-free-time-and-the-arts-040",
+          "s:b1-free-time-and-the-arts-041"
+        ]
+      },
+      {
+        "id": "b1-free-time-and-the-arts-l4",
+        "newItems": [
+          "w:traditional:adjective",
+          "w:popular:adjective",
+          "w:talented:adjective",
+          "w:practise:verb",
+          "w:participate:verb",
+          "c:popular-culture"
+        ],
+        "sentences": [
+          "s:b1-free-time-and-the-arts-042",
+          "s:b1-free-time-and-the-arts-043",
+          "s:b1-free-time-and-the-arts-044",
+          "s:b1-free-time-and-the-arts-045",
+          "s:b1-free-time-and-the-arts-046",
+          "s:b1-free-time-and-the-arts-047",
+          "s:b1-free-time-and-the-arts-048",
+          "s:b1-free-time-and-the-arts-049",
+          "s:b1-free-time-and-the-arts-050",
+          "s:b1-free-time-and-the-arts-051",
+          "s:b1-free-time-and-the-arts-052",
+          "s:b1-free-time-and-the-arts-053"
+        ]
+      },
+      {
+        "id": "b1-free-time-and-the-arts-l5",
+        "newItems": [
+          "w:outdoor:adjective",
+          "w:genre:noun",
+          "w:classical:adjective",
+          "w:enjoyable:adjective",
+          "w:try-your-hand-at:phrase",
+          "c:gain-popularity"
+        ],
+        "sentences": [
+          "s:b1-free-time-and-the-arts-054",
+          "s:b1-free-time-and-the-arts-055",
+          "s:b1-free-time-and-the-arts-056",
+          "s:b1-free-time-and-the-arts-057",
+          "s:b1-free-time-and-the-arts-058",
+          "s:b1-free-time-and-the-arts-059",
+          "s:b1-free-time-and-the-arts-060",
+          "s:b1-free-time-and-the-arts-061",
+          "s:b1-free-time-and-the-arts-062",
+          "s:b1-free-time-and-the-arts-063",
+          "s:b1-free-time-and-the-arts-064",
+          "s:b1-free-time-and-the-arts-065"
+        ]
+      },
+      {
+        "id": "b1-free-time-and-the-arts-l6",
+        "newItems": [],
+        "sentences": [
+          "s:b1-free-time-and-the-arts-014",
+          "s:b1-free-time-and-the-arts-018",
+          "s:b1-free-time-and-the-arts-025",
+          "s:b1-free-time-and-the-arts-030",
+          "s:b1-free-time-and-the-arts-036",
+          "s:b1-free-time-and-the-arts-041",
+          "s:b1-free-time-and-the-arts-046",
+          "s:b1-free-time-and-the-arts-053",
+          "s:b1-free-time-and-the-arts-058",
+          "s:b1-weather-and-the-future-041",
+          "s:b1-rules-and-society-055",
+          "s:b1-comparing-numbers-016"
+        ]
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g:gerund-or-infinitive",
+      "level": "B1",
+      "topic": "leisure",
+      "tags": [
+        "task1",
+        "task2",
+        "speaking"
+      ],
+      "source": "Grammar list in the PRD; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "grammar",
+      "title": "Gerund or infinitive",
+      "rule": "Some verbs, such as enjoy, finish and avoid, take V-ing. Others, such as want, decide, hope and plan, take to + V1.",
+      "form": "enjoy/finish/mind + V-ing; want/decide/hope + to + V1",
+      "area": "verb patterns",
+      "mistake": {
+        "wrong": "I enjoy to read novels.",
+        "right": "I enjoy reading novels.",
+        "why": "“Enjoy” is always followed by V-ing."
+      },
+      "examples": [
+        "s:b1-free-time-and-the-arts-001",
+        "s:b1-free-time-and-the-arts-002",
+        "s:b1-free-time-and-the-arts-003"
+      ],
+      "practice": [
+        "s:b1-free-time-and-the-arts-004",
+        "s:b1-free-time-and-the-arts-005",
+        "s:b1-free-time-and-the-arts-006",
+        "s:b1-free-time-and-the-arts-007",
+        "s:b1-free-time-and-the-arts-008",
+        "s:b1-free-time-and-the-arts-009",
+        "s:b1-free-time-and-the-arts-010",
+        "s:b1-free-time-and-the-arts-011",
+        "s:b1-free-time-and-the-arts-012",
+        "s:b1-free-time-and-the-arts-013",
+        "s:b1-free-time-and-the-arts-014",
+        "s:b1-free-time-and-the-arts-016",
+        "s:b1-free-time-and-the-arts-018",
+        "s:b1-free-time-and-the-arts-020",
+        "s:b1-free-time-and-the-arts-022",
+        "s:b1-free-time-and-the-arts-025",
+        "s:b1-free-time-and-the-arts-027",
+        "s:b1-free-time-and-the-arts-028",
+        "s:b1-free-time-and-the-arts-030",
+        "s:b1-free-time-and-the-arts-032",
+        "s:b1-free-time-and-the-arts-034",
+        "s:b1-free-time-and-the-arts-036",
+        "s:b1-free-time-and-the-arts-039",
+        "s:b1-free-time-and-the-arts-041",
+        "s:b1-free-time-and-the-arts-042",
+        "s:b1-free-time-and-the-arts-044",
+        "s:b1-free-time-and-the-arts-046",
+        "s:b1-free-time-and-the-arts-048",
+        "s:b1-free-time-and-the-arts-050",
+        "s:b1-free-time-and-the-arts-053",
+        "s:b1-free-time-and-the-arts-054",
+        "s:b1-free-time-and-the-arts-056",
+        "s:b1-free-time-and-the-arts-058",
+        "s:b1-free-time-and-the-arts-060",
+        "s:b1-free-time-and-the-arts-062",
+        "s:b1-free-time-and-the-arts-065"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "id": "w:performance:noun",
+      "level": "B1",
+      "topic": "leisure",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Academic collocation.pdf, Linking words for IELTS.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "performance",
+      "type": "noun",
+      "meaning": "when people act, sing, dance or play music for others",
+      "spellings": [
+        "performance"
+      ],
+      "synonyms": [
+        {
+          "text": "show"
+        },
+        {
+          "text": "concert"
+        }
+      ],
+      "family": [
+        "perform",
+        "performer"
+      ],
+      "examples": [
+        "s:b1-free-time-and-the-arts-014",
+        "s:b1-free-time-and-the-arts-015"
+      ]
+    },
+    {
+      "id": "w:audience:noun",
+      "level": "B1",
+      "topic": "leisure",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Academic collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "audience",
+      "type": "noun",
+      "meaning": "the people who watch or listen to a show",
+      "spellings": [
+        "audience"
+      ],
+      "synonyms": [
+        {
+          "text": "crowd"
+        },
+        {
+          "text": "viewers"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-free-time-and-the-arts-016",
+        "s:b1-free-time-and-the-arts-017"
+      ]
+    },
+    {
+      "id": "w:exhibition:noun",
+      "level": "B1",
+      "topic": "leisure",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "exhibition",
+      "type": "noun",
+      "meaning": "a show of art or interesting things in a museum",
+      "spellings": [
+        "exhibition"
+      ],
+      "synonyms": [
+        {
+          "text": "show"
+        },
+        {
+          "text": "display"
+        }
+      ],
+      "family": [
+        "exhibit"
+      ],
+      "examples": [
+        "s:b1-free-time-and-the-arts-018",
+        "s:b1-free-time-and-the-arts-019"
+      ]
+    },
+    {
+      "id": "w:entertainment:noun",
+      "level": "B1",
+      "topic": "leisure",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "entertainment",
+      "type": "noun",
+      "meaning": "things that people do or watch for fun",
+      "spellings": [
+        "entertainment"
+      ],
+      "synonyms": [
+        {
+          "text": "fun"
+        },
+        {
+          "text": "amusement"
+        }
+      ],
+      "family": [
+        "entertain",
+        "entertaining"
+      ],
+      "examples": [
+        "s:b1-free-time-and-the-arts-020",
+        "s:b1-free-time-and-the-arts-021"
+      ]
+    },
+    {
+      "id": "w:perform:verb",
+      "level": "B1",
+      "topic": "leisure",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Academic collocation.pdf, Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "perform",
+      "type": "verb",
+      "meaning": "to act, dance or play music for other people",
+      "verb": {
+        "v1": "perform",
+        "v2": [
+          "performed"
+        ],
+        "v3": [
+          "performed"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "perform"
+      ],
+      "synonyms": [
+        {
+          "text": "act"
+        },
+        {
+          "text": "play"
+        }
+      ],
+      "family": [
+        "performance",
+        "performer"
+      ],
+      "examples": [
+        "s:b1-free-time-and-the-arts-022",
+        "s:b1-free-time-and-the-arts-023"
+      ]
+    },
+    {
+      "id": "w:character:noun",
+      "level": "B1",
+      "topic": "leisure",
+      "tags": [
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "character",
+      "type": "noun",
+      "meaning": "a person in a story, film or play",
+      "spellings": [
+        "character"
+      ],
+      "synonyms": [
+        {
+          "text": "person in a story"
+        },
+        {
+          "text": "role"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-free-time-and-the-arts-028",
+        "s:b1-free-time-and-the-arts-029"
+      ]
+    },
+    {
+      "id": "w:review:noun",
+      "level": "B1",
+      "topic": "leisure",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "review",
+      "type": "noun",
+      "meaning": "a text that says what someone thinks of a film, book or place",
+      "spellings": [
+        "review"
+      ],
+      "synonyms": [
+        {
+          "text": "report"
+        },
+        {
+          "text": "opinion"
+        }
+      ],
+      "family": [
+        "review (verb)",
+        "reviewer"
+      ],
+      "examples": [
+        "s:b1-free-time-and-the-arts-030",
+        "s:b1-free-time-and-the-arts-031"
+      ]
+    },
+    {
+      "id": "w:recommend:verb",
+      "level": "B1",
+      "topic": "leisure",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Academic collocation.pdf, Collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "recommend",
+      "type": "verb",
+      "meaning": "to say that something is good and someone should try it",
+      "verb": {
+        "v1": "recommend",
+        "v2": [
+          "recommended"
+        ],
+        "v3": [
+          "recommended"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "recommend"
+      ],
+      "synonyms": [
+        {
+          "text": "suggest"
+        },
+        {
+          "text": "advise"
+        }
+      ],
+      "family": [
+        "recommendation"
+      ],
+      "examples": [
+        "s:b1-free-time-and-the-arts-032",
+        "s:b1-free-time-and-the-arts-033"
+      ]
+    },
+    {
+      "id": "w:prefer:verb",
+      "level": "B1",
+      "topic": "leisure",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Collocation.pdf, Linking words for IELTS.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "prefer",
+      "type": "verb",
+      "meaning": "to like one thing more than another",
+      "verb": {
+        "v1": "prefer",
+        "v2": [
+          "preferred"
+        ],
+        "v3": [
+          "preferred"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "prefer"
+      ],
+      "synonyms": [
+        {
+          "text": "like better"
+        },
+        {
+          "text": "favour",
+          "note": "more formal"
+        }
+      ],
+      "family": [
+        "preference"
+      ],
+      "examples": [
+        "s:b1-free-time-and-the-arts-034",
+        "s:b1-free-time-and-the-arts-035"
+      ]
+    },
+    {
+      "id": "w:original:adjective",
+      "level": "B1",
+      "topic": "leisure",
+      "tags": [
+        "task2",
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "original",
+      "type": "adjective",
+      "meaning": "new and different, not copied",
+      "spellings": [
+        "original"
+      ],
+      "synonyms": [
+        {
+          "text": "new"
+        },
+        {
+          "text": "creative"
+        }
+      ],
+      "family": [
+        "origin",
+        "originally",
+        "originality"
+      ],
+      "examples": [
+        "s:b1-free-time-and-the-arts-036",
+        "s:b1-free-time-and-the-arts-037"
+      ]
+    },
+    {
+      "id": "w:traditional:adjective",
+      "level": "B1",
+      "topic": "leisure",
+      "tags": [
+        "task2",
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "traditional",
+      "type": "adjective",
+      "meaning": "done in the same way for a long time",
+      "spellings": [
+        "traditional"
+      ],
+      "synonyms": [
+        {
+          "text": "old"
+        },
+        {
+          "text": "customary",
+          "note": "more formal"
+        }
+      ],
+      "family": [
+        "tradition",
+        "traditionally"
+      ],
+      "examples": [
+        "s:b1-free-time-and-the-arts-042",
+        "s:b1-free-time-and-the-arts-043"
+      ]
+    },
+    {
+      "id": "w:popular:adjective",
+      "level": "B1",
+      "topic": "leisure",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Academic collocation.pdf, Linking words for IELTS.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "popular",
+      "type": "adjective",
+      "meaning": "liked by many people",
+      "spellings": [
+        "popular"
+      ],
+      "synonyms": [
+        {
+          "text": "well-liked"
+        },
+        {
+          "text": "in demand"
+        }
+      ],
+      "family": [
+        "popularity",
+        "popularly"
+      ],
+      "examples": [
+        "s:b1-free-time-and-the-arts-044",
+        "s:b1-free-time-and-the-arts-045"
+      ]
+    },
+    {
+      "id": "w:talented:adjective",
+      "level": "B1",
+      "topic": "leisure",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Linking words for IELTS.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "talented",
+      "type": "adjective",
+      "meaning": "very good at something in a natural way",
+      "spellings": [
+        "talented"
+      ],
+      "synonyms": [
+        {
+          "text": "gifted"
+        },
+        {
+          "text": "able"
+        }
+      ],
+      "family": [
+        "talent"
+      ],
+      "examples": [
+        "s:b1-free-time-and-the-arts-046",
+        "s:b1-free-time-and-the-arts-047"
+      ]
+    },
+    {
+      "id": "w:practise:verb",
+      "level": "B1",
+      "topic": "leisure",
+      "tags": [
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "practise",
+      "type": "verb",
+      "meaning": "to do something many times to get better at it",
+      "verb": {
+        "v1": "practise",
+        "v2": [
+          "practised"
+        ],
+        "v3": [
+          "practised"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "practise"
+      ],
+      "synonyms": [
+        {
+          "text": "train"
+        },
+        {
+          "text": "rehearse",
+          "note": "for a show"
+        }
+      ],
+      "family": [
+        "practice"
+      ],
+      "examples": [
+        "s:b1-free-time-and-the-arts-048",
+        "s:b1-free-time-and-the-arts-049"
+      ]
+    },
+    {
+      "id": "w:participate:verb",
+      "level": "B1",
+      "topic": "leisure",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "participate",
+      "type": "verb",
+      "meaning": "to take part in something",
+      "verb": {
+        "v1": "participate",
+        "v2": [
+          "participated"
+        ],
+        "v3": [
+          "participated"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "participate"
+      ],
+      "synonyms": [
+        {
+          "text": "take part"
+        },
+        {
+          "text": "join in"
+        }
+      ],
+      "family": [
+        "participation",
+        "participant"
+      ],
+      "examples": [
+        "s:b1-free-time-and-the-arts-050",
+        "s:b1-free-time-and-the-arts-051"
+      ]
+    },
+    {
+      "id": "w:outdoor:adjective",
+      "level": "B1",
+      "topic": "leisure",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Collocation.pdf, Linking words for IELTS.pdf, VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "outdoor",
+      "type": "adjective",
+      "meaning": "happening outside, not in a building",
+      "spellings": [
+        "outdoor"
+      ],
+      "synonyms": [
+        {
+          "text": "open-air"
+        }
+      ],
+      "family": [
+        "outdoors"
+      ],
+      "examples": [
+        "s:b1-free-time-and-the-arts-054",
+        "s:b1-free-time-and-the-arts-055"
+      ]
+    },
+    {
+      "id": "w:genre:noun",
+      "level": "B1",
+      "topic": "leisure",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "genre",
+      "type": "noun",
+      "meaning": "a type of film, book or music",
+      "spellings": [
+        "genre"
+      ],
+      "synonyms": [
+        {
+          "text": "type"
+        },
+        {
+          "text": "kind"
+        },
+        {
+          "text": "style"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-free-time-and-the-arts-056",
+        "s:b1-free-time-and-the-arts-057"
+      ]
+    },
+    {
+      "id": "w:classical:adjective",
+      "level": "B1",
+      "topic": "leisure",
+      "tags": [
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "classical",
+      "type": "adjective",
+      "meaning": "about serious music or art with a long history",
+      "spellings": [
+        "classical"
+      ],
+      "synonyms": [
+        {
+          "text": "traditional"
+        }
+      ],
+      "family": [
+        "classic"
+      ],
+      "examples": [
+        "s:b1-free-time-and-the-arts-058",
+        "s:b1-free-time-and-the-arts-059"
+      ]
+    },
+    {
+      "id": "w:enjoyable:adjective",
+      "level": "B1",
+      "topic": "leisure",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "enjoyable",
+      "type": "adjective",
+      "meaning": "giving you pleasure",
+      "spellings": [
+        "enjoyable"
+      ],
+      "synonyms": [
+        {
+          "text": "pleasant"
+        },
+        {
+          "text": "fun"
+        }
+      ],
+      "family": [
+        "enjoy",
+        "enjoyment"
+      ],
+      "examples": [
+        "s:b1-free-time-and-the-arts-060",
+        "s:b1-free-time-and-the-arts-061"
+      ]
+    },
+    {
+      "id": "w:try-your-hand-at:phrase",
+      "level": "B1",
+      "topic": "leisure",
+      "tags": [
+        "speaking",
+        "idiom"
+      ],
+      "source": "IDIOMS FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "try your hand at",
+      "type": "phrase",
+      "meaning": "to try something for the first time",
+      "spellings": [
+        "try your hand at"
+      ],
+      "synonyms": [
+        {
+          "text": "have a go at"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-free-time-and-the-arts-062",
+        "s:b1-free-time-and-the-arts-063"
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "id": "c:leisure-time",
+      "level": "B1",
+      "topic": "leisure",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "leisure time",
+      "meaning": "time when you are not working",
+      "gap": "leisure",
+      "accepted": [
+        "free",
+        "spare"
+      ],
+      "wrongPartners": [
+        "empty",
+        "light",
+        "open"
+      ],
+      "pattern": "adj+noun",
+      "examples": [
+        "s:b1-free-time-and-the-arts-024",
+        "s:b1-free-time-and-the-arts-025"
+      ]
+    },
+    {
+      "id": "c:take-part-in",
+      "level": "B1",
+      "topic": "leisure",
+      "tags": [
+        "task2",
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "take part in",
+      "meaning": "to do something together with others",
+      "gap": "part",
+      "accepted": [
+        "a role"
+      ],
+      "wrongPartners": [
+        "place",
+        "share",
+        "piece"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b1-free-time-and-the-arts-026",
+        "s:b1-free-time-and-the-arts-027"
+      ]
+    },
+    {
+      "id": "c:work-of-art",
+      "level": "B1",
+      "topic": "leisure",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "work of art",
+      "meaning": "a painting, statue or other piece made by an artist",
+      "gap": "of",
+      "accepted": [],
+      "wrongPartners": [
+        "for",
+        "in",
+        "from"
+      ],
+      "pattern": "noun+prep",
+      "examples": [
+        "s:b1-free-time-and-the-arts-038",
+        "s:b1-free-time-and-the-arts-039"
+      ]
+    },
+    {
+      "id": "c:highly-recommend",
+      "level": "B1",
+      "topic": "leisure",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "highly recommend",
+      "meaning": "to say that something is very good",
+      "gap": "highly",
+      "accepted": [
+        "strongly",
+        "definitely"
+      ],
+      "wrongPartners": [
+        "hugely",
+        "greatly",
+        "heavily"
+      ],
+      "pattern": "verb+adv",
+      "examples": [
+        "s:b1-free-time-and-the-arts-040",
+        "s:b1-free-time-and-the-arts-041"
+      ]
+    },
+    {
+      "id": "c:popular-culture",
+      "level": "B1",
+      "topic": "leisure",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "popular culture",
+      "meaning": "music, films and other things that most people enjoy",
+      "gap": "popular",
+      "accepted": [
+        "modern"
+      ],
+      "wrongPartners": [
+        "public",
+        "famous",
+        "crowded"
+      ],
+      "pattern": "adj+noun",
+      "examples": [
+        "s:b1-free-time-and-the-arts-052",
+        "s:b1-free-time-and-the-arts-053"
+      ]
+    },
+    {
+      "id": "c:gain-popularity",
+      "level": "B1",
+      "topic": "leisure",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Collocation.pdf, Writing Task 1 Advanced Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "gain popularity",
+      "meaning": "to become liked by more people",
+      "gap": "gain",
+      "accepted": [
+        "win",
+        "grow in"
+      ],
+      "wrongPartners": [
+        "make",
+        "do",
+        "earn up"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b1-free-time-and-the-arts-064",
+        "s:b1-free-time-and-the-arts-065"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s:b1-free-time-and-the-arts-001",
+      "text": "I enjoy swimming in the sea.",
+      "grammar": "g:gerund-or-infinitive",
+      "uses": [
+        "g:gerund-or-infinitive"
+      ],
+      "blanks": [
+        {
+          "item": "g:gerund-or-infinitive",
+          "answer": "swimming",
+          "accepted": [],
+          "cue": "(swim)",
+          "wrong": [
+            "to swim",
+            "swim",
+            "swam"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-002",
+      "text": "She wants to learn Spanish.",
+      "grammar": "g:gerund-or-infinitive",
+      "uses": [
+        "g:gerund-or-infinitive"
+      ],
+      "blanks": [
+        {
+          "item": "g:gerund-or-infinitive",
+          "answer": "to learn",
+          "accepted": [],
+          "cue": "(learn)",
+          "wrong": [
+            "learning",
+            "learn",
+            "to learning"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-003",
+      "text": "He finished cleaning the kitchen.",
+      "grammar": "g:gerund-or-infinitive",
+      "uses": [
+        "g:gerund-or-infinitive"
+      ],
+      "blanks": [
+        {
+          "item": "g:gerund-or-infinitive",
+          "answer": "cleaning",
+          "accepted": [],
+          "cue": "(clean)",
+          "wrong": [
+            "to clean",
+            "clean",
+            "cleaned"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-004",
+      "text": "We decided to go home.",
+      "grammar": "g:gerund-or-infinitive",
+      "uses": [
+        "g:gerund-or-infinitive"
+      ],
+      "blanks": [
+        {
+          "item": "g:gerund-or-infinitive",
+          "answer": "to go",
+          "accepted": [],
+          "cue": "(go)",
+          "wrong": [
+            "going",
+            "go",
+            "to going"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-005",
+      "text": "Do you mind opening the window?",
+      "grammar": "g:gerund-or-infinitive",
+      "uses": [
+        "g:gerund-or-infinitive"
+      ],
+      "blanks": [
+        {
+          "item": "g:gerund-or-infinitive",
+          "answer": "opening",
+          "accepted": [],
+          "cue": "(open)",
+          "wrong": [
+            "to open",
+            "open",
+            "opened"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-006",
+      "text": "They hope to visit us in May.",
+      "grammar": "g:gerund-or-infinitive",
+      "uses": [
+        "g:gerund-or-infinitive"
+      ],
+      "blanks": [
+        {
+          "item": "g:gerund-or-infinitive",
+          "answer": "to visit",
+          "accepted": [],
+          "cue": "(visit)",
+          "wrong": [
+            "visiting",
+            "visit",
+            "to visiting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-007",
+      "text": "He keeps asking the same question.",
+      "grammar": "g:gerund-or-infinitive",
+      "uses": [
+        "g:gerund-or-infinitive"
+      ],
+      "blanks": [
+        {
+          "item": "g:gerund-or-infinitive",
+          "answer": "asking",
+          "accepted": [],
+          "cue": "(ask)",
+          "wrong": [
+            "to ask",
+            "ask",
+            "asked"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-008",
+      "text": "I promised to help her.",
+      "grammar": "g:gerund-or-infinitive",
+      "uses": [
+        "g:gerund-or-infinitive"
+      ],
+      "blanks": [
+        {
+          "item": "g:gerund-or-infinitive",
+          "answer": "to help",
+          "accepted": [],
+          "cue": "(help)",
+          "wrong": [
+            "helping",
+            "help",
+            "to helping"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-009",
+      "text": "She enjoys cooking for her friends.",
+      "grammar": "g:gerund-or-infinitive",
+      "uses": [
+        "g:gerund-or-infinitive"
+      ],
+      "blanks": [
+        {
+          "item": "g:gerund-or-infinitive",
+          "answer": "cooking",
+          "accepted": [],
+          "cue": "(cook)",
+          "wrong": [
+            "to cook",
+            "cook",
+            "cooked"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-010",
+      "text": "We are planning to buy a house.",
+      "grammar": "g:gerund-or-infinitive",
+      "uses": [
+        "g:gerund-or-infinitive"
+      ],
+      "blanks": [
+        {
+          "item": "g:gerund-or-infinitive",
+          "answer": "to buy",
+          "accepted": [],
+          "cue": "(buy)",
+          "wrong": [
+            "buying",
+            "buy",
+            "to buying"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-011",
+      "text": "He stopped smoking ten years ago.",
+      "grammar": "g:gerund-or-infinitive",
+      "uses": [
+        "g:gerund-or-infinitive"
+      ],
+      "blanks": [
+        {
+          "item": "g:gerund-or-infinitive",
+          "answer": "smoking",
+          "accepted": [],
+          "cue": "(smoke, not any more)",
+          "wrong": [
+            "to smoke",
+            "smoke",
+            "smokes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-012",
+      "text": "I forgot to lock the door.",
+      "grammar": "g:gerund-or-infinitive",
+      "uses": [
+        "g:gerund-or-infinitive"
+      ],
+      "blanks": [
+        {
+          "item": "g:gerund-or-infinitive",
+          "answer": "to lock",
+          "accepted": [],
+          "cue": "(lock)",
+          "wrong": [
+            "locking",
+            "lock",
+            "to locking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-013",
+      "text": "I am good at drawing animals.",
+      "grammar": "g:gerund-or-infinitive",
+      "uses": [
+        "g:gerund-or-infinitive"
+      ],
+      "blanks": [
+        {
+          "item": "g:gerund-or-infinitive",
+          "answer": "drawing",
+          "accepted": [],
+          "cue": "(draw)",
+          "wrong": [
+            "to draw",
+            "draw",
+            "drew"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-014",
+      "text": "We hope to see the evening performance.",
+      "grammar": "g:gerund-or-infinitive",
+      "uses": [
+        "g:gerund-or-infinitive",
+        "w:performance:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:performance:noun",
+          "answer": "performance",
+          "accepted": [],
+          "cue": "(when people act or play for others)",
+          "wrong": [
+            "ticket",
+            "hobby",
+            "lesson"
+          ]
+        },
+        {
+          "item": "g:gerund-or-infinitive",
+          "answer": "to see",
+          "accepted": [],
+          "cue": "(see)",
+          "wrong": [
+            "seeing",
+            "see",
+            "to seeing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-015",
+      "text": "The band gave a great performance.",
+      "uses": [
+        "w:performance:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:performance:noun",
+          "answer": "performance",
+          "accepted": [],
+          "cue": "(when people act or play for others)",
+          "wrong": [
+            "ticket",
+            "hobby",
+            "lesson"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-016",
+      "text": "She enjoys singing for a big audience.",
+      "grammar": "g:gerund-or-infinitive",
+      "uses": [
+        "g:gerund-or-infinitive",
+        "w:audience:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:audience:noun",
+          "answer": "audience",
+          "accepted": [],
+          "cue": "(the people who watch a show)",
+          "wrong": [
+            "actors",
+            "ticket",
+            "stage"
+          ]
+        },
+        {
+          "item": "g:gerund-or-infinitive",
+          "answer": "singing",
+          "accepted": [],
+          "cue": "(sing)",
+          "wrong": [
+            "to sing",
+            "sing",
+            "sang"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-017",
+      "text": "The audience laughed at every joke.",
+      "uses": [
+        "w:audience:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:audience:noun",
+          "answer": "audience",
+          "accepted": [],
+          "cue": "(the people who watch a show)",
+          "wrong": [
+            "actors",
+            "ticket",
+            "stage"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-018",
+      "text": "They decided to visit the photo exhibition.",
+      "grammar": "g:gerund-or-infinitive",
+      "uses": [
+        "g:gerund-or-infinitive",
+        "w:exhibition:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:exhibition:noun",
+          "answer": "exhibition",
+          "accepted": [],
+          "cue": "(a show of art)",
+          "wrong": [
+            "concert",
+            "film",
+            "shop"
+          ]
+        },
+        {
+          "item": "g:gerund-or-infinitive",
+          "answer": "to visit",
+          "accepted": [],
+          "cue": "(visit)",
+          "wrong": [
+            "visiting",
+            "visit",
+            "to visiting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-019",
+      "text": "There is an exhibition of old cars this week.",
+      "uses": [
+        "w:exhibition:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:exhibition:noun",
+          "answer": "exhibition",
+          "accepted": [],
+          "cue": "(a show of art)",
+          "wrong": [
+            "concert",
+            "film",
+            "shop"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-020",
+      "text": "The hotel wants to offer better entertainment.",
+      "grammar": "g:gerund-or-infinitive",
+      "uses": [
+        "g:gerund-or-infinitive",
+        "w:entertainment:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:entertainment:noun",
+          "answer": "entertainment",
+          "accepted": [],
+          "cue": "(things to do or watch for fun)",
+          "wrong": [
+            "work",
+            "education",
+            "medicine"
+          ]
+        },
+        {
+          "item": "g:gerund-or-infinitive",
+          "answer": "to offer",
+          "accepted": [],
+          "cue": "(offer)",
+          "wrong": [
+            "offering",
+            "offer",
+            "to offering"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-021",
+      "text": "For entertainment, they play cards in the evening.",
+      "uses": [
+        "w:entertainment:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:entertainment:noun",
+          "answer": "entertainment",
+          "accepted": [],
+          "cue": "(things to do or watch for fun)",
+          "wrong": [
+            "work",
+            "education",
+            "medicine"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-022",
+      "text": "He dreams of performing in New York.",
+      "grammar": "g:gerund-or-infinitive",
+      "uses": [
+        "g:gerund-or-infinitive",
+        "w:perform:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:perform:verb",
+          "answer": "performing",
+          "accepted": [],
+          "cue": "(act or play for others)",
+          "wrong": [
+            "watching",
+            "listening",
+            "painting"
+          ]
+        },
+        {
+          "item": "g:gerund-or-infinitive",
+          "answer": "performing",
+          "accepted": [],
+          "cue": "(perform)",
+          "wrong": [
+            "to perform",
+            "perform",
+            "performed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-023",
+      "text": "The children performed a short play.",
+      "uses": [
+        "w:perform:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:perform:verb",
+          "answer": "performed",
+          "accepted": [],
+          "cue": "(act or play for others)",
+          "wrong": [
+            "watched",
+            "listened",
+            "painted"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-024",
+      "text": "What do you do in your leisure time?",
+      "uses": [
+        "c:leisure-time"
+      ],
+      "blanks": [
+        {
+          "item": "c:leisure-time",
+          "answer": "leisure",
+          "accepted": [
+            "free",
+            "spare"
+          ],
+          "cue": "(not at work)",
+          "wrong": [
+            "empty",
+            "light",
+            "open"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-025",
+      "text": "I enjoy painting in my leisure time.",
+      "grammar": "g:gerund-or-infinitive",
+      "uses": [
+        "g:gerund-or-infinitive",
+        "c:leisure-time"
+      ],
+      "blanks": [
+        {
+          "item": "c:leisure-time",
+          "answer": "leisure",
+          "accepted": [
+            "free",
+            "spare"
+          ],
+          "cue": "(not at work)",
+          "wrong": [
+            "empty",
+            "light",
+            "open"
+          ]
+        },
+        {
+          "item": "g:gerund-or-infinitive",
+          "answer": "painting",
+          "accepted": [],
+          "cue": "(paint)",
+          "wrong": [
+            "to paint",
+            "paint",
+            "painted"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-026",
+      "text": "Everyone can take part in the dance.",
+      "uses": [
+        "c:take-part-in"
+      ],
+      "blanks": [
+        {
+          "item": "c:take-part-in",
+          "answer": "part",
+          "accepted": [
+            "a role"
+          ],
+          "cue": "(join)",
+          "wrong": [
+            "place",
+            "share",
+            "piece"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-027",
+      "text": "She decided to take part in the show.",
+      "grammar": "g:gerund-or-infinitive",
+      "uses": [
+        "g:gerund-or-infinitive",
+        "c:take-part-in"
+      ],
+      "blanks": [
+        {
+          "item": "c:take-part-in",
+          "answer": "part",
+          "accepted": [
+            "a role"
+          ],
+          "cue": "(join)",
+          "wrong": [
+            "place",
+            "share",
+            "piece"
+          ]
+        },
+        {
+          "item": "g:gerund-or-infinitive",
+          "answer": "to take",
+          "accepted": [],
+          "cue": "(take)",
+          "wrong": [
+            "taking",
+            "take",
+            "to taking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-028",
+      "text": "I enjoy reading about strange characters.",
+      "grammar": "g:gerund-or-infinitive",
+      "uses": [
+        "g:gerund-or-infinitive",
+        "w:character:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:character:noun",
+          "answer": "characters",
+          "accepted": [],
+          "cue": "(a person in a story)",
+          "wrong": [
+            "writers",
+            "chapters",
+            "tickets"
+          ]
+        },
+        {
+          "item": "g:gerund-or-infinitive",
+          "answer": "reading",
+          "accepted": [],
+          "cue": "(read)",
+          "wrong": [
+            "to read",
+            "read",
+            "reads"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-029",
+      "text": "The main character in the film is a dog.",
+      "uses": [
+        "w:character:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:character:noun",
+          "answer": "character",
+          "accepted": [],
+          "cue": "(a person in a story)",
+          "wrong": [
+            "writer",
+            "chapter",
+            "ticket"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-030",
+      "text": "She finished writing her review of the play.",
+      "grammar": "g:gerund-or-infinitive",
+      "uses": [
+        "g:gerund-or-infinitive",
+        "w:review:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:review:noun",
+          "answer": "review",
+          "accepted": [],
+          "cue": "(what someone thinks of a film or book)",
+          "wrong": [
+            "story",
+            "ticket",
+            "poster"
+          ]
+        },
+        {
+          "item": "g:gerund-or-infinitive",
+          "answer": "writing",
+          "accepted": [],
+          "cue": "(write)",
+          "wrong": [
+            "to write",
+            "write",
+            "wrote"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-031",
+      "text": "The film got very good reviews.",
+      "uses": [
+        "w:review:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:review:noun",
+          "answer": "reviews",
+          "accepted": [],
+          "cue": "(what someone thinks of a film or book)",
+          "wrong": [
+            "stories",
+            "tickets",
+            "posters"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-032",
+      "text": "I recommend seeing this film at the cinema.",
+      "grammar": "g:gerund-or-infinitive",
+      "uses": [
+        "g:gerund-or-infinitive",
+        "w:recommend:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:recommend:verb",
+          "answer": "recommend",
+          "accepted": [],
+          "cue": "(say that something is good)",
+          "wrong": [
+            "hate",
+            "forget",
+            "sell"
+          ]
+        },
+        {
+          "item": "g:gerund-or-infinitive",
+          "answer": "seeing",
+          "accepted": [],
+          "cue": "(see)",
+          "wrong": [
+            "to see",
+            "see",
+            "saw"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-033",
+      "text": "Can you recommend a good book?",
+      "uses": [
+        "w:recommend:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:recommend:verb",
+          "answer": "recommend",
+          "accepted": [],
+          "cue": "(say that something is good)",
+          "wrong": [
+            "hate",
+            "forget",
+            "sell"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-034",
+      "text": "He avoids going out and prefers staying at home.",
+      "grammar": "g:gerund-or-infinitive",
+      "uses": [
+        "g:gerund-or-infinitive",
+        "w:avoid:verb",
+        "w:prefer:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:prefer:verb",
+          "answer": "prefers",
+          "accepted": [],
+          "cue": "(like one thing more)",
+          "wrong": [
+            "hates",
+            "avoids",
+            "forgets"
+          ]
+        },
+        {
+          "item": "g:gerund-or-infinitive",
+          "answer": "staying",
+          "accepted": [
+            "to stay"
+          ],
+          "cue": "(stay)",
+          "wrong": [
+            "stay",
+            "stayed",
+            "to staying"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-035",
+      "text": "I prefer tea to coffee.",
+      "uses": [
+        "w:prefer:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:prefer:verb",
+          "answer": "prefer",
+          "accepted": [],
+          "cue": "(like one thing more)",
+          "wrong": [
+            "hate",
+            "avoid",
+            "forget"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-036",
+      "text": "She wants to write an original story.",
+      "grammar": "g:gerund-or-infinitive",
+      "uses": [
+        "g:gerund-or-infinitive",
+        "w:original:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:original:adjective",
+          "answer": "original",
+          "accepted": [],
+          "cue": "(new and not copied)",
+          "wrong": [
+            "copied",
+            "boring",
+            "usual"
+          ]
+        },
+        {
+          "item": "g:gerund-or-infinitive",
+          "answer": "to write",
+          "accepted": [],
+          "cue": "(write)",
+          "wrong": [
+            "writing",
+            "write",
+            "to writing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-037",
+      "text": "His ideas are always very original.",
+      "uses": [
+        "w:original:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:original:adjective",
+          "answer": "original",
+          "accepted": [],
+          "cue": "(new and not copied)",
+          "wrong": [
+            "copied",
+            "boring",
+            "usual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-038",
+      "text": "This building is a real work of art.",
+      "uses": [
+        "c:work-of-art"
+      ],
+      "blanks": [
+        {
+          "item": "c:work-of-art",
+          "answer": "of",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "for",
+            "in",
+            "from"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-039",
+      "text": "He plans to sell his favourite work of art.",
+      "grammar": "g:gerund-or-infinitive",
+      "uses": [
+        "g:gerund-or-infinitive",
+        "c:work-of-art"
+      ],
+      "blanks": [
+        {
+          "item": "c:work-of-art",
+          "answer": "of",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "for",
+            "in",
+            "from"
+          ]
+        },
+        {
+          "item": "g:gerund-or-infinitive",
+          "answer": "to sell",
+          "accepted": [],
+          "cue": "(sell)",
+          "wrong": [
+            "selling",
+            "sell",
+            "to selling"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-040",
+      "text": "I highly recommend this restaurant.",
+      "uses": [
+        "w:recommend:verb",
+        "c:highly-recommend"
+      ],
+      "blanks": [
+        {
+          "item": "c:highly-recommend",
+          "answer": "highly",
+          "accepted": [
+            "strongly",
+            "definitely"
+          ],
+          "cue": "(in a very positive way)",
+          "wrong": [
+            "hugely",
+            "greatly",
+            "heavily"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-041",
+      "text": "We highly recommend visiting the castle.",
+      "grammar": "g:gerund-or-infinitive",
+      "uses": [
+        "g:gerund-or-infinitive",
+        "w:recommend:verb",
+        "c:highly-recommend"
+      ],
+      "blanks": [
+        {
+          "item": "c:highly-recommend",
+          "answer": "highly",
+          "accepted": [
+            "strongly",
+            "definitely"
+          ],
+          "cue": "(in a very positive way)",
+          "wrong": [
+            "hugely",
+            "greatly",
+            "heavily"
+          ]
+        },
+        {
+          "item": "g:gerund-or-infinitive",
+          "answer": "visiting",
+          "accepted": [],
+          "cue": "(visit)",
+          "wrong": [
+            "to visit",
+            "visit",
+            "visited"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-042",
+      "text": "They want to learn traditional dances.",
+      "grammar": "g:gerund-or-infinitive",
+      "uses": [
+        "g:gerund-or-infinitive",
+        "w:traditional:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:traditional:adjective",
+          "answer": "traditional",
+          "accepted": [],
+          "cue": "(done the same way for a long time)",
+          "wrong": [
+            "modern",
+            "foreign",
+            "new"
+          ]
+        },
+        {
+          "item": "g:gerund-or-infinitive",
+          "answer": "to learn",
+          "accepted": [],
+          "cue": "(learn)",
+          "wrong": [
+            "learning",
+            "learn",
+            "to learning"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-043",
+      "text": "We ate a traditional Greek dinner.",
+      "uses": [
+        "w:traditional:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:traditional:adjective",
+          "answer": "traditional",
+          "accepted": [],
+          "cue": "(done the same way for a long time)",
+          "wrong": [
+            "modern",
+            "foreign",
+            "new"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-044",
+      "text": "This is a popular place for skating.",
+      "grammar": "g:gerund-or-infinitive",
+      "uses": [
+        "g:gerund-or-infinitive",
+        "w:popular:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:popular:adjective",
+          "answer": "popular",
+          "accepted": [],
+          "cue": "(liked by many people)",
+          "wrong": [
+            "unknown",
+            "quiet",
+            "lonely"
+          ]
+        },
+        {
+          "item": "g:gerund-or-infinitive",
+          "answer": "skating",
+          "accepted": [],
+          "cue": "(skate)",
+          "wrong": [
+            "to skate",
+            "skate",
+            "skated"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-045",
+      "text": "Football is the most popular sport in the country.",
+      "uses": [
+        "w:popular:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:popular:adjective",
+          "answer": "popular",
+          "accepted": [],
+          "cue": "(liked by many people)",
+          "wrong": [
+            "unknown",
+            "quiet",
+            "lonely"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-046",
+      "text": "The talented boy hopes to become a singer.",
+      "grammar": "g:gerund-or-infinitive",
+      "uses": [
+        "g:gerund-or-infinitive",
+        "w:talented:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:talented:adjective",
+          "answer": "talented",
+          "accepted": [],
+          "cue": "(very good in a natural way)",
+          "wrong": [
+            "lazy",
+            "weak",
+            "ordinary"
+          ]
+        },
+        {
+          "item": "g:gerund-or-infinitive",
+          "answer": "to become",
+          "accepted": [],
+          "cue": "(become)",
+          "wrong": [
+            "becoming",
+            "become",
+            "to becoming"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-047",
+      "text": "She is a talented young painter.",
+      "uses": [
+        "w:talented:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:talented:adjective",
+          "answer": "talented",
+          "accepted": [],
+          "cue": "(very good in a natural way)",
+          "wrong": [
+            "lazy",
+            "weak",
+            "ordinary"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-048",
+      "text": "You should practise playing every day.",
+      "grammar": "g:gerund-or-infinitive",
+      "uses": [
+        "g:gerund-or-infinitive",
+        "w:practise:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:practise:verb",
+          "answer": "practise",
+          "accepted": [],
+          "cue": "(do many times to get better)",
+          "wrong": [
+            "finish",
+            "forget",
+            "refuse"
+          ]
+        },
+        {
+          "item": "g:gerund-or-infinitive",
+          "answer": "playing",
+          "accepted": [],
+          "cue": "(play)",
+          "wrong": [
+            "to play",
+            "play",
+            "played"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-049",
+      "text": "He practises the guitar after school.",
+      "uses": [
+        "w:practise:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:practise:verb",
+          "answer": "practises",
+          "accepted": [],
+          "cue": "(do many times to get better)",
+          "wrong": [
+            "finishes",
+            "forgets",
+            "refuses"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-050",
+      "text": "He refused to participate in the race.",
+      "grammar": "g:gerund-or-infinitive",
+      "uses": [
+        "g:gerund-or-infinitive",
+        "w:participate:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:participate:verb",
+          "answer": "participate",
+          "accepted": [],
+          "cue": "(take part)",
+          "wrong": [
+            "watch",
+            "leave",
+            "win"
+          ]
+        },
+        {
+          "item": "g:gerund-or-infinitive",
+          "answer": "to participate",
+          "accepted": [],
+          "cue": "(participate)",
+          "wrong": [
+            "participating",
+            "participate",
+            "to participating"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-051",
+      "text": "Twenty schools participated in the festival.",
+      "uses": [
+        "w:participate:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:participate:verb",
+          "answer": "participated",
+          "accepted": [],
+          "cue": "(take part)",
+          "wrong": [
+            "watched",
+            "left",
+            "won"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-052",
+      "text": "Comics are part of popular culture.",
+      "uses": [
+        "w:culture:noun",
+        "w:popular:adjective",
+        "c:popular-culture"
+      ],
+      "blanks": [
+        {
+          "item": "c:popular-culture",
+          "answer": "popular",
+          "accepted": [
+            "modern"
+          ],
+          "cue": "(liked by most people)",
+          "wrong": [
+            "public",
+            "famous",
+            "crowded"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-053",
+      "text": "She enjoys writing about popular culture.",
+      "grammar": "g:gerund-or-infinitive",
+      "uses": [
+        "g:gerund-or-infinitive",
+        "w:culture:noun",
+        "w:popular:adjective",
+        "c:popular-culture"
+      ],
+      "blanks": [
+        {
+          "item": "c:popular-culture",
+          "answer": "popular",
+          "accepted": [
+            "modern"
+          ],
+          "cue": "(liked by most people)",
+          "wrong": [
+            "public",
+            "famous",
+            "crowded"
+          ]
+        },
+        {
+          "item": "g:gerund-or-infinitive",
+          "answer": "writing",
+          "accepted": [],
+          "cue": "(write)",
+          "wrong": [
+            "to write",
+            "write",
+            "wrote"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-054",
+      "text": "He loves art but avoids going to outdoor shows in winter.",
+      "grammar": "g:gerund-or-infinitive",
+      "uses": [
+        "g:gerund-or-infinitive",
+        "w:avoid:verb",
+        "w:outdoor:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:outdoor:adjective",
+          "answer": "outdoor",
+          "accepted": [],
+          "cue": "(outside)",
+          "wrong": [
+            "indoor",
+            "boring",
+            "private"
+          ]
+        },
+        {
+          "item": "g:gerund-or-infinitive",
+          "answer": "going",
+          "accepted": [],
+          "cue": "(go)",
+          "wrong": [
+            "to go",
+            "go",
+            "went"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-055",
+      "text": "We swam in an outdoor pool.",
+      "uses": [
+        "w:outdoor:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:outdoor:adjective",
+          "answer": "outdoor",
+          "accepted": [],
+          "cue": "(outside)",
+          "wrong": [
+            "indoor",
+            "boring",
+            "private"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-056",
+      "text": "I want to try a new genre of music.",
+      "grammar": "g:gerund-or-infinitive",
+      "uses": [
+        "g:gerund-or-infinitive",
+        "w:genre:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:genre:noun",
+          "answer": "genre",
+          "accepted": [],
+          "cue": "(a type of film or music)",
+          "wrong": [
+            "actor",
+            "title",
+            "scene"
+          ]
+        },
+        {
+          "item": "g:gerund-or-infinitive",
+          "answer": "to try",
+          "accepted": [],
+          "cue": "(try)",
+          "wrong": [
+            "trying",
+            "try",
+            "to trying"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-057",
+      "text": "Horror is my favourite film genre.",
+      "uses": [
+        "w:genre:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:genre:noun",
+          "answer": "genre",
+          "accepted": [],
+          "cue": "(a type of film or music)",
+          "wrong": [
+            "actor",
+            "title",
+            "scene"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-058",
+      "text": "They enjoy listening to classical music.",
+      "grammar": "g:gerund-or-infinitive",
+      "uses": [
+        "g:gerund-or-infinitive",
+        "w:classical:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:classical:adjective",
+          "answer": "classical",
+          "accepted": [],
+          "cue": "(serious and with a long history)",
+          "wrong": [
+            "modern",
+            "loud",
+            "funny"
+          ]
+        },
+        {
+          "item": "g:gerund-or-infinitive",
+          "answer": "listening",
+          "accepted": [],
+          "cue": "(listen)",
+          "wrong": [
+            "to listen",
+            "listen",
+            "listened"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-059",
+      "text": "She studied classical dance for ten years.",
+      "uses": [
+        "w:classical:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:classical:adjective",
+          "answer": "classical",
+          "accepted": [],
+          "cue": "(serious and with a long history)",
+          "wrong": [
+            "modern",
+            "loud",
+            "funny"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-060",
+      "text": "She hopes to have an enjoyable evening.",
+      "grammar": "g:gerund-or-infinitive",
+      "uses": [
+        "g:gerund-or-infinitive",
+        "w:enjoyable:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:enjoyable:adjective",
+          "answer": "enjoyable",
+          "accepted": [],
+          "cue": "(giving you pleasure)",
+          "wrong": [
+            "boring",
+            "painful",
+            "serious"
+          ]
+        },
+        {
+          "item": "g:gerund-or-infinitive",
+          "answer": "to have",
+          "accepted": [],
+          "cue": "(have)",
+          "wrong": [
+            "having",
+            "have",
+            "to having"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-061",
+      "text": "It was a very enjoyable film.",
+      "uses": [
+        "w:enjoyable:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:enjoyable:adjective",
+          "answer": "enjoyable",
+          "accepted": [],
+          "cue": "(giving you pleasure)",
+          "wrong": [
+            "boring",
+            "painful",
+            "serious"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-062",
+      "text": "You should learn to try your hand at cooking if you enjoy eating.",
+      "grammar": "g:gerund-or-infinitive",
+      "uses": [
+        "g:gerund-or-infinitive",
+        "w:try-your-hand-at:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:try-your-hand-at:phrase",
+          "answer": "try your hand at",
+          "accepted": [],
+          "cue": "(try for the first time)",
+          "wrong": [
+            "get rid of",
+            "run out of",
+            "look down on"
+          ]
+        },
+        {
+          "item": "g:gerund-or-infinitive",
+          "answer": "eating",
+          "accepted": [],
+          "cue": "(eat)",
+          "wrong": [
+            "to eat",
+            "eat",
+            "ate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-063",
+      "text": "Come to the art class and try your hand at painting.",
+      "uses": [
+        "w:try-your-hand-at:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:try-your-hand-at:phrase",
+          "answer": "try your hand at",
+          "accepted": [],
+          "cue": "(try for the first time)",
+          "wrong": [
+            "get rid of",
+            "run out of",
+            "look down on"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-064",
+      "text": "Board games are gaining popularity again.",
+      "uses": [
+        "c:gain-popularity"
+      ],
+      "blanks": [
+        {
+          "item": "c:gain-popularity",
+          "answer": "gaining",
+          "accepted": [
+            "winning",
+            "growing in"
+          ],
+          "cue": "(get more)",
+          "wrong": [
+            "making",
+            "doing",
+            "earning up"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-free-time-and-the-arts-065",
+      "text": "The band hopes to gain popularity in Asia.",
+      "grammar": "g:gerund-or-infinitive",
+      "uses": [
+        "g:gerund-or-infinitive",
+        "c:gain-popularity"
+      ],
+      "blanks": [
+        {
+          "item": "c:gain-popularity",
+          "answer": "gain",
+          "accepted": [
+            "win",
+            "grow in"
+          ],
+          "cue": "(get more)",
+          "wrong": [
+            "make",
+            "do",
+            "earn up"
+          ]
+        },
+        {
+          "item": "g:gerund-or-infinitive",
+          "answer": "to gain",
+          "accepted": [],
+          "cue": "(gain)",
+          "wrong": [
+            "gaining",
+            "gain",
+            "to gaining"
+          ]
+        }
+      ]
+    }
+  ]
+}

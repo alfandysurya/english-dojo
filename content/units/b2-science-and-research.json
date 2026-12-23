@@ -1,0 +1,2825 @@
+{
+  "unit": {
+    "id": "b2-science-and-research",
+    "title": "Science and research",
+    "level": "B2",
+    "order": 14,
+    "topic": "science",
+    "grammar": "g:reporting-verb-pattern",
+    "lessons": [
+      {
+        "id": "b2-science-and-research-l1",
+        "newItems": [
+          "g:reporting-verb-pattern"
+        ],
+        "sentences": [
+          "s:b2-science-and-research-001",
+          "s:b2-science-and-research-002",
+          "s:b2-science-and-research-003",
+          "s:b2-science-and-research-004",
+          "s:b2-science-and-research-005",
+          "s:b2-science-and-research-006",
+          "s:b2-science-and-research-007",
+          "s:b2-science-and-research-008",
+          "s:b2-science-and-research-009",
+          "s:b2-science-and-research-010",
+          "s:b2-science-and-research-011",
+          "s:b2-science-and-research-012",
+          "s:b2-science-and-research-013"
+        ]
+      },
+      {
+        "id": "b2-science-and-research-l2",
+        "newItems": [
+          "w:evidence:noun",
+          "w:experiment:noun",
+          "w:researcher:noun",
+          "w:theory:noun",
+          "w:investigate:verb",
+          "c:conduct-research",
+          "c:scientific-evidence"
+        ],
+        "sentences": [
+          "s:b2-science-and-research-014",
+          "s:b2-science-and-research-015",
+          "s:b2-science-and-research-016",
+          "s:b2-science-and-research-017",
+          "s:b2-science-and-research-018",
+          "s:b2-science-and-research-019",
+          "s:b2-science-and-research-020",
+          "s:b2-science-and-research-021",
+          "s:b2-science-and-research-022",
+          "s:b2-science-and-research-023",
+          "s:b2-science-and-research-024",
+          "s:b2-science-and-research-025",
+          "s:b2-science-and-research-026",
+          "s:b2-science-and-research-027"
+        ]
+      },
+      {
+        "id": "b2-science-and-research-l3",
+        "newItems": [
+          "w:analyse:verb",
+          "w:hypothesis:noun",
+          "w:laboratory:noun",
+          "w:observe:verb",
+          "w:reveal:verb",
+          "c:collect-data",
+          "c:widely-accepted"
+        ],
+        "sentences": [
+          "s:b2-science-and-research-028",
+          "s:b2-science-and-research-029",
+          "s:b2-science-and-research-030",
+          "s:b2-science-and-research-031",
+          "s:b2-science-and-research-032",
+          "s:b2-science-and-research-033",
+          "s:b2-science-and-research-034",
+          "s:b2-science-and-research-035",
+          "s:b2-science-and-research-036",
+          "s:b2-science-and-research-037",
+          "s:b2-science-and-research-038",
+          "s:b2-science-and-research-039",
+          "s:b2-science-and-research-040",
+          "s:b2-science-and-research-041"
+        ]
+      },
+      {
+        "id": "b2-science-and-research-l4",
+        "newItems": [
+          "w:demonstrate:verb",
+          "w:phenomenon:noun",
+          "w:objective:adjective",
+          "w:contradict:verb",
+          "w:genetic:adjective",
+          "c:draw-a-conclusion"
+        ],
+        "sentences": [
+          "s:b2-science-and-research-042",
+          "s:b2-science-and-research-043",
+          "s:b2-science-and-research-044",
+          "s:b2-science-and-research-045",
+          "s:b2-science-and-research-046",
+          "s:b2-science-and-research-047",
+          "s:b2-science-and-research-048",
+          "s:b2-science-and-research-049",
+          "s:b2-science-and-research-050",
+          "s:b2-science-and-research-051",
+          "s:b2-science-and-research-052",
+          "s:b2-science-and-research-053"
+        ]
+      },
+      {
+        "id": "b2-science-and-research-l5",
+        "newItems": [
+          "w:valid:adjective",
+          "w:conclude:verb",
+          "w:participant:noun",
+          "w:thorough:adjective",
+          "w:the-bottom-line:phrase",
+          "c:research-into"
+        ],
+        "sentences": [
+          "s:b2-science-and-research-054",
+          "s:b2-science-and-research-055",
+          "s:b2-science-and-research-056",
+          "s:b2-science-and-research-057",
+          "s:b2-science-and-research-058",
+          "s:b2-science-and-research-059",
+          "s:b2-science-and-research-060",
+          "s:b2-science-and-research-061",
+          "s:b2-science-and-research-062",
+          "s:b2-science-and-research-063",
+          "s:b2-science-and-research-064",
+          "s:b2-science-and-research-065"
+        ]
+      },
+      {
+        "id": "b2-science-and-research-l6",
+        "newItems": [],
+        "sentences": [
+          "s:b2-science-and-research-014",
+          "s:b2-science-and-research-018",
+          "s:b2-science-and-research-025",
+          "s:b2-science-and-research-030",
+          "s:b2-science-and-research-036",
+          "s:b2-science-and-research-041",
+          "s:b2-science-and-research-046",
+          "s:b2-science-and-research-053",
+          "s:b2-science-and-research-058",
+          "s:b2-making-decisions-044",
+          "s:b2-social-media-and-communication-058",
+          "s:b2-describing-change-022"
+        ]
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g:reporting-verb-pattern",
+      "level": "B2",
+      "topic": "science",
+      "tags": [
+        "task1",
+        "task2",
+        "speaking"
+      ],
+      "source": "Grammar list in the PRD; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "grammar",
+      "title": "Reporting verbs",
+      "rule": "Choose the verb to show how something was said, and use the pattern that follows it.",
+      "form": "suggest / deny / admit + V-ing; refuse / agree / promise + to + V1; advise / warn / remind + person + (not) to + V1",
+      "area": "reported speech",
+      "mistake": {
+        "wrong": "She suggested to go home.",
+        "right": "She suggested going home.",
+        "why": "“Suggest” is followed by V-ing, not by to + V1."
+      },
+      "examples": [
+        "s:b2-science-and-research-001",
+        "s:b2-science-and-research-002",
+        "s:b2-science-and-research-003"
+      ],
+      "practice": [
+        "s:b2-science-and-research-004",
+        "s:b2-science-and-research-005",
+        "s:b2-science-and-research-006",
+        "s:b2-science-and-research-007",
+        "s:b2-science-and-research-008",
+        "s:b2-science-and-research-009",
+        "s:b2-science-and-research-010",
+        "s:b2-science-and-research-011",
+        "s:b2-science-and-research-012",
+        "s:b2-science-and-research-013",
+        "s:b2-science-and-research-014",
+        "s:b2-science-and-research-016",
+        "s:b2-science-and-research-018",
+        "s:b2-science-and-research-020",
+        "s:b2-science-and-research-022",
+        "s:b2-science-and-research-025",
+        "s:b2-science-and-research-027",
+        "s:b2-science-and-research-028",
+        "s:b2-science-and-research-030",
+        "s:b2-science-and-research-032",
+        "s:b2-science-and-research-034",
+        "s:b2-science-and-research-036",
+        "s:b2-science-and-research-039",
+        "s:b2-science-and-research-041",
+        "s:b2-science-and-research-042",
+        "s:b2-science-and-research-044",
+        "s:b2-science-and-research-046",
+        "s:b2-science-and-research-048",
+        "s:b2-science-and-research-050",
+        "s:b2-science-and-research-053",
+        "s:b2-science-and-research-054",
+        "s:b2-science-and-research-056",
+        "s:b2-science-and-research-058",
+        "s:b2-science-and-research-060",
+        "s:b2-science-and-research-062",
+        "s:b2-science-and-research-065"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "id": "w:evidence:noun",
+      "level": "B2",
+      "topic": "science",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "evidence",
+      "type": "noun",
+      "meaning": "facts that show something is true",
+      "spellings": [
+        "evidence"
+      ],
+      "synonyms": [
+        {
+          "text": "proof"
+        },
+        {
+          "text": "signs"
+        }
+      ],
+      "family": [
+        "evident",
+        "evidently"
+      ],
+      "examples": [
+        "s:b2-science-and-research-014",
+        "s:b2-science-and-research-015"
+      ]
+    },
+    {
+      "id": "w:experiment:noun",
+      "level": "B2",
+      "topic": "science",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "experiment",
+      "type": "noun",
+      "meaning": "a scientific test to find something out",
+      "spellings": [
+        "experiment"
+      ],
+      "synonyms": [
+        {
+          "text": "test"
+        },
+        {
+          "text": "trial"
+        }
+      ],
+      "family": [
+        "experiment (verb)",
+        "experimental"
+      ],
+      "examples": [
+        "s:b2-science-and-research-016",
+        "s:b2-science-and-research-017"
+      ]
+    },
+    {
+      "id": "w:researcher:noun",
+      "level": "B2",
+      "topic": "science",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "researcher",
+      "type": "noun",
+      "meaning": "a person who studies something to find new facts",
+      "spellings": [
+        "researcher"
+      ],
+      "synonyms": [
+        {
+          "text": "scientist"
+        },
+        {
+          "text": "investigator"
+        }
+      ],
+      "family": [
+        "research"
+      ],
+      "examples": [
+        "s:b2-science-and-research-018",
+        "s:b2-science-and-research-019"
+      ]
+    },
+    {
+      "id": "w:theory:noun",
+      "level": "B2",
+      "topic": "science",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "theory",
+      "type": "noun",
+      "meaning": "an idea that tries to explain something",
+      "spellings": [
+        "theory"
+      ],
+      "synonyms": [
+        {
+          "text": "explanation"
+        },
+        {
+          "text": "idea"
+        }
+      ],
+      "family": [
+        "theoretical",
+        "theoretically"
+      ],
+      "examples": [
+        "s:b2-science-and-research-020",
+        "s:b2-science-and-research-021"
+      ]
+    },
+    {
+      "id": "w:investigate:verb",
+      "level": "B2",
+      "topic": "science",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "investigate",
+      "type": "verb",
+      "meaning": "to try to find the facts about something",
+      "verb": {
+        "v1": "investigate",
+        "v2": [
+          "investigated"
+        ],
+        "v3": [
+          "investigated"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "investigate"
+      ],
+      "synonyms": [
+        {
+          "text": "look into"
+        },
+        {
+          "text": "examine"
+        }
+      ],
+      "family": [
+        "investigation",
+        "investigator"
+      ],
+      "examples": [
+        "s:b2-science-and-research-022",
+        "s:b2-science-and-research-023"
+      ]
+    },
+    {
+      "id": "w:analyse:verb",
+      "level": "B2",
+      "topic": "science",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "analyse",
+      "type": "verb",
+      "meaning": "to study something carefully in order to understand it",
+      "verb": {
+        "v1": "analyse",
+        "v2": [
+          "analysed"
+        ],
+        "v3": [
+          "analysed"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "analyse",
+        "analyze"
+      ],
+      "synonyms": [
+        {
+          "text": "examine"
+        },
+        {
+          "text": "study"
+        }
+      ],
+      "family": [
+        "analysis",
+        "analyst",
+        "analytical"
+      ],
+      "examples": [
+        "s:b2-science-and-research-028",
+        "s:b2-science-and-research-029"
+      ]
+    },
+    {
+      "id": "w:hypothesis:noun",
+      "level": "B2",
+      "topic": "science",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "hypothesis",
+      "type": "noun",
+      "meaning": "an idea that you test to see if it is true",
+      "otherForms": [
+        "hypotheses"
+      ],
+      "spellings": [
+        "hypothesis"
+      ],
+      "synonyms": [
+        {
+          "text": "theory"
+        },
+        {
+          "text": "assumption"
+        }
+      ],
+      "family": [
+        "hypothetical"
+      ],
+      "examples": [
+        "s:b2-science-and-research-030",
+        "s:b2-science-and-research-031"
+      ]
+    },
+    {
+      "id": "w:laboratory:noun",
+      "level": "B2",
+      "topic": "science",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "laboratory",
+      "type": "noun",
+      "meaning": "a room where scientists do tests",
+      "spellings": [
+        "laboratory"
+      ],
+      "synonyms": [
+        {
+          "text": "lab",
+          "note": "informal"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-science-and-research-032",
+        "s:b2-science-and-research-033"
+      ]
+    },
+    {
+      "id": "w:observe:verb",
+      "level": "B2",
+      "topic": "science",
+      "tags": [
+        "task2"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "observe",
+      "type": "verb",
+      "meaning": "to watch something carefully",
+      "verb": {
+        "v1": "observe",
+        "v2": [
+          "observed"
+        ],
+        "v3": [
+          "observed"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "observe"
+      ],
+      "synonyms": [
+        {
+          "text": "watch"
+        },
+        {
+          "text": "notice"
+        }
+      ],
+      "family": [
+        "observation",
+        "observer"
+      ],
+      "examples": [
+        "s:b2-science-and-research-034",
+        "s:b2-science-and-research-035"
+      ]
+    },
+    {
+      "id": "w:reveal:verb",
+      "level": "B2",
+      "topic": "science",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "reveal",
+      "type": "verb",
+      "meaning": "to show something that was hidden",
+      "verb": {
+        "v1": "reveal",
+        "v2": [
+          "revealed"
+        ],
+        "v3": [
+          "revealed"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "reveal"
+      ],
+      "synonyms": [
+        {
+          "text": "show"
+        },
+        {
+          "text": "uncover"
+        }
+      ],
+      "family": [
+        "revelation"
+      ],
+      "examples": [
+        "s:b2-science-and-research-036",
+        "s:b2-science-and-research-037"
+      ]
+    },
+    {
+      "id": "w:demonstrate:verb",
+      "level": "B2",
+      "topic": "science",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "demonstrate",
+      "type": "verb",
+      "meaning": "to show clearly that something is true or how it works",
+      "verb": {
+        "v1": "demonstrate",
+        "v2": [
+          "demonstrated"
+        ],
+        "v3": [
+          "demonstrated"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "demonstrate"
+      ],
+      "synonyms": [
+        {
+          "text": "show"
+        },
+        {
+          "text": "prove"
+        }
+      ],
+      "family": [
+        "demonstration"
+      ],
+      "examples": [
+        "s:b2-science-and-research-042",
+        "s:b2-science-and-research-043"
+      ]
+    },
+    {
+      "id": "w:phenomenon:noun",
+      "level": "B2",
+      "topic": "science",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "phenomenon",
+      "type": "noun",
+      "meaning": "something that happens and can be studied",
+      "otherForms": [
+        "phenomena"
+      ],
+      "spellings": [
+        "phenomenon"
+      ],
+      "synonyms": [
+        {
+          "text": "event"
+        },
+        {
+          "text": "occurrence"
+        }
+      ],
+      "family": [
+        "phenomenal"
+      ],
+      "examples": [
+        "s:b2-science-and-research-044",
+        "s:b2-science-and-research-045"
+      ]
+    },
+    {
+      "id": "w:objective:adjective",
+      "level": "B2",
+      "topic": "science",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "objective",
+      "type": "adjective",
+      "meaning": "based on facts and not on feelings",
+      "spellings": [
+        "objective"
+      ],
+      "synonyms": [
+        {
+          "text": "fair"
+        },
+        {
+          "text": "unbiased"
+        }
+      ],
+      "family": [
+        "objectively",
+        "objectivity"
+      ],
+      "examples": [
+        "s:b2-science-and-research-046",
+        "s:b2-science-and-research-047"
+      ]
+    },
+    {
+      "id": "w:contradict:verb",
+      "level": "B2",
+      "topic": "science",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "contradict",
+      "type": "verb",
+      "meaning": "to say or show the opposite of something",
+      "verb": {
+        "v1": "contradict",
+        "v2": [
+          "contradicted"
+        ],
+        "v3": [
+          "contradicted"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "contradict"
+      ],
+      "synonyms": [
+        {
+          "text": "disagree with"
+        },
+        {
+          "text": "go against"
+        }
+      ],
+      "family": [
+        "contradiction",
+        "contradictory"
+      ],
+      "examples": [
+        "s:b2-science-and-research-048",
+        "s:b2-science-and-research-049"
+      ]
+    },
+    {
+      "id": "w:genetic:adjective",
+      "level": "B2",
+      "topic": "science",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "genetic",
+      "type": "adjective",
+      "meaning": "passed from parents to children in the body",
+      "spellings": [
+        "genetic"
+      ],
+      "synonyms": [
+        {
+          "text": "inherited"
+        },
+        {
+          "text": "hereditary"
+        }
+      ],
+      "family": [
+        "genetics",
+        "genetically",
+        "gene"
+      ],
+      "examples": [
+        "s:b2-science-and-research-050",
+        "s:b2-science-and-research-051"
+      ]
+    },
+    {
+      "id": "w:valid:adjective",
+      "level": "B2",
+      "topic": "science",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Linking words for IELTS.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "valid",
+      "type": "adjective",
+      "meaning": "based on good reasons or facts",
+      "spellings": [
+        "valid"
+      ],
+      "synonyms": [
+        {
+          "text": "sound"
+        },
+        {
+          "text": "well-founded"
+        }
+      ],
+      "family": [
+        "validity",
+        "invalid"
+      ],
+      "examples": [
+        "s:b2-science-and-research-054",
+        "s:b2-science-and-research-055"
+      ]
+    },
+    {
+      "id": "w:conclude:verb",
+      "level": "B2",
+      "topic": "science",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "conclude",
+      "type": "verb",
+      "meaning": "to decide something after studying the facts",
+      "verb": {
+        "v1": "conclude",
+        "v2": [
+          "concluded"
+        ],
+        "v3": [
+          "concluded"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "conclude"
+      ],
+      "synonyms": [
+        {
+          "text": "decide"
+        },
+        {
+          "text": "judge"
+        }
+      ],
+      "family": [
+        "conclusion",
+        "conclusive"
+      ],
+      "examples": [
+        "s:b2-science-and-research-056",
+        "s:b2-science-and-research-057"
+      ]
+    },
+    {
+      "id": "w:participant:noun",
+      "level": "B2",
+      "topic": "science",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "participant",
+      "type": "noun",
+      "meaning": "a person who takes part in something",
+      "spellings": [
+        "participant"
+      ],
+      "synonyms": [
+        {
+          "text": "person taking part"
+        }
+      ],
+      "family": [
+        "participate",
+        "participation"
+      ],
+      "examples": [
+        "s:b2-science-and-research-058",
+        "s:b2-science-and-research-059"
+      ]
+    },
+    {
+      "id": "w:thorough:adjective",
+      "level": "B2",
+      "topic": "science",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "thorough",
+      "type": "adjective",
+      "meaning": "careful and complete",
+      "spellings": [
+        "thorough"
+      ],
+      "synonyms": [
+        {
+          "text": "detailed"
+        },
+        {
+          "text": "careful"
+        }
+      ],
+      "family": [
+        "thoroughly"
+      ],
+      "examples": [
+        "s:b2-science-and-research-060",
+        "s:b2-science-and-research-061"
+      ]
+    },
+    {
+      "id": "w:the-bottom-line:phrase",
+      "level": "B2",
+      "topic": "science",
+      "tags": [
+        "speaking",
+        "idiom"
+      ],
+      "source": "IDIOMS FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "the bottom line",
+      "type": "phrase",
+      "meaning": "the most important fact",
+      "spellings": [
+        "the bottom line"
+      ],
+      "synonyms": [
+        {
+          "text": "the main point"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-science-and-research-062",
+        "s:b2-science-and-research-063"
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "id": "c:conduct-research",
+      "level": "B2",
+      "topic": "science",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "conduct research",
+      "meaning": "to do research",
+      "gap": "conduct",
+      "accepted": [
+        "do",
+        "carry out",
+        "undertake"
+      ],
+      "wrongPartners": [
+        "make",
+        "build",
+        "play"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b2-science-and-research-024",
+        "s:b2-science-and-research-025"
+      ]
+    },
+    {
+      "id": "c:scientific-evidence",
+      "level": "B2",
+      "topic": "science",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "scientific evidence",
+      "meaning": "facts from science that show something is true",
+      "gap": "scientific",
+      "accepted": [],
+      "wrongPartners": [
+        "science",
+        "scientist",
+        "laboratory"
+      ],
+      "pattern": "adj+noun",
+      "examples": [
+        "s:b2-science-and-research-026",
+        "s:b2-science-and-research-027"
+      ]
+    },
+    {
+      "id": "c:collect-data",
+      "level": "B2",
+      "topic": "science",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "collect data",
+      "meaning": "to get facts and numbers for a study",
+      "gap": "collect",
+      "accepted": [
+        "gather"
+      ],
+      "wrongPartners": [
+        "pick",
+        "catch",
+        "bring"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b2-science-and-research-038",
+        "s:b2-science-and-research-039"
+      ]
+    },
+    {
+      "id": "c:widely-accepted",
+      "level": "B2",
+      "topic": "science",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "widely accepted",
+      "meaning": "thought to be true by most people",
+      "gap": "widely",
+      "accepted": [
+        "generally",
+        "commonly"
+      ],
+      "wrongPartners": [
+        "hardly",
+        "strongly",
+        "wide"
+      ],
+      "pattern": "adv+adj",
+      "examples": [
+        "s:b2-science-and-research-040",
+        "s:b2-science-and-research-041"
+      ]
+    },
+    {
+      "id": "c:draw-a-conclusion",
+      "level": "B2",
+      "topic": "science",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "draw a conclusion",
+      "meaning": "to decide what the facts show",
+      "gap": "draw",
+      "accepted": [
+        "reach",
+        "come to"
+      ],
+      "wrongPartners": [
+        "do",
+        "put",
+        "paint"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b2-science-and-research-052",
+        "s:b2-science-and-research-053"
+      ]
+    },
+    {
+      "id": "c:research-into",
+      "level": "B2",
+      "topic": "science",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "research into",
+      "meaning": "careful study of a subject",
+      "gap": "into",
+      "accepted": [
+        "on"
+      ],
+      "wrongPartners": [
+        "at",
+        "for",
+        "to"
+      ],
+      "pattern": "noun+prep",
+      "examples": [
+        "s:b2-science-and-research-064",
+        "s:b2-science-and-research-065"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s:b2-science-and-research-001",
+      "text": "He suggested going by train.",
+      "grammar": "g:reporting-verb-pattern",
+      "uses": [
+        "g:reporting-verb-pattern"
+      ],
+      "blanks": [
+        {
+          "item": "g:reporting-verb-pattern",
+          "answer": "suggested going",
+          "accepted": [],
+          "cue": "(suggest / go, past)",
+          "wrong": [
+            "suggested to go",
+            "suggested go",
+            "suggested to going"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-002",
+      "text": "She refused to pay.",
+      "grammar": "g:reporting-verb-pattern",
+      "uses": [
+        "g:reporting-verb-pattern"
+      ],
+      "blanks": [
+        {
+          "item": "g:reporting-verb-pattern",
+          "answer": "refused to pay",
+          "accepted": [],
+          "cue": "(refuse / pay, past)",
+          "wrong": [
+            "refused paying",
+            "refused pay",
+            "refused to paying"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-003",
+      "text": "The doctor advised me to rest.",
+      "grammar": "g:reporting-verb-pattern",
+      "uses": [
+        "g:reporting-verb-pattern"
+      ],
+      "blanks": [
+        {
+          "item": "g:reporting-verb-pattern",
+          "answer": "advised me to rest",
+          "accepted": [],
+          "cue": "(advise / me / rest, past)",
+          "wrong": [
+            "advised me resting",
+            "advised me rest",
+            "advised to me rest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-004",
+      "text": "He denied taking the money.",
+      "grammar": "g:reporting-verb-pattern",
+      "uses": [
+        "g:reporting-verb-pattern",
+        "w:deny:verb"
+      ],
+      "blanks": [
+        {
+          "item": "g:reporting-verb-pattern",
+          "answer": "denied taking",
+          "accepted": [],
+          "cue": "(deny / take, past)",
+          "wrong": [
+            "denied to take",
+            "denied take",
+            "denied to taking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-005",
+      "text": "They agreed to help us.",
+      "grammar": "g:reporting-verb-pattern",
+      "uses": [
+        "g:reporting-verb-pattern"
+      ],
+      "blanks": [
+        {
+          "item": "g:reporting-verb-pattern",
+          "answer": "agreed to help",
+          "accepted": [],
+          "cue": "(agree / help, past)",
+          "wrong": [
+            "agreed helping",
+            "agreed help",
+            "agreed to helping"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-006",
+      "text": "She admitted breaking the window.",
+      "grammar": "g:reporting-verb-pattern",
+      "uses": [
+        "g:reporting-verb-pattern"
+      ],
+      "blanks": [
+        {
+          "item": "g:reporting-verb-pattern",
+          "answer": "admitted breaking",
+          "accepted": [],
+          "cue": "(admit / break, past)",
+          "wrong": [
+            "admitted to break",
+            "admitted break",
+            "admitted broke"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-007",
+      "text": "I promised to write every week.",
+      "grammar": "g:reporting-verb-pattern",
+      "uses": [
+        "g:reporting-verb-pattern"
+      ],
+      "blanks": [
+        {
+          "item": "g:reporting-verb-pattern",
+          "answer": "promised to write",
+          "accepted": [],
+          "cue": "(promise / write, past)",
+          "wrong": [
+            "promised writing",
+            "promised write",
+            "promised to writing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-008",
+      "text": "Dad reminded me to buy milk.",
+      "grammar": "g:reporting-verb-pattern",
+      "uses": [
+        "g:reporting-verb-pattern",
+        "w:remind:verb"
+      ],
+      "blanks": [
+        {
+          "item": "g:reporting-verb-pattern",
+          "answer": "reminded me to buy",
+          "accepted": [],
+          "cue": "(remind / me / buy, past)",
+          "wrong": [
+            "reminded me buying",
+            "reminded me buy",
+            "reminded to me buy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-009",
+      "text": "The guide warned us not to swim there.",
+      "grammar": "g:reporting-verb-pattern",
+      "uses": [
+        "g:reporting-verb-pattern",
+        "w:guide:noun"
+      ],
+      "blanks": [
+        {
+          "item": "g:reporting-verb-pattern",
+          "answer": "warned us not to swim",
+          "accepted": [],
+          "cue": "(warn / us / not swim, past)",
+          "wrong": [
+            "warned us not swimming",
+            "warned us not swim",
+            "warned to us not swim"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-010",
+      "text": "She offered to drive me home.",
+      "grammar": "g:reporting-verb-pattern",
+      "uses": [
+        "g:reporting-verb-pattern"
+      ],
+      "blanks": [
+        {
+          "item": "g:reporting-verb-pattern",
+          "answer": "offered to drive",
+          "accepted": [],
+          "cue": "(offer / drive, past)",
+          "wrong": [
+            "offered driving",
+            "offered drive",
+            "offered to driving"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-011",
+      "text": "He recommended staying for two days.",
+      "grammar": "g:reporting-verb-pattern",
+      "uses": [
+        "g:reporting-verb-pattern",
+        "w:recommend:verb"
+      ],
+      "blanks": [
+        {
+          "item": "g:reporting-verb-pattern",
+          "answer": "recommended staying",
+          "accepted": [],
+          "cue": "(recommend / stay, past)",
+          "wrong": [
+            "recommended to stay",
+            "recommended to staying",
+            "recommended stayed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-012",
+      "text": "The teacher told them to sit down.",
+      "grammar": "g:reporting-verb-pattern",
+      "uses": [
+        "g:reporting-verb-pattern"
+      ],
+      "blanks": [
+        {
+          "item": "g:reporting-verb-pattern",
+          "answer": "told them to sit",
+          "accepted": [],
+          "cue": "(tell / them / sit, past)",
+          "wrong": [
+            "told them sitting",
+            "told them sit",
+            "told to them sit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-013",
+      "text": "They invited her to join the team.",
+      "grammar": "g:reporting-verb-pattern",
+      "uses": [
+        "g:reporting-verb-pattern"
+      ],
+      "blanks": [
+        {
+          "item": "g:reporting-verb-pattern",
+          "answer": "invited her to join",
+          "accepted": [],
+          "cue": "(invite / her / join, past)",
+          "wrong": [
+            "invited her joining",
+            "invited her join",
+            "invited to her join"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-014",
+      "text": "She refused to look at the evidence.",
+      "grammar": "g:reporting-verb-pattern",
+      "uses": [
+        "g:reporting-verb-pattern",
+        "w:evidence:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:evidence:noun",
+          "answer": "evidence",
+          "accepted": [],
+          "cue": "(facts that show something is true)",
+          "wrong": [
+            "idea",
+            "guess",
+            "secret"
+          ]
+        },
+        {
+          "item": "g:reporting-verb-pattern",
+          "answer": "refused to look",
+          "accepted": [],
+          "cue": "(refuse / look, past)",
+          "wrong": [
+            "refused looking",
+            "refused look",
+            "refused to looking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-015",
+      "text": "There is no evidence that this drug works.",
+      "uses": [
+        "w:evidence:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:evidence:noun",
+          "answer": "evidence",
+          "accepted": [],
+          "cue": "(facts that show something is true)",
+          "wrong": [
+            "idea",
+            "guess",
+            "secret"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-016",
+      "text": "He suggested doing the experiment again.",
+      "grammar": "g:reporting-verb-pattern",
+      "uses": [
+        "g:reporting-verb-pattern",
+        "w:experiment:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:experiment:noun",
+          "answer": "experiment",
+          "accepted": [],
+          "cue": "(a scientific test)",
+          "wrong": [
+            "opinion",
+            "lecture",
+            "machine"
+          ]
+        },
+        {
+          "item": "g:reporting-verb-pattern",
+          "answer": "suggested doing",
+          "accepted": [],
+          "cue": "(suggest / do, past)",
+          "wrong": [
+            "suggested to do",
+            "suggested do",
+            "suggested to doing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-017",
+      "text": "The class did an experiment with water and salt.",
+      "uses": [
+        "w:experiment:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:experiment:noun",
+          "answer": "experiment",
+          "accepted": [],
+          "cue": "(a scientific test)",
+          "wrong": [
+            "opinion",
+            "lecture",
+            "machine"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-018",
+      "text": "The researcher admitted making a mistake.",
+      "grammar": "g:reporting-verb-pattern",
+      "uses": [
+        "g:reporting-verb-pattern",
+        "w:researcher:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:researcher:noun",
+          "answer": "researcher",
+          "accepted": [],
+          "cue": "(a person who studies to find new facts)",
+          "wrong": [
+            "patient",
+            "customer",
+            "builder"
+          ]
+        },
+        {
+          "item": "g:reporting-verb-pattern",
+          "answer": "admitted making",
+          "accepted": [],
+          "cue": "(admit / make, past)",
+          "wrong": [
+            "admitted to make",
+            "admitted make",
+            "admitted made"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-019",
+      "text": "She is a researcher at the university.",
+      "uses": [
+        "w:researcher:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:researcher:noun",
+          "answer": "researcher",
+          "accepted": [],
+          "cue": "(a person who studies to find new facts)",
+          "wrong": [
+            "patient",
+            "customer",
+            "builder"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-020",
+      "text": "He refused to believe my theory.",
+      "grammar": "g:reporting-verb-pattern",
+      "uses": [
+        "g:reporting-verb-pattern",
+        "w:theory:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:theory:noun",
+          "answer": "theory",
+          "accepted": [],
+          "cue": "(an idea that explains something)",
+          "wrong": [
+            "fact",
+            "habit",
+            "rule"
+          ]
+        },
+        {
+          "item": "g:reporting-verb-pattern",
+          "answer": "refused to believe",
+          "accepted": [],
+          "cue": "(refuse / believe, past)",
+          "wrong": [
+            "refused believing",
+            "refused believe",
+            "refused to believing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-021",
+      "text": "Her theory explains why birds sing.",
+      "uses": [
+        "w:theory:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:theory:noun",
+          "answer": "theory",
+          "accepted": [],
+          "cue": "(an idea that explains something)",
+          "wrong": [
+            "fact",
+            "habit",
+            "rule"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-022",
+      "text": "They agreed to investigate the cause of the fire.",
+      "grammar": "g:reporting-verb-pattern",
+      "uses": [
+        "g:reporting-verb-pattern",
+        "c:the-cause-of",
+        "w:investigate:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:investigate:verb",
+          "answer": "investigate",
+          "accepted": [],
+          "cue": "(try to find the facts)",
+          "wrong": [
+            "ignore",
+            "invent",
+            "finish"
+          ]
+        },
+        {
+          "item": "g:reporting-verb-pattern",
+          "answer": "agreed to investigate",
+          "accepted": [],
+          "cue": "(agree / investigate, past)",
+          "wrong": [
+            "agreed investigating",
+            "agreed investigate",
+            "agreed to investigating"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-023",
+      "text": "Scientists are investigating how whales communicate.",
+      "uses": [
+        "w:investigate:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:investigate:verb",
+          "answer": "investigating",
+          "accepted": [],
+          "cue": "(try to find the facts)",
+          "wrong": [
+            "ignoring",
+            "inventing",
+            "finishing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-024",
+      "text": "They conduct research on sleep.",
+      "uses": [
+        "c:conduct-research"
+      ],
+      "blanks": [
+        {
+          "item": "c:conduct-research",
+          "answer": "conduct",
+          "accepted": [
+            "do",
+            "carry out",
+            "undertake"
+          ],
+          "cue": "(organise and do)",
+          "wrong": [
+            "make",
+            "build",
+            "play"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-025",
+      "text": "He offered to conduct research on the island.",
+      "grammar": "g:reporting-verb-pattern",
+      "uses": [
+        "g:reporting-verb-pattern",
+        "c:conduct-research"
+      ],
+      "blanks": [
+        {
+          "item": "c:conduct-research",
+          "answer": "conduct",
+          "accepted": [
+            "do",
+            "carry out",
+            "undertake"
+          ],
+          "cue": "(organise and do)",
+          "wrong": [
+            "make",
+            "build",
+            "play"
+          ]
+        },
+        {
+          "item": "g:reporting-verb-pattern",
+          "answer": "offered to conduct",
+          "accepted": [],
+          "cue": "(offer / conduct, past)",
+          "wrong": [
+            "offered conducting",
+            "offered conduct",
+            "offered to conducting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-026",
+      "text": "There is scientific evidence that exercise helps us sleep.",
+      "uses": [
+        "w:exercise:verb",
+        "w:evidence:noun",
+        "c:scientific-evidence"
+      ],
+      "blanks": [
+        {
+          "item": "c:scientific-evidence",
+          "answer": "scientific",
+          "accepted": [],
+          "cue": "(from science)",
+          "wrong": [
+            "science",
+            "scientist",
+            "laboratory"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-027",
+      "text": "The doctor promised to show us scientific evidence.",
+      "grammar": "g:reporting-verb-pattern",
+      "uses": [
+        "g:reporting-verb-pattern",
+        "w:evidence:noun",
+        "c:scientific-evidence"
+      ],
+      "blanks": [
+        {
+          "item": "c:scientific-evidence",
+          "answer": "scientific",
+          "accepted": [],
+          "cue": "(from science)",
+          "wrong": [
+            "science",
+            "scientist",
+            "laboratory"
+          ]
+        },
+        {
+          "item": "g:reporting-verb-pattern",
+          "answer": "promised to show",
+          "accepted": [],
+          "cue": "(promise / show, past)",
+          "wrong": [
+            "promised showing",
+            "promised show",
+            "promised to showing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-028",
+      "text": "She offered to analyse the data.",
+      "grammar": "g:reporting-verb-pattern",
+      "uses": [
+        "g:reporting-verb-pattern",
+        "w:data:noun",
+        "w:analyse:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:analyse:verb",
+          "answer": "analyse",
+          "accepted": [],
+          "cue": "(study carefully)",
+          "wrong": [
+            "collect",
+            "copy",
+            "hide"
+          ]
+        },
+        {
+          "item": "g:reporting-verb-pattern",
+          "answer": "offered to analyse",
+          "accepted": [
+            "offered to analyze"
+          ],
+          "cue": "(offer / analyse, past)",
+          "wrong": [
+            "offered analysing",
+            "offered analyse",
+            "offered to analysing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-029",
+      "text": "We analysed 200 blood tests.",
+      "uses": [
+        "w:analyse:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:analyse:verb",
+          "answer": "analysed",
+          "accepted": [],
+          "cue": "(study carefully)",
+          "wrong": [
+            "collected",
+            "copied",
+            "hid"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-030",
+      "text": "He agreed to test my hypothesis.",
+      "grammar": "g:reporting-verb-pattern",
+      "uses": [
+        "g:reporting-verb-pattern",
+        "w:hypothesis:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:hypothesis:noun",
+          "answer": "hypothesis",
+          "accepted": [],
+          "cue": "(an idea that must be tested)",
+          "wrong": [
+            "result",
+            "law",
+            "method"
+          ]
+        },
+        {
+          "item": "g:reporting-verb-pattern",
+          "answer": "agreed to test",
+          "accepted": [],
+          "cue": "(agree / test, past)",
+          "wrong": [
+            "agreed testing",
+            "agreed test",
+            "agreed to testing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-031",
+      "text": "The results support our hypothesis.",
+      "uses": [
+        "w:support:verb",
+        "w:hypothesis:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:hypothesis:noun",
+          "answer": "hypothesis",
+          "accepted": [],
+          "cue": "(an idea that must be tested)",
+          "wrong": [
+            "result",
+            "law",
+            "method"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-032",
+      "text": "The teacher told us not to eat in the laboratory.",
+      "grammar": "g:reporting-verb-pattern",
+      "uses": [
+        "g:reporting-verb-pattern",
+        "w:laboratory:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:laboratory:noun",
+          "answer": "laboratory",
+          "accepted": [],
+          "cue": "(a room for scientific tests)",
+          "wrong": [
+            "library",
+            "factory",
+            "theatre"
+          ]
+        },
+        {
+          "item": "g:reporting-verb-pattern",
+          "answer": "told us not to eat",
+          "accepted": [],
+          "cue": "(tell / us / not eat, past)",
+          "wrong": [
+            "told us not eating",
+            "told us not eat",
+            "told to us not eat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-033",
+      "text": "She works in a laboratory.",
+      "uses": [
+        "w:laboratory:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:laboratory:noun",
+          "answer": "laboratory",
+          "accepted": [],
+          "cue": "(a room for scientific tests)",
+          "wrong": [
+            "library",
+            "factory",
+            "theatre"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-034",
+      "text": "He recommended observing the animals at night.",
+      "grammar": "g:reporting-verb-pattern",
+      "uses": [
+        "g:reporting-verb-pattern",
+        "w:recommend:verb",
+        "w:observe:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:observe:verb",
+          "answer": "observing",
+          "accepted": [],
+          "cue": "(watch carefully)",
+          "wrong": [
+            "touching",
+            "ignoring",
+            "creating"
+          ]
+        },
+        {
+          "item": "g:reporting-verb-pattern",
+          "answer": "recommended observing",
+          "accepted": [],
+          "cue": "(recommend / observe, past)",
+          "wrong": [
+            "recommended to observe",
+            "recommended to observing",
+            "recommended observed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-035",
+      "text": "They observed the stars for a year.",
+      "uses": [
+        "w:observe:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:observe:verb",
+          "answer": "observed",
+          "accepted": [],
+          "cue": "(watch carefully)",
+          "wrong": [
+            "touched",
+            "ignored",
+            "created"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-036",
+      "text": "The company refused to reveal the results.",
+      "grammar": "g:reporting-verb-pattern",
+      "uses": [
+        "g:reporting-verb-pattern",
+        "w:reveal:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:reveal:verb",
+          "answer": "reveal",
+          "accepted": [],
+          "cue": "(show something that was hidden)",
+          "wrong": [
+            "hide",
+            "forget",
+            "delay"
+          ]
+        },
+        {
+          "item": "g:reporting-verb-pattern",
+          "answer": "refused to reveal",
+          "accepted": [],
+          "cue": "(refuse / reveal, past)",
+          "wrong": [
+            "refused revealing",
+            "refused reveal",
+            "refused to revealing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-037",
+      "text": "The study reveals a surprising fact.",
+      "uses": [
+        "w:reveal:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:reveal:verb",
+          "answer": "reveals",
+          "accepted": [],
+          "cue": "(show something that was hidden)",
+          "wrong": [
+            "hides",
+            "forgets",
+            "delays"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-038",
+      "text": "Students collected data on the weather.",
+      "uses": [
+        "w:collect:verb",
+        "w:data:noun",
+        "c:collect-data"
+      ],
+      "blanks": [
+        {
+          "item": "c:collect-data",
+          "answer": "collected",
+          "accepted": [
+            "gathered"
+          ],
+          "cue": "(get from many places)",
+          "wrong": [
+            "picked",
+            "caught",
+            "brought"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-039",
+      "text": "She suggested collecting data in three cities.",
+      "grammar": "g:reporting-verb-pattern",
+      "uses": [
+        "g:reporting-verb-pattern",
+        "w:collect:verb",
+        "w:data:noun",
+        "c:collect-data"
+      ],
+      "blanks": [
+        {
+          "item": "c:collect-data",
+          "answer": "collecting",
+          "accepted": [
+            "gathering"
+          ],
+          "cue": "(get from many places)",
+          "wrong": [
+            "picking",
+            "catching",
+            "bringing"
+          ]
+        },
+        {
+          "item": "g:reporting-verb-pattern",
+          "answer": "suggested collecting",
+          "accepted": [],
+          "cue": "(suggest / collect, past)",
+          "wrong": [
+            "suggested to collect",
+            "suggested collect",
+            "suggested to collecting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-040",
+      "text": "It is widely accepted that smoking causes cancer.",
+      "uses": [
+        "c:widely-accepted"
+      ],
+      "blanks": [
+        {
+          "item": "c:widely-accepted",
+          "answer": "widely",
+          "accepted": [
+            "generally",
+            "commonly"
+          ],
+          "cue": "(by most people)",
+          "wrong": [
+            "hardly",
+            "strongly",
+            "wide"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-041",
+      "text": "He refused to believe a widely accepted idea.",
+      "grammar": "g:reporting-verb-pattern",
+      "uses": [
+        "g:reporting-verb-pattern",
+        "c:widely-accepted"
+      ],
+      "blanks": [
+        {
+          "item": "c:widely-accepted",
+          "answer": "widely",
+          "accepted": [
+            "generally",
+            "commonly"
+          ],
+          "cue": "(by most people)",
+          "wrong": [
+            "hardly",
+            "strongly",
+            "wide"
+          ]
+        },
+        {
+          "item": "g:reporting-verb-pattern",
+          "answer": "refused to believe",
+          "accepted": [],
+          "cue": "(refuse / believe, past)",
+          "wrong": [
+            "refused believing",
+            "refused believe",
+            "refused to believing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-042",
+      "text": "He offered to demonstrate the machine.",
+      "grammar": "g:reporting-verb-pattern",
+      "uses": [
+        "g:reporting-verb-pattern",
+        "w:demonstrate:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:demonstrate:verb",
+          "answer": "demonstrate",
+          "accepted": [],
+          "cue": "(show clearly)",
+          "wrong": [
+            "hide",
+            "doubt",
+            "observe"
+          ]
+        },
+        {
+          "item": "g:reporting-verb-pattern",
+          "answer": "offered to demonstrate",
+          "accepted": [],
+          "cue": "(offer / demonstrate, past)",
+          "wrong": [
+            "offered demonstrating",
+            "offered demonstrate",
+            "offered to demonstrating"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-043",
+      "text": "The study demonstrates that sleep is important.",
+      "uses": [
+        "w:demonstrate:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:demonstrate:verb",
+          "answer": "demonstrates",
+          "accepted": [],
+          "cue": "(show clearly)",
+          "wrong": [
+            "hides",
+            "doubts",
+            "observes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-044",
+      "text": "He promised to explain the phenomenon.",
+      "grammar": "g:reporting-verb-pattern",
+      "uses": [
+        "g:reporting-verb-pattern",
+        "w:phenomenon:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:phenomenon:noun",
+          "answer": "phenomenon",
+          "accepted": [],
+          "cue": "(something that happens and can be studied)",
+          "wrong": [
+            "theory",
+            "person",
+            "instrument"
+          ]
+        },
+        {
+          "item": "g:reporting-verb-pattern",
+          "answer": "promised to explain",
+          "accepted": [],
+          "cue": "(promise / explain, past)",
+          "wrong": [
+            "promised explaining",
+            "promised explain",
+            "promised to explaining"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-045",
+      "text": "A rainbow is a natural phenomenon.",
+      "uses": [
+        "w:phenomenon:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:phenomenon:noun",
+          "answer": "phenomenon",
+          "accepted": [],
+          "cue": "(something that happens and can be studied)",
+          "wrong": [
+            "theory",
+            "person",
+            "instrument"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-046",
+      "text": "The teacher advised us to be objective.",
+      "grammar": "g:reporting-verb-pattern",
+      "uses": [
+        "g:reporting-verb-pattern",
+        "w:objective:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:objective:adjective",
+          "answer": "objective",
+          "accepted": [],
+          "cue": "(based on facts, not feelings)",
+          "wrong": [
+            "emotional",
+            "unfair",
+            "creative"
+          ]
+        },
+        {
+          "item": "g:reporting-verb-pattern",
+          "answer": "advised us to be",
+          "accepted": [],
+          "cue": "(advise / us / be, past)",
+          "wrong": [
+            "advised us being",
+            "advised us be",
+            "advised to us be"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-047",
+      "text": "A judge must be objective.",
+      "uses": [
+        "w:objective:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:objective:adjective",
+          "answer": "objective",
+          "accepted": [],
+          "cue": "(based on facts, not feelings)",
+          "wrong": [
+            "emotional",
+            "unfair",
+            "creative"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-048",
+      "text": "He denied contradicting his own report.",
+      "grammar": "g:reporting-verb-pattern",
+      "uses": [
+        "g:reporting-verb-pattern",
+        "w:deny:verb",
+        "w:contradict:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:contradict:verb",
+          "answer": "contradicting",
+          "accepted": [],
+          "cue": "(show the opposite)",
+          "wrong": [
+            "supporting",
+            "repeating",
+            "proving"
+          ]
+        },
+        {
+          "item": "g:reporting-verb-pattern",
+          "answer": "denied contradicting",
+          "accepted": [],
+          "cue": "(deny / contradict, past)",
+          "wrong": [
+            "denied to contradict",
+            "denied contradict",
+            "denied to contradicting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-049",
+      "text": "The new results contradict the old theory.",
+      "uses": [
+        "w:theory:noun",
+        "w:contradict:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:contradict:verb",
+          "answer": "contradict",
+          "accepted": [],
+          "cue": "(show the opposite)",
+          "wrong": [
+            "support",
+            "repeat",
+            "prove"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-050",
+      "text": "The doctor advised her to have a genetic test.",
+      "grammar": "g:reporting-verb-pattern",
+      "uses": [
+        "g:reporting-verb-pattern",
+        "w:genetic:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:genetic:adjective",
+          "answer": "genetic",
+          "accepted": [],
+          "cue": "(passed on from your parents)",
+          "wrong": [
+            "social",
+            "mental",
+            "artificial"
+          ]
+        },
+        {
+          "item": "g:reporting-verb-pattern",
+          "answer": "advised her to have",
+          "accepted": [],
+          "cue": "(advise / her / have, past)",
+          "wrong": [
+            "advised her having",
+            "advised her have",
+            "advised to her have"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-051",
+      "text": "Eye colour is genetic.",
+      "uses": [
+        "w:genetic:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:genetic:adjective",
+          "answer": "genetic",
+          "accepted": [],
+          "cue": "(passed on from your parents)",
+          "wrong": [
+            "social",
+            "mental",
+            "artificial"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-052",
+      "text": "It is too early to draw a conclusion.",
+      "uses": [
+        "c:draw-a-conclusion"
+      ],
+      "blanks": [
+        {
+          "item": "c:draw-a-conclusion",
+          "answer": "draw",
+          "accepted": [
+            "reach",
+            "come to"
+          ],
+          "cue": "(arrive at; also means “make a picture”)",
+          "wrong": [
+            "do",
+            "put",
+            "paint"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-053",
+      "text": "She warned us not to draw a conclusion too soon.",
+      "grammar": "g:reporting-verb-pattern",
+      "uses": [
+        "g:reporting-verb-pattern",
+        "c:draw-a-conclusion"
+      ],
+      "blanks": [
+        {
+          "item": "c:draw-a-conclusion",
+          "answer": "draw",
+          "accepted": [
+            "reach",
+            "come to"
+          ],
+          "cue": "(arrive at; also means “make a picture”)",
+          "wrong": [
+            "do",
+            "put",
+            "paint"
+          ]
+        },
+        {
+          "item": "g:reporting-verb-pattern",
+          "answer": "warned us not to draw",
+          "accepted": [],
+          "cue": "(warn / us / not draw, past)",
+          "wrong": [
+            "warned us not drawing",
+            "warned us not draw",
+            "warned to us not draw"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-054",
+      "text": "She refused to accept that my point was valid.",
+      "grammar": "g:reporting-verb-pattern",
+      "uses": [
+        "g:reporting-verb-pattern",
+        "w:valid:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:valid:adjective",
+          "answer": "valid",
+          "accepted": [],
+          "cue": "(based on good reasons)",
+          "wrong": [
+            "false",
+            "secret",
+            "weak"
+          ]
+        },
+        {
+          "item": "g:reporting-verb-pattern",
+          "answer": "refused to accept",
+          "accepted": [],
+          "cue": "(refuse / accept, past)",
+          "wrong": [
+            "refused accepting",
+            "refused accept",
+            "refused to accepting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-055",
+      "text": "You need a valid reason to miss the exam.",
+      "uses": [
+        "w:valid:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:valid:adjective",
+          "answer": "valid",
+          "accepted": [],
+          "cue": "(based on good reasons)",
+          "wrong": [
+            "false",
+            "secret",
+            "weak"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-056",
+      "text": "He refused to conclude anything from one test.",
+      "grammar": "g:reporting-verb-pattern",
+      "uses": [
+        "g:reporting-verb-pattern",
+        "w:conclude:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:conclude:verb",
+          "answer": "conclude",
+          "accepted": [],
+          "cue": "(decide after studying the facts)",
+          "wrong": [
+            "doubt",
+            "ask",
+            "guess"
+          ]
+        },
+        {
+          "item": "g:reporting-verb-pattern",
+          "answer": "refused to conclude",
+          "accepted": [],
+          "cue": "(refuse / conclude, past)",
+          "wrong": [
+            "refused concluding",
+            "refused conclude",
+            "refused to concluding"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-057",
+      "text": "The report concludes that the bridge is safe.",
+      "uses": [
+        "w:conclude:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:conclude:verb",
+          "answer": "concludes",
+          "accepted": [],
+          "cue": "(decide after studying the facts)",
+          "wrong": [
+            "doubts",
+            "asks",
+            "guesses"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-058",
+      "text": "She reminded every participant to sign the form.",
+      "grammar": "g:reporting-verb-pattern",
+      "uses": [
+        "g:reporting-verb-pattern",
+        "w:remind:verb",
+        "w:participant:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:participant:noun",
+          "answer": "participant",
+          "accepted": [],
+          "cue": "(a person who takes part)",
+          "wrong": [
+            "reader",
+            "visitor",
+            "leader"
+          ]
+        },
+        {
+          "item": "g:reporting-verb-pattern",
+          "answer": "reminded every participant to sign",
+          "accepted": [],
+          "cue": "(remind / every participant / sign, past)",
+          "wrong": [
+            "reminded every participant signing",
+            "reminded every participant sign",
+            "reminded to every participant sign"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-059",
+      "text": "Each participant answered ten questions.",
+      "uses": [
+        "w:participant:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:participant:noun",
+          "answer": "participant",
+          "accepted": [],
+          "cue": "(a person who takes part)",
+          "wrong": [
+            "reader",
+            "visitor",
+            "leader"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-060",
+      "text": "He recommended doing a thorough check.",
+      "grammar": "g:reporting-verb-pattern",
+      "uses": [
+        "g:reporting-verb-pattern",
+        "w:recommend:verb",
+        "w:thorough:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:thorough:adjective",
+          "answer": "thorough",
+          "accepted": [],
+          "cue": "(careful and complete)",
+          "wrong": [
+            "quick",
+            "careless",
+            "partial"
+          ]
+        },
+        {
+          "item": "g:reporting-verb-pattern",
+          "answer": "recommended doing",
+          "accepted": [],
+          "cue": "(recommend / do, past)",
+          "wrong": [
+            "recommended to do",
+            "recommended to doing",
+            "recommended did"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-061",
+      "text": "The police made a thorough search of the house.",
+      "uses": [
+        "w:thorough:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:thorough:adjective",
+          "answer": "thorough",
+          "accepted": [],
+          "cue": "(careful and complete)",
+          "wrong": [
+            "quick",
+            "careless",
+            "partial"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-062",
+      "text": "He refused to tell us the bottom line.",
+      "grammar": "g:reporting-verb-pattern",
+      "uses": [
+        "g:reporting-verb-pattern",
+        "w:the-bottom-line:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:the-bottom-line:phrase",
+          "answer": "the bottom line",
+          "accepted": [],
+          "cue": "(the most important fact)",
+          "wrong": [
+            "a long shot",
+            "the last straw",
+            "a wild guess"
+          ]
+        },
+        {
+          "item": "g:reporting-verb-pattern",
+          "answer": "refused to tell",
+          "accepted": [],
+          "cue": "(refuse / tell, past)",
+          "wrong": [
+            "refused telling",
+            "refused tell",
+            "refused to telling"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-063",
+      "text": "The bottom line is that we need more money.",
+      "uses": [
+        "w:the-bottom-line:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:the-bottom-line:phrase",
+          "answer": "The bottom line",
+          "accepted": [],
+          "cue": "(the most important fact)",
+          "wrong": [
+            "A long shot",
+            "The last straw",
+            "A wild guess"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-064",
+      "text": "The money will pay for research into heart disease.",
+      "uses": [
+        "w:disease:noun",
+        "c:pay-for",
+        "c:research-into"
+      ],
+      "blanks": [
+        {
+          "item": "c:research-into",
+          "answer": "into",
+          "accepted": [
+            "on"
+          ],
+          "cue": "(preposition)",
+          "wrong": [
+            "at",
+            "for",
+            "to"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-science-and-research-065",
+      "text": "They agreed to pay for research into sleep.",
+      "grammar": "g:reporting-verb-pattern",
+      "uses": [
+        "g:reporting-verb-pattern",
+        "c:pay-for",
+        "c:research-into"
+      ],
+      "blanks": [
+        {
+          "item": "c:research-into",
+          "answer": "into",
+          "accepted": [
+            "on"
+          ],
+          "cue": "(preposition)",
+          "wrong": [
+            "at",
+            "for",
+            "to"
+          ]
+        },
+        {
+          "item": "g:reporting-verb-pattern",
+          "answer": "agreed to pay",
+          "accepted": [],
+          "cue": "(agree / pay, past)",
+          "wrong": [
+            "agreed paying",
+            "agreed pay",
+            "agreed to paying"
+          ]
+        }
+      ]
+    }
+  ]
+}

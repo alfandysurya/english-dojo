@@ -1,0 +1,2828 @@
+{
+  "unit": {
+    "id": "b2-describing-change",
+    "title": "Describing change",
+    "level": "B2",
+    "order": 11,
+    "topic": "data",
+    "grammar": "g:nominalisation",
+    "lessons": [
+      {
+        "id": "b2-describing-change-l1",
+        "newItems": [
+          "g:nominalisation"
+        ],
+        "sentences": [
+          "s:b2-describing-change-001",
+          "s:b2-describing-change-002",
+          "s:b2-describing-change-003",
+          "s:b2-describing-change-004",
+          "s:b2-describing-change-005",
+          "s:b2-describing-change-006",
+          "s:b2-describing-change-007",
+          "s:b2-describing-change-008",
+          "s:b2-describing-change-009",
+          "s:b2-describing-change-010",
+          "s:b2-describing-change-011",
+          "s:b2-describing-change-012",
+          "s:b2-describing-change-013"
+        ]
+      },
+      {
+        "id": "b2-describing-change-l2",
+        "newItems": [
+          "w:illustrate:verb",
+          "w:indicate:verb",
+          "w:statistics:noun",
+          "w:steep:adjective",
+          "w:plummet:verb",
+          "c:a-sharp-rise",
+          "c:make-a-comparison"
+        ],
+        "sentences": [
+          "s:b2-describing-change-014",
+          "s:b2-describing-change-015",
+          "s:b2-describing-change-016",
+          "s:b2-describing-change-017",
+          "s:b2-describing-change-018",
+          "s:b2-describing-change-019",
+          "s:b2-describing-change-020",
+          "s:b2-describing-change-021",
+          "s:b2-describing-change-022",
+          "s:b2-describing-change-023",
+          "s:b2-describing-change-024",
+          "s:b2-describing-change-025",
+          "s:b2-describing-change-026",
+          "s:b2-describing-change-027"
+        ]
+      },
+      {
+        "id": "b2-describing-change-l3",
+        "newItems": [
+          "w:surge:noun",
+          "w:stabilise:verb",
+          "w:reduction:noun",
+          "w:marginal:adjective",
+          "w:roughly:adverb",
+          "c:rise-slightly",
+          "c:broadly-similar"
+        ],
+        "sentences": [
+          "s:b2-describing-change-028",
+          "s:b2-describing-change-029",
+          "s:b2-describing-change-030",
+          "s:b2-describing-change-031",
+          "s:b2-describing-change-032",
+          "s:b2-describing-change-033",
+          "s:b2-describing-change-034",
+          "s:b2-describing-change-035",
+          "s:b2-describing-change-036",
+          "s:b2-describing-change-037",
+          "s:b2-describing-change-038",
+          "s:b2-describing-change-039",
+          "s:b2-describing-change-040",
+          "s:b2-describing-change-041"
+        ]
+      },
+      {
+        "id": "b2-describing-change-l4",
+        "newItems": [
+          "w:ratio:noun",
+          "w:triple:verb",
+          "w:subsequent:adjective",
+          "w:moderate:adjective",
+          "w:respectively:adverb",
+          "c:experience-a-decline"
+        ],
+        "sentences": [
+          "s:b2-describing-change-042",
+          "s:b2-describing-change-043",
+          "s:b2-describing-change-044",
+          "s:b2-describing-change-045",
+          "s:b2-describing-change-046",
+          "s:b2-describing-change-047",
+          "s:b2-describing-change-048",
+          "s:b2-describing-change-049",
+          "s:b2-describing-change-050",
+          "s:b2-describing-change-051",
+          "s:b2-describing-change-052",
+          "s:b2-describing-change-053"
+        ]
+      },
+      {
+        "id": "b2-describing-change-l5",
+        "newItems": [
+          "w:noticeable:adjective",
+          "w:level-off:verb",
+          "w:correspond:verb",
+          "w:outnumber:verb",
+          "w:in-black-and-white:phrase",
+          "c:reach-a-low-point"
+        ],
+        "sentences": [
+          "s:b2-describing-change-054",
+          "s:b2-describing-change-055",
+          "s:b2-describing-change-056",
+          "s:b2-describing-change-057",
+          "s:b2-describing-change-058",
+          "s:b2-describing-change-059",
+          "s:b2-describing-change-060",
+          "s:b2-describing-change-061",
+          "s:b2-describing-change-062",
+          "s:b2-describing-change-063",
+          "s:b2-describing-change-064",
+          "s:b2-describing-change-065"
+        ]
+      },
+      {
+        "id": "b2-describing-change-l6",
+        "newItems": [],
+        "sentences": [
+          "s:b2-describing-change-014",
+          "s:b2-describing-change-018",
+          "s:b2-describing-change-025",
+          "s:b2-describing-change-030",
+          "s:b2-describing-change-036",
+          "s:b2-describing-change-041",
+          "s:b2-describing-change-046",
+          "s:b2-describing-change-053",
+          "s:b2-describing-change-058",
+          "s:b2-business-and-economy-014",
+          "s:b2-working-from-home-028",
+          "s:b2-technology-and-inventions-042"
+        ]
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g:nominalisation",
+      "level": "B2",
+      "topic": "data",
+      "tags": [
+        "task1",
+        "task2",
+        "speaking"
+      ],
+      "source": "Grammar list in the PRD; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "grammar",
+      "title": "Nominalisation: from verb to noun",
+      "rule": "Turn a verb into a noun to sound more formal and to put more information into one sentence.",
+      "form": "There was a/an + (adjective) + noun + in …; the + noun + of …",
+      "area": "formal writing",
+      "mistake": {
+        "wrong": "There was a sharp fell in prices.",
+        "right": "There was a sharp fall in prices.",
+        "why": "After “a” and an adjective, you need a noun, not a verb."
+      },
+      "examples": [
+        "s:b2-describing-change-001",
+        "s:b2-describing-change-002",
+        "s:b2-describing-change-003"
+      ],
+      "practice": [
+        "s:b2-describing-change-004",
+        "s:b2-describing-change-005",
+        "s:b2-describing-change-006",
+        "s:b2-describing-change-007",
+        "s:b2-describing-change-008",
+        "s:b2-describing-change-009",
+        "s:b2-describing-change-010",
+        "s:b2-describing-change-011",
+        "s:b2-describing-change-012",
+        "s:b2-describing-change-013",
+        "s:b2-describing-change-014",
+        "s:b2-describing-change-016",
+        "s:b2-describing-change-018",
+        "s:b2-describing-change-020",
+        "s:b2-describing-change-022",
+        "s:b2-describing-change-025",
+        "s:b2-describing-change-027",
+        "s:b2-describing-change-028",
+        "s:b2-describing-change-030",
+        "s:b2-describing-change-032",
+        "s:b2-describing-change-034",
+        "s:b2-describing-change-036",
+        "s:b2-describing-change-039",
+        "s:b2-describing-change-041",
+        "s:b2-describing-change-042",
+        "s:b2-describing-change-044",
+        "s:b2-describing-change-046",
+        "s:b2-describing-change-048",
+        "s:b2-describing-change-050",
+        "s:b2-describing-change-053",
+        "s:b2-describing-change-054",
+        "s:b2-describing-change-056",
+        "s:b2-describing-change-058",
+        "s:b2-describing-change-060",
+        "s:b2-describing-change-062",
+        "s:b2-describing-change-065"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "id": "w:illustrate:verb",
+      "level": "B2",
+      "topic": "data",
+      "tags": [
+        "task1",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Linking words for IELTS.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "illustrate",
+      "type": "verb",
+      "meaning": "to show or explain something, often with a picture or numbers",
+      "verb": {
+        "v1": "illustrate",
+        "v2": [
+          "illustrated"
+        ],
+        "v3": [
+          "illustrated"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "illustrate"
+      ],
+      "synonyms": [
+        {
+          "text": "show"
+        },
+        {
+          "text": "explain"
+        }
+      ],
+      "family": [
+        "illustration"
+      ],
+      "examples": [
+        "s:b2-describing-change-014",
+        "s:b2-describing-change-015"
+      ]
+    },
+    {
+      "id": "w:indicate:verb",
+      "level": "B2",
+      "topic": "data",
+      "tags": [
+        "task1",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Linking words for IELTS.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "indicate",
+      "type": "verb",
+      "meaning": "to show that something is probably true",
+      "verb": {
+        "v1": "indicate",
+        "v2": [
+          "indicated"
+        ],
+        "v3": [
+          "indicated"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "indicate"
+      ],
+      "synonyms": [
+        {
+          "text": "show"
+        },
+        {
+          "text": "suggest"
+        }
+      ],
+      "family": [
+        "indication",
+        "indicator"
+      ],
+      "examples": [
+        "s:b2-describing-change-016",
+        "s:b2-describing-change-017"
+      ]
+    },
+    {
+      "id": "w:statistics:noun",
+      "level": "B2",
+      "topic": "data",
+      "tags": [
+        "task1",
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "statistics",
+      "type": "noun",
+      "meaning": "numbers that give information about something",
+      "spellings": [
+        "statistics"
+      ],
+      "synonyms": [
+        {
+          "text": "figures"
+        },
+        {
+          "text": "data"
+        }
+      ],
+      "family": [
+        "statistical"
+      ],
+      "examples": [
+        "s:b2-describing-change-018",
+        "s:b2-describing-change-019"
+      ]
+    },
+    {
+      "id": "w:steep:adjective",
+      "level": "B2",
+      "topic": "data",
+      "tags": [
+        "task1"
+      ],
+      "source": "Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "steep",
+      "type": "adjective",
+      "meaning": "happening very fast and by a large amount",
+      "spellings": [
+        "steep"
+      ],
+      "synonyms": [
+        {
+          "text": "sharp"
+        },
+        {
+          "text": "dramatic"
+        }
+      ],
+      "family": [
+        "steeply"
+      ],
+      "examples": [
+        "s:b2-describing-change-020",
+        "s:b2-describing-change-021"
+      ]
+    },
+    {
+      "id": "w:plummet:verb",
+      "level": "B2",
+      "topic": "data",
+      "tags": [
+        "task1"
+      ],
+      "source": "Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "plummet",
+      "type": "verb",
+      "meaning": "to fall very quickly by a large amount",
+      "verb": {
+        "v1": "plummet",
+        "v2": [
+          "plummeted"
+        ],
+        "v3": [
+          "plummeted"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "plummet"
+      ],
+      "synonyms": [
+        {
+          "text": "fall sharply"
+        },
+        {
+          "text": "plunge"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-describing-change-022",
+        "s:b2-describing-change-023"
+      ]
+    },
+    {
+      "id": "w:surge:noun",
+      "level": "B2",
+      "topic": "data",
+      "tags": [
+        "task1",
+        "task2"
+      ],
+      "source": "Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "surge",
+      "type": "noun",
+      "meaning": "a sudden, large increase",
+      "spellings": [
+        "surge"
+      ],
+      "synonyms": [
+        {
+          "text": "sharp rise"
+        },
+        {
+          "text": "jump"
+        }
+      ],
+      "family": [
+        "surge (verb)"
+      ],
+      "examples": [
+        "s:b2-describing-change-028",
+        "s:b2-describing-change-029"
+      ]
+    },
+    {
+      "id": "w:stabilise:verb",
+      "level": "B2",
+      "topic": "data",
+      "tags": [
+        "task1",
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "stabilise",
+      "type": "verb",
+      "meaning": "to stop changing and become steady",
+      "verb": {
+        "v1": "stabilise",
+        "v2": [
+          "stabilised"
+        ],
+        "v3": [
+          "stabilised"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "stabilise"
+      ],
+      "synonyms": [
+        {
+          "text": "level out"
+        },
+        {
+          "text": "become steady"
+        }
+      ],
+      "family": [
+        "stable",
+        "stability"
+      ],
+      "examples": [
+        "s:b2-describing-change-030",
+        "s:b2-describing-change-031"
+      ]
+    },
+    {
+      "id": "w:reduction:noun",
+      "level": "B2",
+      "topic": "data",
+      "tags": [
+        "task1",
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "reduction",
+      "type": "noun",
+      "meaning": "when something becomes smaller or less",
+      "spellings": [
+        "reduction"
+      ],
+      "synonyms": [
+        {
+          "text": "cut"
+        },
+        {
+          "text": "decrease"
+        }
+      ],
+      "family": [
+        "reduce"
+      ],
+      "examples": [
+        "s:b2-describing-change-032",
+        "s:b2-describing-change-033"
+      ]
+    },
+    {
+      "id": "w:marginal:adjective",
+      "level": "B2",
+      "topic": "data",
+      "tags": [
+        "task1",
+        "task2"
+      ],
+      "source": "Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "marginal",
+      "type": "adjective",
+      "meaning": "very small",
+      "spellings": [
+        "marginal"
+      ],
+      "synonyms": [
+        {
+          "text": "slight"
+        },
+        {
+          "text": "tiny"
+        }
+      ],
+      "family": [
+        "marginally"
+      ],
+      "examples": [
+        "s:b2-describing-change-034",
+        "s:b2-describing-change-035"
+      ]
+    },
+    {
+      "id": "w:roughly:adverb",
+      "level": "B2",
+      "topic": "data",
+      "tags": [
+        "task1"
+      ],
+      "source": "Academic collocation.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "roughly",
+      "type": "adverb",
+      "meaning": "about, not exactly",
+      "spellings": [
+        "roughly"
+      ],
+      "synonyms": [
+        {
+          "text": "approximately"
+        },
+        {
+          "text": "about"
+        },
+        {
+          "text": "around"
+        }
+      ],
+      "family": [
+        "rough"
+      ],
+      "examples": [
+        "s:b2-describing-change-036",
+        "s:b2-describing-change-037"
+      ]
+    },
+    {
+      "id": "w:ratio:noun",
+      "level": "B2",
+      "topic": "data",
+      "tags": [
+        "task1",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "ratio",
+      "type": "noun",
+      "meaning": "the relation between two amounts, such as 2 to 1",
+      "spellings": [
+        "ratio"
+      ],
+      "synonyms": [
+        {
+          "text": "proportion"
+        },
+        {
+          "text": "balance"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-describing-change-042",
+        "s:b2-describing-change-043"
+      ]
+    },
+    {
+      "id": "w:triple:verb",
+      "level": "B2",
+      "topic": "data",
+      "tags": [
+        "task1"
+      ],
+      "source": "Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "triple",
+      "type": "verb",
+      "meaning": "to become three times as big",
+      "verb": {
+        "v1": "triple",
+        "v2": [
+          "tripled"
+        ],
+        "v3": [
+          "tripled"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "triple"
+      ],
+      "synonyms": [
+        {
+          "text": "increase threefold"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-describing-change-044",
+        "s:b2-describing-change-045"
+      ]
+    },
+    {
+      "id": "w:subsequent:adjective",
+      "level": "B2",
+      "topic": "data",
+      "tags": [
+        "task1",
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "subsequent",
+      "type": "adjective",
+      "meaning": "coming after something else",
+      "spellings": [
+        "subsequent"
+      ],
+      "synonyms": [
+        {
+          "text": "later"
+        },
+        {
+          "text": "following"
+        }
+      ],
+      "family": [
+        "subsequently"
+      ],
+      "examples": [
+        "s:b2-describing-change-046",
+        "s:b2-describing-change-047"
+      ]
+    },
+    {
+      "id": "w:moderate:adjective",
+      "level": "B2",
+      "topic": "data",
+      "tags": [
+        "task1"
+      ],
+      "source": "Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "moderate",
+      "type": "adjective",
+      "meaning": "not very large or small",
+      "spellings": [
+        "moderate"
+      ],
+      "synonyms": [
+        {
+          "text": "average"
+        },
+        {
+          "text": "medium"
+        }
+      ],
+      "family": [
+        "moderately",
+        "moderation"
+      ],
+      "examples": [
+        "s:b2-describing-change-048",
+        "s:b2-describing-change-049"
+      ]
+    },
+    {
+      "id": "w:respectively:adverb",
+      "level": "B2",
+      "topic": "data",
+      "tags": [
+        "task1"
+      ],
+      "source": "Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "respectively",
+      "type": "adverb",
+      "meaning": "in the same order as the things you just named",
+      "spellings": [
+        "respectively"
+      ],
+      "synonyms": [
+        {
+          "text": "in that order"
+        }
+      ],
+      "family": [
+        "respective"
+      ],
+      "examples": [
+        "s:b2-describing-change-050",
+        "s:b2-describing-change-051"
+      ]
+    },
+    {
+      "id": "w:noticeable:adjective",
+      "level": "B2",
+      "topic": "data",
+      "tags": [
+        "task1",
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "noticeable",
+      "type": "adjective",
+      "meaning": "easy to see",
+      "spellings": [
+        "noticeable"
+      ],
+      "synonyms": [
+        {
+          "text": "clear"
+        },
+        {
+          "text": "obvious"
+        }
+      ],
+      "family": [
+        "noticeably",
+        "notice"
+      ],
+      "examples": [
+        "s:b2-describing-change-054",
+        "s:b2-describing-change-055"
+      ]
+    },
+    {
+      "id": "w:level-off:verb",
+      "level": "B2",
+      "topic": "data",
+      "tags": [
+        "task1"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "level off",
+      "type": "verb",
+      "meaning": "to stop going up or down and stay the same",
+      "verb": {
+        "v1": "level off",
+        "v2": [
+          "levelled off"
+        ],
+        "v3": [
+          "levelled off"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "level off"
+      ],
+      "synonyms": [
+        {
+          "text": "stabilise"
+        },
+        {
+          "text": "flatten out"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-describing-change-056",
+        "s:b2-describing-change-057"
+      ]
+    },
+    {
+      "id": "w:correspond:verb",
+      "level": "B2",
+      "topic": "data",
+      "tags": [
+        "task1",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "correspond",
+      "type": "verb",
+      "meaning": "to match or be connected with something",
+      "verb": {
+        "v1": "correspond",
+        "v2": [
+          "corresponded"
+        ],
+        "v3": [
+          "corresponded"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "correspond"
+      ],
+      "synonyms": [
+        {
+          "text": "match"
+        },
+        {
+          "text": "agree"
+        }
+      ],
+      "family": [
+        "corresponding",
+        "correspondence"
+      ],
+      "examples": [
+        "s:b2-describing-change-058",
+        "s:b2-describing-change-059"
+      ]
+    },
+    {
+      "id": "w:outnumber:verb",
+      "level": "B2",
+      "topic": "data",
+      "tags": [
+        "task1"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "outnumber",
+      "type": "verb",
+      "meaning": "to be more in number than another group",
+      "verb": {
+        "v1": "outnumber",
+        "v2": [
+          "outnumbered"
+        ],
+        "v3": [
+          "outnumbered"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "outnumber"
+      ],
+      "synonyms": [
+        {
+          "text": "be more than"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-describing-change-060",
+        "s:b2-describing-change-061"
+      ]
+    },
+    {
+      "id": "w:in-black-and-white:phrase",
+      "level": "B2",
+      "topic": "data",
+      "tags": [
+        "speaking",
+        "idiom"
+      ],
+      "source": "IDIOMS FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "in black and white",
+      "type": "phrase",
+      "meaning": "written or printed, so it is clear",
+      "spellings": [
+        "in black and white"
+      ],
+      "synonyms": [
+        {
+          "text": "in writing"
+        },
+        {
+          "text": "in print"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-describing-change-062",
+        "s:b2-describing-change-063"
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "id": "c:a-sharp-rise",
+      "level": "B2",
+      "topic": "data",
+      "tags": [
+        "task1"
+      ],
+      "source": "Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "a sharp rise",
+      "meaning": "a big and sudden increase",
+      "gap": "sharp",
+      "accepted": [
+        "steep",
+        "dramatic"
+      ],
+      "wrongPartners": [
+        "heavy",
+        "strong",
+        "high"
+      ],
+      "pattern": "adj+noun",
+      "examples": [
+        "s:b2-describing-change-024",
+        "s:b2-describing-change-025"
+      ]
+    },
+    {
+      "id": "c:make-a-comparison",
+      "level": "B2",
+      "topic": "data",
+      "tags": [
+        "task1"
+      ],
+      "source": "Linking words for IELTS.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "make a comparison",
+      "meaning": "to say how things are the same or different",
+      "gap": "make",
+      "accepted": [
+        "draw"
+      ],
+      "wrongPartners": [
+        "do",
+        "have",
+        "take"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b2-describing-change-026",
+        "s:b2-describing-change-027"
+      ]
+    },
+    {
+      "id": "c:rise-slightly",
+      "level": "B2",
+      "topic": "data",
+      "tags": [
+        "task1"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "rise slightly",
+      "meaning": "to go up a little",
+      "gap": "slightly",
+      "accepted": [
+        "marginally"
+      ],
+      "wrongPartners": [
+        "lightly",
+        "little",
+        "barely"
+      ],
+      "pattern": "verb+adv",
+      "examples": [
+        "s:b2-describing-change-038",
+        "s:b2-describing-change-039"
+      ]
+    },
+    {
+      "id": "c:broadly-similar",
+      "level": "B2",
+      "topic": "data",
+      "tags": [
+        "task1"
+      ],
+      "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "broadly similar",
+      "meaning": "almost the same",
+      "gap": "broadly",
+      "accepted": [
+        "largely",
+        "generally"
+      ],
+      "wrongPartners": [
+        "wide",
+        "longly",
+        "closely to"
+      ],
+      "pattern": "adv+adj",
+      "examples": [
+        "s:b2-describing-change-040",
+        "s:b2-describing-change-041"
+      ]
+    },
+    {
+      "id": "c:experience-a-decline",
+      "level": "B2",
+      "topic": "data",
+      "tags": [
+        "task1"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "experience a decline",
+      "meaning": "to become less or worse",
+      "gap": "experience",
+      "accepted": [
+        "see",
+        "suffer"
+      ],
+      "wrongPartners": [
+        "make",
+        "do",
+        "take"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b2-describing-change-052",
+        "s:b2-describing-change-053"
+      ]
+    },
+    {
+      "id": "c:reach-a-low-point",
+      "level": "B2",
+      "topic": "data",
+      "tags": [
+        "task1"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "reach a low point",
+      "meaning": "to be at the smallest or worst level",
+      "gap": "reach",
+      "accepted": [
+        "hit"
+      ],
+      "wrongPartners": [
+        "arrive",
+        "go",
+        "come"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b2-describing-change-064",
+        "s:b2-describing-change-065"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s:b2-describing-change-001",
+      "text": "There was a big improvement in her work.",
+      "grammar": "g:nominalisation",
+      "uses": [
+        "g:nominalisation"
+      ],
+      "blanks": [
+        {
+          "item": "g:nominalisation",
+          "answer": "improvement",
+          "accepted": [],
+          "cue": "(improve, as a noun)",
+          "wrong": [
+            "improve",
+            "improving",
+            "improved"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-002",
+      "text": "The arrival of the train was late.",
+      "grammar": "g:nominalisation",
+      "uses": [
+        "g:nominalisation"
+      ],
+      "blanks": [
+        {
+          "item": "g:nominalisation",
+          "answer": "arrival",
+          "accepted": [],
+          "cue": "(arrive, as a noun)",
+          "wrong": [
+            "arrive",
+            "arrived",
+            "arrives"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-003",
+      "text": "We saw the growth of the city.",
+      "grammar": "g:nominalisation",
+      "uses": [
+        "g:nominalisation"
+      ],
+      "blanks": [
+        {
+          "item": "g:nominalisation",
+          "answer": "growth",
+          "accepted": [],
+          "cue": "(grow, as a noun)",
+          "wrong": [
+            "grow",
+            "grew",
+            "grown"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-004",
+      "text": "There was a small change in the plan.",
+      "grammar": "g:nominalisation",
+      "uses": [
+        "g:nominalisation"
+      ],
+      "blanks": [
+        {
+          "item": "g:nominalisation",
+          "answer": "change",
+          "accepted": [],
+          "cue": "(change, as a noun)",
+          "wrong": [
+            "changing",
+            "changed",
+            "to change"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-005",
+      "text": "The building of the bridge took two years.",
+      "grammar": "g:nominalisation",
+      "uses": [
+        "g:nominalisation"
+      ],
+      "blanks": [
+        {
+          "item": "g:nominalisation",
+          "answer": "building",
+          "accepted": [
+            "construction"
+          ],
+          "cue": "(build, as a noun)",
+          "wrong": [
+            "build",
+            "built",
+            "builds"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-006",
+      "text": "Her decision surprised everyone.",
+      "grammar": "g:nominalisation",
+      "uses": [
+        "g:nominalisation"
+      ],
+      "blanks": [
+        {
+          "item": "g:nominalisation",
+          "answer": "decision",
+          "accepted": [],
+          "cue": "(decide, as a noun)",
+          "wrong": [
+            "decide",
+            "decided",
+            "deciding"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-007",
+      "text": "The discovery of gold made the town rich.",
+      "grammar": "g:nominalisation",
+      "uses": [
+        "g:nominalisation"
+      ],
+      "blanks": [
+        {
+          "item": "g:nominalisation",
+          "answer": "discovery",
+          "accepted": [],
+          "cue": "(discover, as a noun)",
+          "wrong": [
+            "discover",
+            "discovered",
+            "discovers"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-008",
+      "text": "There was no explanation for the noise.",
+      "grammar": "g:nominalisation",
+      "uses": [
+        "g:nominalisation"
+      ],
+      "blanks": [
+        {
+          "item": "g:nominalisation",
+          "answer": "explanation",
+          "accepted": [],
+          "cue": "(explain, as a noun)",
+          "wrong": [
+            "explain",
+            "explained",
+            "explains"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-009",
+      "text": "The invitation came in the post.",
+      "grammar": "g:nominalisation",
+      "uses": [
+        "g:nominalisation"
+      ],
+      "blanks": [
+        {
+          "item": "g:nominalisation",
+          "answer": "invitation",
+          "accepted": [],
+          "cue": "(invite, as a noun)",
+          "wrong": [
+            "invited",
+            "inviting",
+            "invites"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-010",
+      "text": "We had a long discussion about money.",
+      "grammar": "g:nominalisation",
+      "uses": [
+        "g:nominalisation"
+      ],
+      "blanks": [
+        {
+          "item": "g:nominalisation",
+          "answer": "discussion",
+          "accepted": [],
+          "cue": "(discuss, as a noun)",
+          "wrong": [
+            "discuss",
+            "discussed",
+            "discussing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-011",
+      "text": "The loss of his job was hard for him.",
+      "grammar": "g:nominalisation",
+      "uses": [
+        "g:nominalisation"
+      ],
+      "blanks": [
+        {
+          "item": "g:nominalisation",
+          "answer": "loss",
+          "accepted": [],
+          "cue": "(lose, as a noun)",
+          "wrong": [
+            "lose",
+            "lost",
+            "loses"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-012",
+      "text": "There has been a rise in prices.",
+      "grammar": "g:nominalisation",
+      "uses": [
+        "g:nominalisation",
+        "c:a-rise-in"
+      ],
+      "blanks": [
+        {
+          "item": "g:nominalisation",
+          "answer": "rise",
+          "accepted": [],
+          "cue": "(rise, as a noun)",
+          "wrong": [
+            "risen",
+            "rose",
+            "rising"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-013",
+      "text": "They need your agreement before Friday.",
+      "grammar": "g:nominalisation",
+      "uses": [
+        "g:nominalisation"
+      ],
+      "blanks": [
+        {
+          "item": "g:nominalisation",
+          "answer": "agreement",
+          "accepted": [],
+          "cue": "(agree, as a noun)",
+          "wrong": [
+            "agree",
+            "agreed",
+            "agrees"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-014",
+      "text": "The chart illustrates the growth of the town.",
+      "grammar": "g:nominalisation",
+      "uses": [
+        "g:nominalisation",
+        "w:illustrate:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:illustrate:verb",
+          "answer": "illustrates",
+          "accepted": [],
+          "cue": "(show with a picture)",
+          "wrong": [
+            "hides",
+            "asks",
+            "forgets"
+          ]
+        },
+        {
+          "item": "g:nominalisation",
+          "answer": "growth",
+          "accepted": [],
+          "cue": "(grow, as a noun)",
+          "wrong": [
+            "grow",
+            "grew",
+            "grown"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-015",
+      "text": "The graph illustrates how many people have a car.",
+      "uses": [
+        "w:illustrate:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:illustrate:verb",
+          "answer": "illustrates",
+          "accepted": [],
+          "cue": "(show with a picture)",
+          "wrong": [
+            "hides",
+            "asks",
+            "forgets"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-016",
+      "text": "The numbers indicate a fall in sales.",
+      "grammar": "g:nominalisation",
+      "uses": [
+        "g:nominalisation",
+        "w:indicate:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:indicate:verb",
+          "answer": "indicate",
+          "accepted": [],
+          "cue": "(show that something is true)",
+          "wrong": [
+            "hide",
+            "question",
+            "decide"
+          ]
+        },
+        {
+          "item": "g:nominalisation",
+          "answer": "fall",
+          "accepted": [],
+          "cue": "(fall, as a noun)",
+          "wrong": [
+            "fell",
+            "fallen",
+            "falling"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-017",
+      "text": "The survey indicates that people are happier.",
+      "uses": [
+        "w:indicate:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:indicate:verb",
+          "answer": "indicates",
+          "accepted": [],
+          "cue": "(show that something is true)",
+          "wrong": [
+            "hides",
+            "questions",
+            "decides"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-018",
+      "text": "The statistics show a clear improvement in health.",
+      "grammar": "g:nominalisation",
+      "uses": [
+        "g:nominalisation",
+        "w:statistics:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:statistics:noun",
+          "answer": "statistics",
+          "accepted": [],
+          "cue": "(numbers that give information)",
+          "wrong": [
+            "opinions",
+            "stories",
+            "pictures"
+          ]
+        },
+        {
+          "item": "g:nominalisation",
+          "answer": "improvement",
+          "accepted": [],
+          "cue": "(improve, as a noun)",
+          "wrong": [
+            "improve",
+            "improved",
+            "improves"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-019",
+      "text": "These statistics are from 2020.",
+      "uses": [
+        "w:statistics:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:statistics:noun",
+          "answer": "statistics",
+          "accepted": [],
+          "cue": "(numbers that give information)",
+          "wrong": [
+            "opinions",
+            "stories",
+            "pictures"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-020",
+      "text": "There was a steep rise in the price of food.",
+      "grammar": "g:nominalisation",
+      "uses": [
+        "g:nominalisation",
+        "c:a-rise-in",
+        "w:steep:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:steep:adjective",
+          "answer": "steep",
+          "accepted": [],
+          "cue": "(fast and large)",
+          "wrong": [
+            "slight",
+            "slow",
+            "flat"
+          ]
+        },
+        {
+          "item": "g:nominalisation",
+          "answer": "rise",
+          "accepted": [],
+          "cue": "(rise, as a noun)",
+          "wrong": [
+            "risen",
+            "rose",
+            "rises"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-021",
+      "text": "The graph shows a steep drop in 2008.",
+      "uses": [
+        "w:steep:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:steep:adjective",
+          "answer": "steep",
+          "accepted": [],
+          "cue": "(fast and large)",
+          "wrong": [
+            "slight",
+            "slow",
+            "flat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-022",
+      "text": "Prices plummeted after the discovery of oil.",
+      "grammar": "g:nominalisation",
+      "uses": [
+        "g:nominalisation",
+        "w:plummet:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:plummet:verb",
+          "answer": "plummeted",
+          "accepted": [],
+          "cue": "(fall very quickly)",
+          "wrong": [
+            "soared",
+            "remained",
+            "improved"
+          ]
+        },
+        {
+          "item": "g:nominalisation",
+          "answer": "discovery",
+          "accepted": [],
+          "cue": "(discover, as a noun)",
+          "wrong": [
+            "discover",
+            "discovered",
+            "discovers"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-023",
+      "text": "Sales plummeted in January.",
+      "uses": [
+        "w:plummet:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:plummet:verb",
+          "answer": "plummeted",
+          "accepted": [],
+          "cue": "(fall very quickly)",
+          "wrong": [
+            "soared",
+            "remained",
+            "improved"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-024",
+      "text": "The chart shows a sharp rise in sales.",
+      "uses": [
+        "c:a-rise-in",
+        "c:a-sharp-rise"
+      ],
+      "blanks": [
+        {
+          "item": "c:a-sharp-rise",
+          "answer": "sharp",
+          "accepted": [
+            "steep",
+            "dramatic"
+          ],
+          "cue": "(sudden and large)",
+          "wrong": [
+            "heavy",
+            "strong",
+            "high"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-025",
+      "text": "There was a sharp rise in employment.",
+      "grammar": "g:nominalisation",
+      "uses": [
+        "g:nominalisation",
+        "c:a-rise-in",
+        "c:a-sharp-rise"
+      ],
+      "blanks": [
+        {
+          "item": "c:a-sharp-rise",
+          "answer": "sharp",
+          "accepted": [
+            "steep",
+            "dramatic"
+          ],
+          "cue": "(sudden and large)",
+          "wrong": [
+            "heavy",
+            "strong",
+            "high"
+          ]
+        },
+        {
+          "item": "g:nominalisation",
+          "answer": "employment",
+          "accepted": [],
+          "cue": "(employ, as a noun)",
+          "wrong": [
+            "employ",
+            "employed",
+            "employs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-026",
+      "text": "The table lets us make a comparison between the two cities.",
+      "uses": [
+        "c:make-a-comparison"
+      ],
+      "blanks": [
+        {
+          "item": "c:make-a-comparison",
+          "answer": "make",
+          "accepted": [
+            "draw"
+          ],
+          "cue": "(create)",
+          "wrong": [
+            "do",
+            "have",
+            "take"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-027",
+      "text": "After a long discussion, we made a comparison of the prices.",
+      "grammar": "g:nominalisation",
+      "uses": [
+        "g:nominalisation",
+        "c:make-a-comparison"
+      ],
+      "blanks": [
+        {
+          "item": "c:make-a-comparison",
+          "answer": "made",
+          "accepted": [
+            "drew"
+          ],
+          "cue": "(create)",
+          "wrong": [
+            "did",
+            "had",
+            "took"
+          ]
+        },
+        {
+          "item": "g:nominalisation",
+          "answer": "discussion",
+          "accepted": [],
+          "cue": "(discuss, as a noun)",
+          "wrong": [
+            "discuss",
+            "discussed",
+            "discussing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-028",
+      "text": "The arrival of summer brought a surge in visitors.",
+      "grammar": "g:nominalisation",
+      "uses": [
+        "g:nominalisation",
+        "w:surge:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:surge:noun",
+          "answer": "surge",
+          "accepted": [],
+          "cue": "(a sudden, large increase)",
+          "wrong": [
+            "drop",
+            "average",
+            "pause"
+          ]
+        },
+        {
+          "item": "g:nominalisation",
+          "answer": "arrival",
+          "accepted": [],
+          "cue": "(arrive, as a noun)",
+          "wrong": [
+            "arrive",
+            "arrived",
+            "arrives"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-029",
+      "text": "There was a surge in demand for masks.",
+      "uses": [
+        "w:demand:noun",
+        "c:the-demand-for",
+        "w:surge:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:surge:noun",
+          "answer": "surge",
+          "accepted": [],
+          "cue": "(a sudden, large increase)",
+          "wrong": [
+            "drop",
+            "average",
+            "pause"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-030",
+      "text": "After a fall in May, prices stabilised.",
+      "grammar": "g:nominalisation",
+      "uses": [
+        "g:nominalisation",
+        "w:stabilise:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:stabilise:verb",
+          "answer": "stabilised",
+          "accepted": [],
+          "cue": "(become steady)",
+          "wrong": [
+            "fluctuated",
+            "soared",
+            "collapsed"
+          ]
+        },
+        {
+          "item": "g:nominalisation",
+          "answer": "fall",
+          "accepted": [],
+          "cue": "(fall, as a noun)",
+          "wrong": [
+            "fell",
+            "fallen",
+            "falling"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-031",
+      "text": "The number of students stabilised in 2015.",
+      "uses": [
+        "c:the-number-of",
+        "w:stabilise:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:stabilise:verb",
+          "answer": "stabilised",
+          "accepted": [],
+          "cue": "(become steady)",
+          "wrong": [
+            "fluctuated",
+            "soared",
+            "collapsed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-032",
+      "text": "The closure of the road led to a reduction in noise.",
+      "grammar": "g:nominalisation",
+      "uses": [
+        "g:nominalisation",
+        "c:lead-to",
+        "w:reduction:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:reduction:noun",
+          "answer": "reduction",
+          "accepted": [],
+          "cue": "(when something becomes less)",
+          "wrong": [
+            "growth",
+            "surge",
+            "peak"
+          ]
+        },
+        {
+          "item": "g:nominalisation",
+          "answer": "closure",
+          "accepted": [
+            "closing"
+          ],
+          "cue": "(close, as a noun)",
+          "wrong": [
+            "close",
+            "closed",
+            "closes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-033",
+      "text": "There was a 10% reduction in the price.",
+      "uses": [
+        "w:reduction:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:reduction:noun",
+          "answer": "reduction",
+          "accepted": [],
+          "cue": "(when something becomes less)",
+          "wrong": [
+            "growth",
+            "surge",
+            "peak"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-034",
+      "text": "The change in the number was marginal.",
+      "grammar": "g:nominalisation",
+      "uses": [
+        "g:nominalisation",
+        "w:marginal:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:marginal:adjective",
+          "answer": "marginal",
+          "accepted": [],
+          "cue": "(very small)",
+          "wrong": [
+            "enormous",
+            "steep",
+            "rapid"
+          ]
+        },
+        {
+          "item": "g:nominalisation",
+          "answer": "change",
+          "accepted": [],
+          "cue": "(change, as a noun)",
+          "wrong": [
+            "changing",
+            "changed",
+            "changes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-035",
+      "text": "There was only a marginal difference between the two.",
+      "uses": [
+        "w:marginal:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:marginal:adjective",
+          "answer": "marginal",
+          "accepted": [],
+          "cue": "(very small)",
+          "wrong": [
+            "enormous",
+            "steep",
+            "rapid"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-036",
+      "text": "There was a fall of roughly 20%.",
+      "grammar": "g:nominalisation",
+      "uses": [
+        "g:nominalisation",
+        "w:roughly:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:roughly:adverb",
+          "answer": "roughly",
+          "accepted": [],
+          "cue": "(about, not exactly)",
+          "wrong": [
+            "exactly",
+            "rarely",
+            "gently"
+          ]
+        },
+        {
+          "item": "g:nominalisation",
+          "answer": "fall",
+          "accepted": [],
+          "cue": "(fall, as a noun)",
+          "wrong": [
+            "fell",
+            "fallen",
+            "falling"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-037",
+      "text": "Roughly 500 people work here.",
+      "uses": [
+        "w:roughly:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:roughly:adverb",
+          "answer": "Roughly",
+          "accepted": [],
+          "cue": "(about, not exactly)",
+          "wrong": [
+            "Exactly",
+            "Rarely",
+            "Gently"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-038",
+      "text": "The temperature rose slightly in the evening.",
+      "uses": [
+        "w:slightly:adverb",
+        "w:temperature:noun",
+        "c:rise-slightly"
+      ],
+      "blanks": [
+        {
+          "item": "c:rise-slightly",
+          "answer": "slightly",
+          "accepted": [
+            "marginally"
+          ],
+          "cue": "(a little)",
+          "wrong": [
+            "lightly",
+            "little",
+            "barely"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-039",
+      "text": "After the opening of the shop, sales rose slightly.",
+      "grammar": "g:nominalisation",
+      "uses": [
+        "g:nominalisation",
+        "w:slightly:adverb",
+        "c:rise-slightly"
+      ],
+      "blanks": [
+        {
+          "item": "c:rise-slightly",
+          "answer": "slightly",
+          "accepted": [
+            "marginally"
+          ],
+          "cue": "(a little)",
+          "wrong": [
+            "lightly",
+            "little",
+            "barely"
+          ]
+        },
+        {
+          "item": "g:nominalisation",
+          "answer": "opening",
+          "accepted": [],
+          "cue": "(open, as a noun)",
+          "wrong": [
+            "open",
+            "opened",
+            "opens"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-040",
+      "text": "The results for men and women were broadly similar.",
+      "uses": [
+        "w:similar:adjective",
+        "c:broadly-similar"
+      ],
+      "blanks": [
+        {
+          "item": "c:broadly-similar",
+          "answer": "broadly",
+          "accepted": [
+            "largely",
+            "generally"
+          ],
+          "cue": "(in general)",
+          "wrong": [
+            "wide",
+            "longly",
+            "closely to"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-041",
+      "text": "The growth of the two cities was broadly similar.",
+      "grammar": "g:nominalisation",
+      "uses": [
+        "g:nominalisation",
+        "w:similar:adjective",
+        "c:broadly-similar"
+      ],
+      "blanks": [
+        {
+          "item": "c:broadly-similar",
+          "answer": "broadly",
+          "accepted": [
+            "largely",
+            "generally"
+          ],
+          "cue": "(in general)",
+          "wrong": [
+            "wide",
+            "longly",
+            "closely to"
+          ]
+        },
+        {
+          "item": "g:nominalisation",
+          "answer": "growth",
+          "accepted": [],
+          "cue": "(grow, as a noun)",
+          "wrong": [
+            "grow",
+            "grew",
+            "grown"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-042",
+      "text": "The improvement in the ratio of teachers to students is clear.",
+      "grammar": "g:nominalisation",
+      "uses": [
+        "g:nominalisation",
+        "w:ratio:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:ratio:noun",
+          "answer": "ratio",
+          "accepted": [],
+          "cue": "(how two amounts compare)",
+          "wrong": [
+            "total",
+            "average",
+            "speed"
+          ]
+        },
+        {
+          "item": "g:nominalisation",
+          "answer": "improvement",
+          "accepted": [],
+          "cue": "(improve, as a noun)",
+          "wrong": [
+            "improve",
+            "improved",
+            "improves"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-043",
+      "text": "The ratio of men to women is two to one.",
+      "uses": [
+        "w:ratio:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:ratio:noun",
+          "answer": "ratio",
+          "accepted": [],
+          "cue": "(how two amounts compare)",
+          "wrong": [
+            "total",
+            "average",
+            "speed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-044",
+      "text": "After the invention of the machine, sales tripled.",
+      "grammar": "g:nominalisation",
+      "uses": [
+        "g:nominalisation",
+        "w:invention:noun",
+        "w:triple:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:triple:verb",
+          "answer": "tripled",
+          "accepted": [],
+          "cue": "(become three times as big)",
+          "wrong": [
+            "halved",
+            "doubled",
+            "remained"
+          ]
+        },
+        {
+          "item": "g:nominalisation",
+          "answer": "invention",
+          "accepted": [],
+          "cue": "(invent, as a noun)",
+          "wrong": [
+            "invent",
+            "invented",
+            "invents"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-045",
+      "text": "The number of cars tripled in ten years.",
+      "uses": [
+        "c:the-number-of",
+        "w:triple:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:triple:verb",
+          "answer": "tripled",
+          "accepted": [],
+          "cue": "(become three times as big)",
+          "wrong": [
+            "halved",
+            "doubled",
+            "remained"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-046",
+      "text": "The subsequent growth was very slow.",
+      "grammar": "g:nominalisation",
+      "uses": [
+        "g:nominalisation",
+        "w:subsequent:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:subsequent:adjective",
+          "answer": "subsequent",
+          "accepted": [],
+          "cue": "(coming after something else)",
+          "wrong": [
+            "earlier",
+            "previous",
+            "sudden"
+          ]
+        },
+        {
+          "item": "g:nominalisation",
+          "answer": "growth",
+          "accepted": [],
+          "cue": "(grow, as a noun)",
+          "wrong": [
+            "grow",
+            "grew",
+            "grown"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-047",
+      "text": "In subsequent years, the number fell again.",
+      "uses": [
+        "w:subsequent:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:subsequent:adjective",
+          "answer": "subsequent",
+          "accepted": [],
+          "cue": "(coming after something else)",
+          "wrong": [
+            "earlier",
+            "previous",
+            "sudden"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-048",
+      "text": "There was a moderate rise in the number of tourists.",
+      "grammar": "g:nominalisation",
+      "uses": [
+        "g:nominalisation",
+        "c:the-number-of",
+        "c:a-rise-in",
+        "w:moderate:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:moderate:adjective",
+          "answer": "moderate",
+          "accepted": [],
+          "cue": "(not very large or small)",
+          "wrong": [
+            "extreme",
+            "steep",
+            "enormous"
+          ]
+        },
+        {
+          "item": "g:nominalisation",
+          "answer": "rise",
+          "accepted": [],
+          "cue": "(rise, as a noun)",
+          "wrong": [
+            "risen",
+            "rose",
+            "rises"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-049",
+      "text": "The city saw moderate growth.",
+      "uses": [
+        "w:moderate:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:moderate:adjective",
+          "answer": "moderate",
+          "accepted": [],
+          "cue": "(not very large or small)",
+          "wrong": [
+            "extreme",
+            "steep",
+            "enormous"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-050",
+      "text": "The rise was 5% and 9% respectively.",
+      "grammar": "g:nominalisation",
+      "uses": [
+        "g:nominalisation",
+        "w:respectively:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:respectively:adverb",
+          "answer": "respectively",
+          "accepted": [],
+          "cue": "(in the same order)",
+          "wrong": [
+            "approximately",
+            "equally",
+            "separately"
+          ]
+        },
+        {
+          "item": "g:nominalisation",
+          "answer": "rise",
+          "accepted": [],
+          "cue": "(rise, as a noun)",
+          "wrong": [
+            "risen",
+            "rose",
+            "rises"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-051",
+      "text": "Tom and Ana are 20 and 25 years old respectively.",
+      "uses": [
+        "w:respectively:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:respectively:adverb",
+          "answer": "respectively",
+          "accepted": [],
+          "cue": "(in the same order)",
+          "wrong": [
+            "approximately",
+            "equally",
+            "separately"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-052",
+      "text": "The village experienced a decline in its population.",
+      "uses": [
+        "w:population:noun",
+        "w:village:noun",
+        "w:decline:verb",
+        "c:experience-a-decline"
+      ],
+      "blanks": [
+        {
+          "item": "c:experience-a-decline",
+          "answer": "experienced",
+          "accepted": [
+            "saw",
+            "suffered"
+          ],
+          "cue": "(go through)",
+          "wrong": [
+            "made",
+            "did",
+            "took"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-053",
+      "text": "After the closure of the factory, the town experienced a decline.",
+      "grammar": "g:nominalisation",
+      "uses": [
+        "g:nominalisation",
+        "w:decline:verb",
+        "c:experience-a-decline"
+      ],
+      "blanks": [
+        {
+          "item": "c:experience-a-decline",
+          "answer": "experienced",
+          "accepted": [
+            "saw",
+            "suffered"
+          ],
+          "cue": "(go through)",
+          "wrong": [
+            "made",
+            "did",
+            "took"
+          ]
+        },
+        {
+          "item": "g:nominalisation",
+          "answer": "closure",
+          "accepted": [
+            "closing"
+          ],
+          "cue": "(close, as a noun)",
+          "wrong": [
+            "close",
+            "closed",
+            "closes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-054",
+      "text": "There was a noticeable improvement in his health.",
+      "grammar": "g:nominalisation",
+      "uses": [
+        "g:nominalisation",
+        "w:noticeable:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:noticeable:adjective",
+          "answer": "noticeable",
+          "accepted": [],
+          "cue": "(easy to see)",
+          "wrong": [
+            "hidden",
+            "marginal",
+            "average"
+          ]
+        },
+        {
+          "item": "g:nominalisation",
+          "answer": "improvement",
+          "accepted": [],
+          "cue": "(improve, as a noun)",
+          "wrong": [
+            "improve",
+            "improved",
+            "improves"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-055",
+      "text": "The difference in price is noticeable.",
+      "uses": [
+        "w:noticeable:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:noticeable:adjective",
+          "answer": "noticeable",
+          "accepted": [],
+          "cue": "(easy to see)",
+          "wrong": [
+            "hidden",
+            "marginal",
+            "average"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-056",
+      "text": "After its growth in the 1990s, the population levelled off.",
+      "grammar": "g:nominalisation",
+      "uses": [
+        "g:nominalisation",
+        "w:population:noun",
+        "w:level-off:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:level-off:verb",
+          "answer": "levelled off",
+          "accepted": [],
+          "cue": "(stop going up or down)",
+          "wrong": [
+            "speeded up",
+            "went up",
+            "broke down"
+          ]
+        },
+        {
+          "item": "g:nominalisation",
+          "answer": "growth",
+          "accepted": [],
+          "cue": "(grow, as a noun)",
+          "wrong": [
+            "grow",
+            "grew",
+            "grown"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-057",
+      "text": "Prices levelled off in the spring.",
+      "uses": [
+        "w:level-off:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:level-off:verb",
+          "answer": "levelled off",
+          "accepted": [],
+          "cue": "(stop going up or down)",
+          "wrong": [
+            "speeded up",
+            "went up",
+            "broke down"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-058",
+      "text": "The fall in jobs corresponds to the closing of the factory.",
+      "grammar": "g:nominalisation",
+      "uses": [
+        "g:nominalisation",
+        "w:correspond:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:correspond:verb",
+          "answer": "corresponds",
+          "accepted": [],
+          "cue": "(match)",
+          "wrong": [
+            "differs",
+            "competes",
+            "increases"
+          ]
+        },
+        {
+          "item": "g:nominalisation",
+          "answer": "fall",
+          "accepted": [],
+          "cue": "(fall, as a noun)",
+          "wrong": [
+            "fell",
+            "fallen",
+            "falls"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-059",
+      "text": "The numbers on the map correspond to the list.",
+      "uses": [
+        "w:correspond:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:correspond:verb",
+          "answer": "correspond",
+          "accepted": [],
+          "cue": "(match)",
+          "wrong": [
+            "differ",
+            "compete",
+            "increase"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-060",
+      "text": "After the arrival of the tourists, visitors outnumbered local people.",
+      "grammar": "g:nominalisation",
+      "uses": [
+        "g:nominalisation",
+        "w:local:adjective",
+        "c:local-people",
+        "w:outnumber:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:outnumber:verb",
+          "answer": "outnumbered",
+          "accepted": [],
+          "cue": "(be more in number than)",
+          "wrong": [
+            "equaled",
+            "avoided",
+            "followed"
+          ]
+        },
+        {
+          "item": "g:nominalisation",
+          "answer": "arrival",
+          "accepted": [],
+          "cue": "(arrive, as a noun)",
+          "wrong": [
+            "arrive",
+            "arrived",
+            "arrives"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-061",
+      "text": "Women outnumber men in this job.",
+      "uses": [
+        "w:outnumber:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:outnumber:verb",
+          "answer": "outnumber",
+          "accepted": [],
+          "cue": "(be more in number than)",
+          "wrong": [
+            "equal",
+            "avoid",
+            "follow"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-062",
+      "text": "The agreement is here in black and white.",
+      "grammar": "g:nominalisation",
+      "uses": [
+        "g:nominalisation",
+        "w:in-black-and-white:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:in-black-and-white:phrase",
+          "answer": "in black and white",
+          "accepted": [],
+          "cue": "(written down clearly)",
+          "wrong": [
+            "in two minds",
+            "on the way",
+            "by word of mouth"
+          ]
+        },
+        {
+          "item": "g:nominalisation",
+          "answer": "agreement",
+          "accepted": [],
+          "cue": "(agree, as a noun)",
+          "wrong": [
+            "agree",
+            "agreed",
+            "agrees"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-063",
+      "text": "The numbers are there in black and white.",
+      "uses": [
+        "w:in-black-and-white:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:in-black-and-white:phrase",
+          "answer": "in black and white",
+          "accepted": [],
+          "cue": "(written down clearly)",
+          "wrong": [
+            "in two minds",
+            "on the way",
+            "by word of mouth"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-064",
+      "text": "Sales reached a low point in March.",
+      "uses": [
+        "c:reach-a-low-point"
+      ],
+      "blanks": [
+        {
+          "item": "c:reach-a-low-point",
+          "answer": "reached",
+          "accepted": [
+            "hit"
+          ],
+          "cue": "(get to)",
+          "wrong": [
+            "arrived",
+            "went",
+            "came"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-describing-change-065",
+      "text": "There was a rise after prices reached a low point.",
+      "grammar": "g:nominalisation",
+      "uses": [
+        "g:nominalisation",
+        "c:reach-a-low-point"
+      ],
+      "blanks": [
+        {
+          "item": "c:reach-a-low-point",
+          "answer": "reached",
+          "accepted": [
+            "hit"
+          ],
+          "cue": "(get to)",
+          "wrong": [
+            "arrived",
+            "went",
+            "came"
+          ]
+        },
+        {
+          "item": "g:nominalisation",
+          "answer": "rise",
+          "accepted": [],
+          "cue": "(rise, as a noun)",
+          "wrong": [
+            "risen",
+            "rose",
+            "rises"
+          ]
+        }
+      ]
+    }
+  ]
+}

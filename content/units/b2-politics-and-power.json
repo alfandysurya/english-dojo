@@ -1,0 +1,2926 @@
+{
+  "unit": {
+    "id": "b2-politics-and-power",
+    "title": "Politics and power",
+    "level": "B2",
+    "order": 7,
+    "topic": "politics",
+    "grammar": "g:it-is-said-that",
+    "lessons": [
+      {
+        "id": "b2-politics-and-power-l1",
+        "newItems": [
+          "g:it-is-said-that"
+        ],
+        "sentences": [
+          "s:b2-politics-and-power-001",
+          "s:b2-politics-and-power-002",
+          "s:b2-politics-and-power-003",
+          "s:b2-politics-and-power-004",
+          "s:b2-politics-and-power-005",
+          "s:b2-politics-and-power-006",
+          "s:b2-politics-and-power-007",
+          "s:b2-politics-and-power-008",
+          "s:b2-politics-and-power-009",
+          "s:b2-politics-and-power-010",
+          "s:b2-politics-and-power-011",
+          "s:b2-politics-and-power-012",
+          "s:b2-politics-and-power-013"
+        ]
+      },
+      {
+        "id": "b2-politics-and-power-l2",
+        "newItems": [
+          "w:democracy:noun",
+          "w:policy:noun",
+          "w:election:noun",
+          "w:politician:noun",
+          "w:campaign:noun",
+          "c:hold-an-election",
+          "c:political-party"
+        ],
+        "sentences": [
+          "s:b2-politics-and-power-014",
+          "s:b2-politics-and-power-015",
+          "s:b2-politics-and-power-016",
+          "s:b2-politics-and-power-017",
+          "s:b2-politics-and-power-018",
+          "s:b2-politics-and-power-019",
+          "s:b2-politics-and-power-020",
+          "s:b2-politics-and-power-021",
+          "s:b2-politics-and-power-022",
+          "s:b2-politics-and-power-023",
+          "s:b2-politics-and-power-024",
+          "s:b2-politics-and-power-025",
+          "s:b2-politics-and-power-026",
+          "s:b2-politics-and-power-027"
+        ]
+      },
+      {
+        "id": "b2-politics-and-power-l3",
+        "newItems": [
+          "w:poverty:noun",
+          "w:inequality:noun",
+          "w:legislation:noun",
+          "w:authority:noun",
+          "w:corruption:noun",
+          "c:pass-a-law",
+          "c:vary-widely"
+        ],
+        "sentences": [
+          "s:b2-politics-and-power-028",
+          "s:b2-politics-and-power-029",
+          "s:b2-politics-and-power-030",
+          "s:b2-politics-and-power-031",
+          "s:b2-politics-and-power-032",
+          "s:b2-politics-and-power-033",
+          "s:b2-politics-and-power-034",
+          "s:b2-politics-and-power-035",
+          "s:b2-politics-and-power-036",
+          "s:b2-politics-and-power-037",
+          "s:b2-politics-and-power-038",
+          "s:b2-politics-and-power-039",
+          "s:b2-politics-and-power-040",
+          "s:b2-politics-and-power-041"
+        ]
+      },
+      {
+        "id": "b2-politics-and-power-l4",
+        "newItems": [
+          "w:reform:noun",
+          "w:welfare:noun",
+          "w:enforce:verb",
+          "w:prohibit:verb",
+          "w:violate:verb",
+          "c:public-opinion",
+          "c:a-solution-to"
+        ],
+        "sentences": [
+          "s:b2-politics-and-power-042",
+          "s:b2-politics-and-power-043",
+          "s:b2-politics-and-power-044",
+          "s:b2-politics-and-power-045",
+          "s:b2-politics-and-power-046",
+          "s:b2-politics-and-power-047",
+          "s:b2-politics-and-power-048",
+          "s:b2-politics-and-power-049",
+          "s:b2-politics-and-power-050",
+          "s:b2-politics-and-power-051",
+          "s:b2-politics-and-power-052",
+          "s:b2-politics-and-power-053",
+          "s:b2-politics-and-power-054",
+          "s:b2-politics-and-power-055"
+        ]
+      },
+      {
+        "id": "b2-politics-and-power-l5",
+        "newItems": [
+          "w:protest:noun",
+          "w:ideology:noun",
+          "w:globalisation:noun",
+          "w:allegedly:adverb",
+          "w:sit-on-the-fence:phrase",
+          "c:take-action",
+          "c:human-rights"
+        ],
+        "sentences": [
+          "s:b2-politics-and-power-056",
+          "s:b2-politics-and-power-057",
+          "s:b2-politics-and-power-058",
+          "s:b2-politics-and-power-059",
+          "s:b2-politics-and-power-060",
+          "s:b2-politics-and-power-061",
+          "s:b2-politics-and-power-062",
+          "s:b2-politics-and-power-063",
+          "s:b2-politics-and-power-064",
+          "s:b2-politics-and-power-065",
+          "s:b2-politics-and-power-066",
+          "s:b2-politics-and-power-067",
+          "s:b2-politics-and-power-068",
+          "s:b2-politics-and-power-069"
+        ]
+      },
+      {
+        "id": "b2-politics-and-power-l6",
+        "newItems": [],
+        "sentences": [
+          "s:b2-politics-and-power-014",
+          "s:b2-politics-and-power-020",
+          "s:b2-politics-and-power-027",
+          "s:b2-politics-and-power-032",
+          "s:b2-politics-and-power-039",
+          "s:b2-politics-and-power-044",
+          "s:b2-politics-and-power-050",
+          "s:b2-politics-and-power-056",
+          "s:b2-politics-and-power-062",
+          "s:b2-education-choices-025",
+          "s:b2-public-health-030",
+          "s:b2-cities-of-the-future-044"
+        ]
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g:it-is-said-that",
+      "level": "B2",
+      "topic": "politics",
+      "tags": [
+        "task1",
+        "task2",
+        "speaking"
+      ],
+      "source": "Grammar list in the PRD; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "grammar",
+      "title": "It is said that …",
+      "rule": "Use it to report what people say or believe without naming them.",
+      "form": "It is said/believed/thought that + clause; He is said to + V1",
+      "area": "passive",
+      "mistake": {
+        "wrong": "It says that the king was rich.",
+        "right": "It is said that the king was rich.",
+        "why": "Nobody is named, so the reporting verb must be passive."
+      },
+      "examples": [
+        "s:b2-politics-and-power-001",
+        "s:b2-politics-and-power-002",
+        "s:b2-politics-and-power-003"
+      ],
+      "practice": [
+        "s:b2-politics-and-power-004",
+        "s:b2-politics-and-power-005",
+        "s:b2-politics-and-power-006",
+        "s:b2-politics-and-power-007",
+        "s:b2-politics-and-power-008",
+        "s:b2-politics-and-power-009",
+        "s:b2-politics-and-power-010",
+        "s:b2-politics-and-power-011",
+        "s:b2-politics-and-power-012",
+        "s:b2-politics-and-power-013",
+        "s:b2-politics-and-power-014",
+        "s:b2-politics-and-power-016",
+        "s:b2-politics-and-power-018",
+        "s:b2-politics-and-power-020",
+        "s:b2-politics-and-power-022",
+        "s:b2-politics-and-power-025",
+        "s:b2-politics-and-power-027",
+        "s:b2-politics-and-power-028",
+        "s:b2-politics-and-power-030",
+        "s:b2-politics-and-power-032",
+        "s:b2-politics-and-power-034",
+        "s:b2-politics-and-power-036",
+        "s:b2-politics-and-power-039",
+        "s:b2-politics-and-power-041",
+        "s:b2-politics-and-power-042",
+        "s:b2-politics-and-power-044",
+        "s:b2-politics-and-power-046",
+        "s:b2-politics-and-power-048",
+        "s:b2-politics-and-power-050",
+        "s:b2-politics-and-power-053",
+        "s:b2-politics-and-power-055",
+        "s:b2-politics-and-power-056",
+        "s:b2-politics-and-power-058",
+        "s:b2-politics-and-power-060",
+        "s:b2-politics-and-power-062",
+        "s:b2-politics-and-power-064",
+        "s:b2-politics-and-power-067",
+        "s:b2-politics-and-power-069"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "id": "w:democracy:noun",
+      "level": "B2",
+      "topic": "politics",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "democracy",
+      "type": "noun",
+      "meaning": "a system where people choose their leaders by voting",
+      "spellings": [
+        "democracy"
+      ],
+      "synonyms": [
+        {
+          "text": "rule by the people"
+        }
+      ],
+      "family": [
+        "democratic"
+      ],
+      "examples": [
+        "s:b2-politics-and-power-014",
+        "s:b2-politics-and-power-015"
+      ]
+    },
+    {
+      "id": "w:policy:noun",
+      "level": "B2",
+      "topic": "politics",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "policy",
+      "type": "noun",
+      "meaning": "a plan of action that a government or company agrees on",
+      "spellings": [
+        "policy"
+      ],
+      "synonyms": [
+        {
+          "text": "plan"
+        },
+        {
+          "text": "strategy"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-politics-and-power-016",
+        "s:b2-politics-and-power-017"
+      ]
+    },
+    {
+      "id": "w:election:noun",
+      "level": "B2",
+      "topic": "politics",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "election",
+      "type": "noun",
+      "meaning": "a time when people vote to choose a leader",
+      "spellings": [
+        "election"
+      ],
+      "synonyms": [
+        {
+          "text": "vote"
+        },
+        {
+          "text": "ballot"
+        }
+      ],
+      "family": [
+        "elect",
+        "electoral"
+      ],
+      "examples": [
+        "s:b2-politics-and-power-018",
+        "s:b2-politics-and-power-019"
+      ]
+    },
+    {
+      "id": "w:politician:noun",
+      "level": "B2",
+      "topic": "politics",
+      "tags": [
+        "task2"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "politician",
+      "type": "noun",
+      "meaning": "a person whose job is in politics",
+      "spellings": [
+        "politician"
+      ],
+      "synonyms": [
+        {
+          "text": "political leader"
+        }
+      ],
+      "family": [
+        "politics",
+        "political"
+      ],
+      "examples": [
+        "s:b2-politics-and-power-020",
+        "s:b2-politics-and-power-021"
+      ]
+    },
+    {
+      "id": "w:campaign:noun",
+      "level": "B2",
+      "topic": "politics",
+      "tags": [
+        "task2"
+      ],
+      "source": "Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "campaign",
+      "type": "noun",
+      "meaning": "a plan of things you do to get a result, for example to win votes",
+      "spellings": [
+        "campaign"
+      ],
+      "synonyms": [
+        {
+          "text": "drive"
+        },
+        {
+          "text": "movement"
+        }
+      ],
+      "family": [
+        "campaign (verb)",
+        "campaigner"
+      ],
+      "examples": [
+        "s:b2-politics-and-power-022",
+        "s:b2-politics-and-power-023"
+      ]
+    },
+    {
+      "id": "w:poverty:noun",
+      "level": "B2",
+      "topic": "politics",
+      "tags": [
+        "task2"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "poverty",
+      "type": "noun",
+      "meaning": "being very poor",
+      "spellings": [
+        "poverty"
+      ],
+      "synonyms": [
+        {
+          "text": "being poor"
+        },
+        {
+          "text": "hardship"
+        }
+      ],
+      "family": [
+        "poor"
+      ],
+      "examples": [
+        "s:b2-politics-and-power-028",
+        "s:b2-politics-and-power-029"
+      ]
+    },
+    {
+      "id": "w:inequality:noun",
+      "level": "B2",
+      "topic": "politics",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Collocation.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "inequality",
+      "type": "noun",
+      "meaning": "when some people have more money or chances than others",
+      "spellings": [
+        "inequality"
+      ],
+      "synonyms": [
+        {
+          "text": "unfairness"
+        },
+        {
+          "text": "disparity"
+        }
+      ],
+      "family": [
+        "unequal"
+      ],
+      "examples": [
+        "s:b2-politics-and-power-030",
+        "s:b2-politics-and-power-031"
+      ]
+    },
+    {
+      "id": "w:legislation:noun",
+      "level": "B2",
+      "topic": "politics",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "legislation",
+      "type": "noun",
+      "meaning": "a law or a group of laws",
+      "spellings": [
+        "legislation"
+      ],
+      "synonyms": [
+        {
+          "text": "laws"
+        }
+      ],
+      "family": [
+        "legislate",
+        "legislative"
+      ],
+      "examples": [
+        "s:b2-politics-and-power-032",
+        "s:b2-politics-and-power-033"
+      ]
+    },
+    {
+      "id": "w:authority:noun",
+      "level": "B2",
+      "topic": "politics",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "authority",
+      "type": "noun",
+      "meaning": "the power to give orders and make decisions",
+      "spellings": [
+        "authority"
+      ],
+      "synonyms": [
+        {
+          "text": "power"
+        },
+        {
+          "text": "control"
+        }
+      ],
+      "family": [
+        "authorise"
+      ],
+      "examples": [
+        "s:b2-politics-and-power-034",
+        "s:b2-politics-and-power-035"
+      ]
+    },
+    {
+      "id": "w:corruption:noun",
+      "level": "B2",
+      "topic": "politics",
+      "tags": [
+        "task2"
+      ],
+      "source": "Writing Task 1 Advanced Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "corruption",
+      "type": "noun",
+      "meaning": "when people in power do dishonest things, often for money",
+      "spellings": [
+        "corruption"
+      ],
+      "synonyms": [
+        {
+          "text": "dishonesty"
+        },
+        {
+          "text": "bribery",
+          "note": "paying for a favour"
+        }
+      ],
+      "family": [
+        "corrupt"
+      ],
+      "examples": [
+        "s:b2-politics-and-power-036",
+        "s:b2-politics-and-power-037"
+      ]
+    },
+    {
+      "id": "w:reform:noun",
+      "level": "B2",
+      "topic": "politics",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "reform",
+      "type": "noun",
+      "meaning": "a change that makes a system better or fairer",
+      "spellings": [
+        "reform"
+      ],
+      "synonyms": [
+        {
+          "text": "improvement"
+        },
+        {
+          "text": "change"
+        }
+      ],
+      "family": [
+        "reform (verb)",
+        "reformer"
+      ],
+      "examples": [
+        "s:b2-politics-and-power-042",
+        "s:b2-politics-and-power-043"
+      ]
+    },
+    {
+      "id": "w:welfare:noun",
+      "level": "B2",
+      "topic": "politics",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "welfare",
+      "type": "noun",
+      "meaning": "the health and happiness of people, or money from the state to help them",
+      "spellings": [
+        "welfare"
+      ],
+      "synonyms": [
+        {
+          "text": "well-being"
+        },
+        {
+          "text": "state help"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-politics-and-power-044",
+        "s:b2-politics-and-power-045"
+      ]
+    },
+    {
+      "id": "w:enforce:verb",
+      "level": "B2",
+      "topic": "politics",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "enforce",
+      "type": "verb",
+      "meaning": "to make people obey a law or rule",
+      "verb": {
+        "v1": "enforce",
+        "v2": [
+          "enforced"
+        ],
+        "v3": [
+          "enforced"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "enforce"
+      ],
+      "synonyms": [
+        {
+          "text": "impose"
+        },
+        {
+          "text": "carry out"
+        }
+      ],
+      "family": [
+        "enforcement"
+      ],
+      "examples": [
+        "s:b2-politics-and-power-046",
+        "s:b2-politics-and-power-047"
+      ]
+    },
+    {
+      "id": "w:prohibit:verb",
+      "level": "B2",
+      "topic": "politics",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "prohibit",
+      "type": "verb",
+      "meaning": "to say officially that something is not allowed",
+      "verb": {
+        "v1": "prohibit",
+        "v2": [
+          "prohibited"
+        ],
+        "v3": [
+          "prohibited"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "prohibit"
+      ],
+      "synonyms": [
+        {
+          "text": "ban"
+        },
+        {
+          "text": "forbid"
+        }
+      ],
+      "family": [
+        "prohibition"
+      ],
+      "examples": [
+        "s:b2-politics-and-power-048",
+        "s:b2-politics-and-power-049"
+      ]
+    },
+    {
+      "id": "w:violate:verb",
+      "level": "B2",
+      "topic": "politics",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "violate",
+      "type": "verb",
+      "meaning": "to break a law or agreement",
+      "verb": {
+        "v1": "violate",
+        "v2": [
+          "violated"
+        ],
+        "v3": [
+          "violated"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "violate"
+      ],
+      "synonyms": [
+        {
+          "text": "break"
+        },
+        {
+          "text": "disobey"
+        }
+      ],
+      "family": [
+        "violation"
+      ],
+      "examples": [
+        "s:b2-politics-and-power-050",
+        "s:b2-politics-and-power-051"
+      ]
+    },
+    {
+      "id": "w:protest:noun",
+      "level": "B2",
+      "topic": "politics",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "protest",
+      "type": "noun",
+      "meaning": "when people show in public that they do not agree with something",
+      "spellings": [
+        "protest"
+      ],
+      "synonyms": [
+        {
+          "text": "demonstration"
+        },
+        {
+          "text": "march"
+        }
+      ],
+      "family": [
+        "protest (verb)",
+        "protester"
+      ],
+      "examples": [
+        "s:b2-politics-and-power-056",
+        "s:b2-politics-and-power-057"
+      ]
+    },
+    {
+      "id": "w:ideology:noun",
+      "level": "B2",
+      "topic": "politics",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "ideology",
+      "type": "noun",
+      "meaning": "a set of political beliefs",
+      "spellings": [
+        "ideology"
+      ],
+      "synonyms": [
+        {
+          "text": "beliefs"
+        },
+        {
+          "text": "set of ideas"
+        }
+      ],
+      "family": [
+        "ideological"
+      ],
+      "examples": [
+        "s:b2-politics-and-power-058",
+        "s:b2-politics-and-power-059"
+      ]
+    },
+    {
+      "id": "w:globalisation:noun",
+      "level": "B2",
+      "topic": "politics",
+      "tags": [
+        "task2"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "globalisation",
+      "type": "noun",
+      "meaning": "when countries become more connected through trade and culture",
+      "spellings": [
+        "globalisation",
+        "globalization"
+      ],
+      "synonyms": [
+        {
+          "text": "worldwide integration"
+        }
+      ],
+      "family": [
+        "global",
+        "globalise"
+      ],
+      "examples": [
+        "s:b2-politics-and-power-060",
+        "s:b2-politics-and-power-061"
+      ]
+    },
+    {
+      "id": "w:allegedly:adverb",
+      "level": "B2",
+      "topic": "politics",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "allegedly",
+      "type": "adverb",
+      "meaning": "said to be true but not proved",
+      "spellings": [
+        "allegedly"
+      ],
+      "synonyms": [
+        {
+          "text": "supposedly"
+        },
+        {
+          "text": "reportedly"
+        }
+      ],
+      "family": [
+        "allege",
+        "allegation"
+      ],
+      "examples": [
+        "s:b2-politics-and-power-062",
+        "s:b2-politics-and-power-063"
+      ]
+    },
+    {
+      "id": "w:sit-on-the-fence:phrase",
+      "level": "B2",
+      "topic": "politics",
+      "tags": [
+        "speaking",
+        "idiom"
+      ],
+      "source": "IDIOMS FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "sit on the fence",
+      "type": "phrase",
+      "meaning": "to avoid saying which side you support",
+      "spellings": [
+        "sit on the fence"
+      ],
+      "synonyms": [
+        {
+          "text": "not take sides"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-politics-and-power-064",
+        "s:b2-politics-and-power-065"
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "id": "c:hold-an-election",
+      "level": "B2",
+      "topic": "politics",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "hold an election",
+      "meaning": "to have an election",
+      "gap": "hold",
+      "accepted": [
+        "call"
+      ],
+      "wrongPartners": [
+        "make",
+        "do",
+        "take"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b2-politics-and-power-024",
+        "s:b2-politics-and-power-025"
+      ]
+    },
+    {
+      "id": "c:political-party",
+      "level": "B2",
+      "topic": "politics",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "political party",
+      "meaning": "a group of people with the same political ideas",
+      "gap": "political",
+      "accepted": [],
+      "wrongPartners": [
+        "politics",
+        "politician",
+        "polite"
+      ],
+      "pattern": "adj+noun",
+      "examples": [
+        "s:b2-politics-and-power-026",
+        "s:b2-politics-and-power-027"
+      ]
+    },
+    {
+      "id": "c:pass-a-law",
+      "level": "B2",
+      "topic": "politics",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "pass a law",
+      "meaning": "to accept a new law officially",
+      "gap": "pass",
+      "accepted": [
+        "approve",
+        "adopt"
+      ],
+      "wrongPartners": [
+        "make up",
+        "go",
+        "take"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b2-politics-and-power-038",
+        "s:b2-politics-and-power-039"
+      ]
+    },
+    {
+      "id": "c:vary-widely",
+      "level": "B2",
+      "topic": "politics",
+      "tags": [
+        "task1",
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "vary widely",
+      "meaning": "to be very different from each other",
+      "gap": "widely",
+      "accepted": [
+        "greatly",
+        "considerably",
+        "significantly"
+      ],
+      "wrongPartners": [
+        "highly",
+        "strongly",
+        "hardly"
+      ],
+      "pattern": "verb+adv",
+      "examples": [
+        "s:b2-politics-and-power-040",
+        "s:b2-politics-and-power-041"
+      ]
+    },
+    {
+      "id": "c:public-opinion",
+      "level": "B2",
+      "topic": "politics",
+      "tags": [
+        "task2"
+      ],
+      "source": "Collocation.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "public opinion",
+      "meaning": "what most people think about something",
+      "gap": "public",
+      "accepted": [
+        "popular"
+      ],
+      "wrongPartners": [
+        "people",
+        "crowded",
+        "social"
+      ],
+      "pattern": "adj+noun",
+      "examples": [
+        "s:b2-politics-and-power-052",
+        "s:b2-politics-and-power-053"
+      ]
+    },
+    {
+      "id": "c:a-solution-to",
+      "level": "B2",
+      "topic": "politics",
+      "tags": [
+        "task2"
+      ],
+      "source": "Collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "a solution to",
+      "meaning": "a way to end a problem",
+      "gap": "to",
+      "accepted": [],
+      "wrongPartners": [
+        "of",
+        "at",
+        "from"
+      ],
+      "pattern": "noun+prep",
+      "examples": [
+        "s:b2-politics-and-power-054",
+        "s:b2-politics-and-power-055"
+      ]
+    },
+    {
+      "id": "c:take-action",
+      "level": "B2",
+      "topic": "politics",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "take action",
+      "meaning": "to do something to deal with a problem",
+      "gap": "take",
+      "accepted": [],
+      "wrongPartners": [
+        "make",
+        "do",
+        "give"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b2-politics-and-power-066",
+        "s:b2-politics-and-power-067"
+      ]
+    },
+    {
+      "id": "c:human-rights",
+      "level": "B2",
+      "topic": "politics",
+      "tags": [
+        "task2"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "human rights",
+      "meaning": "the basic rights that every person should have",
+      "gap": "human",
+      "accepted": [
+        "basic"
+      ],
+      "wrongPartners": [
+        "people",
+        "man",
+        "person"
+      ],
+      "pattern": "adj+noun",
+      "examples": [
+        "s:b2-politics-and-power-068",
+        "s:b2-politics-and-power-069"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s:b2-politics-and-power-001",
+      "text": "It is said that cats have nine lives.",
+      "grammar": "g:it-is-said-that",
+      "uses": [
+        "g:it-is-said-that"
+      ],
+      "blanks": [
+        {
+          "item": "g:it-is-said-that",
+          "answer": "is said",
+          "accepted": [],
+          "cue": "(say)",
+          "wrong": [
+            "are said",
+            "is say",
+            "is saying"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-002",
+      "text": "She is believed to be very rich.",
+      "grammar": "g:it-is-said-that",
+      "uses": [
+        "g:it-is-said-that"
+      ],
+      "blanks": [
+        {
+          "item": "g:it-is-said-that",
+          "answer": "is believed to be",
+          "accepted": [],
+          "cue": "(believe / be)",
+          "wrong": [
+            "is believed being",
+            "believes to be",
+            "is believe to be"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-003",
+      "text": "It was thought that the earth was flat.",
+      "grammar": "g:it-is-said-that",
+      "uses": [
+        "g:it-is-said-that"
+      ],
+      "blanks": [
+        {
+          "item": "g:it-is-said-that",
+          "answer": "was thought",
+          "accepted": [],
+          "cue": "(think, past)",
+          "wrong": [
+            "were thought",
+            "was think",
+            "was thinking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-004",
+      "text": "It is believed that he left the country.",
+      "grammar": "g:it-is-said-that",
+      "uses": [
+        "g:it-is-said-that"
+      ],
+      "blanks": [
+        {
+          "item": "g:it-is-said-that",
+          "answer": "is believed",
+          "accepted": [],
+          "cue": "(believe)",
+          "wrong": [
+            "are believed",
+            "is believe",
+            "is believing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-005",
+      "text": "It is thought that the fire started in the kitchen.",
+      "grammar": "g:it-is-said-that",
+      "uses": [
+        "g:it-is-said-that"
+      ],
+      "blanks": [
+        {
+          "item": "g:it-is-said-that",
+          "answer": "is thought",
+          "accepted": [],
+          "cue": "(think)",
+          "wrong": [
+            "are thought",
+            "is think",
+            "is thinking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-006",
+      "text": "He is said to have three houses.",
+      "grammar": "g:it-is-said-that",
+      "uses": [
+        "g:it-is-said-that"
+      ],
+      "blanks": [
+        {
+          "item": "g:it-is-said-that",
+          "answer": "is said to have",
+          "accepted": [],
+          "cue": "(say / have)",
+          "wrong": [
+            "is said having",
+            "says to have",
+            "is say to have"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-007",
+      "text": "It is known that sugar is bad for your teeth.",
+      "grammar": "g:it-is-said-that",
+      "uses": [
+        "g:it-is-said-that"
+      ],
+      "blanks": [
+        {
+          "item": "g:it-is-said-that",
+          "answer": "is known",
+          "accepted": [],
+          "cue": "(know)",
+          "wrong": [
+            "are known",
+            "is know",
+            "is knowing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-008",
+      "text": "It is expected that the road will open soon.",
+      "grammar": "g:it-is-said-that",
+      "uses": [
+        "g:it-is-said-that"
+      ],
+      "blanks": [
+        {
+          "item": "g:it-is-said-that",
+          "answer": "is expected",
+          "accepted": [],
+          "cue": "(expect)",
+          "wrong": [
+            "are expected",
+            "is expect",
+            "is expecting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-009",
+      "text": "The lake is said to be very deep.",
+      "grammar": "g:it-is-said-that",
+      "uses": [
+        "g:it-is-said-that"
+      ],
+      "blanks": [
+        {
+          "item": "g:it-is-said-that",
+          "answer": "is said to be",
+          "accepted": [],
+          "cue": "(say / be)",
+          "wrong": [
+            "is said being",
+            "says to be",
+            "is say to be"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-010",
+      "text": "It was reported that two people were hurt.",
+      "grammar": "g:it-is-said-that",
+      "uses": [
+        "g:it-is-said-that"
+      ],
+      "blanks": [
+        {
+          "item": "g:it-is-said-that",
+          "answer": "was reported",
+          "accepted": [],
+          "cue": "(report, past)",
+          "wrong": [
+            "were reported",
+            "was report",
+            "was reporting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-011",
+      "text": "It is hoped that the rain will stop.",
+      "grammar": "g:it-is-said-that",
+      "uses": [
+        "g:it-is-said-that"
+      ],
+      "blanks": [
+        {
+          "item": "g:it-is-said-that",
+          "answer": "is hoped",
+          "accepted": [],
+          "cue": "(hope)",
+          "wrong": [
+            "are hoped",
+            "is hope",
+            "is hoping"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-012",
+      "text": "They are thought to live in Spain.",
+      "grammar": "g:it-is-said-that",
+      "uses": [
+        "g:it-is-said-that"
+      ],
+      "blanks": [
+        {
+          "item": "g:it-is-said-that",
+          "answer": "are thought to live",
+          "accepted": [],
+          "cue": "(think / live)",
+          "wrong": [
+            "are thought living",
+            "think to live",
+            "are think to live"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-013",
+      "text": "It was said that the house was very old.",
+      "grammar": "g:it-is-said-that",
+      "uses": [
+        "g:it-is-said-that"
+      ],
+      "blanks": [
+        {
+          "item": "g:it-is-said-that",
+          "answer": "was said",
+          "accepted": [],
+          "cue": "(say, past)",
+          "wrong": [
+            "were said",
+            "was say",
+            "was saying"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-014",
+      "text": "It is said that democracy began in Greece.",
+      "grammar": "g:it-is-said-that",
+      "uses": [
+        "g:it-is-said-that",
+        "w:democracy:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:democracy:noun",
+          "answer": "democracy",
+          "accepted": [],
+          "cue": "(a system where people vote for leaders)",
+          "wrong": [
+            "kingdom",
+            "company",
+            "army"
+          ]
+        },
+        {
+          "item": "g:it-is-said-that",
+          "answer": "is said",
+          "accepted": [],
+          "cue": "(say)",
+          "wrong": [
+            "are said",
+            "is say",
+            "is saying"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-015",
+      "text": "In a democracy, every vote is important.",
+      "uses": [
+        "w:vote:verb",
+        "w:democracy:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:democracy:noun",
+          "answer": "democracy",
+          "accepted": [],
+          "cue": "(a system where people vote for leaders)",
+          "wrong": [
+            "kingdom",
+            "company",
+            "army"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-016",
+      "text": "It is thought that the new policy will help poor families.",
+      "grammar": "g:it-is-said-that",
+      "uses": [
+        "g:it-is-said-that",
+        "w:policy:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:policy:noun",
+          "answer": "policy",
+          "accepted": [],
+          "cue": "(an official plan of action)",
+          "wrong": [
+            "speech",
+            "crime",
+            "building"
+          ]
+        },
+        {
+          "item": "g:it-is-said-that",
+          "answer": "is thought",
+          "accepted": [],
+          "cue": "(think)",
+          "wrong": [
+            "are thought",
+            "is think",
+            "is thinking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-017",
+      "text": "The school has a strict policy on phones.",
+      "uses": [
+        "w:strict:adjective",
+        "w:policy:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:policy:noun",
+          "answer": "policy",
+          "accepted": [],
+          "cue": "(an official plan of action)",
+          "wrong": [
+            "speech",
+            "crime",
+            "building"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-018",
+      "text": "It is expected that the election will be in May.",
+      "grammar": "g:it-is-said-that",
+      "uses": [
+        "g:it-is-said-that",
+        "w:election:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:election:noun",
+          "answer": "election",
+          "accepted": [],
+          "cue": "(when people vote for a leader)",
+          "wrong": [
+            "holiday",
+            "meeting",
+            "crime"
+          ]
+        },
+        {
+          "item": "g:it-is-said-that",
+          "answer": "is expected",
+          "accepted": [],
+          "cue": "(expect)",
+          "wrong": [
+            "are expected",
+            "is expect",
+            "is expecting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-019",
+      "text": "She won the election by 200 votes.",
+      "uses": [
+        "w:vote:verb",
+        "w:election:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:election:noun",
+          "answer": "election",
+          "accepted": [],
+          "cue": "(when people vote for a leader)",
+          "wrong": [
+            "holiday",
+            "meeting",
+            "crime"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-020",
+      "text": "The politician is believed to be ill.",
+      "grammar": "g:it-is-said-that",
+      "uses": [
+        "g:it-is-said-that",
+        "w:politician:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:politician:noun",
+          "answer": "politician",
+          "accepted": [],
+          "cue": "(a person who works in politics)",
+          "wrong": [
+            "journalist",
+            "voter",
+            "judge"
+          ]
+        },
+        {
+          "item": "g:it-is-said-that",
+          "answer": "is believed to be",
+          "accepted": [],
+          "cue": "(believe / be)",
+          "wrong": [
+            "is believed being",
+            "believes to be",
+            "is believe to be"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-021",
+      "text": "Few politicians answer questions directly.",
+      "uses": [
+        "w:politician:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:politician:noun",
+          "answer": "politicians",
+          "accepted": [],
+          "cue": "(a person who works in politics)",
+          "wrong": [
+            "journalists",
+            "voters",
+            "judges"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-022",
+      "text": "It is reported that the campaign cost ten million dollars.",
+      "grammar": "g:it-is-said-that",
+      "uses": [
+        "g:it-is-said-that",
+        "w:campaign:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:campaign:noun",
+          "answer": "campaign",
+          "accepted": [],
+          "cue": "(actions planned to get a result)",
+          "wrong": [
+            "result",
+            "holiday",
+            "mistake"
+          ]
+        },
+        {
+          "item": "g:it-is-said-that",
+          "answer": "is reported",
+          "accepted": [],
+          "cue": "(report)",
+          "wrong": [
+            "are reported",
+            "is report",
+            "is reporting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-023",
+      "text": "They started a campaign to save the library.",
+      "uses": [
+        "w:campaign:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:campaign:noun",
+          "answer": "campaign",
+          "accepted": [],
+          "cue": "(actions planned to get a result)",
+          "wrong": [
+            "result",
+            "holiday",
+            "mistake"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-024",
+      "text": "The country will hold an election next month.",
+      "uses": [
+        "w:election:noun",
+        "c:hold-an-election"
+      ],
+      "blanks": [
+        {
+          "item": "c:hold-an-election",
+          "answer": "hold",
+          "accepted": [
+            "call"
+          ],
+          "cue": "(have)",
+          "wrong": [
+            "make",
+            "do",
+            "take"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-025",
+      "text": "It is believed that they will hold an election in June.",
+      "grammar": "g:it-is-said-that",
+      "uses": [
+        "g:it-is-said-that",
+        "w:election:noun",
+        "c:hold-an-election"
+      ],
+      "blanks": [
+        {
+          "item": "c:hold-an-election",
+          "answer": "hold",
+          "accepted": [
+            "call"
+          ],
+          "cue": "(have)",
+          "wrong": [
+            "make",
+            "do",
+            "take"
+          ]
+        },
+        {
+          "item": "g:it-is-said-that",
+          "answer": "is believed",
+          "accepted": [],
+          "cue": "(believe)",
+          "wrong": [
+            "are believed",
+            "is believe",
+            "is believing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-026",
+      "text": "She joined a political party when she was 18.",
+      "uses": [
+        "c:political-party"
+      ],
+      "blanks": [
+        {
+          "item": "c:political-party",
+          "answer": "political",
+          "accepted": [],
+          "cue": "(about government)",
+          "wrong": [
+            "politics",
+            "politician",
+            "polite"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-027",
+      "text": "It is said that he started the political party in his kitchen.",
+      "grammar": "g:it-is-said-that",
+      "uses": [
+        "g:it-is-said-that",
+        "c:political-party"
+      ],
+      "blanks": [
+        {
+          "item": "c:political-party",
+          "answer": "political",
+          "accepted": [],
+          "cue": "(about government)",
+          "wrong": [
+            "politics",
+            "politician",
+            "polite"
+          ]
+        },
+        {
+          "item": "g:it-is-said-that",
+          "answer": "is said",
+          "accepted": [],
+          "cue": "(say)",
+          "wrong": [
+            "are said",
+            "is say",
+            "is saying"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-028",
+      "text": "It is known that poverty affects children’s health.",
+      "grammar": "g:it-is-said-that",
+      "uses": [
+        "g:it-is-said-that",
+        "w:poverty:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:poverty:noun",
+          "answer": "poverty",
+          "accepted": [],
+          "cue": "(being very poor)",
+          "wrong": [
+            "wealth",
+            "crime",
+            "health"
+          ]
+        },
+        {
+          "item": "g:it-is-said-that",
+          "answer": "is known",
+          "accepted": [],
+          "cue": "(know)",
+          "wrong": [
+            "are known",
+            "is know",
+            "is knowing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-029",
+      "text": "Many families still live in poverty.",
+      "uses": [
+        "w:poverty:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:poverty:noun",
+          "answer": "poverty",
+          "accepted": [],
+          "cue": "(being very poor)",
+          "wrong": [
+            "wealth",
+            "crime",
+            "health"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-030",
+      "text": "It is feared that inequality will get worse.",
+      "grammar": "g:it-is-said-that",
+      "uses": [
+        "g:it-is-said-that",
+        "w:inequality:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:inequality:noun",
+          "answer": "inequality",
+          "accepted": [],
+          "cue": "(when things are not equal)",
+          "wrong": [
+            "freedom",
+            "poverty",
+            "population"
+          ]
+        },
+        {
+          "item": "g:it-is-said-that",
+          "answer": "is feared",
+          "accepted": [],
+          "cue": "(fear)",
+          "wrong": [
+            "are feared",
+            "is fear",
+            "is fearing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-031",
+      "text": "Inequality between rich and poor is growing.",
+      "uses": [
+        "w:inequality:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:inequality:noun",
+          "answer": "Inequality",
+          "accepted": [],
+          "cue": "(when things are not equal)",
+          "wrong": [
+            "Freedom",
+            "Poverty",
+            "Population"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-032",
+      "text": "It is hoped that the legislation will protect workers.",
+      "grammar": "g:it-is-said-that",
+      "uses": [
+        "g:it-is-said-that",
+        "w:protect:verb",
+        "w:legislation:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:legislation:noun",
+          "answer": "legislation",
+          "accepted": [],
+          "cue": "(a group of laws)",
+          "wrong": [
+            "election",
+            "custom",
+            "advice"
+          ]
+        },
+        {
+          "item": "g:it-is-said-that",
+          "answer": "is hoped",
+          "accepted": [],
+          "cue": "(hope)",
+          "wrong": [
+            "are hoped",
+            "is hope",
+            "is hoping"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-033",
+      "text": "New legislation on food safety starts today.",
+      "uses": [
+        "w:safety:noun",
+        "w:legislation:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:legislation:noun",
+          "answer": "legislation",
+          "accepted": [],
+          "cue": "(a group of laws)",
+          "wrong": [
+            "election",
+            "custom",
+            "advice"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-034",
+      "text": "The king is said to have complete authority.",
+      "grammar": "g:it-is-said-that",
+      "uses": [
+        "g:it-is-said-that",
+        "w:authority:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:authority:noun",
+          "answer": "authority",
+          "accepted": [],
+          "cue": "(the power to give orders)",
+          "wrong": [
+            "duty",
+            "respect",
+            "freedom"
+          ]
+        },
+        {
+          "item": "g:it-is-said-that",
+          "answer": "is said to have",
+          "accepted": [],
+          "cue": "(say / have)",
+          "wrong": [
+            "is said having",
+            "says to have",
+            "is say to have"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-035",
+      "text": "Only the judge has the authority to do that.",
+      "uses": [
+        "w:authority:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:authority:noun",
+          "answer": "authority",
+          "accepted": [],
+          "cue": "(the power to give orders)",
+          "wrong": [
+            "duty",
+            "respect",
+            "freedom"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-036",
+      "text": "It is thought that corruption is common in the police.",
+      "grammar": "g:it-is-said-that",
+      "uses": [
+        "g:it-is-said-that",
+        "w:corruption:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:corruption:noun",
+          "answer": "corruption",
+          "accepted": [],
+          "cue": "(dishonest use of power)",
+          "wrong": [
+            "democracy",
+            "charity",
+            "safety"
+          ]
+        },
+        {
+          "item": "g:it-is-said-that",
+          "answer": "is thought",
+          "accepted": [],
+          "cue": "(think)",
+          "wrong": [
+            "are thought",
+            "is think",
+            "is thinking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-037",
+      "text": "The minister was accused of corruption.",
+      "uses": [
+        "w:corruption:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:corruption:noun",
+          "answer": "corruption",
+          "accepted": [],
+          "cue": "(dishonest use of power)",
+          "wrong": [
+            "democracy",
+            "charity",
+            "safety"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-038",
+      "text": "They passed a law to ban smoking in cars.",
+      "uses": [
+        "w:law:noun",
+        "w:ban:verb",
+        "c:pass-a-law"
+      ],
+      "blanks": [
+        {
+          "item": "c:pass-a-law",
+          "answer": "passed",
+          "accepted": [
+            "approved",
+            "adopted"
+          ],
+          "cue": "(officially accept)",
+          "wrong": [
+            "made up",
+            "went",
+            "took"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-039",
+      "text": "It is hoped that they will pass a law on clean air.",
+      "grammar": "g:it-is-said-that",
+      "uses": [
+        "g:it-is-said-that",
+        "w:law:noun",
+        "c:pass-a-law"
+      ],
+      "blanks": [
+        {
+          "item": "c:pass-a-law",
+          "answer": "pass",
+          "accepted": [
+            "approve",
+            "adopt"
+          ],
+          "cue": "(officially accept)",
+          "wrong": [
+            "make up",
+            "go",
+            "take"
+          ]
+        },
+        {
+          "item": "g:it-is-said-that",
+          "answer": "is hoped",
+          "accepted": [],
+          "cue": "(hope)",
+          "wrong": [
+            "are hoped",
+            "is hope",
+            "is hoping"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-040",
+      "text": "Opinions on the plan vary widely.",
+      "uses": [
+        "w:opinion:noun",
+        "c:vary-widely"
+      ],
+      "blanks": [
+        {
+          "item": "c:vary-widely",
+          "answer": "widely",
+          "accepted": [
+            "greatly",
+            "considerably",
+            "significantly"
+          ],
+          "cue": "(by a large amount)",
+          "wrong": [
+            "highly",
+            "strongly",
+            "hardly"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-041",
+      "text": "It is known that taxes vary widely in Europe.",
+      "grammar": "g:it-is-said-that",
+      "uses": [
+        "g:it-is-said-that",
+        "c:vary-widely"
+      ],
+      "blanks": [
+        {
+          "item": "c:vary-widely",
+          "answer": "widely",
+          "accepted": [
+            "greatly",
+            "considerably",
+            "significantly"
+          ],
+          "cue": "(by a large amount)",
+          "wrong": [
+            "highly",
+            "strongly",
+            "hardly"
+          ]
+        },
+        {
+          "item": "g:it-is-said-that",
+          "answer": "is known",
+          "accepted": [],
+          "cue": "(know)",
+          "wrong": [
+            "are known",
+            "is know",
+            "is knowing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-042",
+      "text": "It is said that the reform will help small farms.",
+      "grammar": "g:it-is-said-that",
+      "uses": [
+        "g:it-is-said-that",
+        "w:reform:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:reform:noun",
+          "answer": "reform",
+          "accepted": [],
+          "cue": "(a change to improve a system)",
+          "wrong": [
+            "election",
+            "mistake",
+            "campaign"
+          ]
+        },
+        {
+          "item": "g:it-is-said-that",
+          "answer": "is said",
+          "accepted": [],
+          "cue": "(say)",
+          "wrong": [
+            "are said",
+            "is say",
+            "is saying"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-043",
+      "text": "The country needs reform of its tax system.",
+      "uses": [
+        "w:reform:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:reform:noun",
+          "answer": "reform",
+          "accepted": [],
+          "cue": "(a change to improve a system)",
+          "wrong": [
+            "election",
+            "mistake",
+            "campaign"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-044",
+      "text": "It is believed that the plan will improve child welfare.",
+      "grammar": "g:it-is-said-that",
+      "uses": [
+        "g:it-is-said-that",
+        "w:improve:verb",
+        "w:welfare:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:welfare:noun",
+          "answer": "welfare",
+          "accepted": [],
+          "cue": "(people’s health and happiness)",
+          "wrong": [
+            "punishment",
+            "authority",
+            "speed"
+          ]
+        },
+        {
+          "item": "g:it-is-said-that",
+          "answer": "is believed",
+          "accepted": [],
+          "cue": "(believe)",
+          "wrong": [
+            "are believed",
+            "is believe",
+            "is believing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-045",
+      "text": "She worries about the welfare of her workers.",
+      "uses": [
+        "w:welfare:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:welfare:noun",
+          "answer": "welfare",
+          "accepted": [],
+          "cue": "(people’s health and happiness)",
+          "wrong": [
+            "punishment",
+            "authority",
+            "speed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-046",
+      "text": "It is expected that the police will enforce the new law.",
+      "grammar": "g:it-is-said-that",
+      "uses": [
+        "g:it-is-said-that",
+        "w:law:noun",
+        "w:enforce:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:enforce:verb",
+          "answer": "enforce",
+          "accepted": [],
+          "cue": "(make people obey)",
+          "wrong": [
+            "break",
+            "discuss",
+            "change"
+          ]
+        },
+        {
+          "item": "g:it-is-said-that",
+          "answer": "is expected",
+          "accepted": [],
+          "cue": "(expect)",
+          "wrong": [
+            "are expected",
+            "is expect",
+            "is expecting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-047",
+      "text": "It is hard to enforce this rule.",
+      "uses": [
+        "w:enforce:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:enforce:verb",
+          "answer": "enforce",
+          "accepted": [],
+          "cue": "(make people obey)",
+          "wrong": [
+            "break",
+            "discuss",
+            "change"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-048",
+      "text": "It is said that the city will prohibit cars in the centre.",
+      "grammar": "g:it-is-said-that",
+      "uses": [
+        "g:it-is-said-that",
+        "w:prohibit:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:prohibit:verb",
+          "answer": "prohibit",
+          "accepted": [],
+          "cue": "(say something is not allowed)",
+          "wrong": [
+            "enforce",
+            "encourage",
+            "explain"
+          ]
+        },
+        {
+          "item": "g:it-is-said-that",
+          "answer": "is said",
+          "accepted": [],
+          "cue": "(say)",
+          "wrong": [
+            "are said",
+            "is say",
+            "is saying"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-049",
+      "text": "The law prohibits the sale of alcohol to children.",
+      "uses": [
+        "w:law:noun",
+        "w:prohibit:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:prohibit:verb",
+          "answer": "prohibits",
+          "accepted": [],
+          "cue": "(say something is not allowed)",
+          "wrong": [
+            "enforces",
+            "encourages",
+            "explains"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-050",
+      "text": "The company is believed to have violated the law.",
+      "grammar": "g:it-is-said-that",
+      "uses": [
+        "g:it-is-said-that",
+        "w:law:noun",
+        "w:violate:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:violate:verb",
+          "answer": "violated",
+          "accepted": [],
+          "cue": "(break a law)",
+          "wrong": [
+            "respected",
+            "written",
+            "accepted"
+          ]
+        },
+        {
+          "item": "g:it-is-said-that",
+          "answer": "is believed to have violated",
+          "accepted": [],
+          "cue": "(believe / have violated)",
+          "wrong": [
+            "is believed having violated",
+            "believes to have violated",
+            "is believe to have violated"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-051",
+      "text": "You cannot violate the terms of the contract.",
+      "uses": [
+        "w:violate:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:violate:verb",
+          "answer": "violate",
+          "accepted": [],
+          "cue": "(break a law)",
+          "wrong": [
+            "respect",
+            "write",
+            "accept"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-052",
+      "text": "Public opinion was against the war.",
+      "uses": [
+        "w:opinion:noun",
+        "c:public-opinion"
+      ],
+      "blanks": [
+        {
+          "item": "c:public-opinion",
+          "answer": "Public",
+          "accepted": [
+            "Popular"
+          ],
+          "cue": "(of most people)",
+          "wrong": [
+            "People",
+            "Crowded",
+            "Social"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-053",
+      "text": "It is thought that public opinion has changed.",
+      "grammar": "g:it-is-said-that",
+      "uses": [
+        "g:it-is-said-that",
+        "w:opinion:noun",
+        "c:public-opinion"
+      ],
+      "blanks": [
+        {
+          "item": "c:public-opinion",
+          "answer": "public",
+          "accepted": [
+            "popular"
+          ],
+          "cue": "(of most people)",
+          "wrong": [
+            "people",
+            "crowded",
+            "social"
+          ]
+        },
+        {
+          "item": "g:it-is-said-that",
+          "answer": "is thought",
+          "accepted": [],
+          "cue": "(think)",
+          "wrong": [
+            "are thought",
+            "is think",
+            "is thinking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-054",
+      "text": "There is no easy solution to poverty.",
+      "uses": [
+        "w:poverty:noun",
+        "c:a-solution-to"
+      ],
+      "blanks": [
+        {
+          "item": "c:a-solution-to",
+          "answer": "to",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "of",
+            "at",
+            "from"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-055",
+      "text": "It is hoped that they will find a solution to the problem.",
+      "grammar": "g:it-is-said-that",
+      "uses": [
+        "g:it-is-said-that",
+        "c:a-solution-to"
+      ],
+      "blanks": [
+        {
+          "item": "c:a-solution-to",
+          "answer": "to",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "of",
+            "at",
+            "from"
+          ]
+        },
+        {
+          "item": "g:it-is-said-that",
+          "answer": "is hoped",
+          "accepted": [],
+          "cue": "(hope)",
+          "wrong": [
+            "are hoped",
+            "is hope",
+            "is hoping"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-056",
+      "text": "It was reported that 5,000 people joined the protest.",
+      "grammar": "g:it-is-said-that",
+      "uses": [
+        "g:it-is-said-that",
+        "w:protest:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:protest:noun",
+          "answer": "protest",
+          "accepted": [],
+          "cue": "(people showing that they disagree)",
+          "wrong": [
+            "celebration",
+            "election",
+            "concert"
+          ]
+        },
+        {
+          "item": "g:it-is-said-that",
+          "answer": "was reported",
+          "accepted": [],
+          "cue": "(report, past)",
+          "wrong": [
+            "were reported",
+            "was report",
+            "was reporting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-057",
+      "text": "There was a protest against the new road.",
+      "uses": [
+        "w:protest:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:protest:noun",
+          "answer": "protest",
+          "accepted": [],
+          "cue": "(people showing that they disagree)",
+          "wrong": [
+            "celebration",
+            "election",
+            "concert"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-058",
+      "text": "It is said that their ideology has not changed.",
+      "grammar": "g:it-is-said-that",
+      "uses": [
+        "g:it-is-said-that",
+        "w:ideology:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:ideology:noun",
+          "answer": "ideology",
+          "accepted": [],
+          "cue": "(a set of political beliefs)",
+          "wrong": [
+            "biography",
+            "poverty",
+            "economy"
+          ]
+        },
+        {
+          "item": "g:it-is-said-that",
+          "answer": "is said",
+          "accepted": [],
+          "cue": "(say)",
+          "wrong": [
+            "are said",
+            "is say",
+            "is saying"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-059",
+      "text": "The two parties have a very different ideology.",
+      "uses": [
+        "w:ideology:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:ideology:noun",
+          "answer": "ideology",
+          "accepted": [],
+          "cue": "(a set of political beliefs)",
+          "wrong": [
+            "biography",
+            "poverty",
+            "economy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-060",
+      "text": "It is thought that globalisation helps large companies most.",
+      "grammar": "g:it-is-said-that",
+      "uses": [
+        "g:it-is-said-that",
+        "w:globalisation:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:globalisation:noun",
+          "answer": "globalisation",
+          "accepted": [],
+          "cue": "(countries becoming more connected)",
+          "wrong": [
+            "migration",
+            "inequality",
+            "competition"
+          ]
+        },
+        {
+          "item": "g:it-is-said-that",
+          "answer": "is thought",
+          "accepted": [],
+          "cue": "(think)",
+          "wrong": [
+            "are thought",
+            "is think",
+            "is thinking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-061",
+      "text": "Globalisation has changed the way we shop.",
+      "uses": [
+        "w:globalisation:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:globalisation:noun",
+          "answer": "Globalisation",
+          "accepted": [],
+          "cue": "(countries becoming more connected)",
+          "wrong": [
+            "Migration",
+            "Inequality",
+            "Competition"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-062",
+      "text": "He is said to have left, and he allegedly took the money.",
+      "grammar": "g:it-is-said-that",
+      "uses": [
+        "g:it-is-said-that",
+        "w:allegedly:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:allegedly:adverb",
+          "answer": "allegedly",
+          "accepted": [],
+          "cue": "(said to be true but not proved)",
+          "wrong": [
+            "certainly",
+            "luckily",
+            "openly"
+          ]
+        },
+        {
+          "item": "g:it-is-said-that",
+          "answer": "is said to have",
+          "accepted": [],
+          "cue": "(say / have)",
+          "wrong": [
+            "is said having",
+            "says to have",
+            "is say to have"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-063",
+      "text": "She allegedly lied to the police.",
+      "uses": [
+        "w:allegedly:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:allegedly:adverb",
+          "answer": "allegedly",
+          "accepted": [],
+          "cue": "(said to be true but not proved)",
+          "wrong": [
+            "certainly",
+            "luckily",
+            "openly"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-064",
+      "text": "It is said that the mayor is sitting on the fence.",
+      "grammar": "g:it-is-said-that",
+      "uses": [
+        "g:it-is-said-that",
+        "w:sit-on-the-fence:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:sit-on-the-fence:phrase",
+          "answer": "sitting on the fence",
+          "accepted": [],
+          "cue": "(not choose a side)",
+          "wrong": [
+            "speaking your mind",
+            "taking the lead",
+            "losing your way"
+          ]
+        },
+        {
+          "item": "g:it-is-said-that",
+          "answer": "is said",
+          "accepted": [],
+          "cue": "(say)",
+          "wrong": [
+            "are said",
+            "is say",
+            "is saying"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-065",
+      "text": "You cannot sit on the fence when there is a vote.",
+      "uses": [
+        "w:vote:verb",
+        "w:sit-on-the-fence:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:sit-on-the-fence:phrase",
+          "answer": "sit on the fence",
+          "accepted": [],
+          "cue": "(not choose a side)",
+          "wrong": [
+            "speak your mind",
+            "take the lead",
+            "lose your way"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-066",
+      "text": "The government must take action now.",
+      "uses": [
+        "w:government:noun",
+        "c:take-action"
+      ],
+      "blanks": [
+        {
+          "item": "c:take-action",
+          "answer": "take",
+          "accepted": [],
+          "cue": "(do something about it)",
+          "wrong": [
+            "make",
+            "do",
+            "give"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-067",
+      "text": "It is expected that the minister will take action.",
+      "grammar": "g:it-is-said-that",
+      "uses": [
+        "g:it-is-said-that",
+        "c:take-action"
+      ],
+      "blanks": [
+        {
+          "item": "c:take-action",
+          "answer": "take",
+          "accepted": [],
+          "cue": "(do something about it)",
+          "wrong": [
+            "make",
+            "do",
+            "give"
+          ]
+        },
+        {
+          "item": "g:it-is-said-that",
+          "answer": "is expected",
+          "accepted": [],
+          "cue": "(expect)",
+          "wrong": [
+            "are expected",
+            "is expect",
+            "is expecting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-068",
+      "text": "The group fights for human rights.",
+      "uses": [
+        "c:human-rights"
+      ],
+      "blanks": [
+        {
+          "item": "c:human-rights",
+          "answer": "human",
+          "accepted": [
+            "basic"
+          ],
+          "cue": "(of every person)",
+          "wrong": [
+            "people",
+            "man",
+            "person"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-politics-and-power-069",
+      "text": "The country is known to respect human rights.",
+      "grammar": "g:it-is-said-that",
+      "uses": [
+        "g:it-is-said-that",
+        "w:respect:verb",
+        "c:human-rights"
+      ],
+      "blanks": [
+        {
+          "item": "c:human-rights",
+          "answer": "human",
+          "accepted": [
+            "basic"
+          ],
+          "cue": "(of every person)",
+          "wrong": [
+            "people",
+            "man",
+            "person"
+          ]
+        },
+        {
+          "item": "g:it-is-said-that",
+          "answer": "is known to respect",
+          "accepted": [],
+          "cue": "(know / respect)",
+          "wrong": [
+            "is known respecting",
+            "knows to respect",
+            "is know to respect"
+          ]
+        }
+      ]
+    }
+  ]
+}

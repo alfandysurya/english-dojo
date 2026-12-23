@@ -1,0 +1,2887 @@
+{
+  "unit": {
+    "id": "b2-public-health",
+    "title": "Public health",
+    "level": "B2",
+    "order": 5,
+    "topic": "health",
+    "grammar": "g:third-conditional",
+    "lessons": [
+      {
+        "id": "b2-public-health-l1",
+        "newItems": [
+          "g:third-conditional"
+        ],
+        "sentences": [
+          "s:b2-public-health-001",
+          "s:b2-public-health-002",
+          "s:b2-public-health-003",
+          "s:b2-public-health-004",
+          "s:b2-public-health-005",
+          "s:b2-public-health-006",
+          "s:b2-public-health-007",
+          "s:b2-public-health-008",
+          "s:b2-public-health-009",
+          "s:b2-public-health-010",
+          "s:b2-public-health-011",
+          "s:b2-public-health-012",
+          "s:b2-public-health-013"
+        ]
+      },
+      {
+        "id": "b2-public-health-l2",
+        "newItems": [
+          "w:outbreak:noun",
+          "w:infection:noun",
+          "w:contagious:adjective",
+          "w:detect:verb",
+          "w:severe:adjective",
+          "c:mild-symptoms",
+          "c:slow-the-spread-of"
+        ],
+        "sentences": [
+          "s:b2-public-health-014",
+          "s:b2-public-health-015",
+          "s:b2-public-health-016",
+          "s:b2-public-health-017",
+          "s:b2-public-health-018",
+          "s:b2-public-health-019",
+          "s:b2-public-health-020",
+          "s:b2-public-health-021",
+          "s:b2-public-health-022",
+          "s:b2-public-health-023",
+          "s:b2-public-health-024",
+          "s:b2-public-health-025",
+          "s:b2-public-health-026",
+          "s:b2-public-health-027"
+        ]
+      },
+      {
+        "id": "b2-public-health-l3",
+        "newItems": [
+          "w:epidemic:noun",
+          "w:immunity:noun",
+          "w:transmit:verb",
+          "w:quarantine:noun",
+          "w:isolate:verb",
+          "c:provide-access-to",
+          "c:highly-effective"
+        ],
+        "sentences": [
+          "s:b2-public-health-028",
+          "s:b2-public-health-029",
+          "s:b2-public-health-030",
+          "s:b2-public-health-031",
+          "s:b2-public-health-032",
+          "s:b2-public-health-033",
+          "s:b2-public-health-034",
+          "s:b2-public-health-035",
+          "s:b2-public-health-036",
+          "s:b2-public-health-037",
+          "s:b2-public-health-038",
+          "s:b2-public-health-039",
+          "s:b2-public-health-040",
+          "s:b2-public-health-041"
+        ]
+      },
+      {
+        "id": "b2-public-health-l4",
+        "newItems": [
+          "w:diagnose:verb",
+          "w:chronic:adjective",
+          "w:obesity:noun",
+          "w:monitor:verb",
+          "w:precaution:noun",
+          "c:chronic-disease",
+          "c:recover-from"
+        ],
+        "sentences": [
+          "s:b2-public-health-042",
+          "s:b2-public-health-043",
+          "s:b2-public-health-044",
+          "s:b2-public-health-045",
+          "s:b2-public-health-046",
+          "s:b2-public-health-047",
+          "s:b2-public-health-048",
+          "s:b2-public-health-049",
+          "s:b2-public-health-050",
+          "s:b2-public-health-051",
+          "s:b2-public-health-052",
+          "s:b2-public-health-053",
+          "s:b2-public-health-054",
+          "s:b2-public-health-055"
+        ]
+      },
+      {
+        "id": "b2-public-health-l5",
+        "newItems": [
+          "w:antibiotic:noun",
+          "w:healthcare:noun",
+          "w:respond:verb",
+          "w:fatal:adjective",
+          "w:light-at-the-end-of-the-tunnel:phrase",
+          "c:receive-treatment"
+        ],
+        "sentences": [
+          "s:b2-public-health-056",
+          "s:b2-public-health-057",
+          "s:b2-public-health-058",
+          "s:b2-public-health-059",
+          "s:b2-public-health-060",
+          "s:b2-public-health-061",
+          "s:b2-public-health-062",
+          "s:b2-public-health-063",
+          "s:b2-public-health-064",
+          "s:b2-public-health-065",
+          "s:b2-public-health-066",
+          "s:b2-public-health-067"
+        ]
+      },
+      {
+        "id": "b2-public-health-l6",
+        "newItems": [],
+        "sentences": [
+          "s:b2-public-health-014",
+          "s:b2-public-health-018",
+          "s:b2-public-health-025",
+          "s:b2-public-health-030",
+          "s:b2-public-health-036",
+          "s:b2-public-health-042",
+          "s:b2-public-health-048",
+          "s:b2-public-health-055",
+          "s:b2-public-health-060",
+          "s:b2-cities-of-the-future-048",
+          "s:b2-history-and-heritage-062",
+          "s:b2-protecting-nature-055"
+        ]
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g:third-conditional",
+      "level": "B2",
+      "topic": "health",
+      "tags": [
+        "task1",
+        "task2",
+        "speaking"
+      ],
+      "source": "Grammar list in the PRD; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "grammar",
+      "title": "Third conditional",
+      "rule": "Use it to imagine a different past. It did not happen that way.",
+      "form": "If + had + V3, would have + V3",
+      "area": "conditionals",
+      "mistake": {
+        "wrong": "If I would have known, I would have called.",
+        "right": "If I had known, I would have called.",
+        "why": "Use had + V3, not “would have”, in the part with “if”."
+      },
+      "examples": [
+        "s:b2-public-health-001",
+        "s:b2-public-health-002",
+        "s:b2-public-health-003"
+      ],
+      "practice": [
+        "s:b2-public-health-004",
+        "s:b2-public-health-005",
+        "s:b2-public-health-006",
+        "s:b2-public-health-007",
+        "s:b2-public-health-008",
+        "s:b2-public-health-009",
+        "s:b2-public-health-010",
+        "s:b2-public-health-011",
+        "s:b2-public-health-012",
+        "s:b2-public-health-013",
+        "s:b2-public-health-014",
+        "s:b2-public-health-016",
+        "s:b2-public-health-018",
+        "s:b2-public-health-020",
+        "s:b2-public-health-022",
+        "s:b2-public-health-025",
+        "s:b2-public-health-027",
+        "s:b2-public-health-028",
+        "s:b2-public-health-030",
+        "s:b2-public-health-032",
+        "s:b2-public-health-034",
+        "s:b2-public-health-036",
+        "s:b2-public-health-039",
+        "s:b2-public-health-041",
+        "s:b2-public-health-042",
+        "s:b2-public-health-044",
+        "s:b2-public-health-046",
+        "s:b2-public-health-048",
+        "s:b2-public-health-050",
+        "s:b2-public-health-053",
+        "s:b2-public-health-055",
+        "s:b2-public-health-056",
+        "s:b2-public-health-058",
+        "s:b2-public-health-060",
+        "s:b2-public-health-062",
+        "s:b2-public-health-064",
+        "s:b2-public-health-067"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "id": "w:outbreak:noun",
+      "level": "B2",
+      "topic": "health",
+      "tags": [
+        "task2"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "outbreak",
+      "type": "noun",
+      "meaning": "when a disease suddenly starts in a place",
+      "spellings": [
+        "outbreak"
+      ],
+      "synonyms": [
+        {
+          "text": "sudden start"
+        },
+        {
+          "text": "eruption"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-public-health-014",
+        "s:b2-public-health-015"
+      ]
+    },
+    {
+      "id": "w:infection:noun",
+      "level": "B2",
+      "topic": "health",
+      "tags": [
+        "task2"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "infection",
+      "type": "noun",
+      "meaning": "a disease caused by something very small that gets into the body",
+      "spellings": [
+        "infection"
+      ],
+      "synonyms": [
+        {
+          "text": "illness"
+        }
+      ],
+      "family": [
+        "infect",
+        "infected",
+        "infectious"
+      ],
+      "examples": [
+        "s:b2-public-health-016",
+        "s:b2-public-health-017"
+      ]
+    },
+    {
+      "id": "w:contagious:adjective",
+      "level": "B2",
+      "topic": "health",
+      "tags": [
+        "task2"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "contagious",
+      "type": "adjective",
+      "meaning": "able to pass from one person to another",
+      "spellings": [
+        "contagious"
+      ],
+      "synonyms": [
+        {
+          "text": "infectious"
+        },
+        {
+          "text": "catching",
+          "note": "informal"
+        }
+      ],
+      "family": [
+        "contagion"
+      ],
+      "examples": [
+        "s:b2-public-health-018",
+        "s:b2-public-health-019"
+      ]
+    },
+    {
+      "id": "w:detect:verb",
+      "level": "B2",
+      "topic": "health",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "detect",
+      "type": "verb",
+      "meaning": "to find something that is not easy to see",
+      "verb": {
+        "v1": "detect",
+        "v2": [
+          "detected"
+        ],
+        "v3": [
+          "detected"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "detect"
+      ],
+      "synonyms": [
+        {
+          "text": "discover"
+        },
+        {
+          "text": "notice"
+        }
+      ],
+      "family": [
+        "detection",
+        "detective"
+      ],
+      "examples": [
+        "s:b2-public-health-020",
+        "s:b2-public-health-021"
+      ]
+    },
+    {
+      "id": "w:severe:adjective",
+      "level": "B2",
+      "topic": "health",
+      "tags": [
+        "task1",
+        "task2"
+      ],
+      "source": "Collocation.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "severe",
+      "type": "adjective",
+      "meaning": "very bad or serious",
+      "spellings": [
+        "severe"
+      ],
+      "synonyms": [
+        {
+          "text": "serious"
+        },
+        {
+          "text": "extreme"
+        }
+      ],
+      "family": [
+        "severely",
+        "severity"
+      ],
+      "examples": [
+        "s:b2-public-health-022",
+        "s:b2-public-health-023"
+      ]
+    },
+    {
+      "id": "w:epidemic:noun",
+      "level": "B2",
+      "topic": "health",
+      "tags": [
+        "task2"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "epidemic",
+      "type": "noun",
+      "meaning": "when a disease spreads to many people in one area",
+      "spellings": [
+        "epidemic"
+      ],
+      "synonyms": [
+        {
+          "text": "widespread outbreak"
+        }
+      ],
+      "family": [
+        "epidemiology"
+      ],
+      "examples": [
+        "s:b2-public-health-028",
+        "s:b2-public-health-029"
+      ]
+    },
+    {
+      "id": "w:immunity:noun",
+      "level": "B2",
+      "topic": "health",
+      "tags": [
+        "task2"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "immunity",
+      "type": "noun",
+      "meaning": "the body’s power to stop a disease",
+      "spellings": [
+        "immunity"
+      ],
+      "synonyms": [
+        {
+          "text": "protection"
+        },
+        {
+          "text": "resistance"
+        }
+      ],
+      "family": [
+        "immune",
+        "immunise"
+      ],
+      "examples": [
+        "s:b2-public-health-030",
+        "s:b2-public-health-031"
+      ]
+    },
+    {
+      "id": "w:transmit:verb",
+      "level": "B2",
+      "topic": "health",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "transmit",
+      "type": "verb",
+      "meaning": "to pass something from one person or place to another",
+      "verb": {
+        "v1": "transmit",
+        "v2": [
+          "transmitted"
+        ],
+        "v3": [
+          "transmitted"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "transmit"
+      ],
+      "synonyms": [
+        {
+          "text": "pass on"
+        },
+        {
+          "text": "spread"
+        }
+      ],
+      "family": [
+        "transmission"
+      ],
+      "examples": [
+        "s:b2-public-health-032",
+        "s:b2-public-health-033"
+      ]
+    },
+    {
+      "id": "w:quarantine:noun",
+      "level": "B2",
+      "topic": "health",
+      "tags": [
+        "task2"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "quarantine",
+      "type": "noun",
+      "meaning": "a time when you must stay away from others because you may have a disease",
+      "spellings": [
+        "quarantine"
+      ],
+      "synonyms": [
+        {
+          "text": "isolation"
+        }
+      ],
+      "family": [
+        "quarantine (verb)"
+      ],
+      "examples": [
+        "s:b2-public-health-034",
+        "s:b2-public-health-035"
+      ]
+    },
+    {
+      "id": "w:isolate:verb",
+      "level": "B2",
+      "topic": "health",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "isolate",
+      "type": "verb",
+      "meaning": "to keep a person or thing away from others",
+      "verb": {
+        "v1": "isolate",
+        "v2": [
+          "isolated"
+        ],
+        "v3": [
+          "isolated"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "isolate"
+      ],
+      "synonyms": [
+        {
+          "text": "separate"
+        },
+        {
+          "text": "set apart"
+        }
+      ],
+      "family": [
+        "isolation",
+        "isolated"
+      ],
+      "examples": [
+        "s:b2-public-health-036",
+        "s:b2-public-health-037"
+      ]
+    },
+    {
+      "id": "w:diagnose:verb",
+      "level": "B2",
+      "topic": "health",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "diagnose",
+      "type": "verb",
+      "meaning": "to find out what illness someone has",
+      "verb": {
+        "v1": "diagnose",
+        "v2": [
+          "diagnosed"
+        ],
+        "v3": [
+          "diagnosed"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "diagnose"
+      ],
+      "synonyms": [
+        {
+          "text": "identify"
+        }
+      ],
+      "family": [
+        "diagnosis"
+      ],
+      "examples": [
+        "s:b2-public-health-042",
+        "s:b2-public-health-043"
+      ]
+    },
+    {
+      "id": "w:chronic:adjective",
+      "level": "B2",
+      "topic": "health",
+      "tags": [
+        "task2"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "chronic",
+      "type": "adjective",
+      "meaning": "lasting for a long time, or for ever",
+      "spellings": [
+        "chronic"
+      ],
+      "synonyms": [
+        {
+          "text": "long-term"
+        },
+        {
+          "text": "long-lasting"
+        }
+      ],
+      "family": [
+        "chronically"
+      ],
+      "examples": [
+        "s:b2-public-health-044",
+        "s:b2-public-health-045"
+      ]
+    },
+    {
+      "id": "w:obesity:noun",
+      "level": "B2",
+      "topic": "health",
+      "tags": [
+        "task1",
+        "task2"
+      ],
+      "source": "Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "obesity",
+      "type": "noun",
+      "meaning": "being so fat that it is dangerous for your health",
+      "spellings": [
+        "obesity"
+      ],
+      "synonyms": [
+        {
+          "text": "being very overweight"
+        }
+      ],
+      "family": [
+        "obese"
+      ],
+      "examples": [
+        "s:b2-public-health-046",
+        "s:b2-public-health-047"
+      ]
+    },
+    {
+      "id": "w:monitor:verb",
+      "level": "B2",
+      "topic": "health",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "monitor",
+      "type": "verb",
+      "meaning": "to watch something carefully over time",
+      "verb": {
+        "v1": "monitor",
+        "v2": [
+          "monitored"
+        ],
+        "v3": [
+          "monitored"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "monitor"
+      ],
+      "synonyms": [
+        {
+          "text": "check"
+        },
+        {
+          "text": "observe"
+        }
+      ],
+      "family": [
+        "monitoring"
+      ],
+      "examples": [
+        "s:b2-public-health-048",
+        "s:b2-public-health-049"
+      ]
+    },
+    {
+      "id": "w:precaution:noun",
+      "level": "B2",
+      "topic": "health",
+      "tags": [
+        "task2"
+      ],
+      "source": "Linking words for IELTS.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "precaution",
+      "type": "noun",
+      "meaning": "something you do to stop something bad from happening",
+      "spellings": [
+        "precaution"
+      ],
+      "synonyms": [
+        {
+          "text": "safety measure"
+        },
+        {
+          "text": "preventive step"
+        }
+      ],
+      "family": [
+        "precautionary"
+      ],
+      "examples": [
+        "s:b2-public-health-050",
+        "s:b2-public-health-051"
+      ]
+    },
+    {
+      "id": "w:antibiotic:noun",
+      "level": "B2",
+      "topic": "health",
+      "tags": [
+        "task2"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "antibiotic",
+      "type": "noun",
+      "meaning": "a drug that kills bacteria",
+      "spellings": [
+        "antibiotic"
+      ],
+      "synonyms": [
+        {
+          "text": "bacteria-killing drug"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-public-health-056",
+        "s:b2-public-health-057"
+      ]
+    },
+    {
+      "id": "w:healthcare:noun",
+      "level": "B2",
+      "topic": "health",
+      "tags": [
+        "task2"
+      ],
+      "source": "Collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "healthcare",
+      "type": "noun",
+      "meaning": "the services that look after people’s health",
+      "spellings": [
+        "healthcare"
+      ],
+      "synonyms": [
+        {
+          "text": "medical care"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-public-health-058",
+        "s:b2-public-health-059"
+      ]
+    },
+    {
+      "id": "w:respond:verb",
+      "level": "B2",
+      "topic": "health",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "respond",
+      "type": "verb",
+      "meaning": "to do or say something because of what has happened",
+      "verb": {
+        "v1": "respond",
+        "v2": [
+          "responded"
+        ],
+        "v3": [
+          "responded"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "respond"
+      ],
+      "synonyms": [
+        {
+          "text": "react"
+        },
+        {
+          "text": "reply",
+          "note": "in words"
+        }
+      ],
+      "family": [
+        "response",
+        "responsive"
+      ],
+      "examples": [
+        "s:b2-public-health-060",
+        "s:b2-public-health-061"
+      ]
+    },
+    {
+      "id": "w:fatal:adjective",
+      "level": "B2",
+      "topic": "health",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "fatal",
+      "type": "adjective",
+      "meaning": "causing death",
+      "spellings": [
+        "fatal"
+      ],
+      "synonyms": [
+        {
+          "text": "deadly"
+        }
+      ],
+      "family": [
+        "fatality",
+        "fatally"
+      ],
+      "examples": [
+        "s:b2-public-health-062",
+        "s:b2-public-health-063"
+      ]
+    },
+    {
+      "id": "w:light-at-the-end-of-the-tunnel:phrase",
+      "level": "B2",
+      "topic": "health",
+      "tags": [
+        "speaking",
+        "idiom"
+      ],
+      "source": "IDIOMS FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "light at the end of the tunnel",
+      "type": "phrase",
+      "meaning": "a sign that a difficult time will end soon",
+      "spellings": [
+        "light at the end of the tunnel"
+      ],
+      "synonyms": [
+        {
+          "text": "a sign of hope"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-public-health-064",
+        "s:b2-public-health-065"
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "id": "c:mild-symptoms",
+      "level": "B2",
+      "topic": "health",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "mild symptoms",
+      "meaning": "signs of illness that are not serious",
+      "gap": "mild",
+      "accepted": [
+        "minor",
+        "slight"
+      ],
+      "wrongPartners": [
+        "soft",
+        "weak",
+        "small"
+      ],
+      "pattern": "adj+noun",
+      "examples": [
+        "s:b2-public-health-024",
+        "s:b2-public-health-025"
+      ]
+    },
+    {
+      "id": "c:slow-the-spread-of",
+      "level": "B2",
+      "topic": "health",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "slow the spread of",
+      "meaning": "to make something reach other people less quickly",
+      "gap": "slow",
+      "accepted": [
+        "limit",
+        "reduce",
+        "contain"
+      ],
+      "wrongPartners": [
+        "late",
+        "rest",
+        "delay off"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b2-public-health-026",
+        "s:b2-public-health-027"
+      ]
+    },
+    {
+      "id": "c:provide-access-to",
+      "level": "B2",
+      "topic": "health",
+      "tags": [
+        "task2"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "provide access to",
+      "meaning": "to make it possible for people to get or use something",
+      "gap": "provide",
+      "accepted": [
+        "give",
+        "offer"
+      ],
+      "wrongPartners": [
+        "make",
+        "do",
+        "put"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b2-public-health-038",
+        "s:b2-public-health-039"
+      ]
+    },
+    {
+      "id": "c:highly-effective",
+      "level": "B2",
+      "topic": "health",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "highly effective",
+      "meaning": "working very well",
+      "gap": "highly",
+      "accepted": [
+        "very",
+        "extremely"
+      ],
+      "wrongPartners": [
+        "strongly",
+        "widely",
+        "heavily"
+      ],
+      "pattern": "adv+adj",
+      "examples": [
+        "s:b2-public-health-040",
+        "s:b2-public-health-041"
+      ]
+    },
+    {
+      "id": "c:chronic-disease",
+      "level": "B2",
+      "topic": "health",
+      "tags": [
+        "task2"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "chronic disease",
+      "meaning": "an illness that lasts for a long time",
+      "gap": "chronic",
+      "accepted": [
+        "long-term"
+      ],
+      "wrongPartners": [
+        "long time",
+        "always",
+        "old"
+      ],
+      "pattern": "adj+noun",
+      "examples": [
+        "s:b2-public-health-052",
+        "s:b2-public-health-053"
+      ]
+    },
+    {
+      "id": "c:recover-from",
+      "level": "B2",
+      "topic": "health",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "recover from",
+      "meaning": "to get well again after an illness",
+      "gap": "from",
+      "accepted": [],
+      "wrongPartners": [
+        "of",
+        "by",
+        "with"
+      ],
+      "pattern": "verb+prep",
+      "examples": [
+        "s:b2-public-health-054",
+        "s:b2-public-health-055"
+      ]
+    },
+    {
+      "id": "c:receive-treatment",
+      "level": "B2",
+      "topic": "health",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "receive treatment",
+      "meaning": "to be given medical care",
+      "gap": "receive",
+      "accepted": [
+        "get",
+        "have"
+      ],
+      "wrongPartners": [
+        "make",
+        "do",
+        "put"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b2-public-health-066",
+        "s:b2-public-health-067"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s:b2-public-health-001",
+      "text": "If I had known, I would have helped you.",
+      "grammar": "g:third-conditional",
+      "uses": [
+        "g:third-conditional"
+      ],
+      "blanks": [
+        {
+          "item": "g:third-conditional",
+          "answer": "had known",
+          "accepted": [],
+          "cue": "(know, past perfect)",
+          "wrong": [
+            "would have known",
+            "has known",
+            "had knowing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-002",
+      "text": "If she had left earlier, she would have caught the bus.",
+      "grammar": "g:third-conditional",
+      "uses": [
+        "g:third-conditional"
+      ],
+      "blanks": [
+        {
+          "item": "g:third-conditional",
+          "answer": "would have caught",
+          "accepted": [],
+          "cue": "(would have / catch)",
+          "wrong": [
+            "would had caught",
+            "would have catch",
+            "would caught"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-003",
+      "text": "If it had not rained, we would have gone out.",
+      "grammar": "g:third-conditional",
+      "uses": [
+        "g:third-conditional"
+      ],
+      "blanks": [
+        {
+          "item": "g:third-conditional",
+          "answer": "had not rained",
+          "accepted": [],
+          "cue": "(not / rain, past perfect)",
+          "wrong": [
+            "would not have rained",
+            "has not rained",
+            "had not raining"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-004",
+      "text": "If you had asked me, I would have said yes.",
+      "grammar": "g:third-conditional",
+      "uses": [
+        "g:third-conditional"
+      ],
+      "blanks": [
+        {
+          "item": "g:third-conditional",
+          "answer": "had asked",
+          "accepted": [],
+          "cue": "(ask, past perfect)",
+          "wrong": [
+            "would have asked",
+            "has asked",
+            "had asking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-005",
+      "text": "If he had studied, he would have passed.",
+      "grammar": "g:third-conditional",
+      "uses": [
+        "g:third-conditional"
+      ],
+      "blanks": [
+        {
+          "item": "g:third-conditional",
+          "answer": "would have passed",
+          "accepted": [],
+          "cue": "(would have / pass)",
+          "wrong": [
+            "would had passed",
+            "would have pass",
+            "would passed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-006",
+      "text": "If we had taken a taxi, we would have arrived on time.",
+      "grammar": "g:third-conditional",
+      "uses": [
+        "g:third-conditional"
+      ],
+      "blanks": [
+        {
+          "item": "g:third-conditional",
+          "answer": "had taken",
+          "accepted": [],
+          "cue": "(take, past perfect)",
+          "wrong": [
+            "would have taken",
+            "has taken",
+            "had taking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-007",
+      "text": "She would have come if you had invited her.",
+      "grammar": "g:third-conditional",
+      "uses": [
+        "g:third-conditional"
+      ],
+      "blanks": [
+        {
+          "item": "g:third-conditional",
+          "answer": "would have come",
+          "accepted": [],
+          "cue": "(would have / come)",
+          "wrong": [
+            "would had come",
+            "would have coming",
+            "would has come"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-008",
+      "text": "If they had seen the sign, they would have stopped.",
+      "grammar": "g:third-conditional",
+      "uses": [
+        "g:third-conditional"
+      ],
+      "blanks": [
+        {
+          "item": "g:third-conditional",
+          "answer": "would have stopped",
+          "accepted": [],
+          "cue": "(would have / stop)",
+          "wrong": [
+            "would had stopped",
+            "would have stop",
+            "would stopped"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-009",
+      "text": "If I had not lost my phone, I would have called.",
+      "grammar": "g:third-conditional",
+      "uses": [
+        "g:third-conditional"
+      ],
+      "blanks": [
+        {
+          "item": "g:third-conditional",
+          "answer": "had not lost",
+          "accepted": [],
+          "cue": "(not / lose, past perfect)",
+          "wrong": [
+            "would not have lost",
+            "has not lost",
+            "had not losing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-010",
+      "text": "We would have won if he had played.",
+      "grammar": "g:third-conditional",
+      "uses": [
+        "g:third-conditional"
+      ],
+      "blanks": [
+        {
+          "item": "g:third-conditional",
+          "answer": "would have won",
+          "accepted": [],
+          "cue": "(would have / win)",
+          "wrong": [
+            "would had won",
+            "would have win",
+            "would won"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-011",
+      "text": "If the shop had been open, I would have bought milk.",
+      "grammar": "g:third-conditional",
+      "uses": [
+        "g:third-conditional"
+      ],
+      "blanks": [
+        {
+          "item": "g:third-conditional",
+          "answer": "had been",
+          "accepted": [],
+          "cue": "((be, past perfect))",
+          "wrong": [
+            "would have been",
+            "has been",
+            "had being"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-012",
+      "text": "I would have eaten more if I had been hungry.",
+      "grammar": "g:third-conditional",
+      "uses": [
+        "g:third-conditional"
+      ],
+      "blanks": [
+        {
+          "item": "g:third-conditional",
+          "answer": "would have eaten",
+          "accepted": [],
+          "cue": "(would have / eat)",
+          "wrong": [
+            "would had eaten",
+            "would have eat",
+            "would eaten"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-013",
+      "text": "If she had heard you, she would have answered.",
+      "grammar": "g:third-conditional",
+      "uses": [
+        "g:third-conditional"
+      ],
+      "blanks": [
+        {
+          "item": "g:third-conditional",
+          "answer": "had heard",
+          "accepted": [],
+          "cue": "(hear, past perfect)",
+          "wrong": [
+            "would have heard",
+            "has heard",
+            "had hearing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-014",
+      "text": "If they had closed the school, the outbreak would have ended sooner.",
+      "grammar": "g:third-conditional",
+      "uses": [
+        "g:third-conditional",
+        "w:outbreak:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:outbreak:noun",
+          "answer": "outbreak",
+          "accepted": [],
+          "cue": "(the sudden start of a disease)",
+          "wrong": [
+            "treatment",
+            "vaccine",
+            "cure"
+          ]
+        },
+        {
+          "item": "g:third-conditional",
+          "answer": "would have ended",
+          "accepted": [],
+          "cue": "(would have / end)",
+          "wrong": [
+            "would had ended",
+            "would have end",
+            "would ended"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-015",
+      "text": "There was an outbreak of flu in the town.",
+      "uses": [
+        "w:outbreak:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:outbreak:noun",
+          "answer": "outbreak",
+          "accepted": [],
+          "cue": "(the sudden start of a disease)",
+          "wrong": [
+            "treatment",
+            "vaccine",
+            "cure"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-016",
+      "text": "If you had cleaned the cut, you would have avoided an infection.",
+      "grammar": "g:third-conditional",
+      "uses": [
+        "g:third-conditional",
+        "w:avoid:verb",
+        "w:infection:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:infection:noun",
+          "answer": "infection",
+          "accepted": [],
+          "cue": "(a disease you can catch)",
+          "wrong": [
+            "injury",
+            "diet",
+            "allergy"
+          ]
+        },
+        {
+          "item": "g:third-conditional",
+          "answer": "had cleaned",
+          "accepted": [],
+          "cue": "(clean, past perfect)",
+          "wrong": [
+            "would have cleaned",
+            "has cleaned",
+            "had cleaning"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-017",
+      "text": "He has an ear infection.",
+      "uses": [
+        "w:infection:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:infection:noun",
+          "answer": "infection",
+          "accepted": [],
+          "cue": "(a disease you can catch)",
+          "wrong": [
+            "injury",
+            "diet",
+            "allergy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-018",
+      "text": "If the illness had been contagious, everyone would have caught it.",
+      "grammar": "g:third-conditional",
+      "uses": [
+        "g:third-conditional",
+        "w:contagious:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:contagious:adjective",
+          "answer": "contagious",
+          "accepted": [],
+          "cue": "(passes from person to person)",
+          "wrong": [
+            "mental",
+            "permanent",
+            "rare"
+          ]
+        },
+        {
+          "item": "g:third-conditional",
+          "answer": "had been",
+          "accepted": [],
+          "cue": "((be, past perfect))",
+          "wrong": [
+            "would have been",
+            "has been",
+            "had being"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-019",
+      "text": "A cold is very contagious.",
+      "uses": [
+        "w:contagious:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:contagious:adjective",
+          "answer": "contagious",
+          "accepted": [],
+          "cue": "(passes from person to person)",
+          "wrong": [
+            "mental",
+            "permanent",
+            "rare"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-020",
+      "text": "If doctors had detected the disease, they would have saved him.",
+      "grammar": "g:third-conditional",
+      "uses": [
+        "g:third-conditional",
+        "w:disease:noun",
+        "w:detect:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:detect:verb",
+          "answer": "detected",
+          "accepted": [],
+          "cue": "(find something hidden)",
+          "wrong": [
+            "caused",
+            "cured",
+            "ignored"
+          ]
+        },
+        {
+          "item": "g:third-conditional",
+          "answer": "would have saved",
+          "accepted": [],
+          "cue": "(would have / save)",
+          "wrong": [
+            "would had saved",
+            "would have save",
+            "would saved"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-021",
+      "text": "This test can detect cancer early.",
+      "uses": [
+        "w:detect:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:detect:verb",
+          "answer": "detect",
+          "accepted": [],
+          "cue": "(find something hidden)",
+          "wrong": [
+            "cause",
+            "cure",
+            "ignore"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-022",
+      "text": "If he had stayed in bed, the illness would not have become so severe.",
+      "grammar": "g:third-conditional",
+      "uses": [
+        "g:third-conditional",
+        "w:severe:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:severe:adjective",
+          "answer": "severe",
+          "accepted": [],
+          "cue": "(very serious)",
+          "wrong": [
+            "slight",
+            "healthy",
+            "common"
+          ]
+        },
+        {
+          "item": "g:third-conditional",
+          "answer": "would not have become",
+          "accepted": [],
+          "cue": "(would not have / become)",
+          "wrong": [
+            "would not had become",
+            "would not have became",
+            "would not has become"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-023",
+      "text": "She had a severe pain in her back.",
+      "uses": [
+        "w:severe:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:severe:adjective",
+          "answer": "severe",
+          "accepted": [],
+          "cue": "(very serious)",
+          "wrong": [
+            "slight",
+            "healthy",
+            "common"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-024",
+      "text": "Most people have only mild symptoms.",
+      "uses": [
+        "w:symptom:noun",
+        "c:mild-symptoms"
+      ],
+      "blanks": [
+        {
+          "item": "c:mild-symptoms",
+          "answer": "mild",
+          "accepted": [
+            "minor",
+            "slight"
+          ],
+          "cue": "(not serious)",
+          "wrong": [
+            "soft",
+            "weak",
+            "small"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-025",
+      "text": "If I had had only mild symptoms, I would have gone to work.",
+      "grammar": "g:third-conditional",
+      "uses": [
+        "g:third-conditional",
+        "w:symptom:noun",
+        "c:mild-symptoms"
+      ],
+      "blanks": [
+        {
+          "item": "c:mild-symptoms",
+          "answer": "mild",
+          "accepted": [
+            "minor",
+            "slight"
+          ],
+          "cue": "(not serious)",
+          "wrong": [
+            "soft",
+            "weak",
+            "small"
+          ]
+        },
+        {
+          "item": "g:third-conditional",
+          "answer": "had had",
+          "accepted": [],
+          "cue": "((have, past perfect))",
+          "wrong": [
+            "would have had",
+            "has had",
+            "had having"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-026",
+      "text": "Washing your hands helps to slow the spread of disease.",
+      "uses": [
+        "w:disease:noun",
+        "c:slow-the-spread-of"
+      ],
+      "blanks": [
+        {
+          "item": "c:slow-the-spread-of",
+          "answer": "slow",
+          "accepted": [
+            "limit",
+            "reduce",
+            "contain"
+          ],
+          "cue": "(make less fast)",
+          "wrong": [
+            "late",
+            "rest",
+            "delay off"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-027",
+      "text": "If everyone had stayed at home, we would have slowed the spread of the flu.",
+      "grammar": "g:third-conditional",
+      "uses": [
+        "g:third-conditional",
+        "c:slow-the-spread-of"
+      ],
+      "blanks": [
+        {
+          "item": "c:slow-the-spread-of",
+          "answer": "slowed",
+          "accepted": [
+            "limited",
+            "reduced",
+            "contained"
+          ],
+          "cue": "(make less fast)",
+          "wrong": [
+            "lated",
+            "rested",
+            "delayed off"
+          ]
+        },
+        {
+          "item": "g:third-conditional",
+          "answer": "would have slowed",
+          "accepted": [],
+          "cue": "(would have / slow)",
+          "wrong": [
+            "would had slowed",
+            "would have slow",
+            "would slowed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-028",
+      "text": "If people had listened to the doctors, there would not have been an epidemic.",
+      "grammar": "g:third-conditional",
+      "uses": [
+        "g:third-conditional",
+        "w:epidemic:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:epidemic:noun",
+          "answer": "epidemic",
+          "accepted": [],
+          "cue": "(a disease that spreads to many people)",
+          "wrong": [
+            "symptom",
+            "vaccine",
+            "hospital"
+          ]
+        },
+        {
+          "item": "g:third-conditional",
+          "answer": "had listened",
+          "accepted": [],
+          "cue": "(listen, past perfect)",
+          "wrong": [
+            "would have listened",
+            "has listened",
+            "had listening"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-029",
+      "text": "The epidemic lasted for two years.",
+      "uses": [
+        "w:epidemic:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:epidemic:noun",
+          "answer": "epidemic",
+          "accepted": [],
+          "cue": "(a disease that spreads to many people)",
+          "wrong": [
+            "symptom",
+            "vaccine",
+            "hospital"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-030",
+      "text": "If he had developed immunity, he would not have got ill again.",
+      "grammar": "g:third-conditional",
+      "uses": [
+        "g:third-conditional",
+        "w:develop:verb",
+        "w:immunity:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:immunity:noun",
+          "answer": "immunity",
+          "accepted": [],
+          "cue": "(the body’s power to stop a disease)",
+          "wrong": [
+            "infection",
+            "weakness",
+            "stress"
+          ]
+        },
+        {
+          "item": "g:third-conditional",
+          "answer": "had developed",
+          "accepted": [],
+          "cue": "(develop, past perfect)",
+          "wrong": [
+            "would have developed",
+            "has developed",
+            "had developing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-031",
+      "text": "The vaccine gives you immunity for ten years.",
+      "uses": [
+        "w:vaccine:noun",
+        "w:immunity:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:immunity:noun",
+          "answer": "immunity",
+          "accepted": [],
+          "cue": "(the body’s power to stop a disease)",
+          "wrong": [
+            "infection",
+            "weakness",
+            "stress"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-032",
+      "text": "If he had stayed at home, he would not have transmitted the disease.",
+      "grammar": "g:third-conditional",
+      "uses": [
+        "g:third-conditional",
+        "w:disease:noun",
+        "w:transmit:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:transmit:verb",
+          "answer": "transmitted",
+          "accepted": [],
+          "cue": "(pass on)",
+          "wrong": [
+            "detected",
+            "received",
+            "prevented"
+          ]
+        },
+        {
+          "item": "g:third-conditional",
+          "answer": "would not have transmitted",
+          "accepted": [],
+          "cue": "(would not have / transmit)",
+          "wrong": [
+            "would not had transmitted",
+            "would not have transmit",
+            "would not has transmitted"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-033",
+      "text": "Mosquitoes transmit some dangerous diseases.",
+      "uses": [
+        "w:disease:noun",
+        "w:transmit:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:transmit:verb",
+          "answer": "transmit",
+          "accepted": [],
+          "cue": "(pass on)",
+          "wrong": [
+            "detect",
+            "receive",
+            "prevent"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-034",
+      "text": "If they had been ill, they would have spent two weeks in quarantine.",
+      "grammar": "g:third-conditional",
+      "uses": [
+        "g:third-conditional",
+        "w:quarantine:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:quarantine:noun",
+          "answer": "quarantine",
+          "accepted": [],
+          "cue": "(time kept away from others to stop a disease)",
+          "wrong": [
+            "treatment",
+            "holiday",
+            "recovery"
+          ]
+        },
+        {
+          "item": "g:third-conditional",
+          "answer": "had been",
+          "accepted": [],
+          "cue": "((be, past perfect))",
+          "wrong": [
+            "would have been",
+            "has been",
+            "had being"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-035",
+      "text": "The dog was in quarantine for a month.",
+      "uses": [
+        "w:quarantine:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:quarantine:noun",
+          "answer": "quarantine",
+          "accepted": [],
+          "cue": "(time kept away from others to stop a disease)",
+          "wrong": [
+            "treatment",
+            "holiday",
+            "recovery"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-036",
+      "text": "If the hospital had isolated her, nobody would have caught the disease.",
+      "grammar": "g:third-conditional",
+      "uses": [
+        "g:third-conditional",
+        "w:disease:noun",
+        "w:isolate:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:isolate:verb",
+          "answer": "isolated",
+          "accepted": [],
+          "cue": "(keep away from others)",
+          "wrong": [
+            "invited",
+            "collected",
+            "treated"
+          ]
+        },
+        {
+          "item": "g:third-conditional",
+          "answer": "had isolated",
+          "accepted": [],
+          "cue": "(isolate, past perfect)",
+          "wrong": [
+            "would have isolated",
+            "has isolated",
+            "had isolating"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-037",
+      "text": "They isolated the first patients.",
+      "uses": [
+        "w:isolate:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:isolate:verb",
+          "answer": "isolated",
+          "accepted": [],
+          "cue": "(keep away from others)",
+          "wrong": [
+            "invited",
+            "collected",
+            "treated"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-038",
+      "text": "The plan will provide access to free vaccines.",
+      "uses": [
+        "c:access-to",
+        "w:vaccine:noun",
+        "c:provide-access-to"
+      ],
+      "blanks": [
+        {
+          "item": "c:provide-access-to",
+          "answer": "provide",
+          "accepted": [
+            "give",
+            "offer"
+          ],
+          "cue": "(make available)",
+          "wrong": [
+            "make",
+            "do",
+            "put"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-039",
+      "text": "If the state had provided access to clean water, fewer people would have died.",
+      "grammar": "g:third-conditional",
+      "uses": [
+        "g:third-conditional",
+        "c:access-to",
+        "c:provide-access-to"
+      ],
+      "blanks": [
+        {
+          "item": "c:provide-access-to",
+          "answer": "provided",
+          "accepted": [
+            "given",
+            "offered"
+          ],
+          "cue": "(make available)",
+          "wrong": [
+            "made",
+            "done",
+            "put"
+          ]
+        },
+        {
+          "item": "g:third-conditional",
+          "answer": "would have died",
+          "accepted": [],
+          "cue": "(would have / die)",
+          "wrong": [
+            "would had died",
+            "would have die",
+            "would died"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-040",
+      "text": "The new drug is highly effective.",
+      "uses": [
+        "c:highly-effective"
+      ],
+      "blanks": [
+        {
+          "item": "c:highly-effective",
+          "answer": "highly",
+          "accepted": [
+            "very",
+            "extremely"
+          ],
+          "cue": "(to a high degree)",
+          "wrong": [
+            "strongly",
+            "widely",
+            "heavily"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-041",
+      "text": "If the vaccine had been highly effective, the outbreak would have ended.",
+      "grammar": "g:third-conditional",
+      "uses": [
+        "g:third-conditional",
+        "w:vaccine:noun",
+        "w:outbreak:noun",
+        "c:highly-effective"
+      ],
+      "blanks": [
+        {
+          "item": "c:highly-effective",
+          "answer": "highly",
+          "accepted": [
+            "very",
+            "extremely"
+          ],
+          "cue": "(to a high degree)",
+          "wrong": [
+            "strongly",
+            "widely",
+            "heavily"
+          ]
+        },
+        {
+          "item": "g:third-conditional",
+          "answer": "had been",
+          "accepted": [],
+          "cue": "((be, past perfect))",
+          "wrong": [
+            "would have been",
+            "has been",
+            "had being"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-042",
+      "text": "If they had diagnosed it earlier, she would have recovered.",
+      "grammar": "g:third-conditional",
+      "uses": [
+        "g:third-conditional",
+        "w:recover:verb",
+        "w:diagnose:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:diagnose:verb",
+          "answer": "diagnosed",
+          "accepted": [],
+          "cue": "(find out what illness it is)",
+          "wrong": [
+            "treated",
+            "transmitted",
+            "cured"
+          ]
+        },
+        {
+          "item": "g:third-conditional",
+          "answer": "had diagnosed",
+          "accepted": [],
+          "cue": "(diagnose, past perfect)",
+          "wrong": [
+            "would have diagnosed",
+            "has diagnosed",
+            "had diagnosing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-043",
+      "text": "The doctor diagnosed a heart problem.",
+      "uses": [
+        "w:diagnose:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:diagnose:verb",
+          "answer": "diagnosed",
+          "accepted": [],
+          "cue": "(find out what illness it is)",
+          "wrong": [
+            "treated",
+            "transmitted",
+            "cured"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-044",
+      "text": "If he had changed his diet, he would have avoided chronic disease.",
+      "grammar": "g:third-conditional",
+      "uses": [
+        "g:third-conditional",
+        "w:diet:noun",
+        "w:disease:noun",
+        "w:avoid:verb",
+        "w:chronic:adjective",
+        "c:chronic-disease"
+      ],
+      "blanks": [
+        {
+          "item": "w:chronic:adjective",
+          "answer": "chronic",
+          "accepted": [],
+          "cue": "(lasting for a long time)",
+          "wrong": [
+            "short",
+            "sudden",
+            "mild"
+          ]
+        },
+        {
+          "item": "g:third-conditional",
+          "answer": "would have avoided",
+          "accepted": [],
+          "cue": "(would have / avoid)",
+          "wrong": [
+            "would had avoided",
+            "would have avoid",
+            "would avoided"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-045",
+      "text": "She lives with chronic back pain.",
+      "uses": [
+        "w:chronic:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:chronic:adjective",
+          "answer": "chronic",
+          "accepted": [],
+          "cue": "(lasting for a long time)",
+          "wrong": [
+            "short",
+            "sudden",
+            "mild"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-046",
+      "text": "If schools had offered healthy food, obesity would have fallen.",
+      "grammar": "g:third-conditional",
+      "uses": [
+        "g:third-conditional",
+        "w:obesity:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:obesity:noun",
+          "answer": "obesity",
+          "accepted": [],
+          "cue": "(being dangerously overweight)",
+          "wrong": [
+            "hunger",
+            "exercise",
+            "infection"
+          ]
+        },
+        {
+          "item": "g:third-conditional",
+          "answer": "would have fallen",
+          "accepted": [],
+          "cue": "(would have / fall)",
+          "wrong": [
+            "would had fallen",
+            "would have fall",
+            "would fallen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-047",
+      "text": "Obesity can cause heart disease.",
+      "uses": [
+        "w:disease:noun",
+        "w:obesity:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:obesity:noun",
+          "answer": "Obesity",
+          "accepted": [],
+          "cue": "(being dangerously overweight)",
+          "wrong": [
+            "Hunger",
+            "Exercise",
+            "Infection"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-048",
+      "text": "If the nurses had monitored him, he would have been safe.",
+      "grammar": "g:third-conditional",
+      "uses": [
+        "g:third-conditional",
+        "w:monitor:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:monitor:verb",
+          "answer": "monitored",
+          "accepted": [],
+          "cue": "(watch carefully over time)",
+          "wrong": [
+            "transmitted",
+            "removed",
+            "forgotten"
+          ]
+        },
+        {
+          "item": "g:third-conditional",
+          "answer": "had monitored",
+          "accepted": [],
+          "cue": "(monitor, past perfect)",
+          "wrong": [
+            "would have monitored",
+            "has monitored",
+            "had monitoring"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-049",
+      "text": "This watch monitors your heart.",
+      "uses": [
+        "w:monitor:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:monitor:verb",
+          "answer": "monitors",
+          "accepted": [],
+          "cue": "(watch carefully over time)",
+          "wrong": [
+            "transmits",
+            "removes",
+            "forgets"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-050",
+      "text": "If we had taken precautions, we would have stayed healthy.",
+      "grammar": "g:third-conditional",
+      "uses": [
+        "g:third-conditional",
+        "w:precaution:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:precaution:noun",
+          "answer": "precautions",
+          "accepted": [],
+          "cue": "(something done to stay safe)",
+          "wrong": [
+            "mistakes",
+            "symptoms",
+            "results"
+          ]
+        },
+        {
+          "item": "g:third-conditional",
+          "answer": "would have stayed",
+          "accepted": [],
+          "cue": "(would have / stay)",
+          "wrong": [
+            "would had stayed",
+            "would have stay",
+            "would stayed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-051",
+      "text": "Wear gloves as a precaution.",
+      "uses": [
+        "w:precaution:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:precaution:noun",
+          "answer": "precaution",
+          "accepted": [],
+          "cue": "(something done to stay safe)",
+          "wrong": [
+            "mistake",
+            "symptom",
+            "result"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-052",
+      "text": "Smoking can lead to chronic disease.",
+      "uses": [
+        "c:lead-to",
+        "w:disease:noun",
+        "w:chronic:adjective",
+        "c:chronic-disease"
+      ],
+      "blanks": [
+        {
+          "item": "c:chronic-disease",
+          "answer": "chronic",
+          "accepted": [
+            "long-term"
+          ],
+          "cue": "(lasting for a long time)",
+          "wrong": [
+            "long time",
+            "always",
+            "old"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-053",
+      "text": "If she had stopped smoking, she would have reduced the risk of chronic disease.",
+      "grammar": "g:third-conditional",
+      "uses": [
+        "g:third-conditional",
+        "w:disease:noun",
+        "c:reduce-the-risk-of",
+        "w:chronic:adjective",
+        "c:chronic-disease"
+      ],
+      "blanks": [
+        {
+          "item": "c:chronic-disease",
+          "answer": "chronic",
+          "accepted": [
+            "long-term"
+          ],
+          "cue": "(lasting for a long time)",
+          "wrong": [
+            "long time",
+            "always",
+            "old"
+          ]
+        },
+        {
+          "item": "g:third-conditional",
+          "answer": "would have reduced",
+          "accepted": [],
+          "cue": "(would have / reduce)",
+          "wrong": [
+            "would had reduced",
+            "would have reduce",
+            "would reduced"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-054",
+      "text": "He is recovering from a serious infection.",
+      "uses": [
+        "w:recover:verb",
+        "w:infection:noun",
+        "c:recover-from"
+      ],
+      "blanks": [
+        {
+          "item": "c:recover-from",
+          "answer": "from",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "of",
+            "by",
+            "with"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-055",
+      "text": "If he had rested, he would have recovered from the flu.",
+      "grammar": "g:third-conditional",
+      "uses": [
+        "g:third-conditional",
+        "w:recover:verb",
+        "c:recover-from"
+      ],
+      "blanks": [
+        {
+          "item": "c:recover-from",
+          "answer": "from",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "of",
+            "by",
+            "with"
+          ]
+        },
+        {
+          "item": "g:third-conditional",
+          "answer": "would have recovered",
+          "accepted": [],
+          "cue": "(would have / recover)",
+          "wrong": [
+            "would had recovered",
+            "would have recover",
+            "would recovered"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-056",
+      "text": "If it had been a cold, antibiotics would not have helped.",
+      "grammar": "g:third-conditional",
+      "uses": [
+        "g:third-conditional",
+        "w:antibiotic:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:antibiotic:noun",
+          "answer": "antibiotics",
+          "accepted": [],
+          "cue": "(a drug that kills bacteria)",
+          "wrong": [
+            "vitamins",
+            "vaccines",
+            "injuries"
+          ]
+        },
+        {
+          "item": "g:third-conditional",
+          "answer": "would not have helped",
+          "accepted": [],
+          "cue": "(would not have / help)",
+          "wrong": [
+            "would not had helped",
+            "would not have help",
+            "would not has helped"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-057",
+      "text": "Take the antibiotic twice a day.",
+      "uses": [
+        "w:antibiotic:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:antibiotic:noun",
+          "answer": "antibiotic",
+          "accepted": [],
+          "cue": "(a drug that kills bacteria)",
+          "wrong": [
+            "vitamin",
+            "vaccine",
+            "injury"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-058",
+      "text": "If healthcare had been free, he would have seen a doctor.",
+      "grammar": "g:third-conditional",
+      "uses": [
+        "g:third-conditional",
+        "w:healthcare:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:healthcare:noun",
+          "answer": "healthcare",
+          "accepted": [],
+          "cue": "(medical services)",
+          "wrong": [
+            "insurance money",
+            "housing",
+            "education"
+          ]
+        },
+        {
+          "item": "g:third-conditional",
+          "answer": "had been",
+          "accepted": [],
+          "cue": "((be, past perfect))",
+          "wrong": [
+            "would have been",
+            "has been",
+            "had being"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-059",
+      "text": "Good healthcare should be available to everyone.",
+      "uses": [
+        "w:available:adjective",
+        "w:healthcare:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:healthcare:noun",
+          "answer": "healthcare",
+          "accepted": [],
+          "cue": "(medical services)",
+          "wrong": [
+            "insurance money",
+            "housing",
+            "education"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-060",
+      "text": "If the city had responded faster, fewer people would have died.",
+      "grammar": "g:third-conditional",
+      "uses": [
+        "g:third-conditional",
+        "w:respond:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:respond:verb",
+          "answer": "responded",
+          "accepted": [],
+          "cue": "(react)",
+          "wrong": [
+            "recovered",
+            "ignored",
+            "collapsed"
+          ]
+        },
+        {
+          "item": "g:third-conditional",
+          "answer": "had responded",
+          "accepted": [],
+          "cue": "(respond, past perfect)",
+          "wrong": [
+            "would have responded",
+            "has responded",
+            "had responding"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-061",
+      "text": "His body responded well to the treatment.",
+      "uses": [
+        "w:treatment:noun",
+        "w:respond:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:respond:verb",
+          "answer": "responded",
+          "accepted": [],
+          "cue": "(react)",
+          "wrong": [
+            "recovered",
+            "ignored",
+            "collapsed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-062",
+      "text": "If he had not worn a helmet, the accident would have been fatal.",
+      "grammar": "g:third-conditional",
+      "uses": [
+        "g:third-conditional",
+        "w:fatal:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:fatal:adjective",
+          "answer": "fatal",
+          "accepted": [],
+          "cue": "(causing death)",
+          "wrong": [
+            "harmless",
+            "mild",
+            "useful"
+          ]
+        },
+        {
+          "item": "g:third-conditional",
+          "answer": "would have been",
+          "accepted": [],
+          "cue": "((would have / be))",
+          "wrong": [
+            "would had been",
+            "would have be",
+            "would has been"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-063",
+      "text": "The disease is fatal in some cases.",
+      "uses": [
+        "w:disease:noun",
+        "w:fatal:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:fatal:adjective",
+          "answer": "fatal",
+          "accepted": [],
+          "cue": "(causing death)",
+          "wrong": [
+            "harmless",
+            "mild",
+            "useful"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-064",
+      "text": "If they had found a cure, we would have seen light at the end of the tunnel.",
+      "grammar": "g:third-conditional",
+      "uses": [
+        "g:third-conditional",
+        "w:light-at-the-end-of-the-tunnel:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:light-at-the-end-of-the-tunnel:phrase",
+          "answer": "light at the end of the tunnel",
+          "accepted": [],
+          "cue": "(a sign that a hard time will end)",
+          "wrong": [
+            "a drop in the ocean",
+            "a pain in the neck",
+            "a storm in a teacup"
+          ]
+        },
+        {
+          "item": "g:third-conditional",
+          "answer": "would have seen",
+          "accepted": [],
+          "cue": "(would have / see)",
+          "wrong": [
+            "would had seen",
+            "would have see",
+            "would seen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-065",
+      "text": "It was a hard winter, but there is light at the end of the tunnel.",
+      "uses": [
+        "w:light-at-the-end-of-the-tunnel:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:light-at-the-end-of-the-tunnel:phrase",
+          "answer": "light at the end of the tunnel",
+          "accepted": [],
+          "cue": "(a sign that a hard time will end)",
+          "wrong": [
+            "a drop in the ocean",
+            "a pain in the neck",
+            "a storm in a teacup"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-066",
+      "text": "She is receiving treatment for a bad knee.",
+      "uses": [
+        "w:treatment:noun",
+        "c:receive-treatment"
+      ],
+      "blanks": [
+        {
+          "item": "c:receive-treatment",
+          "answer": "receiving",
+          "accepted": [
+            "getting",
+            "having"
+          ],
+          "cue": "(be given)",
+          "wrong": [
+            "making",
+            "doing",
+            "putting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-public-health-067",
+      "text": "If he had received treatment, he would have survived.",
+      "grammar": "g:third-conditional",
+      "uses": [
+        "g:third-conditional",
+        "w:treatment:noun",
+        "w:survive:verb",
+        "c:receive-treatment"
+      ],
+      "blanks": [
+        {
+          "item": "c:receive-treatment",
+          "answer": "received",
+          "accepted": [
+            "got",
+            "had"
+          ],
+          "cue": "(be given)",
+          "wrong": [
+            "made",
+            "done",
+            "put"
+          ]
+        },
+        {
+          "item": "g:third-conditional",
+          "answer": "had received",
+          "accepted": [],
+          "cue": "(receive, past perfect)",
+          "wrong": [
+            "would have received",
+            "has received",
+            "had receiving"
+          ]
+        }
+      ]
+    }
+  ]
+}

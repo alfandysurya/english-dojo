@@ -1,0 +1,2764 @@
+{
+  "unit": {
+    "id": "b2-making-decisions",
+    "title": "Making decisions",
+    "level": "B2",
+    "order": 13,
+    "topic": "psychology",
+    "grammar": "g:past-modals",
+    "lessons": [
+      {
+        "id": "b2-making-decisions-l1",
+        "newItems": [
+          "g:past-modals"
+        ],
+        "sentences": [
+          "s:b2-making-decisions-001",
+          "s:b2-making-decisions-002",
+          "s:b2-making-decisions-003",
+          "s:b2-making-decisions-004",
+          "s:b2-making-decisions-005",
+          "s:b2-making-decisions-006",
+          "s:b2-making-decisions-007",
+          "s:b2-making-decisions-008",
+          "s:b2-making-decisions-009",
+          "s:b2-making-decisions-010",
+          "s:b2-making-decisions-011",
+          "s:b2-making-decisions-012",
+          "s:b2-making-decisions-013"
+        ]
+      },
+      {
+        "id": "b2-making-decisions-l2",
+        "newItems": [
+          "w:hesitate:verb",
+          "w:regret:verb",
+          "w:consequence:noun",
+          "w:instinct:noun",
+          "w:logical:adjective",
+          "c:make-a-decision",
+          "c:a-reason-for"
+        ],
+        "sentences": [
+          "s:b2-making-decisions-014",
+          "s:b2-making-decisions-015",
+          "s:b2-making-decisions-016",
+          "s:b2-making-decisions-017",
+          "s:b2-making-decisions-018",
+          "s:b2-making-decisions-019",
+          "s:b2-making-decisions-020",
+          "s:b2-making-decisions-021",
+          "s:b2-making-decisions-022",
+          "s:b2-making-decisions-023",
+          "s:b2-making-decisions-024",
+          "s:b2-making-decisions-025",
+          "s:b2-making-decisions-026",
+          "s:b2-making-decisions-027"
+        ]
+      },
+      {
+        "id": "b2-making-decisions-l3",
+        "newItems": [
+          "w:assume:verb",
+          "w:impulse:noun",
+          "w:reluctant:adjective",
+          "w:deliberately:adverb",
+          "w:dilemma:noun",
+          "c:take-a-risk",
+          "c:first-impression"
+        ],
+        "sentences": [
+          "s:b2-making-decisions-028",
+          "s:b2-making-decisions-029",
+          "s:b2-making-decisions-030",
+          "s:b2-making-decisions-031",
+          "s:b2-making-decisions-032",
+          "s:b2-making-decisions-033",
+          "s:b2-making-decisions-034",
+          "s:b2-making-decisions-035",
+          "s:b2-making-decisions-036",
+          "s:b2-making-decisions-037",
+          "s:b2-making-decisions-038",
+          "s:b2-making-decisions-039",
+          "s:b2-making-decisions-040",
+          "s:b2-making-decisions-041"
+        ]
+      },
+      {
+        "id": "b2-making-decisions-l4",
+        "newItems": [
+          "w:anxiety:noun",
+          "w:irrational:adjective",
+          "w:bias:noun",
+          "w:perceive:verb",
+          "w:cautious:adjective",
+          "c:result-in"
+        ],
+        "sentences": [
+          "s:b2-making-decisions-042",
+          "s:b2-making-decisions-043",
+          "s:b2-making-decisions-044",
+          "s:b2-making-decisions-045",
+          "s:b2-making-decisions-046",
+          "s:b2-making-decisions-047",
+          "s:b2-making-decisions-048",
+          "s:b2-making-decisions-049",
+          "s:b2-making-decisions-050",
+          "s:b2-making-decisions-051",
+          "s:b2-making-decisions-052",
+          "s:b2-making-decisions-053"
+        ]
+      },
+      {
+        "id": "b2-making-decisions-l5",
+        "newItems": [
+          "w:judgement:noun",
+          "w:motive:noun",
+          "w:doubt:noun",
+          "w:uncertain:adjective",
+          "w:jump-to-conclusions:phrase",
+          "c:change-your-mind"
+        ],
+        "sentences": [
+          "s:b2-making-decisions-054",
+          "s:b2-making-decisions-055",
+          "s:b2-making-decisions-056",
+          "s:b2-making-decisions-057",
+          "s:b2-making-decisions-058",
+          "s:b2-making-decisions-059",
+          "s:b2-making-decisions-060",
+          "s:b2-making-decisions-061",
+          "s:b2-making-decisions-062",
+          "s:b2-making-decisions-063",
+          "s:b2-making-decisions-064",
+          "s:b2-making-decisions-065"
+        ]
+      },
+      {
+        "id": "b2-making-decisions-l6",
+        "newItems": [],
+        "sentences": [
+          "s:b2-making-decisions-014",
+          "s:b2-making-decisions-018",
+          "s:b2-making-decisions-025",
+          "s:b2-making-decisions-030",
+          "s:b2-making-decisions-036",
+          "s:b2-making-decisions-041",
+          "s:b2-making-decisions-046",
+          "s:b2-making-decisions-053",
+          "s:b2-making-decisions-058",
+          "s:b2-social-media-and-communication-034",
+          "s:b2-describing-change-048",
+          "s:b2-business-and-economy-065"
+        ]
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g:past-modals",
+      "level": "B2",
+      "topic": "psychology",
+      "tags": [
+        "task1",
+        "task2",
+        "speaking"
+      ],
+      "source": "Grammar list in the PRD; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "grammar",
+      "title": "Past modals",
+      "rule": "Use a modal + have + V3 to look back: should have (a mistake), must have (you are almost sure), might have (possible), cannot have (almost impossible).",
+      "form": "should / could / must / might / cannot + have + V3",
+      "area": "modals",
+      "mistake": {
+        "wrong": "You should told me earlier.",
+        "right": "You should have told me earlier.",
+        "why": "After the modal, use have + V3 to talk about the past."
+      },
+      "examples": [
+        "s:b2-making-decisions-001",
+        "s:b2-making-decisions-002",
+        "s:b2-making-decisions-003"
+      ],
+      "practice": [
+        "s:b2-making-decisions-004",
+        "s:b2-making-decisions-005",
+        "s:b2-making-decisions-006",
+        "s:b2-making-decisions-007",
+        "s:b2-making-decisions-008",
+        "s:b2-making-decisions-009",
+        "s:b2-making-decisions-010",
+        "s:b2-making-decisions-011",
+        "s:b2-making-decisions-012",
+        "s:b2-making-decisions-013",
+        "s:b2-making-decisions-014",
+        "s:b2-making-decisions-016",
+        "s:b2-making-decisions-018",
+        "s:b2-making-decisions-020",
+        "s:b2-making-decisions-022",
+        "s:b2-making-decisions-025",
+        "s:b2-making-decisions-027",
+        "s:b2-making-decisions-028",
+        "s:b2-making-decisions-030",
+        "s:b2-making-decisions-032",
+        "s:b2-making-decisions-034",
+        "s:b2-making-decisions-036",
+        "s:b2-making-decisions-039",
+        "s:b2-making-decisions-041",
+        "s:b2-making-decisions-042",
+        "s:b2-making-decisions-044",
+        "s:b2-making-decisions-046",
+        "s:b2-making-decisions-048",
+        "s:b2-making-decisions-050",
+        "s:b2-making-decisions-053",
+        "s:b2-making-decisions-054",
+        "s:b2-making-decisions-056",
+        "s:b2-making-decisions-058",
+        "s:b2-making-decisions-060",
+        "s:b2-making-decisions-062",
+        "s:b2-making-decisions-065"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "id": "w:hesitate:verb",
+      "level": "B2",
+      "topic": "psychology",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "hesitate",
+      "type": "verb",
+      "meaning": "to stop for a moment before you do something because you are not sure",
+      "verb": {
+        "v1": "hesitate",
+        "v2": [
+          "hesitated"
+        ],
+        "v3": [
+          "hesitated"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "hesitate"
+      ],
+      "synonyms": [
+        {
+          "text": "pause"
+        },
+        {
+          "text": "delay"
+        }
+      ],
+      "family": [
+        "hesitation",
+        "hesitant"
+      ],
+      "examples": [
+        "s:b2-making-decisions-014",
+        "s:b2-making-decisions-015"
+      ]
+    },
+    {
+      "id": "w:regret:verb",
+      "level": "B2",
+      "topic": "psychology",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "regret",
+      "type": "verb",
+      "meaning": "to feel sorry about something you did",
+      "verb": {
+        "v1": "regret",
+        "v2": [
+          "regretted"
+        ],
+        "v3": [
+          "regretted"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "regret"
+      ],
+      "synonyms": [
+        {
+          "text": "feel sorry about"
+        }
+      ],
+      "family": [
+        "regret (noun)",
+        "regrettable"
+      ],
+      "examples": [
+        "s:b2-making-decisions-016",
+        "s:b2-making-decisions-017"
+      ]
+    },
+    {
+      "id": "w:consequence:noun",
+      "level": "B2",
+      "topic": "psychology",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Advanced Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "consequence",
+      "type": "noun",
+      "meaning": "something that happens because of an action",
+      "spellings": [
+        "consequence"
+      ],
+      "synonyms": [
+        {
+          "text": "result"
+        },
+        {
+          "text": "effect"
+        }
+      ],
+      "family": [
+        "consequently",
+        "consequent"
+      ],
+      "examples": [
+        "s:b2-making-decisions-018",
+        "s:b2-making-decisions-019"
+      ]
+    },
+    {
+      "id": "w:instinct:noun",
+      "level": "B2",
+      "topic": "psychology",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "instinct",
+      "type": "noun",
+      "meaning": "a natural feeling that makes you act without thinking",
+      "spellings": [
+        "instinct"
+      ],
+      "synonyms": [
+        {
+          "text": "intuition"
+        },
+        {
+          "text": "gut feeling"
+        }
+      ],
+      "family": [
+        "instinctive"
+      ],
+      "examples": [
+        "s:b2-making-decisions-020",
+        "s:b2-making-decisions-021"
+      ]
+    },
+    {
+      "id": "w:logical:adjective",
+      "level": "B2",
+      "topic": "psychology",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Linking words for IELTS.pdf, Writing Task 1 Advanced Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "logical",
+      "type": "adjective",
+      "meaning": "based on clear and sensible thinking",
+      "spellings": [
+        "logical"
+      ],
+      "synonyms": [
+        {
+          "text": "reasonable"
+        },
+        {
+          "text": "rational"
+        }
+      ],
+      "family": [
+        "logic",
+        "logically",
+        "illogical"
+      ],
+      "examples": [
+        "s:b2-making-decisions-022",
+        "s:b2-making-decisions-023"
+      ]
+    },
+    {
+      "id": "w:assume:verb",
+      "level": "B2",
+      "topic": "psychology",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "assume",
+      "type": "verb",
+      "meaning": "to think something is true without checking",
+      "verb": {
+        "v1": "assume",
+        "v2": [
+          "assumed"
+        ],
+        "v3": [
+          "assumed"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "assume"
+      ],
+      "synonyms": [
+        {
+          "text": "suppose"
+        },
+        {
+          "text": "believe"
+        }
+      ],
+      "family": [
+        "assumption"
+      ],
+      "examples": [
+        "s:b2-making-decisions-028",
+        "s:b2-making-decisions-029"
+      ]
+    },
+    {
+      "id": "w:impulse:noun",
+      "level": "B2",
+      "topic": "psychology",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "impulse",
+      "type": "noun",
+      "meaning": "a sudden strong wish to do something",
+      "spellings": [
+        "impulse"
+      ],
+      "synonyms": [
+        {
+          "text": "sudden desire"
+        },
+        {
+          "text": "urge"
+        }
+      ],
+      "family": [
+        "impulsive",
+        "impulsively"
+      ],
+      "examples": [
+        "s:b2-making-decisions-030",
+        "s:b2-making-decisions-031"
+      ]
+    },
+    {
+      "id": "w:reluctant:adjective",
+      "level": "B2",
+      "topic": "psychology",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "reluctant",
+      "type": "adjective",
+      "meaning": "not wanting to do something",
+      "spellings": [
+        "reluctant"
+      ],
+      "synonyms": [
+        {
+          "text": "unwilling"
+        }
+      ],
+      "family": [
+        "reluctance",
+        "reluctantly"
+      ],
+      "examples": [
+        "s:b2-making-decisions-032",
+        "s:b2-making-decisions-033"
+      ]
+    },
+    {
+      "id": "w:deliberately:adverb",
+      "level": "B2",
+      "topic": "psychology",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "deliberately",
+      "type": "adverb",
+      "meaning": "because you wanted to, not by accident",
+      "spellings": [
+        "deliberately"
+      ],
+      "synonyms": [
+        {
+          "text": "on purpose"
+        },
+        {
+          "text": "intentionally"
+        }
+      ],
+      "family": [
+        "deliberate"
+      ],
+      "examples": [
+        "s:b2-making-decisions-034",
+        "s:b2-making-decisions-035"
+      ]
+    },
+    {
+      "id": "w:dilemma:noun",
+      "level": "B2",
+      "topic": "psychology",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Academic collocation.pdf, Collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "dilemma",
+      "type": "noun",
+      "meaning": "a difficult choice between two things",
+      "spellings": [
+        "dilemma"
+      ],
+      "synonyms": [
+        {
+          "text": "difficult choice"
+        },
+        {
+          "text": "problem"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-making-decisions-036",
+        "s:b2-making-decisions-037"
+      ]
+    },
+    {
+      "id": "w:anxiety:noun",
+      "level": "B2",
+      "topic": "psychology",
+      "tags": [
+        "task2"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "anxiety",
+      "type": "noun",
+      "meaning": "a feeling of being very worried",
+      "spellings": [
+        "anxiety"
+      ],
+      "synonyms": [
+        {
+          "text": "worry"
+        },
+        {
+          "text": "nervousness"
+        }
+      ],
+      "family": [
+        "anxious",
+        "anxiously"
+      ],
+      "examples": [
+        "s:b2-making-decisions-042",
+        "s:b2-making-decisions-043"
+      ]
+    },
+    {
+      "id": "w:irrational:adjective",
+      "level": "B2",
+      "topic": "psychology",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "irrational",
+      "type": "adjective",
+      "meaning": "not based on clear thinking",
+      "spellings": [
+        "irrational"
+      ],
+      "synonyms": [
+        {
+          "text": "unreasonable"
+        },
+        {
+          "text": "illogical"
+        }
+      ],
+      "family": [
+        "irrationally",
+        "rational"
+      ],
+      "examples": [
+        "s:b2-making-decisions-044",
+        "s:b2-making-decisions-045"
+      ]
+    },
+    {
+      "id": "w:bias:noun",
+      "level": "B2",
+      "topic": "psychology",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "bias",
+      "type": "noun",
+      "meaning": "an unfair opinion for or against something",
+      "spellings": [
+        "bias"
+      ],
+      "synonyms": [
+        {
+          "text": "prejudice"
+        },
+        {
+          "text": "unfairness"
+        }
+      ],
+      "family": [
+        "biased",
+        "unbiased"
+      ],
+      "examples": [
+        "s:b2-making-decisions-046",
+        "s:b2-making-decisions-047"
+      ]
+    },
+    {
+      "id": "w:perceive:verb",
+      "level": "B2",
+      "topic": "psychology",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "perceive",
+      "type": "verb",
+      "meaning": "to see or understand something in a certain way",
+      "verb": {
+        "v1": "perceive",
+        "v2": [
+          "perceived"
+        ],
+        "v3": [
+          "perceived"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "perceive"
+      ],
+      "synonyms": [
+        {
+          "text": "see"
+        },
+        {
+          "text": "regard"
+        },
+        {
+          "text": "view"
+        }
+      ],
+      "family": [
+        "perception"
+      ],
+      "examples": [
+        "s:b2-making-decisions-048",
+        "s:b2-making-decisions-049"
+      ]
+    },
+    {
+      "id": "w:cautious:adjective",
+      "level": "B2",
+      "topic": "psychology",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "cautious",
+      "type": "adjective",
+      "meaning": "careful to avoid danger or mistakes",
+      "spellings": [
+        "cautious"
+      ],
+      "synonyms": [
+        {
+          "text": "careful"
+        },
+        {
+          "text": "wary"
+        }
+      ],
+      "family": [
+        "caution",
+        "cautiously"
+      ],
+      "examples": [
+        "s:b2-making-decisions-050",
+        "s:b2-making-decisions-051"
+      ]
+    },
+    {
+      "id": "w:judgement:noun",
+      "level": "B2",
+      "topic": "psychology",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "judgement",
+      "type": "noun",
+      "meaning": "the ability to make good decisions, or an opinion you form",
+      "spellings": [
+        "judgement",
+        "judgment"
+      ],
+      "synonyms": [
+        {
+          "text": "opinion"
+        },
+        {
+          "text": "decision-making"
+        }
+      ],
+      "family": [
+        "judge"
+      ],
+      "examples": [
+        "s:b2-making-decisions-054",
+        "s:b2-making-decisions-055"
+      ]
+    },
+    {
+      "id": "w:motive:noun",
+      "level": "B2",
+      "topic": "psychology",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "motive",
+      "type": "noun",
+      "meaning": "the reason why someone does something",
+      "spellings": [
+        "motive"
+      ],
+      "synonyms": [
+        {
+          "text": "reason"
+        },
+        {
+          "text": "purpose"
+        }
+      ],
+      "family": [
+        "motivate",
+        "motivation"
+      ],
+      "examples": [
+        "s:b2-making-decisions-056",
+        "s:b2-making-decisions-057"
+      ]
+    },
+    {
+      "id": "w:doubt:noun",
+      "level": "B2",
+      "topic": "psychology",
+      "tags": [
+        "task2",
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "doubt",
+      "type": "noun",
+      "meaning": "a feeling of not being sure",
+      "spellings": [
+        "doubt"
+      ],
+      "synonyms": [
+        {
+          "text": "uncertainty"
+        }
+      ],
+      "family": [
+        "doubt (verb)",
+        "doubtful"
+      ],
+      "examples": [
+        "s:b2-making-decisions-058",
+        "s:b2-making-decisions-059"
+      ]
+    },
+    {
+      "id": "w:uncertain:adjective",
+      "level": "B2",
+      "topic": "psychology",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "uncertain",
+      "type": "adjective",
+      "meaning": "not sure",
+      "spellings": [
+        "uncertain"
+      ],
+      "synonyms": [
+        {
+          "text": "unsure"
+        },
+        {
+          "text": "doubtful"
+        }
+      ],
+      "family": [
+        "uncertainty",
+        "uncertainly"
+      ],
+      "examples": [
+        "s:b2-making-decisions-060",
+        "s:b2-making-decisions-061"
+      ]
+    },
+    {
+      "id": "w:jump-to-conclusions:phrase",
+      "level": "B2",
+      "topic": "psychology",
+      "tags": [
+        "speaking",
+        "idiom"
+      ],
+      "source": "IDIOMS FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "jump to conclusions",
+      "type": "phrase",
+      "meaning": "to decide something too quickly, without all the facts",
+      "spellings": [
+        "jump to conclusions"
+      ],
+      "synonyms": [
+        {
+          "text": "decide too soon"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-making-decisions-062",
+        "s:b2-making-decisions-063"
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "id": "c:make-a-decision",
+      "level": "B2",
+      "topic": "psychology",
+      "tags": [
+        "task2",
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "make a decision",
+      "meaning": "to decide something",
+      "gap": "make",
+      "accepted": [
+        "reach",
+        "come to",
+        "take"
+      ],
+      "wrongPartners": [
+        "do",
+        "have",
+        "go"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b2-making-decisions-024",
+        "s:b2-making-decisions-025"
+      ]
+    },
+    {
+      "id": "c:a-reason-for",
+      "level": "B2",
+      "topic": "psychology",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Linking words for IELTS.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "a reason for",
+      "meaning": "why something happens or is done",
+      "gap": "for",
+      "accepted": [],
+      "wrongPartners": [
+        "to",
+        "with",
+        "from"
+      ],
+      "pattern": "noun+prep",
+      "examples": [
+        "s:b2-making-decisions-026",
+        "s:b2-making-decisions-027"
+      ]
+    },
+    {
+      "id": "c:take-a-risk",
+      "level": "B2",
+      "topic": "psychology",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "take a risk",
+      "meaning": "to do something that may go wrong",
+      "gap": "take",
+      "accepted": [
+        "run"
+      ],
+      "wrongPartners": [
+        "make",
+        "do",
+        "play"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b2-making-decisions-038",
+        "s:b2-making-decisions-039"
+      ]
+    },
+    {
+      "id": "c:first-impression",
+      "level": "B2",
+      "topic": "psychology",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Academic collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "first impression",
+      "meaning": "what you think when you first see someone or something",
+      "gap": "first",
+      "accepted": [
+        "initial"
+      ],
+      "wrongPartners": [
+        "one",
+        "early",
+        "beginning"
+      ],
+      "pattern": "adj+noun",
+      "examples": [
+        "s:b2-making-decisions-040",
+        "s:b2-making-decisions-041"
+      ]
+    },
+    {
+      "id": "c:result-in",
+      "level": "B2",
+      "topic": "psychology",
+      "tags": [
+        "task1",
+        "task2"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "result in",
+      "meaning": "to make something happen",
+      "gap": "in",
+      "accepted": [],
+      "wrongPartners": [
+        "to",
+        "on",
+        "for"
+      ],
+      "pattern": "verb+prep",
+      "examples": [
+        "s:b2-making-decisions-052",
+        "s:b2-making-decisions-053"
+      ]
+    },
+    {
+      "id": "c:change-your-mind",
+      "level": "B2",
+      "topic": "psychology",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "change your mind",
+      "meaning": "to make a different decision",
+      "gap": "change",
+      "accepted": [],
+      "wrongPartners": [
+        "move",
+        "turn",
+        "replace"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b2-making-decisions-064",
+        "s:b2-making-decisions-065"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s:b2-making-decisions-001",
+      "text": "You should have called me yesterday.",
+      "grammar": "g:past-modals",
+      "uses": [
+        "g:past-modals"
+      ],
+      "blanks": [
+        {
+          "item": "g:past-modals",
+          "answer": "should have called",
+          "accepted": [],
+          "cue": "(should have / call)",
+          "wrong": [
+            "should had called",
+            "should have call",
+            "should called"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-002",
+      "text": "The ground is wet. It must have rained.",
+      "grammar": "g:past-modals",
+      "uses": [
+        "g:past-modals"
+      ],
+      "blanks": [
+        {
+          "item": "g:past-modals",
+          "answer": "must have rained",
+          "accepted": [],
+          "cue": "(must have / rain)",
+          "wrong": [
+            "must had rained",
+            "must have rain",
+            "must rained"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-003",
+      "text": "He is not here. He might have missed the bus.",
+      "grammar": "g:past-modals",
+      "uses": [
+        "g:past-modals"
+      ],
+      "blanks": [
+        {
+          "item": "g:past-modals",
+          "answer": "might have missed",
+          "accepted": [],
+          "cue": "(might have / miss)",
+          "wrong": [
+            "might had missed",
+            "might have miss",
+            "might missed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-004",
+      "text": "I am ill now. I should not have eaten that fish.",
+      "grammar": "g:past-modals",
+      "uses": [
+        "g:past-modals"
+      ],
+      "blanks": [
+        {
+          "item": "g:past-modals",
+          "answer": "should not have eaten",
+          "accepted": [],
+          "cue": "(should not have / eat)",
+          "wrong": [
+            "should not had eaten",
+            "should not have eat",
+            "should not eaten"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-005",
+      "text": "She must have left early, because her coat is gone.",
+      "grammar": "g:past-modals",
+      "uses": [
+        "g:past-modals"
+      ],
+      "blanks": [
+        {
+          "item": "g:past-modals",
+          "answer": "must have left",
+          "accepted": [],
+          "cue": "(must have / leave)",
+          "wrong": [
+            "must had left",
+            "must have leave",
+            "must left"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-006",
+      "text": "You could have asked me for help last week.",
+      "grammar": "g:past-modals",
+      "uses": [
+        "g:past-modals"
+      ],
+      "blanks": [
+        {
+          "item": "g:past-modals",
+          "answer": "could have asked",
+          "accepted": [],
+          "cue": "(could have / ask)",
+          "wrong": [
+            "could had asked",
+            "could have ask",
+            "could asked"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-007",
+      "text": "He cannot have finished the book in one hour.",
+      "grammar": "g:past-modals",
+      "uses": [
+        "g:past-modals"
+      ],
+      "blanks": [
+        {
+          "item": "g:past-modals",
+          "answer": "cannot have finished",
+          "accepted": [],
+          "cue": "(cannot have / finish)",
+          "wrong": [
+            "cannot had finished",
+            "cannot have finish",
+            "cannot finished"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-008",
+      "text": "They might have forgotten about the meeting.",
+      "grammar": "g:past-modals",
+      "uses": [
+        "g:past-modals"
+      ],
+      "blanks": [
+        {
+          "item": "g:past-modals",
+          "answer": "might have forgotten",
+          "accepted": [],
+          "cue": "(might have / forget)",
+          "wrong": [
+            "might had forgotten",
+            "might have forget",
+            "might forgotten"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-009",
+      "text": "We should have taken a map with us.",
+      "grammar": "g:past-modals",
+      "uses": [
+        "g:past-modals"
+      ],
+      "blanks": [
+        {
+          "item": "g:past-modals",
+          "answer": "should have taken",
+          "accepted": [],
+          "cue": "(should have / take)",
+          "wrong": [
+            "should had taken",
+            "should have take",
+            "should taken"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-010",
+      "text": "The keys are not here. I must have lost them.",
+      "grammar": "g:past-modals",
+      "uses": [
+        "g:past-modals"
+      ],
+      "blanks": [
+        {
+          "item": "g:past-modals",
+          "answer": "must have lost",
+          "accepted": [],
+          "cue": "(must have / lose)",
+          "wrong": [
+            "must had lost",
+            "must have lose",
+            "must lost"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-011",
+      "text": "You should not have told him my secret.",
+      "grammar": "g:past-modals",
+      "uses": [
+        "g:past-modals"
+      ],
+      "blanks": [
+        {
+          "item": "g:past-modals",
+          "answer": "should not have told",
+          "accepted": [],
+          "cue": "(should not have / tell)",
+          "wrong": [
+            "should not had told",
+            "should not have tell",
+            "should not told"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-012",
+      "text": "She could have won, but she fell.",
+      "grammar": "g:past-modals",
+      "uses": [
+        "g:past-modals"
+      ],
+      "blanks": [
+        {
+          "item": "g:past-modals",
+          "answer": "could have won",
+          "accepted": [],
+          "cue": "(could have / win)",
+          "wrong": [
+            "could had won",
+            "could have win",
+            "could won"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-013",
+      "text": "The dog might have eaten the cake.",
+      "grammar": "g:past-modals",
+      "uses": [
+        "g:past-modals"
+      ],
+      "blanks": [
+        {
+          "item": "g:past-modals",
+          "answer": "might have eaten",
+          "accepted": [],
+          "cue": "(might have / eat)",
+          "wrong": [
+            "might had eaten",
+            "might have eat",
+            "might eaten"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-014",
+      "text": "I should not have hesitated to call you.",
+      "grammar": "g:past-modals",
+      "uses": [
+        "g:past-modals",
+        "w:hesitate:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:hesitate:verb",
+          "answer": "hesitated",
+          "accepted": [],
+          "cue": "(wait because you are not sure)",
+          "wrong": [
+            "decided",
+            "hurried",
+            "agreed"
+          ]
+        },
+        {
+          "item": "g:past-modals",
+          "answer": "should not have hesitated",
+          "accepted": [],
+          "cue": "(should not have / hesitate)",
+          "wrong": [
+            "should not had hesitated",
+            "should not have hesitate",
+            "should not hesitated"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-015",
+      "text": "She hesitated before she opened the door.",
+      "uses": [
+        "w:hesitate:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:hesitate:verb",
+          "answer": "hesitated",
+          "accepted": [],
+          "cue": "(wait because you are not sure)",
+          "wrong": [
+            "decided",
+            "hurried",
+            "agreed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-016",
+      "text": "He must have regretted his choice.",
+      "grammar": "g:past-modals",
+      "uses": [
+        "g:past-modals",
+        "w:choice:noun",
+        "w:regret:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:regret:verb",
+          "answer": "regretted",
+          "accepted": [],
+          "cue": "(feel sorry about)",
+          "wrong": [
+            "enjoyed",
+            "repeated",
+            "celebrated"
+          ]
+        },
+        {
+          "item": "g:past-modals",
+          "answer": "must have regretted",
+          "accepted": [],
+          "cue": "(must have / regret)",
+          "wrong": [
+            "must had regretted",
+            "must have regret",
+            "must regretted"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-017",
+      "text": "I regret selling my old car.",
+      "uses": [
+        "w:regret:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:regret:verb",
+          "answer": "regret",
+          "accepted": [],
+          "cue": "(feel sorry about)",
+          "wrong": [
+            "enjoy",
+            "repeat",
+            "celebrate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-018",
+      "text": "You should have thought about the consequences.",
+      "grammar": "g:past-modals",
+      "uses": [
+        "g:past-modals",
+        "w:consequence:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:consequence:noun",
+          "answer": "consequences",
+          "accepted": [],
+          "cue": "(a result of an action)",
+          "wrong": [
+            "reasons",
+            "plans",
+            "purposes"
+          ]
+        },
+        {
+          "item": "g:past-modals",
+          "answer": "should have thought",
+          "accepted": [],
+          "cue": "(should have / think)",
+          "wrong": [
+            "should had thought",
+            "should have think",
+            "should thought"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-019",
+      "text": "One consequence of the storm was a lack of power.",
+      "uses": [
+        "w:storm:noun",
+        "w:consequence:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:consequence:noun",
+          "answer": "consequence",
+          "accepted": [],
+          "cue": "(a result of an action)",
+          "wrong": [
+            "reason",
+            "plan",
+            "purpose"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-020",
+      "text": "She must have followed her instinct.",
+      "grammar": "g:past-modals",
+      "uses": [
+        "g:past-modals",
+        "w:instinct:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:instinct:noun",
+          "answer": "instinct",
+          "accepted": [],
+          "cue": "(a natural feeling, without thinking)",
+          "wrong": [
+            "lesson",
+            "plan",
+            "rule"
+          ]
+        },
+        {
+          "item": "g:past-modals",
+          "answer": "must have followed",
+          "accepted": [],
+          "cue": "(must have / follow)",
+          "wrong": [
+            "must had followed",
+            "must have follow",
+            "must followed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-021",
+      "text": "My first instinct was to run.",
+      "uses": [
+        "w:instinct:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:instinct:noun",
+          "answer": "instinct",
+          "accepted": [],
+          "cue": "(a natural feeling, without thinking)",
+          "wrong": [
+            "lesson",
+            "plan",
+            "rule"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-022",
+      "text": "There must have been a logical reason.",
+      "grammar": "g:past-modals",
+      "uses": [
+        "g:past-modals",
+        "w:logical:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:logical:adjective",
+          "answer": "logical",
+          "accepted": [],
+          "cue": "(based on clear thinking)",
+          "wrong": [
+            "emotional",
+            "strange",
+            "careless"
+          ]
+        },
+        {
+          "item": "g:past-modals",
+          "answer": "must have been",
+          "accepted": [],
+          "cue": "(must have / be)",
+          "wrong": [
+            "must had been",
+            "must have be",
+            "must been"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-023",
+      "text": "The logical choice is to wait.",
+      "uses": [
+        "w:choice:noun",
+        "w:logical:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:logical:adjective",
+          "answer": "logical",
+          "accepted": [],
+          "cue": "(based on clear thinking)",
+          "wrong": [
+            "emotional",
+            "strange",
+            "careless"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-024",
+      "text": "We must make a decision by Friday.",
+      "uses": [
+        "c:make-a-decision"
+      ],
+      "blanks": [
+        {
+          "item": "c:make-a-decision",
+          "answer": "make",
+          "accepted": [
+            "reach",
+            "come to",
+            "take"
+          ],
+          "cue": "(arrive at)",
+          "wrong": [
+            "do",
+            "have",
+            "go"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-025",
+      "text": "You should have made a decision sooner.",
+      "grammar": "g:past-modals",
+      "uses": [
+        "g:past-modals",
+        "c:make-a-decision"
+      ],
+      "blanks": [
+        {
+          "item": "c:make-a-decision",
+          "answer": "made",
+          "accepted": [
+            "reached",
+            "come to",
+            "taken"
+          ],
+          "cue": "(arrive at)",
+          "wrong": [
+            "done",
+            "had",
+            "gone"
+          ]
+        },
+        {
+          "item": "g:past-modals",
+          "answer": "should have made",
+          "accepted": [],
+          "cue": "(should have / make)",
+          "wrong": [
+            "should had made",
+            "should have make",
+            "should made"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-026",
+      "text": "There is a good reason for her anger.",
+      "uses": [
+        "c:a-reason-for"
+      ],
+      "blanks": [
+        {
+          "item": "c:a-reason-for",
+          "answer": "for",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "to",
+            "with",
+            "from"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-027",
+      "text": "There must have been a reason for the delay.",
+      "grammar": "g:past-modals",
+      "uses": [
+        "g:past-modals",
+        "w:delay:noun",
+        "c:a-reason-for"
+      ],
+      "blanks": [
+        {
+          "item": "c:a-reason-for",
+          "answer": "for",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "to",
+            "with",
+            "from"
+          ]
+        },
+        {
+          "item": "g:past-modals",
+          "answer": "must have been",
+          "accepted": [],
+          "cue": "(must have / be)",
+          "wrong": [
+            "must had been",
+            "must have be",
+            "must been"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-028",
+      "text": "I should not have assumed that he was rich.",
+      "grammar": "g:past-modals",
+      "uses": [
+        "g:past-modals",
+        "w:assume:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:assume:verb",
+          "answer": "assumed",
+          "accepted": [],
+          "cue": "(think it is true without checking)",
+          "wrong": [
+            "proved",
+            "checked",
+            "denied"
+          ]
+        },
+        {
+          "item": "g:past-modals",
+          "answer": "should not have assumed",
+          "accepted": [],
+          "cue": "(should not have / assume)",
+          "wrong": [
+            "should not had assumed",
+            "should not have assume",
+            "should not assumed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-029",
+      "text": "Do not assume that everyone speaks English.",
+      "uses": [
+        "w:assume:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:assume:verb",
+          "answer": "assume",
+          "accepted": [],
+          "cue": "(think it is true without checking)",
+          "wrong": [
+            "prove",
+            "check",
+            "deny"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-030",
+      "text": "He must have bought the boat on impulse.",
+      "grammar": "g:past-modals",
+      "uses": [
+        "g:past-modals",
+        "w:impulse:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:impulse:noun",
+          "answer": "impulse",
+          "accepted": [],
+          "cue": "(a sudden wish to do something)",
+          "wrong": [
+            "habit",
+            "duty",
+            "promise"
+          ]
+        },
+        {
+          "item": "g:past-modals",
+          "answer": "must have bought",
+          "accepted": [],
+          "cue": "(must have / buy)",
+          "wrong": [
+            "must had bought",
+            "must have buy",
+            "must bought"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-031",
+      "text": "She felt a sudden impulse to laugh.",
+      "uses": [
+        "w:impulse:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:impulse:noun",
+          "answer": "impulse",
+          "accepted": [],
+          "cue": "(a sudden wish to do something)",
+          "wrong": [
+            "habit",
+            "duty",
+            "promise"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-032",
+      "text": "She might have been reluctant to tell you.",
+      "grammar": "g:past-modals",
+      "uses": [
+        "g:past-modals",
+        "w:reluctant:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:reluctant:adjective",
+          "answer": "reluctant",
+          "accepted": [],
+          "cue": "(not really wanting to)",
+          "wrong": [
+            "eager",
+            "happy",
+            "able"
+          ]
+        },
+        {
+          "item": "g:past-modals",
+          "answer": "might have been",
+          "accepted": [],
+          "cue": "(might have / be)",
+          "wrong": [
+            "might had been",
+            "might have be",
+            "might been"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-033",
+      "text": "He was reluctant to leave his old house.",
+      "uses": [
+        "w:reluctant:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:reluctant:adjective",
+          "answer": "reluctant",
+          "accepted": [],
+          "cue": "(not really wanting to)",
+          "wrong": [
+            "eager",
+            "happy",
+            "able"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-034",
+      "text": "He must have broken the window deliberately.",
+      "grammar": "g:past-modals",
+      "uses": [
+        "g:past-modals",
+        "w:deliberately:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:deliberately:adverb",
+          "answer": "deliberately",
+          "accepted": [],
+          "cue": "(on purpose)",
+          "wrong": [
+            "accidentally",
+            "luckily",
+            "quickly"
+          ]
+        },
+        {
+          "item": "g:past-modals",
+          "answer": "must have broken",
+          "accepted": [],
+          "cue": "(must have / break)",
+          "wrong": [
+            "must had broken",
+            "must have break",
+            "must broken"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-035",
+      "text": "She deliberately left the door open.",
+      "uses": [
+        "w:deliberately:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:deliberately:adverb",
+          "answer": "deliberately",
+          "accepted": [],
+          "cue": "(on purpose)",
+          "wrong": [
+            "accidentally",
+            "luckily",
+            "quickly"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-036",
+      "text": "It must have been a real dilemma for her.",
+      "grammar": "g:past-modals",
+      "uses": [
+        "g:past-modals",
+        "w:dilemma:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:dilemma:noun",
+          "answer": "dilemma",
+          "accepted": [],
+          "cue": "(a difficult choice)",
+          "wrong": [
+            "solution",
+            "mistake",
+            "promise"
+          ]
+        },
+        {
+          "item": "g:past-modals",
+          "answer": "must have been",
+          "accepted": [],
+          "cue": "(must have / be)",
+          "wrong": [
+            "must had been",
+            "must have be",
+            "must been"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-037",
+      "text": "I have a dilemma: should I stay or go?",
+      "uses": [
+        "w:dilemma:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:dilemma:noun",
+          "answer": "dilemma",
+          "accepted": [],
+          "cue": "(a difficult choice)",
+          "wrong": [
+            "solution",
+            "mistake",
+            "promise"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-038",
+      "text": "Sometimes you have to take a risk.",
+      "uses": [
+        "c:take-a-risk"
+      ],
+      "blanks": [
+        {
+          "item": "c:take-a-risk",
+          "answer": "take",
+          "accepted": [
+            "run"
+          ],
+          "cue": "(do something with a possible danger)",
+          "wrong": [
+            "make",
+            "do",
+            "play"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-039",
+      "text": "You should not have taken a risk with your health.",
+      "grammar": "g:past-modals",
+      "uses": [
+        "g:past-modals",
+        "c:take-a-risk"
+      ],
+      "blanks": [
+        {
+          "item": "c:take-a-risk",
+          "answer": "taken",
+          "accepted": [
+            "run"
+          ],
+          "cue": "(do something with a possible danger)",
+          "wrong": [
+            "made",
+            "done",
+            "played"
+          ]
+        },
+        {
+          "item": "g:past-modals",
+          "answer": "should not have taken",
+          "accepted": [],
+          "cue": "(should not have / take)",
+          "wrong": [
+            "should not had taken",
+            "should not have take",
+            "should not taken"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-040",
+      "text": "A smile makes a good first impression.",
+      "uses": [
+        "c:first-impression"
+      ],
+      "blanks": [
+        {
+          "item": "c:first-impression",
+          "answer": "first",
+          "accepted": [
+            "initial"
+          ],
+          "cue": "(the opposite of last)",
+          "wrong": [
+            "one",
+            "early",
+            "beginning"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-041",
+      "text": "He cannot have made a good first impression, because she never called.",
+      "grammar": "g:past-modals",
+      "uses": [
+        "g:past-modals",
+        "c:first-impression"
+      ],
+      "blanks": [
+        {
+          "item": "c:first-impression",
+          "answer": "first",
+          "accepted": [
+            "initial"
+          ],
+          "cue": "(the opposite of last)",
+          "wrong": [
+            "one",
+            "early",
+            "beginning"
+          ]
+        },
+        {
+          "item": "g:past-modals",
+          "answer": "cannot have made",
+          "accepted": [],
+          "cue": "(cannot have / make)",
+          "wrong": [
+            "cannot had made",
+            "cannot have make",
+            "cannot made"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-042",
+      "text": "His anxiety might have caused the mistake.",
+      "grammar": "g:past-modals",
+      "uses": [
+        "g:past-modals",
+        "w:anxiety:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:anxiety:noun",
+          "answer": "anxiety",
+          "accepted": [],
+          "cue": "(a strong feeling of worry)",
+          "wrong": [
+            "joy",
+            "boredom",
+            "courage"
+          ]
+        },
+        {
+          "item": "g:past-modals",
+          "answer": "might have caused",
+          "accepted": [],
+          "cue": "(might have / cause)",
+          "wrong": [
+            "might had caused",
+            "might have cause",
+            "might caused"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-043",
+      "text": "Exams can cause anxiety.",
+      "uses": [
+        "w:anxiety:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:anxiety:noun",
+          "answer": "anxiety",
+          "accepted": [],
+          "cue": "(a strong feeling of worry)",
+          "wrong": [
+            "joy",
+            "boredom",
+            "courage"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-044",
+      "text": "It might have been an irrational choice, but I was happy.",
+      "grammar": "g:past-modals",
+      "uses": [
+        "g:past-modals",
+        "w:choice:noun",
+        "w:irrational:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:irrational:adjective",
+          "answer": "irrational",
+          "accepted": [],
+          "cue": "(not based on clear thinking)",
+          "wrong": [
+            "sensible",
+            "careful",
+            "practical"
+          ]
+        },
+        {
+          "item": "g:past-modals",
+          "answer": "might have been",
+          "accepted": [],
+          "cue": "(might have / be)",
+          "wrong": [
+            "might had been",
+            "might have be",
+            "might been"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-045",
+      "text": "He has an irrational fear of birds.",
+      "uses": [
+        "w:irrational:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:irrational:adjective",
+          "answer": "irrational",
+          "accepted": [],
+          "cue": "(not based on clear thinking)",
+          "wrong": [
+            "sensible",
+            "careful",
+            "practical"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-046",
+      "text": "The judge’s bias must have affected the result.",
+      "grammar": "g:past-modals",
+      "uses": [
+        "g:past-modals",
+        "w:bias:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:bias:noun",
+          "answer": "bias",
+          "accepted": [],
+          "cue": "(an unfair opinion)",
+          "wrong": [
+            "fact",
+            "respect",
+            "evidence"
+          ]
+        },
+        {
+          "item": "g:past-modals",
+          "answer": "must have affected",
+          "accepted": [],
+          "cue": "(must have / affect)",
+          "wrong": [
+            "must had affected",
+            "must have affect",
+            "must affected"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-047",
+      "text": "The report shows a clear bias against women.",
+      "uses": [
+        "w:bias:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:bias:noun",
+          "answer": "bias",
+          "accepted": [],
+          "cue": "(an unfair opinion)",
+          "wrong": [
+            "fact",
+            "respect",
+            "evidence"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-048",
+      "text": "They must have perceived the change as a danger.",
+      "grammar": "g:past-modals",
+      "uses": [
+        "g:past-modals",
+        "w:perceive:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:perceive:verb",
+          "answer": "perceived",
+          "accepted": [],
+          "cue": "(see or understand)",
+          "wrong": [
+            "ignored",
+            "hidden",
+            "forgotten"
+          ]
+        },
+        {
+          "item": "g:past-modals",
+          "answer": "must have perceived",
+          "accepted": [],
+          "cue": "(must have / perceive)",
+          "wrong": [
+            "must had perceived",
+            "must have perceive",
+            "must perceived"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-049",
+      "text": "Many people perceive him as cold.",
+      "uses": [
+        "w:perceive:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:perceive:verb",
+          "answer": "perceive",
+          "accepted": [],
+          "cue": "(see or understand)",
+          "wrong": [
+            "ignore",
+            "hide",
+            "forget"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-050",
+      "text": "You should have been more cautious on the ice.",
+      "grammar": "g:past-modals",
+      "uses": [
+        "g:past-modals",
+        "w:cautious:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:cautious:adjective",
+          "answer": "cautious",
+          "accepted": [],
+          "cue": "(careful to avoid danger)",
+          "wrong": [
+            "brave",
+            "careless",
+            "quick"
+          ]
+        },
+        {
+          "item": "g:past-modals",
+          "answer": "should have been",
+          "accepted": [],
+          "cue": "(should have / be)",
+          "wrong": [
+            "should had been",
+            "should have be",
+            "should been"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-051",
+      "text": "She is a very cautious driver.",
+      "uses": [
+        "w:cautious:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:cautious:adjective",
+          "answer": "cautious",
+          "accepted": [],
+          "cue": "(careful to avoid danger)",
+          "wrong": [
+            "brave",
+            "careless",
+            "quick"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-052",
+      "text": "The mistake resulted in a big fine.",
+      "uses": [
+        "w:fine:noun",
+        "c:result-in"
+      ],
+      "blanks": [
+        {
+          "item": "c:result-in",
+          "answer": "in",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "to",
+            "on",
+            "for"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-053",
+      "text": "His plan could have resulted in a disaster.",
+      "grammar": "g:past-modals",
+      "uses": [
+        "g:past-modals",
+        "w:disaster:noun",
+        "c:result-in"
+      ],
+      "blanks": [
+        {
+          "item": "c:result-in",
+          "answer": "in",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "to",
+            "on",
+            "for"
+          ]
+        },
+        {
+          "item": "g:past-modals",
+          "answer": "could have resulted",
+          "accepted": [],
+          "cue": "(could have / result)",
+          "wrong": [
+            "could had resulted",
+            "could have result",
+            "could resulted"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-054",
+      "text": "Her judgement might have been wrong.",
+      "grammar": "g:past-modals",
+      "uses": [
+        "g:past-modals",
+        "w:judgement:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:judgement:noun",
+          "answer": "judgement",
+          "accepted": [],
+          "cue": "(the ability to decide well)",
+          "wrong": [
+            "memory",
+            "strength",
+            "luck"
+          ]
+        },
+        {
+          "item": "g:past-modals",
+          "answer": "might have been",
+          "accepted": [],
+          "cue": "(might have / be)",
+          "wrong": [
+            "might had been",
+            "might have be",
+            "might been"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-055",
+      "text": "I trust your judgement.",
+      "uses": [
+        "w:trust:verb",
+        "w:judgement:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:judgement:noun",
+          "answer": "judgement",
+          "accepted": [],
+          "cue": "(the ability to decide well)",
+          "wrong": [
+            "memory",
+            "strength",
+            "luck"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-056",
+      "text": "He must have had a motive for the lie.",
+      "grammar": "g:past-modals",
+      "uses": [
+        "g:past-modals",
+        "w:motive:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:motive:noun",
+          "answer": "motive",
+          "accepted": [],
+          "cue": "(a reason for doing something)",
+          "wrong": [
+            "result",
+            "victim",
+            "method"
+          ]
+        },
+        {
+          "item": "g:past-modals",
+          "answer": "must have had",
+          "accepted": [],
+          "cue": "(must have / have)",
+          "wrong": [
+            "must had had",
+            "must have have",
+            "must had"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-057",
+      "text": "The police do not know the motive.",
+      "uses": [
+        "w:motive:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:motive:noun",
+          "answer": "motive",
+          "accepted": [],
+          "cue": "(a reason for doing something)",
+          "wrong": [
+            "result",
+            "victim",
+            "method"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-058",
+      "text": "She might have had some doubts about the plan.",
+      "grammar": "g:past-modals",
+      "uses": [
+        "g:past-modals",
+        "w:doubt:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:doubt:noun",
+          "answer": "doubts",
+          "accepted": [],
+          "cue": "(a feeling of not being sure)",
+          "wrong": [
+            "proofs",
+            "beliefs",
+            "hopes"
+          ]
+        },
+        {
+          "item": "g:past-modals",
+          "answer": "might have had",
+          "accepted": [],
+          "cue": "(might have / have)",
+          "wrong": [
+            "might had had",
+            "might have have",
+            "might had"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-059",
+      "text": "There is no doubt that he is right.",
+      "uses": [
+        "w:doubt:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:doubt:noun",
+          "answer": "doubt",
+          "accepted": [],
+          "cue": "(a feeling of not being sure)",
+          "wrong": [
+            "proof",
+            "belief",
+            "hope"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-060",
+      "text": "He must have felt uncertain about his future.",
+      "grammar": "g:past-modals",
+      "uses": [
+        "g:past-modals",
+        "w:uncertain:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:uncertain:adjective",
+          "answer": "uncertain",
+          "accepted": [],
+          "cue": "(not sure)",
+          "wrong": [
+            "positive",
+            "ready",
+            "clear"
+          ]
+        },
+        {
+          "item": "g:past-modals",
+          "answer": "must have felt",
+          "accepted": [],
+          "cue": "(must have / feel)",
+          "wrong": [
+            "must had felt",
+            "must have feel",
+            "must felt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-061",
+      "text": "I am uncertain about which one to buy.",
+      "uses": [
+        "w:uncertain:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:uncertain:adjective",
+          "answer": "uncertain",
+          "accepted": [],
+          "cue": "(not sure)",
+          "wrong": [
+            "positive",
+            "ready",
+            "clear"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-062",
+      "text": "We should not have jumped to conclusions.",
+      "grammar": "g:past-modals",
+      "uses": [
+        "g:past-modals",
+        "w:jump-to-conclusions:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:jump-to-conclusions:phrase",
+          "answer": "jumped to conclusions",
+          "accepted": [],
+          "cue": "(decide before you know the facts)",
+          "wrong": [
+            "kept an open mind",
+            "taken your time",
+            "changed the subject"
+          ]
+        },
+        {
+          "item": "g:past-modals",
+          "answer": "should not have jumped to conclusions",
+          "accepted": [],
+          "cue": "(should not have / jump to conclusions)",
+          "wrong": [
+            "should not had jumped to conclusions",
+            "should not have jump to conclusions",
+            "should not jumped to conclusions"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-063",
+      "text": "Do not jump to conclusions before you hear her story.",
+      "uses": [
+        "w:jump-to-conclusions:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:jump-to-conclusions:phrase",
+          "answer": "jump to conclusions",
+          "accepted": [],
+          "cue": "(decide before you know the facts)",
+          "wrong": [
+            "keep an open mind",
+            "take your time",
+            "change the subject"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-064",
+      "text": "I changed my mind and stayed at home.",
+      "uses": [
+        "c:change-your-mind"
+      ],
+      "blanks": [
+        {
+          "item": "c:change-your-mind",
+          "answer": "changed",
+          "accepted": [],
+          "cue": "(make different)",
+          "wrong": [
+            "moved",
+            "turned",
+            "replaced"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-making-decisions-065",
+      "text": "She must have changed her mind about the job.",
+      "grammar": "g:past-modals",
+      "uses": [
+        "g:past-modals",
+        "c:change-your-mind"
+      ],
+      "blanks": [
+        {
+          "item": "c:change-your-mind",
+          "answer": "changed",
+          "accepted": [],
+          "cue": "(make different)",
+          "wrong": [
+            "moved",
+            "turned",
+            "replaced"
+          ]
+        },
+        {
+          "item": "g:past-modals",
+          "answer": "must have changed",
+          "accepted": [],
+          "cue": "(must have / change)",
+          "wrong": [
+            "must had changed",
+            "must have change",
+            "must changed"
+          ]
+        }
+      ]
+    }
+  ]
+}

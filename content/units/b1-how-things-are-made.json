@@ -1,0 +1,2901 @@
+{
+  "unit": {
+    "id": "b1-how-things-are-made",
+    "title": "How things are made",
+    "level": "B1",
+    "order": 6,
+    "topic": "industry",
+    "grammar": "g:present-and-past-passive",
+    "lessons": [
+      {
+        "id": "b1-how-things-are-made-l1",
+        "newItems": [
+          "g:present-and-past-passive"
+        ],
+        "sentences": [
+          "s:b1-how-things-are-made-001",
+          "s:b1-how-things-are-made-002",
+          "s:b1-how-things-are-made-003",
+          "s:b1-how-things-are-made-004",
+          "s:b1-how-things-are-made-005",
+          "s:b1-how-things-are-made-006",
+          "s:b1-how-things-are-made-007",
+          "s:b1-how-things-are-made-008",
+          "s:b1-how-things-are-made-009",
+          "s:b1-how-things-are-made-010",
+          "s:b1-how-things-are-made-011",
+          "s:b1-how-things-are-made-012",
+          "s:b1-how-things-are-made-013"
+        ]
+      },
+      {
+        "id": "b1-how-things-are-made-l2",
+        "newItems": [
+          "w:process:noun",
+          "w:material:noun",
+          "w:collect:verb",
+          "w:equipment:noun",
+          "w:firstly:adverb",
+          "c:natural-resources",
+          "c:turn-into"
+        ],
+        "sentences": [
+          "s:b1-how-things-are-made-014",
+          "s:b1-how-things-are-made-015",
+          "s:b1-how-things-are-made-016",
+          "s:b1-how-things-are-made-017",
+          "s:b1-how-things-are-made-018",
+          "s:b1-how-things-are-made-019",
+          "s:b1-how-things-are-made-020",
+          "s:b1-how-things-are-made-021",
+          "s:b1-how-things-are-made-022",
+          "s:b1-how-things-are-made-023",
+          "s:b1-how-things-are-made-024",
+          "s:b1-how-things-are-made-025",
+          "s:b1-how-things-are-made-026",
+          "s:b1-how-things-are-made-027"
+        ]
+      },
+      {
+        "id": "b1-how-things-are-made-l3",
+        "newItems": [
+          "w:produce:verb",
+          "w:store:verb",
+          "w:stage:noun",
+          "w:transport:verb",
+          "w:finally:adverb",
+          "c:take-place",
+          "c:carefully-check"
+        ],
+        "sentences": [
+          "s:b1-how-things-are-made-028",
+          "s:b1-how-things-are-made-029",
+          "s:b1-how-things-are-made-030",
+          "s:b1-how-things-are-made-031",
+          "s:b1-how-things-are-made-032",
+          "s:b1-how-things-are-made-033",
+          "s:b1-how-things-are-made-034",
+          "s:b1-how-things-are-made-035",
+          "s:b1-how-things-are-made-036",
+          "s:b1-how-things-are-made-037",
+          "s:b1-how-things-are-made-038",
+          "s:b1-how-things-are-made-039",
+          "s:b1-how-things-are-made-040",
+          "s:b1-how-things-are-made-041"
+        ]
+      },
+      {
+        "id": "b1-how-things-are-made-l4",
+        "newItems": [
+          "w:remove:verb",
+          "w:recycle:verb",
+          "w:contain:verb",
+          "w:require:verb",
+          "w:quality:noun",
+          "c:raw-materials",
+          "c:carry-out"
+        ],
+        "sentences": [
+          "s:b1-how-things-are-made-042",
+          "s:b1-how-things-are-made-043",
+          "s:b1-how-things-are-made-044",
+          "s:b1-how-things-are-made-045",
+          "s:b1-how-things-are-made-046",
+          "s:b1-how-things-are-made-047",
+          "s:b1-how-things-are-made-048",
+          "s:b1-how-things-are-made-049",
+          "s:b1-how-things-are-made-050",
+          "s:b1-how-things-are-made-051",
+          "s:b1-how-things-are-made-052",
+          "s:b1-how-things-are-made-053",
+          "s:b1-how-things-are-made-054",
+          "s:b1-how-things-are-made-055"
+        ]
+      },
+      {
+        "id": "b1-how-things-are-made-l5",
+        "newItems": [
+          "w:design:verb",
+          "w:replace:verb",
+          "w:worldwide:adverb",
+          "w:industry:noun",
+          "w:from-scratch:phrase",
+          "c:entirely-new"
+        ],
+        "sentences": [
+          "s:b1-how-things-are-made-056",
+          "s:b1-how-things-are-made-057",
+          "s:b1-how-things-are-made-058",
+          "s:b1-how-things-are-made-059",
+          "s:b1-how-things-are-made-060",
+          "s:b1-how-things-are-made-061",
+          "s:b1-how-things-are-made-062",
+          "s:b1-how-things-are-made-063",
+          "s:b1-how-things-are-made-064",
+          "s:b1-how-things-are-made-065",
+          "s:b1-how-things-are-made-066",
+          "s:b1-how-things-are-made-067"
+        ]
+      },
+      {
+        "id": "b1-how-things-are-made-l6",
+        "newItems": [],
+        "sentences": [
+          "s:b1-how-things-are-made-014",
+          "s:b1-how-things-are-made-018",
+          "s:b1-how-things-are-made-025",
+          "s:b1-how-things-are-made-030",
+          "s:b1-how-things-are-made-036",
+          "s:b1-how-things-are-made-042",
+          "s:b1-how-things-are-made-048",
+          "s:b1-how-things-are-made-055",
+          "s:b1-how-things-are-made-060",
+          "s:b1-dream-journeys-067",
+          "s:b1-staying-healthy-026",
+          "s:b1-changing-cities-041"
+        ]
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g:present-and-past-passive",
+      "level": "B1",
+      "topic": "industry",
+      "tags": [
+        "task1",
+        "task2",
+        "speaking"
+      ],
+      "source": "Grammar list in the PRD; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "grammar",
+      "title": "Present and past passive",
+      "rule": "Use it when what happens is more important than who does it.",
+      "form": "am/is/are + V3; was/were + V3",
+      "area": "passive",
+      "mistake": {
+        "wrong": "This phone made in China.",
+        "right": "This phone is made in China.",
+        "why": "The passive always needs a form of “be” before V3."
+      },
+      "examples": [
+        "s:b1-how-things-are-made-001",
+        "s:b1-how-things-are-made-002",
+        "s:b1-how-things-are-made-003"
+      ],
+      "practice": [
+        "s:b1-how-things-are-made-004",
+        "s:b1-how-things-are-made-005",
+        "s:b1-how-things-are-made-006",
+        "s:b1-how-things-are-made-007",
+        "s:b1-how-things-are-made-008",
+        "s:b1-how-things-are-made-009",
+        "s:b1-how-things-are-made-010",
+        "s:b1-how-things-are-made-011",
+        "s:b1-how-things-are-made-012",
+        "s:b1-how-things-are-made-013",
+        "s:b1-how-things-are-made-014",
+        "s:b1-how-things-are-made-016",
+        "s:b1-how-things-are-made-018",
+        "s:b1-how-things-are-made-020",
+        "s:b1-how-things-are-made-022",
+        "s:b1-how-things-are-made-025",
+        "s:b1-how-things-are-made-027",
+        "s:b1-how-things-are-made-028",
+        "s:b1-how-things-are-made-030",
+        "s:b1-how-things-are-made-032",
+        "s:b1-how-things-are-made-034",
+        "s:b1-how-things-are-made-036",
+        "s:b1-how-things-are-made-039",
+        "s:b1-how-things-are-made-041",
+        "s:b1-how-things-are-made-042",
+        "s:b1-how-things-are-made-044",
+        "s:b1-how-things-are-made-046",
+        "s:b1-how-things-are-made-048",
+        "s:b1-how-things-are-made-050",
+        "s:b1-how-things-are-made-053",
+        "s:b1-how-things-are-made-055",
+        "s:b1-how-things-are-made-056",
+        "s:b1-how-things-are-made-058",
+        "s:b1-how-things-are-made-060",
+        "s:b1-how-things-are-made-062",
+        "s:b1-how-things-are-made-064",
+        "s:b1-how-things-are-made-067"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "id": "w:process:noun",
+      "level": "B1",
+      "topic": "industry",
+      "tags": [
+        "task1",
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "process",
+      "type": "noun",
+      "meaning": "a number of steps that happen in order to make or do something",
+      "spellings": [
+        "process"
+      ],
+      "synonyms": [
+        {
+          "text": "procedure"
+        },
+        {
+          "text": "series of steps"
+        }
+      ],
+      "family": [
+        "process (verb)"
+      ],
+      "examples": [
+        "s:b1-how-things-are-made-014",
+        "s:b1-how-things-are-made-015"
+      ]
+    },
+    {
+      "id": "w:material:noun",
+      "level": "B1",
+      "topic": "industry",
+      "tags": [
+        "task1",
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "material",
+      "type": "noun",
+      "meaning": "what something is made from, such as wood, metal or plastic",
+      "spellings": [
+        "material"
+      ],
+      "synonyms": [
+        {
+          "text": "substance"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-how-things-are-made-016",
+        "s:b1-how-things-are-made-017"
+      ]
+    },
+    {
+      "id": "w:collect:verb",
+      "level": "B1",
+      "topic": "industry",
+      "tags": [
+        "task1",
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "collect",
+      "type": "verb",
+      "meaning": "to bring things together from different places",
+      "verb": {
+        "v1": "collect",
+        "v2": [
+          "collected"
+        ],
+        "v3": [
+          "collected"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "collect"
+      ],
+      "synonyms": [
+        {
+          "text": "gather"
+        }
+      ],
+      "family": [
+        "collection",
+        "collector"
+      ],
+      "examples": [
+        "s:b1-how-things-are-made-018",
+        "s:b1-how-things-are-made-019"
+      ]
+    },
+    {
+      "id": "w:equipment:noun",
+      "level": "B1",
+      "topic": "industry",
+      "tags": [
+        "task1",
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "equipment",
+      "type": "noun",
+      "meaning": "the things you need to do a job or activity",
+      "spellings": [
+        "equipment"
+      ],
+      "synonyms": [
+        {
+          "text": "tools"
+        },
+        {
+          "text": "gear",
+          "note": "less formal"
+        }
+      ],
+      "family": [
+        "equip",
+        "equipped"
+      ],
+      "examples": [
+        "s:b1-how-things-are-made-020",
+        "s:b1-how-things-are-made-021"
+      ]
+    },
+    {
+      "id": "w:firstly:adverb",
+      "level": "B1",
+      "topic": "industry",
+      "tags": [
+        "task1",
+        "linking"
+      ],
+      "source": "Linking words for IELTS.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "firstly",
+      "type": "adverb",
+      "meaning": "used before the first thing in a list",
+      "spellings": [
+        "firstly"
+      ],
+      "synonyms": [
+        {
+          "text": "first"
+        },
+        {
+          "text": "to begin with"
+        }
+      ],
+      "family": [
+        "first"
+      ],
+      "examples": [
+        "s:b1-how-things-are-made-022",
+        "s:b1-how-things-are-made-023"
+      ]
+    },
+    {
+      "id": "w:produce:verb",
+      "level": "B1",
+      "topic": "industry",
+      "tags": [
+        "task1",
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "produce",
+      "type": "verb",
+      "meaning": "to make or grow something, often in large amounts",
+      "verb": {
+        "v1": "produce",
+        "v2": [
+          "produced"
+        ],
+        "v3": [
+          "produced"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "produce"
+      ],
+      "synonyms": [
+        {
+          "text": "make"
+        },
+        {
+          "text": "manufacture",
+          "note": "in a factory"
+        }
+      ],
+      "family": [
+        "product",
+        "production",
+        "producer"
+      ],
+      "examples": [
+        "s:b1-how-things-are-made-028",
+        "s:b1-how-things-are-made-029"
+      ]
+    },
+    {
+      "id": "w:store:verb",
+      "level": "B1",
+      "topic": "industry",
+      "tags": [
+        "task1",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "store",
+      "type": "verb",
+      "meaning": "to keep something in a place until you need it",
+      "verb": {
+        "v1": "store",
+        "v2": [
+          "stored"
+        ],
+        "v3": [
+          "stored"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "store"
+      ],
+      "synonyms": [
+        {
+          "text": "keep"
+        },
+        {
+          "text": "put away"
+        }
+      ],
+      "family": [
+        "storage"
+      ],
+      "examples": [
+        "s:b1-how-things-are-made-030",
+        "s:b1-how-things-are-made-031"
+      ]
+    },
+    {
+      "id": "w:stage:noun",
+      "level": "B1",
+      "topic": "industry",
+      "tags": [
+        "task1",
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "stage",
+      "type": "noun",
+      "meaning": "one part of a process",
+      "spellings": [
+        "stage"
+      ],
+      "synonyms": [
+        {
+          "text": "step"
+        },
+        {
+          "text": "phase"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-how-things-are-made-032",
+        "s:b1-how-things-are-made-033"
+      ]
+    },
+    {
+      "id": "w:transport:verb",
+      "level": "B1",
+      "topic": "industry",
+      "tags": [
+        "task1",
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "transport",
+      "type": "verb",
+      "meaning": "to move people or things from one place to another",
+      "verb": {
+        "v1": "transport",
+        "v2": [
+          "transported"
+        ],
+        "v3": [
+          "transported"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "transport"
+      ],
+      "synonyms": [
+        {
+          "text": "carry"
+        },
+        {
+          "text": "move"
+        }
+      ],
+      "family": [
+        "transport (noun)",
+        "transportation"
+      ],
+      "examples": [
+        "s:b1-how-things-are-made-034",
+        "s:b1-how-things-are-made-035"
+      ]
+    },
+    {
+      "id": "w:finally:adverb",
+      "level": "B1",
+      "topic": "industry",
+      "tags": [
+        "task1",
+        "linking"
+      ],
+      "source": "Collocation.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "finally",
+      "type": "adverb",
+      "meaning": "used before the last thing in a list",
+      "spellings": [
+        "finally"
+      ],
+      "synonyms": [
+        {
+          "text": "lastly"
+        },
+        {
+          "text": "in the end"
+        }
+      ],
+      "family": [
+        "final"
+      ],
+      "examples": [
+        "s:b1-how-things-are-made-036",
+        "s:b1-how-things-are-made-037"
+      ]
+    },
+    {
+      "id": "w:remove:verb",
+      "level": "B1",
+      "topic": "industry",
+      "tags": [
+        "task1",
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "remove",
+      "type": "verb",
+      "meaning": "to take something away",
+      "verb": {
+        "v1": "remove",
+        "v2": [
+          "removed"
+        ],
+        "v3": [
+          "removed"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "remove"
+      ],
+      "synonyms": [
+        {
+          "text": "take away"
+        },
+        {
+          "text": "take out"
+        }
+      ],
+      "family": [
+        "removal"
+      ],
+      "examples": [
+        "s:b1-how-things-are-made-042",
+        "s:b1-how-things-are-made-043"
+      ]
+    },
+    {
+      "id": "w:recycle:verb",
+      "level": "B1",
+      "topic": "industry",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "recycle",
+      "type": "verb",
+      "meaning": "to use old paper, glass or plastic to make something new",
+      "verb": {
+        "v1": "recycle",
+        "v2": [
+          "recycled"
+        ],
+        "v3": [
+          "recycled"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "recycle"
+      ],
+      "synonyms": [
+        {
+          "text": "reuse",
+          "note": "to use the same thing again"
+        }
+      ],
+      "family": [
+        "recycling",
+        "recyclable"
+      ],
+      "examples": [
+        "s:b1-how-things-are-made-044",
+        "s:b1-how-things-are-made-045"
+      ]
+    },
+    {
+      "id": "w:contain:verb",
+      "level": "B1",
+      "topic": "industry",
+      "tags": [
+        "task1",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "contain",
+      "type": "verb",
+      "meaning": "to have something inside",
+      "verb": {
+        "v1": "contain",
+        "v2": [
+          "contained"
+        ],
+        "v3": [
+          "contained"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "contain"
+      ],
+      "synonyms": [
+        {
+          "text": "have inside"
+        },
+        {
+          "text": "hold"
+        }
+      ],
+      "family": [
+        "container",
+        "content"
+      ],
+      "examples": [
+        "s:b1-how-things-are-made-046",
+        "s:b1-how-things-are-made-047"
+      ]
+    },
+    {
+      "id": "w:require:verb",
+      "level": "B1",
+      "topic": "industry",
+      "tags": [
+        "task1",
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Linking words for IELTS.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "require",
+      "type": "verb",
+      "meaning": "to need something",
+      "verb": {
+        "v1": "require",
+        "v2": [
+          "required"
+        ],
+        "v3": [
+          "required"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "require"
+      ],
+      "synonyms": [
+        {
+          "text": "need"
+        }
+      ],
+      "family": [
+        "requirement"
+      ],
+      "examples": [
+        "s:b1-how-things-are-made-048",
+        "s:b1-how-things-are-made-049"
+      ]
+    },
+    {
+      "id": "w:quality:noun",
+      "level": "B1",
+      "topic": "industry",
+      "tags": [
+        "task1",
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, Linking words for IELTS.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "quality",
+      "type": "noun",
+      "meaning": "how good or bad something is",
+      "spellings": [
+        "quality"
+      ],
+      "synonyms": [
+        {
+          "text": "standard"
+        }
+      ],
+      "family": [
+        "quality (adjective)"
+      ],
+      "examples": [
+        "s:b1-how-things-are-made-050",
+        "s:b1-how-things-are-made-051"
+      ]
+    },
+    {
+      "id": "w:design:verb",
+      "level": "B1",
+      "topic": "industry",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "design",
+      "type": "verb",
+      "meaning": "to draw or plan how something will look",
+      "verb": {
+        "v1": "design",
+        "v2": [
+          "designed"
+        ],
+        "v3": [
+          "designed"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "design"
+      ],
+      "synonyms": [
+        {
+          "text": "plan"
+        },
+        {
+          "text": "create"
+        }
+      ],
+      "family": [
+        "design (noun)",
+        "designer"
+      ],
+      "examples": [
+        "s:b1-how-things-are-made-056",
+        "s:b1-how-things-are-made-057"
+      ]
+    },
+    {
+      "id": "w:replace:verb",
+      "level": "B1",
+      "topic": "industry",
+      "tags": [
+        "task2"
+      ],
+      "source": "Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "replace",
+      "type": "verb",
+      "meaning": "to put a new thing in the place of an old one",
+      "verb": {
+        "v1": "replace",
+        "v2": [
+          "replaced"
+        ],
+        "v3": [
+          "replaced"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "replace"
+      ],
+      "synonyms": [
+        {
+          "text": "change"
+        },
+        {
+          "text": "take the place of"
+        }
+      ],
+      "family": [
+        "replacement"
+      ],
+      "examples": [
+        "s:b1-how-things-are-made-058",
+        "s:b1-how-things-are-made-059"
+      ]
+    },
+    {
+      "id": "w:worldwide:adverb",
+      "level": "B1",
+      "topic": "industry",
+      "tags": [
+        "task1",
+        "task2"
+      ],
+      "source": "Collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "worldwide",
+      "type": "adverb",
+      "meaning": "everywhere in the world",
+      "spellings": [
+        "worldwide"
+      ],
+      "synonyms": [
+        {
+          "text": "all over the world"
+        },
+        {
+          "text": "globally"
+        }
+      ],
+      "family": [
+        "worldwide (adjective)"
+      ],
+      "examples": [
+        "s:b1-how-things-are-made-060",
+        "s:b1-how-things-are-made-061"
+      ]
+    },
+    {
+      "id": "w:industry:noun",
+      "level": "B1",
+      "topic": "industry",
+      "tags": [
+        "task1",
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "industry",
+      "type": "noun",
+      "meaning": "the companies and people that make one kind of thing or give one kind of service",
+      "spellings": [
+        "industry"
+      ],
+      "synonyms": [
+        {
+          "text": "business"
+        },
+        {
+          "text": "sector"
+        }
+      ],
+      "family": [
+        "industrial"
+      ],
+      "examples": [
+        "s:b1-how-things-are-made-062",
+        "s:b1-how-things-are-made-063"
+      ]
+    },
+    {
+      "id": "w:from-scratch:phrase",
+      "level": "B1",
+      "topic": "industry",
+      "tags": [
+        "speaking",
+        "idiom"
+      ],
+      "source": "IDIOMS FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "from scratch",
+      "type": "phrase",
+      "meaning": "from the very beginning, without using anything already made",
+      "spellings": [
+        "from scratch"
+      ],
+      "synonyms": [
+        {
+          "text": "from the beginning"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-how-things-are-made-064",
+        "s:b1-how-things-are-made-065"
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "id": "c:natural-resources",
+      "level": "B1",
+      "topic": "industry",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "natural resources",
+      "meaning": "things in nature that people use, such as water, wood and oil",
+      "gap": "natural",
+      "accepted": [],
+      "wrongPartners": [
+        "nature",
+        "normal",
+        "wild"
+      ],
+      "pattern": "adj+noun",
+      "examples": [
+        "s:b1-how-things-are-made-024",
+        "s:b1-how-things-are-made-025"
+      ]
+    },
+    {
+      "id": "c:turn-into",
+      "level": "B1",
+      "topic": "industry",
+      "tags": [
+        "task1"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "turn into",
+      "meaning": "to change and become something different",
+      "gap": "into",
+      "accepted": [],
+      "wrongPartners": [
+        "in",
+        "to",
+        "at"
+      ],
+      "pattern": "verb+prep",
+      "examples": [
+        "s:b1-how-things-are-made-026",
+        "s:b1-how-things-are-made-027"
+      ]
+    },
+    {
+      "id": "c:take-place",
+      "level": "B1",
+      "topic": "industry",
+      "tags": [
+        "task1",
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Writing Task 1 Advanced Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "take place",
+      "meaning": "to happen",
+      "gap": "take",
+      "accepted": [],
+      "wrongPartners": [
+        "make",
+        "have",
+        "go"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b1-how-things-are-made-038",
+        "s:b1-how-things-are-made-039"
+      ]
+    },
+    {
+      "id": "c:carefully-check",
+      "level": "B1",
+      "topic": "industry",
+      "tags": [
+        "task1"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "carefully check",
+      "meaning": "to look at something slowly to be sure it is right",
+      "gap": "carefully",
+      "accepted": [
+        "closely",
+        "properly",
+        "thoroughly"
+      ],
+      "wrongPartners": [
+        "strongly",
+        "highly",
+        "hardly"
+      ],
+      "pattern": "verb+adv",
+      "examples": [
+        "s:b1-how-things-are-made-040",
+        "s:b1-how-things-are-made-041"
+      ]
+    },
+    {
+      "id": "c:raw-materials",
+      "level": "B1",
+      "topic": "industry",
+      "tags": [
+        "task1"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "raw materials",
+      "meaning": "things such as wood and metal before they are used to make something",
+      "gap": "raw",
+      "accepted": [],
+      "wrongPartners": [
+        "fresh",
+        "simple",
+        "early"
+      ],
+      "pattern": "adj+noun",
+      "examples": [
+        "s:b1-how-things-are-made-052",
+        "s:b1-how-things-are-made-053"
+      ]
+    },
+    {
+      "id": "c:carry-out",
+      "level": "B1",
+      "topic": "industry",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "carry out",
+      "meaning": "to do something that was planned",
+      "gap": "out",
+      "accepted": [],
+      "wrongPartners": [
+        "on",
+        "up",
+        "off"
+      ],
+      "pattern": "verb+prep",
+      "examples": [
+        "s:b1-how-things-are-made-054",
+        "s:b1-how-things-are-made-055"
+      ]
+    },
+    {
+      "id": "c:entirely-new",
+      "level": "B1",
+      "topic": "industry",
+      "tags": [
+        "task1",
+        "task2"
+      ],
+      "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "entirely new",
+      "meaning": "new in every way",
+      "gap": "entirely",
+      "accepted": [
+        "completely",
+        "totally",
+        "brand"
+      ],
+      "wrongPartners": [
+        "very much",
+        "highly",
+        "strongly"
+      ],
+      "pattern": "adv+adj",
+      "examples": [
+        "s:b1-how-things-are-made-066",
+        "s:b1-how-things-are-made-067"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s:b1-how-things-are-made-001",
+      "text": "Bread is made from flour.",
+      "grammar": "g:present-and-past-passive",
+      "uses": [
+        "g:present-and-past-passive"
+      ],
+      "blanks": [
+        {
+          "item": "g:present-and-past-passive",
+          "answer": "is made",
+          "accepted": [],
+          "cue": "(make)",
+          "wrong": [
+            "are made",
+            "is make",
+            "is making"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-002",
+      "text": "These houses were built in 1950.",
+      "grammar": "g:present-and-past-passive",
+      "uses": [
+        "g:present-and-past-passive"
+      ],
+      "blanks": [
+        {
+          "item": "g:present-and-past-passive",
+          "answer": "were built",
+          "accepted": [],
+          "cue": "(build, past)",
+          "wrong": [
+            "was built",
+            "were build",
+            "were building"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-003",
+      "text": "The office is cleaned every night.",
+      "grammar": "g:present-and-past-passive",
+      "uses": [
+        "g:present-and-past-passive"
+      ],
+      "blanks": [
+        {
+          "item": "g:present-and-past-passive",
+          "answer": "is cleaned",
+          "accepted": [],
+          "cue": "(clean)",
+          "wrong": [
+            "are cleaned",
+            "is clean",
+            "is cleaning"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-004",
+      "text": "English is spoken in many countries.",
+      "grammar": "g:present-and-past-passive",
+      "uses": [
+        "g:present-and-past-passive"
+      ],
+      "blanks": [
+        {
+          "item": "g:present-and-past-passive",
+          "answer": "is spoken",
+          "accepted": [],
+          "cue": "(speak)",
+          "wrong": [
+            "are spoken",
+            "is speak",
+            "is speaking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-005",
+      "text": "The window was broken last night.",
+      "grammar": "g:present-and-past-passive",
+      "uses": [
+        "g:present-and-past-passive"
+      ],
+      "blanks": [
+        {
+          "item": "g:present-and-past-passive",
+          "answer": "was broken",
+          "accepted": [],
+          "cue": "(break, past)",
+          "wrong": [
+            "were broken",
+            "was break",
+            "was breaking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-006",
+      "text": "These cars are made in Japan.",
+      "grammar": "g:present-and-past-passive",
+      "uses": [
+        "g:present-and-past-passive"
+      ],
+      "blanks": [
+        {
+          "item": "g:present-and-past-passive",
+          "answer": "are made",
+          "accepted": [],
+          "cue": "(make)",
+          "wrong": [
+            "is made",
+            "are make",
+            "are making"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-007",
+      "text": "My bike was stolen yesterday.",
+      "grammar": "g:present-and-past-passive",
+      "uses": [
+        "g:present-and-past-passive"
+      ],
+      "blanks": [
+        {
+          "item": "g:present-and-past-passive",
+          "answer": "was stolen",
+          "accepted": [],
+          "cue": "(steal, past)",
+          "wrong": [
+            "were stolen",
+            "was steal",
+            "was stealing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-008",
+      "text": "Breakfast is cooked by my father.",
+      "grammar": "g:present-and-past-passive",
+      "uses": [
+        "g:present-and-past-passive"
+      ],
+      "blanks": [
+        {
+          "item": "g:present-and-past-passive",
+          "answer": "is cooked",
+          "accepted": [],
+          "cue": "(cook)",
+          "wrong": [
+            "are cooked",
+            "is cook",
+            "is cooking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-009",
+      "text": "The letters were sent on Monday.",
+      "grammar": "g:present-and-past-passive",
+      "uses": [
+        "g:present-and-past-passive"
+      ],
+      "blanks": [
+        {
+          "item": "g:present-and-past-passive",
+          "answer": "were sent",
+          "accepted": [],
+          "cue": "(send, past)",
+          "wrong": [
+            "was sent",
+            "were send",
+            "were sending"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-010",
+      "text": "Lunch is served at one o’clock.",
+      "grammar": "g:present-and-past-passive",
+      "uses": [
+        "g:present-and-past-passive"
+      ],
+      "blanks": [
+        {
+          "item": "g:present-and-past-passive",
+          "answer": "is served",
+          "accepted": [],
+          "cue": "(serve)",
+          "wrong": [
+            "are served",
+            "is serve",
+            "is serving"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-011",
+      "text": "The film was not shown in our town.",
+      "grammar": "g:present-and-past-passive",
+      "uses": [
+        "g:present-and-past-passive"
+      ],
+      "blanks": [
+        {
+          "item": "g:present-and-past-passive",
+          "answer": "was not shown",
+          "accepted": [],
+          "cue": "(not / show, past)",
+          "wrong": [
+            "were not shown",
+            "was not show",
+            "was not showing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-012",
+      "text": "I was invited to the party last week.",
+      "grammar": "g:present-and-past-passive",
+      "uses": [
+        "g:present-and-past-passive"
+      ],
+      "blanks": [
+        {
+          "item": "g:present-and-past-passive",
+          "answer": "was invited",
+          "accepted": [],
+          "cue": "(invite, past)",
+          "wrong": [
+            "were invited",
+            "was invite",
+            "was inviting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-013",
+      "text": "These books are not sold here.",
+      "grammar": "g:present-and-past-passive",
+      "uses": [
+        "g:present-and-past-passive"
+      ],
+      "blanks": [
+        {
+          "item": "g:present-and-past-passive",
+          "answer": "are not sold",
+          "accepted": [],
+          "cue": "(not / sell)",
+          "wrong": [
+            "is not sold",
+            "are not sell",
+            "are not selling"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-014",
+      "text": "The whole process is explained in the picture.",
+      "grammar": "g:present-and-past-passive",
+      "uses": [
+        "g:present-and-past-passive",
+        "w:process:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:process:noun",
+          "answer": "process",
+          "accepted": [],
+          "cue": "(steps that happen in order)",
+          "wrong": [
+            "machine",
+            "shop",
+            "price"
+          ]
+        },
+        {
+          "item": "g:present-and-past-passive",
+          "answer": "is explained",
+          "accepted": [],
+          "cue": "(explain)",
+          "wrong": [
+            "are explained",
+            "is explain",
+            "is explaining"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-015",
+      "text": "Making cheese is a slow process.",
+      "uses": [
+        "w:process:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:process:noun",
+          "answer": "process",
+          "accepted": [],
+          "cue": "(steps that happen in order)",
+          "wrong": [
+            "machine",
+            "shop",
+            "price"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-016",
+      "text": "Wood is a natural material that is used for furniture.",
+      "grammar": "g:present-and-past-passive",
+      "uses": [
+        "g:present-and-past-passive",
+        "w:material:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:material:noun",
+          "answer": "material",
+          "accepted": [],
+          "cue": "(what things are made from)",
+          "wrong": [
+            "worker",
+            "colour",
+            "size"
+          ]
+        },
+        {
+          "item": "g:present-and-past-passive",
+          "answer": "is used",
+          "accepted": [],
+          "cue": "(use)",
+          "wrong": [
+            "are used",
+            "is use",
+            "is using"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-017",
+      "text": "We need strong materials to build a bridge.",
+      "uses": [
+        "w:material:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:material:noun",
+          "answer": "materials",
+          "accepted": [],
+          "cue": "(what things are made from)",
+          "wrong": [
+            "workers",
+            "colours",
+            "sizes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-018",
+      "text": "The milk is collected from farms every morning.",
+      "grammar": "g:present-and-past-passive",
+      "uses": [
+        "g:present-and-past-passive",
+        "w:collect:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:collect:verb",
+          "answer": "collected",
+          "accepted": [],
+          "cue": "(bring together)",
+          "wrong": [
+            "sold",
+            "thrown",
+            "forgotten"
+          ]
+        },
+        {
+          "item": "g:present-and-past-passive",
+          "answer": "is collected",
+          "accepted": [],
+          "cue": "(collect)",
+          "wrong": [
+            "are collected",
+            "is collect",
+            "is collecting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-019",
+      "text": "They collect old newspapers and glass.",
+      "uses": [
+        "w:collect:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:collect:verb",
+          "answer": "collect",
+          "accepted": [],
+          "cue": "(bring together)",
+          "wrong": [
+            "sell",
+            "throw",
+            "forget"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-020",
+      "text": "The equipment was tested last week.",
+      "grammar": "g:present-and-past-passive",
+      "uses": [
+        "g:present-and-past-passive",
+        "w:equipment:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:equipment:noun",
+          "answer": "equipment",
+          "accepted": [],
+          "cue": "(the things you need for a job)",
+          "wrong": [
+            "food",
+            "staff",
+            "clothes"
+          ]
+        },
+        {
+          "item": "g:present-and-past-passive",
+          "answer": "was tested",
+          "accepted": [],
+          "cue": "(test, past)",
+          "wrong": [
+            "were tested",
+            "was test",
+            "was testing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-021",
+      "text": "The kitchen has modern equipment.",
+      "uses": [
+        "w:equipment:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:equipment:noun",
+          "answer": "equipment",
+          "accepted": [],
+          "cue": "(the things you need for a job)",
+          "wrong": [
+            "food",
+            "staff",
+            "clothes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-022",
+      "text": "Firstly, the tea leaves are picked by hand.",
+      "grammar": "g:present-and-past-passive",
+      "uses": [
+        "g:present-and-past-passive",
+        "w:firstly:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:firstly:adverb",
+          "answer": "Firstly",
+          "accepted": [],
+          "cue": "(before the first point)",
+          "wrong": [
+            "Finally",
+            "Again",
+            "Later"
+          ]
+        },
+        {
+          "item": "g:present-and-past-passive",
+          "answer": "are picked",
+          "accepted": [],
+          "cue": "(pick)",
+          "wrong": [
+            "is picked",
+            "are pick",
+            "are picking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-023",
+      "text": "Firstly, wash the rice in cold water.",
+      "uses": [
+        "w:firstly:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:firstly:adverb",
+          "answer": "Firstly",
+          "accepted": [],
+          "cue": "(before the first point)",
+          "wrong": [
+            "Finally",
+            "Again",
+            "Later"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-024",
+      "text": "Water is one of our most important natural resources.",
+      "uses": [
+        "c:natural-resources"
+      ],
+      "blanks": [
+        {
+          "item": "c:natural-resources",
+          "answer": "natural",
+          "accepted": [],
+          "cue": "(from nature)",
+          "wrong": [
+            "nature",
+            "normal",
+            "wild"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-025",
+      "text": "Many natural resources are used every year.",
+      "grammar": "g:present-and-past-passive",
+      "uses": [
+        "g:present-and-past-passive",
+        "c:natural-resources"
+      ],
+      "blanks": [
+        {
+          "item": "c:natural-resources",
+          "answer": "natural",
+          "accepted": [],
+          "cue": "(from nature)",
+          "wrong": [
+            "nature",
+            "normal",
+            "wild"
+          ]
+        },
+        {
+          "item": "g:present-and-past-passive",
+          "answer": "are used",
+          "accepted": [],
+          "cue": "(use)",
+          "wrong": [
+            "is used",
+            "are use",
+            "are using"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-026",
+      "text": "Water turns into ice at zero degrees.",
+      "uses": [
+        "c:turn-into"
+      ],
+      "blanks": [
+        {
+          "item": "c:turn-into",
+          "answer": "into",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "in",
+            "to",
+            "at"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-027",
+      "text": "The old factory was turned into flats last year.",
+      "grammar": "g:present-and-past-passive",
+      "uses": [
+        "g:present-and-past-passive",
+        "c:turn-into"
+      ],
+      "blanks": [
+        {
+          "item": "c:turn-into",
+          "answer": "into",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "in",
+            "to",
+            "at"
+          ]
+        },
+        {
+          "item": "g:present-and-past-passive",
+          "answer": "was turned",
+          "accepted": [],
+          "cue": "(turn, past)",
+          "wrong": [
+            "were turned",
+            "was turn",
+            "was turning"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-028",
+      "text": "A lot of coffee is produced in Brazil.",
+      "grammar": "g:present-and-past-passive",
+      "uses": [
+        "g:present-and-past-passive",
+        "w:produce:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:produce:verb",
+          "answer": "produced",
+          "accepted": [],
+          "cue": "(make in large amounts)",
+          "wrong": [
+            "bought",
+            "broken",
+            "carried"
+          ]
+        },
+        {
+          "item": "g:present-and-past-passive",
+          "answer": "is produced",
+          "accepted": [],
+          "cue": "(produce)",
+          "wrong": [
+            "are produced",
+            "is produce",
+            "is producing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-029",
+      "text": "This factory produces 200 cars a day.",
+      "uses": [
+        "w:produce:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:produce:verb",
+          "answer": "produces",
+          "accepted": [],
+          "cue": "(make in large amounts)",
+          "wrong": [
+            "buys",
+            "breaks",
+            "carries"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-030",
+      "text": "The fish is stored in a very cold room.",
+      "grammar": "g:present-and-past-passive",
+      "uses": [
+        "g:present-and-past-passive",
+        "w:store:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:store:verb",
+          "answer": "stored",
+          "accepted": [],
+          "cue": "(keep until needed)",
+          "wrong": [
+            "opened",
+            "cooked",
+            "sold"
+          ]
+        },
+        {
+          "item": "g:present-and-past-passive",
+          "answer": "is stored",
+          "accepted": [],
+          "cue": "(store)",
+          "wrong": [
+            "are stored",
+            "is store",
+            "is storing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-031",
+      "text": "We store our winter clothes under the bed.",
+      "uses": [
+        "w:store:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:store:verb",
+          "answer": "store",
+          "accepted": [],
+          "cue": "(keep until needed)",
+          "wrong": [
+            "open",
+            "cook",
+            "sell"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-032",
+      "text": "The sugar is added at the second stage.",
+      "grammar": "g:present-and-past-passive",
+      "uses": [
+        "g:present-and-past-passive",
+        "w:stage:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:stage:noun",
+          "answer": "stage",
+          "accepted": [],
+          "cue": "(one part of a process)",
+          "wrong": [
+            "door",
+            "number",
+            "box"
+          ]
+        },
+        {
+          "item": "g:present-and-past-passive",
+          "answer": "is added",
+          "accepted": [],
+          "cue": "(add)",
+          "wrong": [
+            "are added",
+            "is add",
+            "is adding"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-033",
+      "text": "The first stage takes about two hours.",
+      "uses": [
+        "w:stage:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:stage:noun",
+          "answer": "stage",
+          "accepted": [],
+          "cue": "(one part of a process)",
+          "wrong": [
+            "door",
+            "number",
+            "box"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-034",
+      "text": "The bananas are transported by ship.",
+      "grammar": "g:present-and-past-passive",
+      "uses": [
+        "g:present-and-past-passive",
+        "w:transport:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:transport:verb",
+          "answer": "transported",
+          "accepted": [],
+          "cue": "(move from place to place)",
+          "wrong": [
+            "built",
+            "counted",
+            "hidden"
+          ]
+        },
+        {
+          "item": "g:present-and-past-passive",
+          "answer": "are transported",
+          "accepted": [],
+          "cue": "(transport)",
+          "wrong": [
+            "is transported",
+            "are transport",
+            "are transporting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-035",
+      "text": "Big lorries transport the wood to the city.",
+      "uses": [
+        "w:transport:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:transport:verb",
+          "answer": "transport",
+          "accepted": [],
+          "cue": "(move from place to place)",
+          "wrong": [
+            "build",
+            "count",
+            "hide"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-036",
+      "text": "Finally, the bottles are put into boxes.",
+      "grammar": "g:present-and-past-passive",
+      "uses": [
+        "g:present-and-past-passive",
+        "w:finally:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:finally:adverb",
+          "answer": "Finally",
+          "accepted": [],
+          "cue": "(before the last point)",
+          "wrong": [
+            "Firstly",
+            "Recently",
+            "Sometimes"
+          ]
+        },
+        {
+          "item": "g:present-and-past-passive",
+          "answer": "are put",
+          "accepted": [],
+          "cue": "((put))",
+          "wrong": [
+            "is put",
+            "are putting",
+            "are puts"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-037",
+      "text": "Finally, cook the soup for ten minutes.",
+      "uses": [
+        "w:finally:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:finally:adverb",
+          "answer": "Finally",
+          "accepted": [],
+          "cue": "(before the last point)",
+          "wrong": [
+            "Firstly",
+            "Recently",
+            "Sometimes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-038",
+      "text": "The meeting will take place in the main hall.",
+      "uses": [
+        "c:take-place"
+      ],
+      "blanks": [
+        {
+          "item": "c:take-place",
+          "answer": "take",
+          "accepted": [],
+          "cue": "(happen)",
+          "wrong": [
+            "make",
+            "have",
+            "go"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-039",
+      "text": "The first stage takes place where the fruit is grown.",
+      "grammar": "g:present-and-past-passive",
+      "uses": [
+        "g:present-and-past-passive",
+        "w:stage:noun",
+        "c:take-place"
+      ],
+      "blanks": [
+        {
+          "item": "c:take-place",
+          "answer": "takes",
+          "accepted": [],
+          "cue": "(happen)",
+          "wrong": [
+            "makes",
+            "has",
+            "goes"
+          ]
+        },
+        {
+          "item": "g:present-and-past-passive",
+          "answer": "is grown",
+          "accepted": [],
+          "cue": "(grow)",
+          "wrong": [
+            "are grown",
+            "is grow",
+            "is growing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-040",
+      "text": "Workers carefully check every bottle.",
+      "uses": [
+        "c:carefully-check"
+      ],
+      "blanks": [
+        {
+          "item": "c:carefully-check",
+          "answer": "carefully",
+          "accepted": [
+            "closely",
+            "properly",
+            "thoroughly"
+          ],
+          "cue": "(with care)",
+          "wrong": [
+            "strongly",
+            "highly",
+            "hardly"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-041",
+      "text": "Each box is carefully checked before it leaves.",
+      "grammar": "g:present-and-past-passive",
+      "uses": [
+        "g:present-and-past-passive",
+        "c:carefully-check"
+      ],
+      "blanks": [
+        {
+          "item": "c:carefully-check",
+          "answer": "carefully",
+          "accepted": [
+            "closely",
+            "properly",
+            "thoroughly"
+          ],
+          "cue": "(with care)",
+          "wrong": [
+            "strongly",
+            "highly",
+            "hardly"
+          ]
+        },
+        {
+          "item": "g:present-and-past-passive",
+          "answer": "is carefully checked",
+          "accepted": [],
+          "cue": "(carefully / check)",
+          "wrong": [
+            "are carefully checked",
+            "is carefully checking",
+            "is carefully check"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-042",
+      "text": "The bones are removed by hand.",
+      "grammar": "g:present-and-past-passive",
+      "uses": [
+        "g:present-and-past-passive",
+        "w:remove:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:remove:verb",
+          "answer": "removed",
+          "accepted": [],
+          "cue": "(take away)",
+          "wrong": [
+            "added",
+            "brought",
+            "worn"
+          ]
+        },
+        {
+          "item": "g:present-and-past-passive",
+          "answer": "are removed",
+          "accepted": [],
+          "cue": "(remove)",
+          "wrong": [
+            "is removed",
+            "are remove",
+            "are removing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-043",
+      "text": "Please remove your shoes at the door.",
+      "uses": [
+        "w:remove:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:remove:verb",
+          "answer": "remove",
+          "accepted": [],
+          "cue": "(take away)",
+          "wrong": [
+            "add",
+            "bring",
+            "wear"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-044",
+      "text": "The glass was recycled last month.",
+      "grammar": "g:present-and-past-passive",
+      "uses": [
+        "g:present-and-past-passive",
+        "w:recycle:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:recycle:verb",
+          "answer": "recycled",
+          "accepted": [],
+          "cue": "(make something new from old things)",
+          "wrong": [
+            "wasted",
+            "burned",
+            "bought"
+          ]
+        },
+        {
+          "item": "g:present-and-past-passive",
+          "answer": "was recycled",
+          "accepted": [],
+          "cue": "(recycle, past)",
+          "wrong": [
+            "were recycled",
+            "was recycle",
+            "was recycling"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-045",
+      "text": "We recycle all our paper at school.",
+      "uses": [
+        "w:recycle:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:recycle:verb",
+          "answer": "recycle",
+          "accepted": [],
+          "cue": "(make something new from old things)",
+          "wrong": [
+            "waste",
+            "burn",
+            "buy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-046",
+      "text": "This drink contains fruit and is served cold.",
+      "grammar": "g:present-and-past-passive",
+      "uses": [
+        "g:present-and-past-passive",
+        "w:contain:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:contain:verb",
+          "answer": "contains",
+          "accepted": [],
+          "cue": "(have inside)",
+          "wrong": [
+            "needs",
+            "becomes",
+            "eats"
+          ]
+        },
+        {
+          "item": "g:present-and-past-passive",
+          "answer": "is served",
+          "accepted": [],
+          "cue": "(serve)",
+          "wrong": [
+            "are served",
+            "is serve",
+            "is serving"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-047",
+      "text": "The box contains twelve eggs.",
+      "uses": [
+        "w:contain:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:contain:verb",
+          "answer": "contains",
+          "accepted": [],
+          "cue": "(have inside)",
+          "wrong": [
+            "needs",
+            "becomes",
+            "eats"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-048",
+      "text": "Special machines are required for this job.",
+      "grammar": "g:present-and-past-passive",
+      "uses": [
+        "g:present-and-past-passive",
+        "w:require:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:require:verb",
+          "answer": "required",
+          "accepted": [],
+          "cue": "(need)",
+          "wrong": [
+            "refused",
+            "offered",
+            "lost"
+          ]
+        },
+        {
+          "item": "g:present-and-past-passive",
+          "answer": "are required",
+          "accepted": [],
+          "cue": "(require)",
+          "wrong": [
+            "is required",
+            "are require",
+            "are requiring"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-049",
+      "text": "This job requires a lot of time.",
+      "uses": [
+        "w:require:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:require:verb",
+          "answer": "requires",
+          "accepted": [],
+          "cue": "(need)",
+          "wrong": [
+            "refuses",
+            "offers",
+            "loses"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-050",
+      "text": "The quality of the paper is checked every hour.",
+      "grammar": "g:present-and-past-passive",
+      "uses": [
+        "g:present-and-past-passive",
+        "w:quality:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:quality:noun",
+          "answer": "quality",
+          "accepted": [],
+          "cue": "(how good something is)",
+          "wrong": [
+            "colour",
+            "number",
+            "weight"
+          ]
+        },
+        {
+          "item": "g:present-and-past-passive",
+          "answer": "is checked",
+          "accepted": [],
+          "cue": "(check)",
+          "wrong": [
+            "are checked",
+            "is check",
+            "is checking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-051",
+      "text": "The food is cheap, but the quality is poor.",
+      "uses": [
+        "w:quality:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:quality:noun",
+          "answer": "quality",
+          "accepted": [],
+          "cue": "(how good something is)",
+          "wrong": [
+            "colour",
+            "number",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-052",
+      "text": "The factory buys raw materials from Canada.",
+      "uses": [
+        "w:material:noun",
+        "c:raw-materials"
+      ],
+      "blanks": [
+        {
+          "item": "c:raw-materials",
+          "answer": "raw",
+          "accepted": [],
+          "cue": "(not yet used)",
+          "wrong": [
+            "fresh",
+            "simple",
+            "early"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-053",
+      "text": "The raw materials are brought by train.",
+      "grammar": "g:present-and-past-passive",
+      "uses": [
+        "g:present-and-past-passive",
+        "w:material:noun",
+        "c:raw-materials"
+      ],
+      "blanks": [
+        {
+          "item": "c:raw-materials",
+          "answer": "raw",
+          "accepted": [],
+          "cue": "(not yet used)",
+          "wrong": [
+            "fresh",
+            "simple",
+            "early"
+          ]
+        },
+        {
+          "item": "g:present-and-past-passive",
+          "answer": "are brought",
+          "accepted": [],
+          "cue": "(bring)",
+          "wrong": [
+            "is brought",
+            "are bring",
+            "are bringing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-054",
+      "text": "Two people carry out the tests.",
+      "uses": [
+        "c:carry-out"
+      ],
+      "blanks": [
+        {
+          "item": "c:carry-out",
+          "answer": "out",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "on",
+            "up",
+            "off"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-055",
+      "text": "The work was carried out by a small team.",
+      "grammar": "g:present-and-past-passive",
+      "uses": [
+        "g:present-and-past-passive",
+        "c:carry-out"
+      ],
+      "blanks": [
+        {
+          "item": "c:carry-out",
+          "answer": "out",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "on",
+            "up",
+            "off"
+          ]
+        },
+        {
+          "item": "g:present-and-past-passive",
+          "answer": "was carried",
+          "accepted": [],
+          "cue": "(carry, past)",
+          "wrong": [
+            "were carried",
+            "was carry",
+            "was carrying"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-056",
+      "text": "This chair was designed by a famous artist.",
+      "grammar": "g:present-and-past-passive",
+      "uses": [
+        "g:present-and-past-passive",
+        "w:design:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:design:verb",
+          "answer": "designed",
+          "accepted": [],
+          "cue": "(plan how it will look)",
+          "wrong": [
+            "broken",
+            "sold",
+            "visited"
+          ]
+        },
+        {
+          "item": "g:present-and-past-passive",
+          "answer": "was designed",
+          "accepted": [],
+          "cue": "(design, past)",
+          "wrong": [
+            "were designed",
+            "was design",
+            "was designing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-057",
+      "text": "She designs clothes for children.",
+      "uses": [
+        "w:design:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:design:verb",
+          "answer": "designs",
+          "accepted": [],
+          "cue": "(plan how it will look)",
+          "wrong": [
+            "breaks",
+            "sells",
+            "visits"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-058",
+      "text": "The old machines were replaced last year.",
+      "grammar": "g:present-and-past-passive",
+      "uses": [
+        "g:present-and-past-passive",
+        "w:replace:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:replace:verb",
+          "answer": "replaced",
+          "accepted": [],
+          "cue": "(put new for old)",
+          "wrong": [
+            "kept",
+            "found",
+            "borrowed"
+          ]
+        },
+        {
+          "item": "g:present-and-past-passive",
+          "answer": "were replaced",
+          "accepted": [],
+          "cue": "(replace, past)",
+          "wrong": [
+            "was replaced",
+            "were replace",
+            "were replacing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-059",
+      "text": "We need to replace the broken chair.",
+      "uses": [
+        "w:replace:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:replace:verb",
+          "answer": "replace",
+          "accepted": [],
+          "cue": "(put new for old)",
+          "wrong": [
+            "keep",
+            "find",
+            "borrow"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-060",
+      "text": "These shoes are sold worldwide.",
+      "grammar": "g:present-and-past-passive",
+      "uses": [
+        "g:present-and-past-passive",
+        "w:worldwide:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:worldwide:adverb",
+          "answer": "worldwide",
+          "accepted": [],
+          "cue": "(all over the world)",
+          "wrong": [
+            "nearby",
+            "indoors",
+            "at home"
+          ]
+        },
+        {
+          "item": "g:present-and-past-passive",
+          "answer": "are sold",
+          "accepted": [],
+          "cue": "(sell)",
+          "wrong": [
+            "is sold",
+            "are sell",
+            "are selling"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-061",
+      "text": "The company has 50 shops worldwide.",
+      "uses": [
+        "w:worldwide:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:worldwide:adverb",
+          "answer": "worldwide",
+          "accepted": [],
+          "cue": "(all over the world)",
+          "wrong": [
+            "nearby",
+            "indoors",
+            "at home"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-062",
+      "text": "The car industry was changed by new machines.",
+      "grammar": "g:present-and-past-passive",
+      "uses": [
+        "g:present-and-past-passive",
+        "w:industry:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:industry:noun",
+          "answer": "industry",
+          "accepted": [],
+          "cue": "(companies that make the same thing)",
+          "wrong": [
+            "office",
+            "shop",
+            "market"
+          ]
+        },
+        {
+          "item": "g:present-and-past-passive",
+          "answer": "was changed",
+          "accepted": [],
+          "cue": "(change, past)",
+          "wrong": [
+            "were changed",
+            "was change",
+            "was changing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-063",
+      "text": "Many people here work in the food industry.",
+      "uses": [
+        "w:industry:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:industry:noun",
+          "answer": "industry",
+          "accepted": [],
+          "cue": "(companies that make the same thing)",
+          "wrong": [
+            "office",
+            "shop",
+            "market"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-064",
+      "text": "The cake was made from scratch.",
+      "grammar": "g:present-and-past-passive",
+      "uses": [
+        "g:present-and-past-passive",
+        "w:from-scratch:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:from-scratch:phrase",
+          "answer": "from scratch",
+          "accepted": [],
+          "cue": "(from the beginning)",
+          "wrong": [
+            "at the end",
+            "on sale",
+            "by mistake"
+          ]
+        },
+        {
+          "item": "g:present-and-past-passive",
+          "answer": "was made",
+          "accepted": [],
+          "cue": "(make, past)",
+          "wrong": [
+            "were made",
+            "was make",
+            "was making"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-065",
+      "text": "We built the boat from scratch.",
+      "uses": [
+        "w:from-scratch:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:from-scratch:phrase",
+          "answer": "from scratch",
+          "accepted": [],
+          "cue": "(from the beginning)",
+          "wrong": [
+            "at the end",
+            "on sale",
+            "by mistake"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-066",
+      "text": "The factory uses an entirely new machine.",
+      "uses": [
+        "c:entirely-new"
+      ],
+      "blanks": [
+        {
+          "item": "c:entirely-new",
+          "answer": "entirely",
+          "accepted": [
+            "completely",
+            "totally",
+            "brand"
+          ],
+          "cue": "(in every way)",
+          "wrong": [
+            "very much",
+            "highly",
+            "strongly"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-how-things-are-made-067",
+      "text": "An entirely new road was built in 2020.",
+      "grammar": "g:present-and-past-passive",
+      "uses": [
+        "g:present-and-past-passive",
+        "c:entirely-new"
+      ],
+      "blanks": [
+        {
+          "item": "c:entirely-new",
+          "answer": "entirely",
+          "accepted": [
+            "completely",
+            "totally",
+            "brand"
+          ],
+          "cue": "(in every way)",
+          "wrong": [
+            "very much",
+            "highly",
+            "strongly"
+          ]
+        },
+        {
+          "item": "g:present-and-past-passive",
+          "answer": "was built",
+          "accepted": [],
+          "cue": "(build, past)",
+          "wrong": [
+            "were built",
+            "was build",
+            "was building"
+          ]
+        }
+      ]
+    }
+  ]
+}
