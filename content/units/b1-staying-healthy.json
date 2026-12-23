@@ -1,0 +1,2841 @@
+{
+  "unit": {
+    "id": "b1-staying-healthy",
+    "title": "Staying healthy",
+    "level": "B1",
+    "order": 4,
+    "topic": "health",
+    "grammar": "g:first-conditional",
+    "lessons": [
+      {
+        "id": "b1-staying-healthy-l1",
+        "newItems": [
+          "g:first-conditional"
+        ],
+        "sentences": [
+          "s:b1-staying-healthy-001",
+          "s:b1-staying-healthy-002",
+          "s:b1-staying-healthy-003",
+          "s:b1-staying-healthy-004",
+          "s:b1-staying-healthy-005",
+          "s:b1-staying-healthy-006",
+          "s:b1-staying-healthy-007",
+          "s:b1-staying-healthy-008",
+          "s:b1-staying-healthy-009",
+          "s:b1-staying-healthy-010",
+          "s:b1-staying-healthy-011",
+          "s:b1-staying-healthy-012",
+          "s:b1-staying-healthy-013"
+        ]
+      },
+      {
+        "id": "b1-staying-healthy-l2",
+        "newItems": [
+          "w:exercise:verb",
+          "w:diet:noun",
+          "w:disease:noun",
+          "w:prevent:verb",
+          "w:symptom:noun",
+          "c:balanced-diet",
+          "c:reduce-the-risk-of"
+        ],
+        "sentences": [
+          "s:b1-staying-healthy-014",
+          "s:b1-staying-healthy-015",
+          "s:b1-staying-healthy-016",
+          "s:b1-staying-healthy-017",
+          "s:b1-staying-healthy-018",
+          "s:b1-staying-healthy-019",
+          "s:b1-staying-healthy-020",
+          "s:b1-staying-healthy-021",
+          "s:b1-staying-healthy-022",
+          "s:b1-staying-healthy-023",
+          "s:b1-staying-healthy-024",
+          "s:b1-staying-healthy-025",
+          "s:b1-staying-healthy-026",
+          "s:b1-staying-healthy-027"
+        ]
+      },
+      {
+        "id": "b1-staying-healthy-l3",
+        "newItems": [
+          "w:treatment:noun",
+          "w:recover:verb",
+          "w:mental:adjective",
+          "w:stress:noun",
+          "w:habit:noun",
+          "c:mental-health",
+          "c:suffer-from"
+        ],
+        "sentences": [
+          "s:b1-staying-healthy-028",
+          "s:b1-staying-healthy-029",
+          "s:b1-staying-healthy-030",
+          "s:b1-staying-healthy-031",
+          "s:b1-staying-healthy-032",
+          "s:b1-staying-healthy-033",
+          "s:b1-staying-healthy-034",
+          "s:b1-staying-healthy-035",
+          "s:b1-staying-healthy-036",
+          "s:b1-staying-healthy-037",
+          "s:b1-staying-healthy-038",
+          "s:b1-staying-healthy-039",
+          "s:b1-staying-healthy-040",
+          "s:b1-staying-healthy-041"
+        ]
+      },
+      {
+        "id": "b1-staying-healthy-l4",
+        "newItems": [
+          "w:nutritious:adjective",
+          "w:portion:noun",
+          "w:avoid:verb",
+          "w:weight:noun",
+          "w:physical:adjective",
+          "c:physical-activity",
+          "c:gain-weight"
+        ],
+        "sentences": [
+          "s:b1-staying-healthy-042",
+          "s:b1-staying-healthy-043",
+          "s:b1-staying-healthy-044",
+          "s:b1-staying-healthy-045",
+          "s:b1-staying-healthy-046",
+          "s:b1-staying-healthy-047",
+          "s:b1-staying-healthy-048",
+          "s:b1-staying-healthy-049",
+          "s:b1-staying-healthy-050",
+          "s:b1-staying-healthy-051",
+          "s:b1-staying-healthy-052",
+          "s:b1-staying-healthy-053",
+          "s:b1-staying-healthy-054",
+          "s:b1-staying-healthy-055"
+        ]
+      },
+      {
+        "id": "b1-staying-healthy-l5",
+        "newItems": [
+          "w:harmful:adjective",
+          "w:injury:noun",
+          "w:vaccine:noun",
+          "w:immediately:adverb",
+          "w:on-the-right-track:phrase",
+          "c:a-cure-for"
+        ],
+        "sentences": [
+          "s:b1-staying-healthy-056",
+          "s:b1-staying-healthy-057",
+          "s:b1-staying-healthy-058",
+          "s:b1-staying-healthy-059",
+          "s:b1-staying-healthy-060",
+          "s:b1-staying-healthy-061",
+          "s:b1-staying-healthy-062",
+          "s:b1-staying-healthy-063",
+          "s:b1-staying-healthy-064",
+          "s:b1-staying-healthy-065",
+          "s:b1-staying-healthy-066",
+          "s:b1-staying-healthy-067"
+        ]
+      },
+      {
+        "id": "b1-staying-healthy-l6",
+        "newItems": [],
+        "sentences": [
+          "s:b1-staying-healthy-014",
+          "s:b1-staying-healthy-018",
+          "s:b1-staying-healthy-024",
+          "s:b1-staying-healthy-030",
+          "s:b1-staying-healthy-036",
+          "s:b1-staying-healthy-042",
+          "s:b1-staying-healthy-048",
+          "s:b1-staying-healthy-055",
+          "s:b1-staying-healthy-060",
+          "s:b1-changing-cities-044",
+          "s:b1-childhood-memories-058",
+          "s:b1-friends-and-family-020"
+        ]
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g:first-conditional",
+      "level": "B1",
+      "topic": "health",
+      "tags": [
+        "task1",
+        "task2",
+        "speaking"
+      ],
+      "source": "Grammar list in the PRD; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "grammar",
+      "title": "Zero and first conditional",
+      "rule": "Use if + present for a real condition. Use the present for what is always true, and will for one possible future result.",
+      "form": "If + present, present; If + present, will + V1",
+      "area": "conditionals",
+      "mistake": {
+        "wrong": "If you will eat well, you will feel better.",
+        "right": "If you eat well, you will feel better.",
+        "why": "Use the present, not “will”, in the part with “if”."
+      },
+      "examples": [
+        "s:b1-staying-healthy-001",
+        "s:b1-staying-healthy-002",
+        "s:b1-staying-healthy-003"
+      ],
+      "practice": [
+        "s:b1-staying-healthy-004",
+        "s:b1-staying-healthy-005",
+        "s:b1-staying-healthy-006",
+        "s:b1-staying-healthy-007",
+        "s:b1-staying-healthy-008",
+        "s:b1-staying-healthy-009",
+        "s:b1-staying-healthy-010",
+        "s:b1-staying-healthy-011",
+        "s:b1-staying-healthy-012",
+        "s:b1-staying-healthy-013",
+        "s:b1-staying-healthy-014",
+        "s:b1-staying-healthy-016",
+        "s:b1-staying-healthy-018",
+        "s:b1-staying-healthy-020",
+        "s:b1-staying-healthy-022",
+        "s:b1-staying-healthy-024",
+        "s:b1-staying-healthy-026",
+        "s:b1-staying-healthy-028",
+        "s:b1-staying-healthy-030",
+        "s:b1-staying-healthy-032",
+        "s:b1-staying-healthy-034",
+        "s:b1-staying-healthy-036",
+        "s:b1-staying-healthy-039",
+        "s:b1-staying-healthy-041",
+        "s:b1-staying-healthy-042",
+        "s:b1-staying-healthy-044",
+        "s:b1-staying-healthy-046",
+        "s:b1-staying-healthy-048",
+        "s:b1-staying-healthy-050",
+        "s:b1-staying-healthy-053",
+        "s:b1-staying-healthy-055",
+        "s:b1-staying-healthy-056",
+        "s:b1-staying-healthy-058",
+        "s:b1-staying-healthy-060",
+        "s:b1-staying-healthy-062",
+        "s:b1-staying-healthy-064",
+        "s:b1-staying-healthy-067"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "id": "w:exercise:verb",
+      "level": "B1",
+      "topic": "health",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Academic collocation.pdf, Collocation.pdf, Linking words for IELTS.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "exercise",
+      "type": "verb",
+      "meaning": "to move your body to stay healthy",
+      "verb": {
+        "v1": "exercise",
+        "v2": [
+          "exercised"
+        ],
+        "v3": [
+          "exercised"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "exercise"
+      ],
+      "synonyms": [
+        {
+          "text": "work out"
+        },
+        {
+          "text": "keep fit"
+        }
+      ],
+      "family": [
+        "exercise (noun)"
+      ],
+      "examples": [
+        "s:b1-staying-healthy-014",
+        "s:b1-staying-healthy-015"
+      ]
+    },
+    {
+      "id": "w:diet:noun",
+      "level": "B1",
+      "topic": "health",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "diet",
+      "type": "noun",
+      "meaning": "the food and drink that you usually have",
+      "spellings": [
+        "diet"
+      ],
+      "synonyms": [
+        {
+          "text": "eating habits"
+        }
+      ],
+      "family": [
+        "dietary"
+      ],
+      "examples": [
+        "s:b1-staying-healthy-016",
+        "s:b1-staying-healthy-017"
+      ]
+    },
+    {
+      "id": "w:disease:noun",
+      "level": "B1",
+      "topic": "health",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Collocation.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "disease",
+      "type": "noun",
+      "meaning": "an illness that people, animals or plants can have",
+      "spellings": [
+        "disease"
+      ],
+      "synonyms": [
+        {
+          "text": "illness"
+        },
+        {
+          "text": "sickness"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-staying-healthy-018",
+        "s:b1-staying-healthy-019"
+      ]
+    },
+    {
+      "id": "w:prevent:verb",
+      "level": "B1",
+      "topic": "health",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Linking words for IELTS.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "prevent",
+      "type": "verb",
+      "meaning": "to stop something before it happens",
+      "verb": {
+        "v1": "prevent",
+        "v2": [
+          "prevented"
+        ],
+        "v3": [
+          "prevented"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "prevent"
+      ],
+      "synonyms": [
+        {
+          "text": "stop"
+        },
+        {
+          "text": "avoid",
+          "note": "to keep away from something"
+        }
+      ],
+      "family": [
+        "prevention",
+        "preventable"
+      ],
+      "examples": [
+        "s:b1-staying-healthy-020",
+        "s:b1-staying-healthy-021"
+      ]
+    },
+    {
+      "id": "w:symptom:noun",
+      "level": "B1",
+      "topic": "health",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "symptom",
+      "type": "noun",
+      "meaning": "a sign that you have an illness",
+      "spellings": [
+        "symptom"
+      ],
+      "synonyms": [
+        {
+          "text": "sign"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-staying-healthy-022",
+        "s:b1-staying-healthy-023"
+      ]
+    },
+    {
+      "id": "w:treatment:noun",
+      "level": "B1",
+      "topic": "health",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, Linking words for IELTS.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "treatment",
+      "type": "noun",
+      "meaning": "something a doctor does to make you well",
+      "spellings": [
+        "treatment"
+      ],
+      "synonyms": [
+        {
+          "text": "care"
+        },
+        {
+          "text": "therapy"
+        }
+      ],
+      "family": [
+        "treat"
+      ],
+      "examples": [
+        "s:b1-staying-healthy-028",
+        "s:b1-staying-healthy-029"
+      ]
+    },
+    {
+      "id": "w:recover:verb",
+      "level": "B1",
+      "topic": "health",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Writing Task 1 Advanced Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "recover",
+      "type": "verb",
+      "meaning": "to become well again after an illness",
+      "verb": {
+        "v1": "recover",
+        "v2": [
+          "recovered"
+        ],
+        "v3": [
+          "recovered"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "recover"
+      ],
+      "synonyms": [
+        {
+          "text": "get better"
+        },
+        {
+          "text": "get well"
+        }
+      ],
+      "family": [
+        "recovery"
+      ],
+      "examples": [
+        "s:b1-staying-healthy-030",
+        "s:b1-staying-healthy-031"
+      ]
+    },
+    {
+      "id": "w:mental:adjective",
+      "level": "B1",
+      "topic": "health",
+      "tags": [
+        "task2",
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "mental",
+      "type": "adjective",
+      "meaning": "about the mind",
+      "spellings": [
+        "mental"
+      ],
+      "synonyms": [
+        {
+          "text": "psychological"
+        }
+      ],
+      "family": [
+        "mentally",
+        "mentality"
+      ],
+      "examples": [
+        "s:b1-staying-healthy-032",
+        "s:b1-staying-healthy-033"
+      ]
+    },
+    {
+      "id": "w:stress:noun",
+      "level": "B1",
+      "topic": "health",
+      "tags": [
+        "task2",
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, Linking words for IELTS.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "stress",
+      "type": "noun",
+      "meaning": "a feeling of worry from work or other problems",
+      "spellings": [
+        "stress"
+      ],
+      "synonyms": [
+        {
+          "text": "pressure"
+        },
+        {
+          "text": "tension"
+        }
+      ],
+      "family": [
+        "stressful",
+        "stressed"
+      ],
+      "examples": [
+        "s:b1-staying-healthy-034",
+        "s:b1-staying-healthy-035"
+      ]
+    },
+    {
+      "id": "w:habit:noun",
+      "level": "B1",
+      "topic": "health",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "habit",
+      "type": "noun",
+      "meaning": "something you do often, sometimes without thinking",
+      "spellings": [
+        "habit"
+      ],
+      "synonyms": [
+        {
+          "text": "routine",
+          "note": "things you do in the same order every day"
+        }
+      ],
+      "family": [
+        "habitual"
+      ],
+      "examples": [
+        "s:b1-staying-healthy-036",
+        "s:b1-staying-healthy-037"
+      ]
+    },
+    {
+      "id": "w:nutritious:adjective",
+      "level": "B1",
+      "topic": "health",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "nutritious",
+      "type": "adjective",
+      "meaning": "full of the good things your body needs",
+      "spellings": [
+        "nutritious"
+      ],
+      "synonyms": [
+        {
+          "text": "healthy"
+        },
+        {
+          "text": "nourishing"
+        }
+      ],
+      "family": [
+        "nutrition",
+        "nutrient"
+      ],
+      "examples": [
+        "s:b1-staying-healthy-042",
+        "s:b1-staying-healthy-043"
+      ]
+    },
+    {
+      "id": "w:portion:noun",
+      "level": "B1",
+      "topic": "health",
+      "tags": [
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "portion",
+      "type": "noun",
+      "meaning": "the amount of food that one person eats",
+      "spellings": [
+        "portion"
+      ],
+      "synonyms": [
+        {
+          "text": "serving"
+        }
+      ],
+      "family": [
+        "proportion"
+      ],
+      "examples": [
+        "s:b1-staying-healthy-044",
+        "s:b1-staying-healthy-045"
+      ]
+    },
+    {
+      "id": "w:avoid:verb",
+      "level": "B1",
+      "topic": "health",
+      "tags": [
+        "task2",
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "avoid",
+      "type": "verb",
+      "meaning": "to keep away from something, or not do it",
+      "verb": {
+        "v1": "avoid",
+        "v2": [
+          "avoided"
+        ],
+        "v3": [
+          "avoided"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "avoid"
+      ],
+      "synonyms": [
+        {
+          "text": "keep away from"
+        },
+        {
+          "text": "stay away from"
+        }
+      ],
+      "family": [
+        "avoidable",
+        "unavoidable"
+      ],
+      "examples": [
+        "s:b1-staying-healthy-046",
+        "s:b1-staying-healthy-047"
+      ]
+    },
+    {
+      "id": "w:weight:noun",
+      "level": "B1",
+      "topic": "health",
+      "tags": [
+        "task1",
+        "task2"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "weight",
+      "type": "noun",
+      "meaning": "how heavy someone or something is",
+      "spellings": [
+        "weight"
+      ],
+      "synonyms": [
+        {
+          "text": "heaviness"
+        }
+      ],
+      "family": [
+        "weigh",
+        "overweight"
+      ],
+      "examples": [
+        "s:b1-staying-healthy-048",
+        "s:b1-staying-healthy-049"
+      ]
+    },
+    {
+      "id": "w:physical:adjective",
+      "level": "B1",
+      "topic": "health",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "physical",
+      "type": "adjective",
+      "meaning": "about the body",
+      "spellings": [
+        "physical"
+      ],
+      "synonyms": [
+        {
+          "text": "bodily"
+        }
+      ],
+      "family": [
+        "physically"
+      ],
+      "examples": [
+        "s:b1-staying-healthy-050",
+        "s:b1-staying-healthy-051"
+      ]
+    },
+    {
+      "id": "w:harmful:adjective",
+      "level": "B1",
+      "topic": "health",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "harmful",
+      "type": "adjective",
+      "meaning": "causing damage or hurting someone",
+      "spellings": [
+        "harmful"
+      ],
+      "synonyms": [
+        {
+          "text": "damaging"
+        },
+        {
+          "text": "bad for you"
+        }
+      ],
+      "family": [
+        "harm",
+        "harmless",
+        "harmfully"
+      ],
+      "examples": [
+        "s:b1-staying-healthy-056",
+        "s:b1-staying-healthy-057"
+      ]
+    },
+    {
+      "id": "w:injury:noun",
+      "level": "B1",
+      "topic": "health",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "injury",
+      "type": "noun",
+      "meaning": "damage to your body from an accident",
+      "spellings": [
+        "injury"
+      ],
+      "synonyms": [
+        {
+          "text": "wound",
+          "note": "a cut or hole in the skin"
+        }
+      ],
+      "family": [
+        "injure",
+        "injured"
+      ],
+      "examples": [
+        "s:b1-staying-healthy-058",
+        "s:b1-staying-healthy-059"
+      ]
+    },
+    {
+      "id": "w:vaccine:noun",
+      "level": "B1",
+      "topic": "health",
+      "tags": [
+        "task2"
+      ],
+      "source": "Collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "vaccine",
+      "type": "noun",
+      "meaning": "something doctors give you so that you do not catch a disease",
+      "spellings": [
+        "vaccine"
+      ],
+      "synonyms": [
+        {
+          "text": "jab",
+          "note": "informal"
+        }
+      ],
+      "family": [
+        "vaccinate",
+        "vaccination"
+      ],
+      "examples": [
+        "s:b1-staying-healthy-060",
+        "s:b1-staying-healthy-061"
+      ]
+    },
+    {
+      "id": "w:immediately:adverb",
+      "level": "B1",
+      "topic": "health",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "immediately",
+      "type": "adverb",
+      "meaning": "now, without waiting",
+      "spellings": [
+        "immediately"
+      ],
+      "synonyms": [
+        {
+          "text": "at once"
+        },
+        {
+          "text": "right away"
+        }
+      ],
+      "family": [
+        "immediate"
+      ],
+      "examples": [
+        "s:b1-staying-healthy-062",
+        "s:b1-staying-healthy-063"
+      ]
+    },
+    {
+      "id": "w:on-the-right-track:phrase",
+      "level": "B1",
+      "topic": "health",
+      "tags": [
+        "speaking",
+        "idiom"
+      ],
+      "source": "IDIOMS FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "on the right track",
+      "type": "phrase",
+      "meaning": "doing something in a way that will probably succeed",
+      "spellings": [
+        "on the right track"
+      ],
+      "synonyms": [
+        {
+          "text": "making good progress"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-staying-healthy-064",
+        "s:b1-staying-healthy-065"
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "id": "c:balanced-diet",
+      "level": "B1",
+      "topic": "health",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "balanced diet",
+      "meaning": "a healthy mix of different foods",
+      "gap": "balanced",
+      "accepted": [
+        "healthy",
+        "good"
+      ],
+      "wrongPartners": [
+        "equal",
+        "flat",
+        "heavy"
+      ],
+      "pattern": "adj+noun",
+      "examples": [
+        "s:b1-staying-healthy-024",
+        "s:b1-staying-healthy-025"
+      ]
+    },
+    {
+      "id": "c:reduce-the-risk-of",
+      "level": "B1",
+      "topic": "health",
+      "tags": [
+        "task2"
+      ],
+      "source": "Collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "reduce the risk of",
+      "meaning": "to make something bad less likely",
+      "gap": "reduce",
+      "accepted": [
+        "lower",
+        "cut"
+      ],
+      "wrongPartners": [
+        "shorten",
+        "fall",
+        "drop off"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b1-staying-healthy-026",
+        "s:b1-staying-healthy-027"
+      ]
+    },
+    {
+      "id": "c:mental-health",
+      "level": "B1",
+      "topic": "health",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Academic collocation.pdf, Collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "mental health",
+      "meaning": "how well your mind is",
+      "gap": "mental",
+      "accepted": [],
+      "wrongPartners": [
+        "brain",
+        "thinking",
+        "head"
+      ],
+      "pattern": "adj+noun",
+      "examples": [
+        "s:b1-staying-healthy-038",
+        "s:b1-staying-healthy-039"
+      ]
+    },
+    {
+      "id": "c:suffer-from",
+      "level": "B1",
+      "topic": "health",
+      "tags": [
+        "task2"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "suffer from",
+      "meaning": "to have an illness or problem",
+      "gap": "from",
+      "accepted": [],
+      "wrongPartners": [
+        "of",
+        "with",
+        "by"
+      ],
+      "pattern": "verb+prep",
+      "examples": [
+        "s:b1-staying-healthy-040",
+        "s:b1-staying-healthy-041"
+      ]
+    },
+    {
+      "id": "c:physical-activity",
+      "level": "B1",
+      "topic": "health",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "physical activity",
+      "meaning": "moving your body, for example sport or walking",
+      "gap": "physical",
+      "accepted": [],
+      "wrongPartners": [
+        "body",
+        "muscle",
+        "sporty"
+      ],
+      "pattern": "adj+noun",
+      "examples": [
+        "s:b1-staying-healthy-052",
+        "s:b1-staying-healthy-053"
+      ]
+    },
+    {
+      "id": "c:gain-weight",
+      "level": "B1",
+      "topic": "health",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "gain weight",
+      "meaning": "to become heavier",
+      "gap": "gain",
+      "accepted": [
+        "put on"
+      ],
+      "wrongPartners": [
+        "win",
+        "grow up",
+        "take"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b1-staying-healthy-054",
+        "s:b1-staying-healthy-055"
+      ]
+    },
+    {
+      "id": "c:a-cure-for",
+      "level": "B1",
+      "topic": "health",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "a cure for",
+      "meaning": "something that makes an illness go away",
+      "gap": "for",
+      "accepted": [],
+      "wrongPartners": [
+        "to",
+        "of",
+        "about"
+      ],
+      "pattern": "noun+prep",
+      "examples": [
+        "s:b1-staying-healthy-066",
+        "s:b1-staying-healthy-067"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s:b1-staying-healthy-001",
+      "text": "If you heat ice, it melts.",
+      "grammar": "g:first-conditional",
+      "uses": [
+        "g:first-conditional"
+      ],
+      "blanks": [
+        {
+          "item": "g:first-conditional",
+          "answer": "heat",
+          "accepted": [],
+          "cue": "(heat)",
+          "wrong": [
+            "will heat",
+            "would heat",
+            "heating"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-002",
+      "text": "If it rains, we will stay at home.",
+      "grammar": "g:first-conditional",
+      "uses": [
+        "g:first-conditional"
+      ],
+      "blanks": [
+        {
+          "item": "g:first-conditional",
+          "answer": "rains",
+          "accepted": [],
+          "cue": "(rain)",
+          "wrong": [
+            "will rain",
+            "raining",
+            "would rain"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-003",
+      "text": "If you study, you will pass.",
+      "grammar": "g:first-conditional",
+      "uses": [
+        "g:first-conditional"
+      ],
+      "blanks": [
+        {
+          "item": "g:first-conditional",
+          "answer": "will pass",
+          "accepted": [],
+          "cue": "(will / pass)",
+          "wrong": [
+            "will passing",
+            "will to pass",
+            "would passed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-004",
+      "text": "If I have time, I will call you.",
+      "grammar": "g:first-conditional",
+      "uses": [
+        "g:first-conditional"
+      ],
+      "blanks": [
+        {
+          "item": "g:first-conditional",
+          "answer": "have",
+          "accepted": [],
+          "cue": "(have)",
+          "wrong": [
+            "will have",
+            "would have",
+            "having"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-005",
+      "text": "If you are late, she will be angry.",
+      "grammar": "g:first-conditional",
+      "uses": [
+        "g:first-conditional"
+      ],
+      "blanks": [
+        {
+          "item": "g:first-conditional",
+          "answer": "are",
+          "accepted": [],
+          "cue": "(be)",
+          "wrong": [
+            "will be",
+            "being",
+            "would be"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-006",
+      "text": "If he asks me, I will help him.",
+      "grammar": "g:first-conditional",
+      "uses": [
+        "g:first-conditional"
+      ],
+      "blanks": [
+        {
+          "item": "g:first-conditional",
+          "answer": "will help",
+          "accepted": [],
+          "cue": "(will / help)",
+          "wrong": [
+            "will helping",
+            "will to help",
+            "would helped"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-007",
+      "text": "If plants do not get water, they die.",
+      "grammar": "g:first-conditional",
+      "uses": [
+        "g:first-conditional"
+      ],
+      "blanks": [
+        {
+          "item": "g:first-conditional",
+          "answer": "die",
+          "accepted": [],
+          "cue": "(die, always true)",
+          "wrong": [
+            "dying",
+            "would died",
+            "to die"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-008",
+      "text": "If we leave now, we will catch the bus.",
+      "grammar": "g:first-conditional",
+      "uses": [
+        "g:first-conditional"
+      ],
+      "blanks": [
+        {
+          "item": "g:first-conditional",
+          "answer": "leave",
+          "accepted": [],
+          "cue": "(leave)",
+          "wrong": [
+            "will leave",
+            "would leave",
+            "leaving"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-009",
+      "text": "If you do not sleep, you will be tired.",
+      "grammar": "g:first-conditional",
+      "uses": [
+        "g:first-conditional"
+      ],
+      "blanks": [
+        {
+          "item": "g:first-conditional",
+          "answer": "do not sleep",
+          "accepted": [],
+          "cue": "(not / sleep)",
+          "wrong": [
+            "will not sleep",
+            "not sleep",
+            "would not sleep"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-010",
+      "text": "You will feel cold if you go out like that.",
+      "grammar": "g:first-conditional",
+      "uses": [
+        "g:first-conditional"
+      ],
+      "blanks": [
+        {
+          "item": "g:first-conditional",
+          "answer": "will feel",
+          "accepted": [],
+          "cue": "(will / feel)",
+          "wrong": [
+            "will feeling",
+            "will to feel",
+            "would felt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-011",
+      "text": "If she comes, I will tell her.",
+      "grammar": "g:first-conditional",
+      "uses": [
+        "g:first-conditional"
+      ],
+      "blanks": [
+        {
+          "item": "g:first-conditional",
+          "answer": "comes",
+          "accepted": [],
+          "cue": "(come)",
+          "wrong": [
+            "will come",
+            "coming",
+            "would come"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-012",
+      "text": "If you eat too much, you feel sick.",
+      "grammar": "g:first-conditional",
+      "uses": [
+        "g:first-conditional"
+      ],
+      "blanks": [
+        {
+          "item": "g:first-conditional",
+          "answer": "eat",
+          "accepted": [],
+          "cue": "(eat)",
+          "wrong": [
+            "will eat",
+            "would eat",
+            "eating"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-013",
+      "text": "I will buy the shoes if they are cheap.",
+      "grammar": "g:first-conditional",
+      "uses": [
+        "g:first-conditional"
+      ],
+      "blanks": [
+        {
+          "item": "g:first-conditional",
+          "answer": "will buy",
+          "accepted": [],
+          "cue": "(will / buy)",
+          "wrong": [
+            "will buying",
+            "will to buy",
+            "would bought"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-014",
+      "text": "If you exercise every day, you will feel stronger.",
+      "grammar": "g:first-conditional",
+      "uses": [
+        "g:first-conditional",
+        "w:exercise:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:exercise:verb",
+          "answer": "exercise",
+          "accepted": [],
+          "cue": "(move your body to stay healthy)",
+          "wrong": [
+            "rest",
+            "smoke",
+            "shop"
+          ]
+        },
+        {
+          "item": "g:first-conditional",
+          "answer": "exercise",
+          "accepted": [],
+          "cue": "(exercise)",
+          "wrong": [
+            "will exercise",
+            "would exercise",
+            "exercising"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-015",
+      "text": "She exercises in the park before work.",
+      "uses": [
+        "w:exercise:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:exercise:verb",
+          "answer": "exercises",
+          "accepted": [],
+          "cue": "(move your body to stay healthy)",
+          "wrong": [
+            "rests",
+            "smokes",
+            "shops"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-016",
+      "text": "If your diet is poor, you get ill more often.",
+      "grammar": "g:first-conditional",
+      "uses": [
+        "g:first-conditional",
+        "w:diet:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:diet:noun",
+          "answer": "diet",
+          "accepted": [],
+          "cue": "(the food you usually eat)",
+          "wrong": [
+            "sport",
+            "sleep",
+            "weight"
+          ]
+        },
+        {
+          "item": "g:first-conditional",
+          "answer": "is",
+          "accepted": [],
+          "cue": "(be)",
+          "wrong": [
+            "will be",
+            "being",
+            "would be"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-017",
+      "text": "Fruit is part of a healthy diet.",
+      "uses": [
+        "w:diet:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:diet:noun",
+          "answer": "diet",
+          "accepted": [],
+          "cue": "(the food you usually eat)",
+          "wrong": [
+            "sport",
+            "sleep",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-018",
+      "text": "If you smoke, you will have a higher risk of heart disease.",
+      "grammar": "g:first-conditional",
+      "uses": [
+        "g:first-conditional",
+        "w:disease:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:disease:noun",
+          "answer": "disease",
+          "accepted": [],
+          "cue": "(illness)",
+          "wrong": [
+            "medicine",
+            "accident",
+            "habit"
+          ]
+        },
+        {
+          "item": "g:first-conditional",
+          "answer": "will have",
+          "accepted": [],
+          "cue": "(will / have)",
+          "wrong": [
+            "will having",
+            "will to have",
+            "would had"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-019",
+      "text": "Doctors can stop this disease with a simple drug.",
+      "uses": [
+        "w:disease:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:disease:noun",
+          "answer": "disease",
+          "accepted": [],
+          "cue": "(illness)",
+          "wrong": [
+            "medicine",
+            "accident",
+            "habit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-020",
+      "text": "If you wash your hands, you will prevent many illnesses.",
+      "grammar": "g:first-conditional",
+      "uses": [
+        "g:first-conditional",
+        "w:prevent:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:prevent:verb",
+          "answer": "prevent",
+          "accepted": [],
+          "cue": "(stop before it happens)",
+          "wrong": [
+            "cause",
+            "cure",
+            "choose"
+          ]
+        },
+        {
+          "item": "g:first-conditional",
+          "answer": "will prevent",
+          "accepted": [],
+          "cue": "(will / prevent)",
+          "wrong": [
+            "will preventing",
+            "will to prevent",
+            "would prevented"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-021",
+      "text": "Wearing a helmet can prevent serious accidents.",
+      "uses": [
+        "w:prevent:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:prevent:verb",
+          "answer": "prevent",
+          "accepted": [],
+          "cue": "(stop before it happens)",
+          "wrong": [
+            "cause",
+            "cure",
+            "choose"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-022",
+      "text": "If the symptoms get worse, call a doctor.",
+      "grammar": "g:first-conditional",
+      "uses": [
+        "g:first-conditional",
+        "w:symptom:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:symptom:noun",
+          "answer": "symptoms",
+          "accepted": [],
+          "cue": "(a sign of illness)",
+          "wrong": [
+            "medicines",
+            "hospitals",
+            "doctors"
+          ]
+        },
+        {
+          "item": "g:first-conditional",
+          "answer": "get",
+          "accepted": [],
+          "cue": "(get)",
+          "wrong": [
+            "will get",
+            "would get",
+            "getting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-023",
+      "text": "A cough is a common symptom of a cold.",
+      "uses": [
+        "w:symptom:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:symptom:noun",
+          "answer": "symptom",
+          "accepted": [],
+          "cue": "(a sign of illness)",
+          "wrong": [
+            "medicine",
+            "hospital",
+            "doctor"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-024",
+      "text": "If you eat a balanced diet, you will feel stronger.",
+      "grammar": "g:first-conditional",
+      "uses": [
+        "g:first-conditional",
+        "w:diet:noun",
+        "c:balanced-diet"
+      ],
+      "blanks": [
+        {
+          "item": "c:balanced-diet",
+          "answer": "balanced",
+          "accepted": [
+            "healthy",
+            "good"
+          ],
+          "cue": "(healthy mix of)",
+          "wrong": [
+            "equal",
+            "flat",
+            "heavy"
+          ]
+        },
+        {
+          "item": "g:first-conditional",
+          "answer": "will feel",
+          "accepted": [],
+          "cue": "(will / feel)",
+          "wrong": [
+            "will feeling",
+            "will to feel",
+            "would felt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-025",
+      "text": "Children need a balanced diet.",
+      "uses": [
+        "w:diet:noun",
+        "c:balanced-diet"
+      ],
+      "blanks": [
+        {
+          "item": "c:balanced-diet",
+          "answer": "balanced",
+          "accepted": [
+            "healthy",
+            "good"
+          ],
+          "cue": "(healthy mix of)",
+          "wrong": [
+            "equal",
+            "flat",
+            "heavy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-026",
+      "text": "If you stop smoking, you will reduce the risk of heart disease.",
+      "grammar": "g:first-conditional",
+      "uses": [
+        "g:first-conditional",
+        "w:disease:noun",
+        "c:reduce-the-risk-of"
+      ],
+      "blanks": [
+        {
+          "item": "c:reduce-the-risk-of",
+          "answer": "reduce",
+          "accepted": [
+            "lower",
+            "cut"
+          ],
+          "cue": "(make smaller)",
+          "wrong": [
+            "shorten",
+            "fall",
+            "drop off"
+          ]
+        },
+        {
+          "item": "g:first-conditional",
+          "answer": "will reduce",
+          "accepted": [],
+          "cue": "(will / reduce)",
+          "wrong": [
+            "will reducing",
+            "will to reduce",
+            "would reduced"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-027",
+      "text": "Walking every day reduces the risk of many diseases.",
+      "uses": [
+        "w:disease:noun",
+        "c:reduce-the-risk-of"
+      ],
+      "blanks": [
+        {
+          "item": "c:reduce-the-risk-of",
+          "answer": "reduces",
+          "accepted": [
+            "lowers",
+            "cuts"
+          ],
+          "cue": "(make smaller)",
+          "wrong": [
+            "shortens",
+            "falls",
+            "drops off"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-028",
+      "text": "If you start treatment early, you will get well faster.",
+      "grammar": "g:first-conditional",
+      "uses": [
+        "g:first-conditional",
+        "w:treatment:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:treatment:noun",
+          "answer": "treatment",
+          "accepted": [],
+          "cue": "(what a doctor does to help)",
+          "wrong": [
+            "illness",
+            "symptom",
+            "accident"
+          ]
+        },
+        {
+          "item": "g:first-conditional",
+          "answer": "start",
+          "accepted": [],
+          "cue": "(start)",
+          "wrong": [
+            "will start",
+            "would start",
+            "starting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-029",
+      "text": "The treatment for this disease is expensive.",
+      "uses": [
+        "w:disease:noun",
+        "w:treatment:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:treatment:noun",
+          "answer": "treatment",
+          "accepted": [],
+          "cue": "(what a doctor does to help)",
+          "wrong": [
+            "illness",
+            "symptom",
+            "accident"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-030",
+      "text": "If you rest, you will recover quickly.",
+      "grammar": "g:first-conditional",
+      "uses": [
+        "g:first-conditional",
+        "w:recover:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:recover:verb",
+          "answer": "recover",
+          "accepted": [],
+          "cue": "(get well again)",
+          "wrong": [
+            "fall ill",
+            "prevent",
+            "suffer"
+          ]
+        },
+        {
+          "item": "g:first-conditional",
+          "answer": "will recover",
+          "accepted": [],
+          "cue": "(will / recover)",
+          "wrong": [
+            "will recovering",
+            "will to recover",
+            "would recovered"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-031",
+      "text": "She recovered after two weeks in bed.",
+      "uses": [
+        "w:recover:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:recover:verb",
+          "answer": "recovered",
+          "accepted": [],
+          "cue": "(get well again)",
+          "wrong": [
+            "fell ill",
+            "prevented",
+            "suffered"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-032",
+      "text": "If you never rest, your mental health will suffer.",
+      "grammar": "g:first-conditional",
+      "uses": [
+        "g:first-conditional",
+        "w:mental:adjective",
+        "c:mental-health"
+      ],
+      "blanks": [
+        {
+          "item": "w:mental:adjective",
+          "answer": "mental",
+          "accepted": [],
+          "cue": "(about the mind)",
+          "wrong": [
+            "natural",
+            "strict",
+            "early"
+          ]
+        },
+        {
+          "item": "g:first-conditional",
+          "answer": "will suffer",
+          "accepted": [],
+          "cue": "(will / suffer)",
+          "wrong": [
+            "will suffering",
+            "will to suffer",
+            "would suffered"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-033",
+      "text": "Sleep is good for mental health.",
+      "uses": [
+        "w:mental:adjective",
+        "c:mental-health"
+      ],
+      "blanks": [
+        {
+          "item": "w:mental:adjective",
+          "answer": "mental",
+          "accepted": [],
+          "cue": "(about the mind)",
+          "wrong": [
+            "natural",
+            "strict",
+            "early"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-034",
+      "text": "If your stress gets worse, talk to a friend.",
+      "grammar": "g:first-conditional",
+      "uses": [
+        "g:first-conditional",
+        "w:stress:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:stress:noun",
+          "answer": "stress",
+          "accepted": [],
+          "cue": "(a feeling of worry)",
+          "wrong": [
+            "joy",
+            "sleep",
+            "energy"
+          ]
+        },
+        {
+          "item": "g:first-conditional",
+          "answer": "gets",
+          "accepted": [],
+          "cue": "(get)",
+          "wrong": [
+            "will get",
+            "getting",
+            "would get"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-035",
+      "text": "Too much stress can make you ill.",
+      "uses": [
+        "w:stress:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:stress:noun",
+          "answer": "stress",
+          "accepted": [],
+          "cue": "(a feeling of worry)",
+          "wrong": [
+            "joy",
+            "sleep",
+            "energy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-036",
+      "text": "If you repeat something every day, it becomes a habit.",
+      "grammar": "g:first-conditional",
+      "uses": [
+        "g:first-conditional",
+        "w:habit:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:habit:noun",
+          "answer": "habit",
+          "accepted": [],
+          "cue": "(something you do often)",
+          "wrong": [
+            "disease",
+            "idea",
+            "gift"
+          ]
+        },
+        {
+          "item": "g:first-conditional",
+          "answer": "repeat",
+          "accepted": [],
+          "cue": "(repeat)",
+          "wrong": [
+            "will repeat",
+            "would repeat",
+            "repeating"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-037",
+      "text": "Eating late at night is a bad habit.",
+      "uses": [
+        "w:habit:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:habit:noun",
+          "answer": "habit",
+          "accepted": [],
+          "cue": "(something you do often)",
+          "wrong": [
+            "disease",
+            "idea",
+            "gift"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-038",
+      "text": "Walking outside is good for your mental health.",
+      "uses": [
+        "w:mental:adjective",
+        "c:mental-health"
+      ],
+      "blanks": [
+        {
+          "item": "c:mental-health",
+          "answer": "mental",
+          "accepted": [],
+          "cue": "(of the mind)",
+          "wrong": [
+            "brain",
+            "thinking",
+            "head"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-039",
+      "text": "If you look after your mental health, you will work better.",
+      "grammar": "g:first-conditional",
+      "uses": [
+        "g:first-conditional",
+        "w:mental:adjective",
+        "c:mental-health"
+      ],
+      "blanks": [
+        {
+          "item": "c:mental-health",
+          "answer": "mental",
+          "accepted": [],
+          "cue": "(of the mind)",
+          "wrong": [
+            "brain",
+            "thinking",
+            "head"
+          ]
+        },
+        {
+          "item": "g:first-conditional",
+          "answer": "will work",
+          "accepted": [],
+          "cue": "(will / work)",
+          "wrong": [
+            "will working",
+            "will to work",
+            "would worked"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-040",
+      "text": "Many old people suffer from heart disease.",
+      "uses": [
+        "w:disease:noun",
+        "c:suffer-from"
+      ],
+      "blanks": [
+        {
+          "item": "c:suffer-from",
+          "answer": "from",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "of",
+            "with",
+            "by"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-041",
+      "text": "If you suffer from stress, try to sleep more.",
+      "grammar": "g:first-conditional",
+      "uses": [
+        "g:first-conditional",
+        "w:stress:noun",
+        "c:suffer-from"
+      ],
+      "blanks": [
+        {
+          "item": "c:suffer-from",
+          "answer": "from",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "of",
+            "with",
+            "by"
+          ]
+        },
+        {
+          "item": "g:first-conditional",
+          "answer": "suffer",
+          "accepted": [],
+          "cue": "(suffer)",
+          "wrong": [
+            "will suffer",
+            "would suffer",
+            "suffering"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-042",
+      "text": "If children eat nutritious food, they grow well.",
+      "grammar": "g:first-conditional",
+      "uses": [
+        "g:first-conditional",
+        "w:nutritious:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:nutritious:adjective",
+          "answer": "nutritious",
+          "accepted": [],
+          "cue": "(good for your body)",
+          "wrong": [
+            "sweet",
+            "cheap",
+            "cold"
+          ]
+        },
+        {
+          "item": "g:first-conditional",
+          "answer": "eat",
+          "accepted": [],
+          "cue": "(eat)",
+          "wrong": [
+            "will eat",
+            "would eat",
+            "eating"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-043",
+      "text": "Eggs are cheap and nutritious.",
+      "uses": [
+        "w:nutritious:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:nutritious:adjective",
+          "answer": "nutritious",
+          "accepted": [],
+          "cue": "(good for your body)",
+          "wrong": [
+            "sweet",
+            "cheap",
+            "cold"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-044",
+      "text": "If you want to lose weight, eat smaller portions.",
+      "grammar": "g:first-conditional",
+      "uses": [
+        "g:first-conditional",
+        "w:portion:noun",
+        "w:weight:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:portion:noun",
+          "answer": "portions",
+          "accepted": [],
+          "cue": "(amount of food for one person)",
+          "wrong": [
+            "kitchens",
+            "recipes",
+            "plates"
+          ]
+        },
+        {
+          "item": "g:first-conditional",
+          "answer": "want",
+          "accepted": [],
+          "cue": "(want)",
+          "wrong": [
+            "will want",
+            "would want",
+            "wanting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-045",
+      "text": "I ate a large portion of rice.",
+      "uses": [
+        "w:portion:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:portion:noun",
+          "answer": "portion",
+          "accepted": [],
+          "cue": "(amount of food for one person)",
+          "wrong": [
+            "kitchen",
+            "recipe",
+            "plate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-046",
+      "text": "If you avoid sugar, your teeth will stay healthy.",
+      "grammar": "g:first-conditional",
+      "uses": [
+        "g:first-conditional",
+        "w:avoid:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:avoid:verb",
+          "answer": "avoid",
+          "accepted": [],
+          "cue": "(keep away from)",
+          "wrong": [
+            "eat",
+            "enjoy",
+            "need"
+          ]
+        },
+        {
+          "item": "g:first-conditional",
+          "answer": "avoid",
+          "accepted": [],
+          "cue": "(avoid)",
+          "wrong": [
+            "will avoid",
+            "would avoid",
+            "avoiding"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-047",
+      "text": "She avoids coffee in the evening.",
+      "uses": [
+        "w:avoid:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:avoid:verb",
+          "answer": "avoids",
+          "accepted": [],
+          "cue": "(keep away from)",
+          "wrong": [
+            "eats",
+            "enjoys",
+            "needs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-048",
+      "text": "If you eat too much sugar, you will gain weight.",
+      "grammar": "g:first-conditional",
+      "uses": [
+        "g:first-conditional",
+        "w:weight:noun",
+        "c:gain-weight"
+      ],
+      "blanks": [
+        {
+          "item": "w:weight:noun",
+          "answer": "weight",
+          "accepted": [],
+          "cue": "(how heavy you are)",
+          "wrong": [
+            "height",
+            "age",
+            "diet"
+          ]
+        },
+        {
+          "item": "g:first-conditional",
+          "answer": "will gain",
+          "accepted": [],
+          "cue": "(will / gain)",
+          "wrong": [
+            "will gaining",
+            "will to gain",
+            "would gained"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-049",
+      "text": "His weight is 80 kilos.",
+      "uses": [
+        "w:weight:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:weight:noun",
+          "answer": "weight",
+          "accepted": [],
+          "cue": "(how heavy you are)",
+          "wrong": [
+            "height",
+            "age",
+            "diet"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-050",
+      "text": "If you do physical work, you will need more food.",
+      "grammar": "g:first-conditional",
+      "uses": [
+        "g:first-conditional",
+        "w:physical:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:physical:adjective",
+          "answer": "physical",
+          "accepted": [],
+          "cue": "(about the body)",
+          "wrong": [
+            "mental",
+            "secret",
+            "honest"
+          ]
+        },
+        {
+          "item": "g:first-conditional",
+          "answer": "will need",
+          "accepted": [],
+          "cue": "(will / need)",
+          "wrong": [
+            "will needing",
+            "will to need",
+            "would needed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-051",
+      "text": "Running is a physical activity.",
+      "uses": [
+        "w:physical:adjective",
+        "c:physical-activity"
+      ],
+      "blanks": [
+        {
+          "item": "w:physical:adjective",
+          "answer": "physical",
+          "accepted": [],
+          "cue": "(about the body)",
+          "wrong": [
+            "mental",
+            "secret",
+            "honest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-052",
+      "text": "Children need an hour of physical activity every day.",
+      "uses": [
+        "w:physical:adjective",
+        "c:physical-activity"
+      ],
+      "blanks": [
+        {
+          "item": "c:physical-activity",
+          "answer": "physical",
+          "accepted": [],
+          "cue": "(of the body)",
+          "wrong": [
+            "body",
+            "muscle",
+            "sporty"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-053",
+      "text": "If your physical activity falls, you will gain weight.",
+      "grammar": "g:first-conditional",
+      "uses": [
+        "g:first-conditional",
+        "w:weight:noun",
+        "w:physical:adjective",
+        "c:physical-activity",
+        "c:gain-weight"
+      ],
+      "blanks": [
+        {
+          "item": "c:physical-activity",
+          "answer": "physical",
+          "accepted": [],
+          "cue": "(of the body)",
+          "wrong": [
+            "body",
+            "muscle",
+            "sporty"
+          ]
+        },
+        {
+          "item": "g:first-conditional",
+          "answer": "falls",
+          "accepted": [],
+          "cue": "(fall)",
+          "wrong": [
+            "will fall",
+            "falling",
+            "would fall"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-054",
+      "text": "He gained weight during the winter.",
+      "uses": [
+        "w:weight:noun",
+        "c:gain-weight"
+      ],
+      "blanks": [
+        {
+          "item": "c:gain-weight",
+          "answer": "gained",
+          "accepted": [
+            "put on"
+          ],
+          "cue": "(become heavier)",
+          "wrong": [
+            "won",
+            "grew up",
+            "took"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-055",
+      "text": "If you sit all day, you will gain weight.",
+      "grammar": "g:first-conditional",
+      "uses": [
+        "g:first-conditional",
+        "w:weight:noun",
+        "c:gain-weight"
+      ],
+      "blanks": [
+        {
+          "item": "c:gain-weight",
+          "answer": "gain",
+          "accepted": [
+            "put on"
+          ],
+          "cue": "(become heavier)",
+          "wrong": [
+            "win",
+            "grow up",
+            "take"
+          ]
+        },
+        {
+          "item": "g:first-conditional",
+          "answer": "will gain",
+          "accepted": [],
+          "cue": "(will / gain)",
+          "wrong": [
+            "will gaining",
+            "will to gain",
+            "would gained"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-056",
+      "text": "If you breathe this smoke, it will be harmful.",
+      "grammar": "g:first-conditional",
+      "uses": [
+        "g:first-conditional",
+        "w:harmful:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:harmful:adjective",
+          "answer": "harmful",
+          "accepted": [],
+          "cue": "(bad for you)",
+          "wrong": [
+            "useful",
+            "healthy",
+            "natural"
+          ]
+        },
+        {
+          "item": "g:first-conditional",
+          "answer": "will be",
+          "accepted": [],
+          "cue": "(be)",
+          "wrong": [
+            "will being",
+            "will to be",
+            "would been"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-057",
+      "text": "Smoking is harmful to your health.",
+      "uses": [
+        "w:harmful:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:harmful:adjective",
+          "answer": "harmful",
+          "accepted": [],
+          "cue": "(bad for you)",
+          "wrong": [
+            "useful",
+            "healthy",
+            "natural"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-058",
+      "text": "If you run without good shoes, you will get an injury.",
+      "grammar": "g:first-conditional",
+      "uses": [
+        "g:first-conditional",
+        "w:injury:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:injury:noun",
+          "answer": "injury",
+          "accepted": [],
+          "cue": "(damage to your body)",
+          "wrong": [
+            "habit",
+            "meal",
+            "visit"
+          ]
+        },
+        {
+          "item": "g:first-conditional",
+          "answer": "run",
+          "accepted": [],
+          "cue": "(run)",
+          "wrong": [
+            "will run",
+            "would run",
+            "running"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-059",
+      "text": "He has a serious knee injury.",
+      "uses": [
+        "w:injury:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:injury:noun",
+          "answer": "injury",
+          "accepted": [],
+          "cue": "(damage to your body)",
+          "wrong": [
+            "habit",
+            "meal",
+            "visit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-060",
+      "text": "If everyone has the vaccine, the disease will go away.",
+      "grammar": "g:first-conditional",
+      "uses": [
+        "g:first-conditional",
+        "w:disease:noun",
+        "w:vaccine:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:vaccine:noun",
+          "answer": "vaccine",
+          "accepted": [],
+          "cue": "(it stops you catching a disease)",
+          "wrong": [
+            "symptom",
+            "injury",
+            "portion"
+          ]
+        },
+        {
+          "item": "g:first-conditional",
+          "answer": "has",
+          "accepted": [],
+          "cue": "(have)",
+          "wrong": [
+            "will have",
+            "having",
+            "would have"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-061",
+      "text": "The vaccine is free for all children.",
+      "uses": [
+        "w:vaccine:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:vaccine:noun",
+          "answer": "vaccine",
+          "accepted": [],
+          "cue": "(it stops you catching a disease)",
+          "wrong": [
+            "symptom",
+            "injury",
+            "portion"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-062",
+      "text": "If you feel pain, stop immediately.",
+      "grammar": "g:first-conditional",
+      "uses": [
+        "g:first-conditional",
+        "w:immediately:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:immediately:adverb",
+          "answer": "immediately",
+          "accepted": [],
+          "cue": "(without waiting)",
+          "wrong": [
+            "rarely",
+            "slowly",
+            "recently"
+          ]
+        },
+        {
+          "item": "g:first-conditional",
+          "answer": "feel",
+          "accepted": [],
+          "cue": "(feel)",
+          "wrong": [
+            "will feel",
+            "would feel",
+            "feeling"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-063",
+      "text": "She called the doctor immediately.",
+      "uses": [
+        "w:immediately:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:immediately:adverb",
+          "answer": "immediately",
+          "accepted": [],
+          "cue": "(without waiting)",
+          "wrong": [
+            "rarely",
+            "slowly",
+            "recently"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-064",
+      "text": "If you walk every day, you will be on the right track.",
+      "grammar": "g:first-conditional",
+      "uses": [
+        "g:first-conditional",
+        "w:on-the-right-track:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:on-the-right-track:phrase",
+          "answer": "on the right track",
+          "accepted": [],
+          "cue": "(going well so far)",
+          "wrong": [
+            "out of control",
+            "in a hurry",
+            "on your own"
+          ]
+        },
+        {
+          "item": "g:first-conditional",
+          "answer": "will be",
+          "accepted": [],
+          "cue": "(be)",
+          "wrong": [
+            "will being",
+            "will to be",
+            "would been"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-065",
+      "text": "Your new diet is good, so you are on the right track.",
+      "uses": [
+        "w:diet:noun",
+        "w:on-the-right-track:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:on-the-right-track:phrase",
+          "answer": "on the right track",
+          "accepted": [],
+          "cue": "(going well so far)",
+          "wrong": [
+            "out of control",
+            "in a hurry",
+            "on your own"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-066",
+      "text": "There is no cure for this illness.",
+      "uses": [
+        "c:a-cure-for"
+      ],
+      "blanks": [
+        {
+          "item": "c:a-cure-for",
+          "answer": "for",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "to",
+            "of",
+            "about"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-staying-healthy-067",
+      "text": "If they find a cure for this disease, many people will live longer.",
+      "grammar": "g:first-conditional",
+      "uses": [
+        "g:first-conditional",
+        "w:disease:noun",
+        "c:a-cure-for"
+      ],
+      "blanks": [
+        {
+          "item": "c:a-cure-for",
+          "answer": "for",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "to",
+            "of",
+            "about"
+          ]
+        },
+        {
+          "item": "g:first-conditional",
+          "answer": "find",
+          "accepted": [],
+          "cue": "(find)",
+          "wrong": [
+            "will find",
+            "would find",
+            "finding"
+          ]
+        }
+      ]
+    }
+  ]
+}

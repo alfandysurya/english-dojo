@@ -1,0 +1,48 @@
+{
+  "name": "english-dojo",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "npm run content:drafts && vite",
+    "build": "npm run content && vite build",
+    "preview": "vite preview",
+    "build:trial": "npm run content && vite build --config vite.trial.config.ts",
+    "e2e": "npm run content && vite build --outDir dist-e2e && node e2e/run.mjs",
+    "content": "tsx scripts/content/build.ts",
+    "content:drafts": "tsx scripts/content/build.ts --drafts",
+    "typecheck": "tsc -b --noEmit",
+    "lint": "oxlint",
+    "test": "vitest run",
+    "content:ids": "tsx scripts/content/build.ts --ids",
+    "check": "npm run content && npm run typecheck && npm run lint && npm test",
+    "tokens": "node scripts/tokens.mjs && node scripts/contrast.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.2",
+    "dexie": "^4.4.7",
+    "dexie-react-hooks": "^4.4.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@testing-library/react": "^16.3.3",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "fake-indexeddb": "^6.2.9",
+    "jsdom": "^31.3.0",
+    "oxlint": "^1.99.0",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^5.1.2"
+  }
+}

@@ -1,0 +1,2859 @@
+{
+  "unit": {
+    "id": "b1-rules-and-society",
+    "title": "Rules and society",
+    "level": "B1",
+    "order": 12,
+    "topic": "society",
+    "grammar": "g:obligation-and-advice",
+    "lessons": [
+      {
+        "id": "b1-rules-and-society-l1",
+        "newItems": [
+          "g:obligation-and-advice"
+        ],
+        "sentences": [
+          "s:b1-rules-and-society-001",
+          "s:b1-rules-and-society-002",
+          "s:b1-rules-and-society-003",
+          "s:b1-rules-and-society-004",
+          "s:b1-rules-and-society-005",
+          "s:b1-rules-and-society-006",
+          "s:b1-rules-and-society-007",
+          "s:b1-rules-and-society-008",
+          "s:b1-rules-and-society-009",
+          "s:b1-rules-and-society-010",
+          "s:b1-rules-and-society-011",
+          "s:b1-rules-and-society-012",
+          "s:b1-rules-and-society-013"
+        ]
+      },
+      {
+        "id": "b1-rules-and-society-l2",
+        "newItems": [
+          "w:law:noun",
+          "w:illegal:adjective",
+          "w:allow:verb",
+          "w:ban:verb",
+          "w:protect:verb",
+          "c:break-the-law",
+          "c:strictly-forbidden"
+        ],
+        "sentences": [
+          "s:b1-rules-and-society-014",
+          "s:b1-rules-and-society-015",
+          "s:b1-rules-and-society-016",
+          "s:b1-rules-and-society-017",
+          "s:b1-rules-and-society-018",
+          "s:b1-rules-and-society-019",
+          "s:b1-rules-and-society-020",
+          "s:b1-rules-and-society-021",
+          "s:b1-rules-and-society-022",
+          "s:b1-rules-and-society-023",
+          "s:b1-rules-and-society-024",
+          "s:b1-rules-and-society-025",
+          "s:b1-rules-and-society-026",
+          "s:b1-rules-and-society-027"
+        ]
+      },
+      {
+        "id": "b1-rules-and-society-l3",
+        "newItems": [
+          "w:government:noun",
+          "w:society:noun",
+          "w:responsibility:noun",
+          "w:obey:verb",
+          "w:safety:noun",
+          "c:take-responsibility",
+          "c:legal-right"
+        ],
+        "sentences": [
+          "s:b1-rules-and-society-028",
+          "s:b1-rules-and-society-029",
+          "s:b1-rules-and-society-030",
+          "s:b1-rules-and-society-031",
+          "s:b1-rules-and-society-032",
+          "s:b1-rules-and-society-033",
+          "s:b1-rules-and-society-034",
+          "s:b1-rules-and-society-035",
+          "s:b1-rules-and-society-036",
+          "s:b1-rules-and-society-037",
+          "s:b1-rules-and-society-038",
+          "s:b1-rules-and-society-039",
+          "s:b1-rules-and-society-040",
+          "s:b1-rules-and-society-041"
+        ]
+      },
+      {
+        "id": "b1-rules-and-society-l4",
+        "newItems": [
+          "w:crime:noun",
+          "w:victim:noun",
+          "w:punishment:noun",
+          "w:fine:noun",
+          "w:citizen:noun",
+          "c:commit-a-crime",
+          "c:respect-for"
+        ],
+        "sentences": [
+          "s:b1-rules-and-society-042",
+          "s:b1-rules-and-society-043",
+          "s:b1-rules-and-society-044",
+          "s:b1-rules-and-society-045",
+          "s:b1-rules-and-society-046",
+          "s:b1-rules-and-society-047",
+          "s:b1-rules-and-society-048",
+          "s:b1-rules-and-society-049",
+          "s:b1-rules-and-society-050",
+          "s:b1-rules-and-society-051",
+          "s:b1-rules-and-society-052",
+          "s:b1-rules-and-society-053",
+          "s:b1-rules-and-society-054",
+          "s:b1-rules-and-society-055"
+        ]
+      },
+      {
+        "id": "b1-rules-and-society-l5",
+        "newItems": [
+          "w:community:noun",
+          "w:equal:adjective",
+          "w:security:noun",
+          "w:vote:verb",
+          "w:a-grey-area:phrase",
+          "c:comply-with"
+        ],
+        "sentences": [
+          "s:b1-rules-and-society-056",
+          "s:b1-rules-and-society-057",
+          "s:b1-rules-and-society-058",
+          "s:b1-rules-and-society-059",
+          "s:b1-rules-and-society-060",
+          "s:b1-rules-and-society-061",
+          "s:b1-rules-and-society-062",
+          "s:b1-rules-and-society-063",
+          "s:b1-rules-and-society-064",
+          "s:b1-rules-and-society-065",
+          "s:b1-rules-and-society-066",
+          "s:b1-rules-and-society-067"
+        ]
+      },
+      {
+        "id": "b1-rules-and-society-l6",
+        "newItems": [],
+        "sentences": [
+          "s:b1-rules-and-society-014",
+          "s:b1-rules-and-society-018",
+          "s:b1-rules-and-society-025",
+          "s:b1-rules-and-society-030",
+          "s:b1-rules-and-society-036",
+          "s:b1-rules-and-society-042",
+          "s:b1-rules-and-society-048",
+          "s:b1-rules-and-society-055",
+          "s:b1-rules-and-society-060",
+          "s:b1-comparing-numbers-020",
+          "s:b1-shopping-and-spending-034",
+          "s:b1-maps-and-places-048"
+        ]
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g:obligation-and-advice",
+      "level": "B1",
+      "topic": "society",
+      "tags": [
+        "task1",
+        "task2",
+        "speaking"
+      ],
+      "source": "Grammar list in the PRD; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "grammar",
+      "title": "Obligation and advice",
+      "rule": "Use must or have to for something necessary, must not for something not allowed, and should for advice.",
+      "form": "must/have to/should + V1",
+      "area": "modals",
+      "mistake": {
+        "wrong": "You must to wear a helmet.",
+        "right": "You must wear a helmet.",
+        "why": "After “must” and “should”, use V1 without “to”."
+      },
+      "examples": [
+        "s:b1-rules-and-society-001",
+        "s:b1-rules-and-society-002",
+        "s:b1-rules-and-society-003"
+      ],
+      "practice": [
+        "s:b1-rules-and-society-004",
+        "s:b1-rules-and-society-005",
+        "s:b1-rules-and-society-006",
+        "s:b1-rules-and-society-007",
+        "s:b1-rules-and-society-008",
+        "s:b1-rules-and-society-009",
+        "s:b1-rules-and-society-010",
+        "s:b1-rules-and-society-011",
+        "s:b1-rules-and-society-012",
+        "s:b1-rules-and-society-013",
+        "s:b1-rules-and-society-014",
+        "s:b1-rules-and-society-016",
+        "s:b1-rules-and-society-018",
+        "s:b1-rules-and-society-020",
+        "s:b1-rules-and-society-022",
+        "s:b1-rules-and-society-025",
+        "s:b1-rules-and-society-027",
+        "s:b1-rules-and-society-028",
+        "s:b1-rules-and-society-030",
+        "s:b1-rules-and-society-032",
+        "s:b1-rules-and-society-034",
+        "s:b1-rules-and-society-036",
+        "s:b1-rules-and-society-039",
+        "s:b1-rules-and-society-041",
+        "s:b1-rules-and-society-042",
+        "s:b1-rules-and-society-044",
+        "s:b1-rules-and-society-046",
+        "s:b1-rules-and-society-048",
+        "s:b1-rules-and-society-050",
+        "s:b1-rules-and-society-053",
+        "s:b1-rules-and-society-055",
+        "s:b1-rules-and-society-056",
+        "s:b1-rules-and-society-058",
+        "s:b1-rules-and-society-060",
+        "s:b1-rules-and-society-062",
+        "s:b1-rules-and-society-064",
+        "s:b1-rules-and-society-067"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "id": "w:law:noun",
+      "level": "B1",
+      "topic": "society",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, Linking words for IELTS.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "law",
+      "type": "noun",
+      "meaning": "a rule made by the government of a country",
+      "spellings": [
+        "law"
+      ],
+      "synonyms": [
+        {
+          "text": "rule"
+        },
+        {
+          "text": "legislation",
+          "note": "more formal"
+        }
+      ],
+      "family": [
+        "legal",
+        "lawyer",
+        "unlawful"
+      ],
+      "examples": [
+        "s:b1-rules-and-society-014",
+        "s:b1-rules-and-society-015"
+      ]
+    },
+    {
+      "id": "w:illegal:adjective",
+      "level": "B1",
+      "topic": "society",
+      "tags": [
+        "task2"
+      ],
+      "source": "Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "illegal",
+      "type": "adjective",
+      "meaning": "not allowed by the law",
+      "spellings": [
+        "illegal"
+      ],
+      "synonyms": [
+        {
+          "text": "against the law"
+        },
+        {
+          "text": "unlawful"
+        }
+      ],
+      "family": [
+        "legal",
+        "illegally"
+      ],
+      "examples": [
+        "s:b1-rules-and-society-016",
+        "s:b1-rules-and-society-017"
+      ]
+    },
+    {
+      "id": "w:allow:verb",
+      "level": "B1",
+      "topic": "society",
+      "tags": [
+        "task2",
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "allow",
+      "type": "verb",
+      "meaning": "to let someone do something",
+      "verb": {
+        "v1": "allow",
+        "v2": [
+          "allowed"
+        ],
+        "v3": [
+          "allowed"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "allow"
+      ],
+      "synonyms": [
+        {
+          "text": "let"
+        },
+        {
+          "text": "permit",
+          "note": "more formal"
+        }
+      ],
+      "family": [
+        "allowance"
+      ],
+      "examples": [
+        "s:b1-rules-and-society-018",
+        "s:b1-rules-and-society-019"
+      ]
+    },
+    {
+      "id": "w:ban:verb",
+      "level": "B1",
+      "topic": "society",
+      "tags": [
+        "task2"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "ban",
+      "type": "verb",
+      "meaning": "to say officially that people must not do something",
+      "verb": {
+        "v1": "ban",
+        "v2": [
+          "banned"
+        ],
+        "v3": [
+          "banned"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "ban"
+      ],
+      "synonyms": [
+        {
+          "text": "forbid"
+        },
+        {
+          "text": "prohibit",
+          "note": "more formal"
+        }
+      ],
+      "family": [
+        "ban (noun)"
+      ],
+      "examples": [
+        "s:b1-rules-and-society-020",
+        "s:b1-rules-and-society-021"
+      ]
+    },
+    {
+      "id": "w:protect:verb",
+      "level": "B1",
+      "topic": "society",
+      "tags": [
+        "task2"
+      ],
+      "source": "Collocation.pdf, Linking words for IELTS.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "protect",
+      "type": "verb",
+      "meaning": "to keep someone or something safe",
+      "verb": {
+        "v1": "protect",
+        "v2": [
+          "protected"
+        ],
+        "v3": [
+          "protected"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "protect"
+      ],
+      "synonyms": [
+        {
+          "text": "keep safe"
+        },
+        {
+          "text": "defend"
+        }
+      ],
+      "family": [
+        "protection",
+        "protective"
+      ],
+      "examples": [
+        "s:b1-rules-and-society-022",
+        "s:b1-rules-and-society-023"
+      ]
+    },
+    {
+      "id": "w:government:noun",
+      "level": "B1",
+      "topic": "society",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "government",
+      "type": "noun",
+      "meaning": "the group of people who control a country",
+      "spellings": [
+        "government"
+      ],
+      "synonyms": [
+        {
+          "text": "state"
+        },
+        {
+          "text": "administration"
+        }
+      ],
+      "family": [
+        "govern"
+      ],
+      "examples": [
+        "s:b1-rules-and-society-028",
+        "s:b1-rules-and-society-029"
+      ]
+    },
+    {
+      "id": "w:society:noun",
+      "level": "B1",
+      "topic": "society",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "society",
+      "type": "noun",
+      "meaning": "people in general, living together with shared rules",
+      "spellings": [
+        "society"
+      ],
+      "synonyms": [
+        {
+          "text": "community"
+        },
+        {
+          "text": "the public"
+        }
+      ],
+      "family": [
+        "social"
+      ],
+      "examples": [
+        "s:b1-rules-and-society-030",
+        "s:b1-rules-and-society-031"
+      ]
+    },
+    {
+      "id": "w:responsibility:noun",
+      "level": "B1",
+      "topic": "society",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "responsibility",
+      "type": "noun",
+      "meaning": "something that is your job to do or look after",
+      "spellings": [
+        "responsibility"
+      ],
+      "synonyms": [
+        {
+          "text": "duty"
+        },
+        {
+          "text": "job"
+        }
+      ],
+      "family": [
+        "responsible"
+      ],
+      "examples": [
+        "s:b1-rules-and-society-032",
+        "s:b1-rules-and-society-033"
+      ]
+    },
+    {
+      "id": "w:obey:verb",
+      "level": "B1",
+      "topic": "society",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "obey",
+      "type": "verb",
+      "meaning": "to do what a rule or person tells you",
+      "verb": {
+        "v1": "obey",
+        "v2": [
+          "obeyed"
+        ],
+        "v3": [
+          "obeyed"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "obey"
+      ],
+      "synonyms": [
+        {
+          "text": "follow"
+        },
+        {
+          "text": "comply with",
+          "note": "more formal"
+        }
+      ],
+      "family": [
+        "obedient",
+        "disobey"
+      ],
+      "examples": [
+        "s:b1-rules-and-society-034",
+        "s:b1-rules-and-society-035"
+      ]
+    },
+    {
+      "id": "w:safety:noun",
+      "level": "B1",
+      "topic": "society",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Linking words for IELTS.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "safety",
+      "type": "noun",
+      "meaning": "being safe from danger",
+      "spellings": [
+        "safety"
+      ],
+      "synonyms": [
+        {
+          "text": "security"
+        },
+        {
+          "text": "protection"
+        }
+      ],
+      "family": [
+        "safe",
+        "safely"
+      ],
+      "examples": [
+        "s:b1-rules-and-society-036",
+        "s:b1-rules-and-society-037"
+      ]
+    },
+    {
+      "id": "w:crime:noun",
+      "level": "B1",
+      "topic": "society",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "crime",
+      "type": "noun",
+      "meaning": "something bad that is against the law",
+      "spellings": [
+        "crime"
+      ],
+      "synonyms": [
+        {
+          "text": "offence"
+        },
+        {
+          "text": "illegal act"
+        }
+      ],
+      "family": [
+        "criminal"
+      ],
+      "examples": [
+        "s:b1-rules-and-society-042",
+        "s:b1-rules-and-society-043"
+      ]
+    },
+    {
+      "id": "w:victim:noun",
+      "level": "B1",
+      "topic": "society",
+      "tags": [
+        "task2"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "victim",
+      "type": "noun",
+      "meaning": "a person who is hurt or killed by a crime or accident",
+      "spellings": [
+        "victim"
+      ],
+      "synonyms": [
+        {
+          "text": "injured person"
+        },
+        {
+          "text": "casualty",
+          "note": "in an accident or war"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-rules-and-society-044",
+        "s:b1-rules-and-society-045"
+      ]
+    },
+    {
+      "id": "w:punishment:noun",
+      "level": "B1",
+      "topic": "society",
+      "tags": [
+        "task2"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "punishment",
+      "type": "noun",
+      "meaning": "something bad that happens to a person who broke a rule",
+      "spellings": [
+        "punishment"
+      ],
+      "synonyms": [
+        {
+          "text": "penalty"
+        }
+      ],
+      "family": [
+        "punish"
+      ],
+      "examples": [
+        "s:b1-rules-and-society-046",
+        "s:b1-rules-and-society-047"
+      ]
+    },
+    {
+      "id": "w:fine:noun",
+      "level": "B1",
+      "topic": "society",
+      "tags": [
+        "task2"
+      ],
+      "source": "Linking words for IELTS.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "fine",
+      "type": "noun",
+      "meaning": "money you pay because you broke a rule",
+      "spellings": [
+        "fine"
+      ],
+      "synonyms": [
+        {
+          "text": "penalty"
+        }
+      ],
+      "family": [
+        "fine (verb)"
+      ],
+      "examples": [
+        "s:b1-rules-and-society-048",
+        "s:b1-rules-and-society-049"
+      ]
+    },
+    {
+      "id": "w:citizen:noun",
+      "level": "B1",
+      "topic": "society",
+      "tags": [
+        "task2"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "citizen",
+      "type": "noun",
+      "meaning": "a person who belongs to a country",
+      "spellings": [
+        "citizen"
+      ],
+      "synonyms": [
+        {
+          "text": "national"
+        },
+        {
+          "text": "member of the public"
+        }
+      ],
+      "family": [
+        "citizenship"
+      ],
+      "examples": [
+        "s:b1-rules-and-society-050",
+        "s:b1-rules-and-society-051"
+      ]
+    },
+    {
+      "id": "w:community:noun",
+      "level": "B1",
+      "topic": "society",
+      "tags": [
+        "task2",
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "community",
+      "type": "noun",
+      "meaning": "the people who live in one area",
+      "spellings": [
+        "community"
+      ],
+      "synonyms": [
+        {
+          "text": "neighbourhood"
+        },
+        {
+          "text": "local people"
+        }
+      ],
+      "family": [
+        "communal"
+      ],
+      "examples": [
+        "s:b1-rules-and-society-056",
+        "s:b1-rules-and-society-057"
+      ]
+    },
+    {
+      "id": "w:equal:adjective",
+      "level": "B1",
+      "topic": "society",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "equal",
+      "type": "adjective",
+      "meaning": "the same in number, size or importance",
+      "spellings": [
+        "equal"
+      ],
+      "synonyms": [
+        {
+          "text": "the same"
+        },
+        {
+          "text": "identical"
+        }
+      ],
+      "family": [
+        "equality",
+        "equally",
+        "unequal"
+      ],
+      "examples": [
+        "s:b1-rules-and-society-058",
+        "s:b1-rules-and-society-059"
+      ]
+    },
+    {
+      "id": "w:security:noun",
+      "level": "B1",
+      "topic": "society",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "security",
+      "type": "noun",
+      "meaning": "things that are done to keep people or places safe",
+      "spellings": [
+        "security"
+      ],
+      "synonyms": [
+        {
+          "text": "protection"
+        },
+        {
+          "text": "safety"
+        }
+      ],
+      "family": [
+        "secure"
+      ],
+      "examples": [
+        "s:b1-rules-and-society-060",
+        "s:b1-rules-and-society-061"
+      ]
+    },
+    {
+      "id": "w:vote:verb",
+      "level": "B1",
+      "topic": "society",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "vote",
+      "type": "verb",
+      "meaning": "to choose a person or plan in an election",
+      "verb": {
+        "v1": "vote",
+        "v2": [
+          "voted"
+        ],
+        "v3": [
+          "voted"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "vote"
+      ],
+      "synonyms": [
+        {
+          "text": "choose"
+        },
+        {
+          "text": "cast a ballot"
+        }
+      ],
+      "family": [
+        "vote (noun)",
+        "voter"
+      ],
+      "examples": [
+        "s:b1-rules-and-society-062",
+        "s:b1-rules-and-society-063"
+      ]
+    },
+    {
+      "id": "w:a-grey-area:phrase",
+      "level": "B1",
+      "topic": "society",
+      "tags": [
+        "speaking",
+        "idiom"
+      ],
+      "source": "IDIOMS FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "a grey area",
+      "type": "phrase",
+      "meaning": "something that is not clear because the rules do not fit it well",
+      "spellings": [
+        "a grey area"
+      ],
+      "synonyms": [
+        {
+          "text": "an unclear situation"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-rules-and-society-064",
+        "s:b1-rules-and-society-065"
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "id": "c:break-the-law",
+      "level": "B1",
+      "topic": "society",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "break the law",
+      "meaning": "to do something that is not allowed by law",
+      "gap": "break",
+      "accepted": [],
+      "wrongPartners": [
+        "cut",
+        "destroy",
+        "hurt"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b1-rules-and-society-024",
+        "s:b1-rules-and-society-025"
+      ]
+    },
+    {
+      "id": "c:strictly-forbidden",
+      "level": "B1",
+      "topic": "society",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "strictly forbidden",
+      "meaning": "not allowed at all",
+      "gap": "strictly",
+      "accepted": [
+        "absolutely",
+        "totally"
+      ],
+      "wrongPartners": [
+        "highly",
+        "hardly",
+        "deeply"
+      ],
+      "pattern": "adv+adj",
+      "examples": [
+        "s:b1-rules-and-society-026",
+        "s:b1-rules-and-society-027"
+      ]
+    },
+    {
+      "id": "c:take-responsibility",
+      "level": "B1",
+      "topic": "society",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "take responsibility",
+      "meaning": "to say that something is your job or your mistake",
+      "gap": "take",
+      "accepted": [
+        "accept",
+        "assume"
+      ],
+      "wrongPartners": [
+        "make",
+        "do",
+        "get"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b1-rules-and-society-038",
+        "s:b1-rules-and-society-039"
+      ]
+    },
+    {
+      "id": "c:legal-right",
+      "level": "B1",
+      "topic": "society",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "legal right",
+      "meaning": "something the law says you can have or do",
+      "gap": "legal",
+      "accepted": [],
+      "wrongPartners": [
+        "lawyer",
+        "true",
+        "straight"
+      ],
+      "pattern": "adj+noun",
+      "examples": [
+        "s:b1-rules-and-society-040",
+        "s:b1-rules-and-society-041"
+      ]
+    },
+    {
+      "id": "c:commit-a-crime",
+      "level": "B1",
+      "topic": "society",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "commit a crime",
+      "meaning": "to do something against the law",
+      "gap": "commit",
+      "accepted": [],
+      "wrongPartners": [
+        "make",
+        "do",
+        "create"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b1-rules-and-society-052",
+        "s:b1-rules-and-society-053"
+      ]
+    },
+    {
+      "id": "c:respect-for",
+      "level": "B1",
+      "topic": "society",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "respect for",
+      "meaning": "the feeling that someone or something is important",
+      "gap": "for",
+      "accepted": [],
+      "wrongPartners": [
+        "to",
+        "of",
+        "at"
+      ],
+      "pattern": "noun+prep",
+      "examples": [
+        "s:b1-rules-and-society-054",
+        "s:b1-rules-and-society-055"
+      ]
+    },
+    {
+      "id": "c:comply-with",
+      "level": "B1",
+      "topic": "society",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "comply with",
+      "meaning": "to do what a rule or law says",
+      "gap": "with",
+      "accepted": [],
+      "wrongPartners": [
+        "to",
+        "for",
+        "at"
+      ],
+      "pattern": "verb+prep",
+      "examples": [
+        "s:b1-rules-and-society-066",
+        "s:b1-rules-and-society-067"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s:b1-rules-and-society-001",
+      "text": "You must stop at a red light.",
+      "grammar": "g:obligation-and-advice",
+      "uses": [
+        "g:obligation-and-advice"
+      ],
+      "blanks": [
+        {
+          "item": "g:obligation-and-advice",
+          "answer": "must stop",
+          "accepted": [],
+          "cue": "(must / stop)",
+          "wrong": [
+            "must stopping",
+            "must stops",
+            "must to stop"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-002",
+      "text": "You should see a doctor.",
+      "grammar": "g:obligation-and-advice",
+      "uses": [
+        "g:obligation-and-advice"
+      ],
+      "blanks": [
+        {
+          "item": "g:obligation-and-advice",
+          "answer": "should see",
+          "accepted": [],
+          "cue": "(should / see)",
+          "wrong": [
+            "should seeing",
+            "should sees",
+            "should to see"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-003",
+      "text": "We have to wear a uniform at school.",
+      "grammar": "g:obligation-and-advice",
+      "uses": [
+        "g:obligation-and-advice"
+      ],
+      "blanks": [
+        {
+          "item": "g:obligation-and-advice",
+          "answer": "have to wear",
+          "accepted": [],
+          "cue": "(have to / wear)",
+          "wrong": [
+            "have to wearing",
+            "have to wears",
+            "have to wore"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-004",
+      "text": "You must not smoke in here.",
+      "grammar": "g:obligation-and-advice",
+      "uses": [
+        "g:obligation-and-advice"
+      ],
+      "blanks": [
+        {
+          "item": "g:obligation-and-advice",
+          "answer": "must not smoke",
+          "accepted": [],
+          "cue": "(must not / smoke)",
+          "wrong": [
+            "must not smoking",
+            "must not smokes",
+            "must not to smoke"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-005",
+      "text": "She should go to bed earlier.",
+      "grammar": "g:obligation-and-advice",
+      "uses": [
+        "g:obligation-and-advice"
+      ],
+      "blanks": [
+        {
+          "item": "g:obligation-and-advice",
+          "answer": "should go",
+          "accepted": [],
+          "cue": "(should / go)",
+          "wrong": [
+            "should going",
+            "should goes",
+            "should to go"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-006",
+      "text": "I have to get up at six every day.",
+      "grammar": "g:obligation-and-advice",
+      "uses": [
+        "g:obligation-and-advice"
+      ],
+      "blanks": [
+        {
+          "item": "g:obligation-and-advice",
+          "answer": "have to get",
+          "accepted": [],
+          "cue": "(have to / get)",
+          "wrong": [
+            "have to getting",
+            "have to gets",
+            "have to got"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-007",
+      "text": "You should not eat so much sugar.",
+      "grammar": "g:obligation-and-advice",
+      "uses": [
+        "g:obligation-and-advice"
+      ],
+      "blanks": [
+        {
+          "item": "g:obligation-and-advice",
+          "answer": "should not eat",
+          "accepted": [],
+          "cue": "(should not / eat)",
+          "wrong": [
+            "should not eating",
+            "should not eats",
+            "should not to eat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-008",
+      "text": "Children must stay with their parents.",
+      "grammar": "g:obligation-and-advice",
+      "uses": [
+        "g:obligation-and-advice"
+      ],
+      "blanks": [
+        {
+          "item": "g:obligation-and-advice",
+          "answer": "must stay",
+          "accepted": [],
+          "cue": "(must / stay)",
+          "wrong": [
+            "must staying",
+            "must stays",
+            "must to stay"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-009",
+      "text": "He has to take two buses to work.",
+      "grammar": "g:obligation-and-advice",
+      "uses": [
+        "g:obligation-and-advice"
+      ],
+      "blanks": [
+        {
+          "item": "g:obligation-and-advice",
+          "answer": "has to take",
+          "accepted": [],
+          "cue": "(has to / take)",
+          "wrong": [
+            "has to taking",
+            "has to takes",
+            "has to took"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-010",
+      "text": "You do not have to pay for the water. It is free.",
+      "grammar": "g:obligation-and-advice",
+      "uses": [
+        "g:obligation-and-advice",
+        "c:pay-for"
+      ],
+      "blanks": [
+        {
+          "item": "g:obligation-and-advice",
+          "answer": "do not have to pay",
+          "accepted": [],
+          "cue": "(do not have to / pay)",
+          "wrong": [
+            "do not have to paying",
+            "do not have to pays",
+            "do not have to paid"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-011",
+      "text": "Drivers must not use their phones.",
+      "grammar": "g:obligation-and-advice",
+      "uses": [
+        "g:obligation-and-advice"
+      ],
+      "blanks": [
+        {
+          "item": "g:obligation-and-advice",
+          "answer": "must not use",
+          "accepted": [],
+          "cue": "(must not / use)",
+          "wrong": [
+            "must not using",
+            "must not uses",
+            "must not to use"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-012",
+      "text": "You should call your mother more often.",
+      "grammar": "g:obligation-and-advice",
+      "uses": [
+        "g:obligation-and-advice"
+      ],
+      "blanks": [
+        {
+          "item": "g:obligation-and-advice",
+          "answer": "should call",
+          "accepted": [],
+          "cue": "(should / call)",
+          "wrong": [
+            "should calling",
+            "should calls",
+            "should to call"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-013",
+      "text": "We had to walk home last night.",
+      "grammar": "g:obligation-and-advice",
+      "uses": [
+        "g:obligation-and-advice"
+      ],
+      "blanks": [
+        {
+          "item": "g:obligation-and-advice",
+          "answer": "had to walk",
+          "accepted": [],
+          "cue": "(had to / walk)",
+          "wrong": [
+            "had to walking",
+            "had to walks",
+            "had to walked"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-014",
+      "text": "Everyone must follow the law.",
+      "grammar": "g:obligation-and-advice",
+      "uses": [
+        "g:obligation-and-advice",
+        "w:law:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:law:noun",
+          "answer": "law",
+          "accepted": [],
+          "cue": "(a rule made by a government)",
+          "wrong": [
+            "habit",
+            "idea",
+            "price"
+          ]
+        },
+        {
+          "item": "g:obligation-and-advice",
+          "answer": "must follow",
+          "accepted": [],
+          "cue": "(must / follow)",
+          "wrong": [
+            "must following",
+            "must follows",
+            "must to follow"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-015",
+      "text": "There is a new law about plastic bags.",
+      "uses": [
+        "w:law:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:law:noun",
+          "answer": "law",
+          "accepted": [],
+          "cue": "(a rule made by a government)",
+          "wrong": [
+            "habit",
+            "idea",
+            "price"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-016",
+      "text": "It is illegal, so you must not do it.",
+      "grammar": "g:obligation-and-advice",
+      "uses": [
+        "g:obligation-and-advice",
+        "w:illegal:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:illegal:adjective",
+          "answer": "illegal",
+          "accepted": [],
+          "cue": "(not allowed by the law)",
+          "wrong": [
+            "safe",
+            "polite",
+            "free"
+          ]
+        },
+        {
+          "item": "g:obligation-and-advice",
+          "answer": "must not do",
+          "accepted": [],
+          "cue": "(must not / do)",
+          "wrong": [
+            "must not doing",
+            "must not does",
+            "must not to do"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-017",
+      "text": "It is illegal to drive without a licence.",
+      "uses": [
+        "w:illegal:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:illegal:adjective",
+          "answer": "illegal",
+          "accepted": [],
+          "cue": "(not allowed by the law)",
+          "wrong": [
+            "safe",
+            "polite",
+            "free"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-018",
+      "text": "Parents should not allow children to play near the road.",
+      "grammar": "g:obligation-and-advice",
+      "uses": [
+        "g:obligation-and-advice",
+        "w:allow:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:allow:verb",
+          "answer": "allow",
+          "accepted": [],
+          "cue": "(let someone do something)",
+          "wrong": [
+            "stop",
+            "refuse",
+            "order"
+          ]
+        },
+        {
+          "item": "g:obligation-and-advice",
+          "answer": "should not allow",
+          "accepted": [],
+          "cue": "(should not / allow)",
+          "wrong": [
+            "should not allowing",
+            "should not allows",
+            "should not to allow"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-019",
+      "text": "They do not allow dogs in the restaurant.",
+      "uses": [
+        "w:allow:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:allow:verb",
+          "answer": "allow",
+          "accepted": [],
+          "cue": "(let someone do something)",
+          "wrong": [
+            "stop",
+            "refuse",
+            "order"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-020",
+      "text": "The city should ban cars from the centre.",
+      "grammar": "g:obligation-and-advice",
+      "uses": [
+        "g:obligation-and-advice",
+        "w:ban:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:ban:verb",
+          "answer": "ban",
+          "accepted": [],
+          "cue": "(say that people must not do it)",
+          "wrong": [
+            "allow",
+            "support",
+            "offer"
+          ]
+        },
+        {
+          "item": "g:obligation-and-advice",
+          "answer": "should ban",
+          "accepted": [],
+          "cue": "(should / ban)",
+          "wrong": [
+            "should banning",
+            "should bans",
+            "should to ban"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-021",
+      "text": "The school banned phones in class.",
+      "uses": [
+        "w:ban:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:ban:verb",
+          "answer": "banned",
+          "accepted": [],
+          "cue": "(say that people must not do it)",
+          "wrong": [
+            "allowed",
+            "supported",
+            "offered"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-022",
+      "text": "We must protect children from danger.",
+      "grammar": "g:obligation-and-advice",
+      "uses": [
+        "g:obligation-and-advice",
+        "w:protect:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:protect:verb",
+          "answer": "protect",
+          "accepted": [],
+          "cue": "(keep safe)",
+          "wrong": [
+            "hurt",
+            "leave",
+            "choose"
+          ]
+        },
+        {
+          "item": "g:obligation-and-advice",
+          "answer": "must protect",
+          "accepted": [],
+          "cue": "(must / protect)",
+          "wrong": [
+            "must protecting",
+            "must protects",
+            "must to protect"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-023",
+      "text": "A hat protects you from the sun.",
+      "uses": [
+        "w:protect:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:protect:verb",
+          "answer": "protects",
+          "accepted": [],
+          "cue": "(keep safe)",
+          "wrong": [
+            "hurts",
+            "leaves",
+            "chooses"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-024",
+      "text": "You will go to prison if you break the law.",
+      "uses": [
+        "w:law:noun",
+        "c:break-the-law"
+      ],
+      "blanks": [
+        {
+          "item": "c:break-the-law",
+          "answer": "break",
+          "accepted": [],
+          "cue": "(do something illegal)",
+          "wrong": [
+            "cut",
+            "destroy",
+            "hurt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-025",
+      "text": "You must not break the law.",
+      "grammar": "g:obligation-and-advice",
+      "uses": [
+        "g:obligation-and-advice",
+        "w:law:noun",
+        "c:break-the-law"
+      ],
+      "blanks": [
+        {
+          "item": "c:break-the-law",
+          "answer": "break",
+          "accepted": [],
+          "cue": "(do something illegal)",
+          "wrong": [
+            "cut",
+            "destroy",
+            "hurt"
+          ]
+        },
+        {
+          "item": "g:obligation-and-advice",
+          "answer": "must not break",
+          "accepted": [],
+          "cue": "(must not / break)",
+          "wrong": [
+            "must not breaking",
+            "must not breaks",
+            "must not to break"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-026",
+      "text": "Smoking is strictly forbidden on the plane.",
+      "uses": [
+        "c:strictly-forbidden"
+      ],
+      "blanks": [
+        {
+          "item": "c:strictly-forbidden",
+          "answer": "strictly",
+          "accepted": [
+            "absolutely",
+            "totally"
+          ],
+          "cue": "(in every case)",
+          "wrong": [
+            "highly",
+            "hardly",
+            "deeply"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-027",
+      "text": "You must not swim here. It is strictly forbidden.",
+      "grammar": "g:obligation-and-advice",
+      "uses": [
+        "g:obligation-and-advice",
+        "c:strictly-forbidden"
+      ],
+      "blanks": [
+        {
+          "item": "c:strictly-forbidden",
+          "answer": "strictly",
+          "accepted": [
+            "absolutely",
+            "totally"
+          ],
+          "cue": "(in every case)",
+          "wrong": [
+            "highly",
+            "hardly",
+            "deeply"
+          ]
+        },
+        {
+          "item": "g:obligation-and-advice",
+          "answer": "must not swim",
+          "accepted": [],
+          "cue": "(must not / swim)",
+          "wrong": [
+            "must not swimming",
+            "must not swims",
+            "must not to swim"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-028",
+      "text": "The government should build more schools.",
+      "grammar": "g:obligation-and-advice",
+      "uses": [
+        "g:obligation-and-advice",
+        "w:government:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:government:noun",
+          "answer": "government",
+          "accepted": [],
+          "cue": "(the people who control a country)",
+          "wrong": [
+            "police",
+            "company",
+            "family"
+          ]
+        },
+        {
+          "item": "g:obligation-and-advice",
+          "answer": "should build",
+          "accepted": [],
+          "cue": "(should / build)",
+          "wrong": [
+            "should building",
+            "should builds",
+            "should to build"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-029",
+      "text": "The government wants to change the law.",
+      "uses": [
+        "w:law:noun",
+        "w:government:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:government:noun",
+          "answer": "government",
+          "accepted": [],
+          "cue": "(the people who control a country)",
+          "wrong": [
+            "police",
+            "company",
+            "family"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-030",
+      "text": "We should help poor people in our society.",
+      "grammar": "g:obligation-and-advice",
+      "uses": [
+        "g:obligation-and-advice",
+        "w:society:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:society:noun",
+          "answer": "society",
+          "accepted": [],
+          "cue": "(people living together)",
+          "wrong": [
+            "nature",
+            "market",
+            "company"
+          ]
+        },
+        {
+          "item": "g:obligation-and-advice",
+          "answer": "should help",
+          "accepted": [],
+          "cue": "(should / help)",
+          "wrong": [
+            "should helping",
+            "should helps",
+            "should to help"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-031",
+      "text": "Schools play a big role in society.",
+      "uses": [
+        "c:play-a-role",
+        "w:society:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:society:noun",
+          "answer": "society",
+          "accepted": [],
+          "cue": "(people living together)",
+          "wrong": [
+            "nature",
+            "market",
+            "company"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-032",
+      "text": "Parents have to take responsibility for their children.",
+      "grammar": "g:obligation-and-advice",
+      "uses": [
+        "g:obligation-and-advice",
+        "c:responsibility-for",
+        "w:responsibility:noun",
+        "c:take-responsibility"
+      ],
+      "blanks": [
+        {
+          "item": "w:responsibility:noun",
+          "answer": "responsibility",
+          "accepted": [],
+          "cue": "(something you must look after)",
+          "wrong": [
+            "freedom",
+            "present",
+            "holiday"
+          ]
+        },
+        {
+          "item": "g:obligation-and-advice",
+          "answer": "have to take",
+          "accepted": [],
+          "cue": "(have to / take)",
+          "wrong": [
+            "have to taking",
+            "have to takes",
+            "have to took"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-033",
+      "text": "Feeding the cat is my responsibility.",
+      "uses": [
+        "w:responsibility:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:responsibility:noun",
+          "answer": "responsibility",
+          "accepted": [],
+          "cue": "(something you must look after)",
+          "wrong": [
+            "freedom",
+            "present",
+            "holiday"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-034",
+      "text": "You must obey the rules in the library.",
+      "grammar": "g:obligation-and-advice",
+      "uses": [
+        "g:obligation-and-advice",
+        "w:obey:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:obey:verb",
+          "answer": "obey",
+          "accepted": [],
+          "cue": "(do what a rule says)",
+          "wrong": [
+            "break",
+            "write",
+            "forget"
+          ]
+        },
+        {
+          "item": "g:obligation-and-advice",
+          "answer": "must obey",
+          "accepted": [],
+          "cue": "(must / obey)",
+          "wrong": [
+            "must obeying",
+            "must obeys",
+            "must to obey"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-035",
+      "text": "The dog always obeys her.",
+      "uses": [
+        "w:obey:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:obey:verb",
+          "answer": "obeys",
+          "accepted": [],
+          "cue": "(do what a rule says)",
+          "wrong": [
+            "breaks",
+            "writes",
+            "forgets"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-036",
+      "text": "You must wear a helmet for your own safety.",
+      "grammar": "g:obligation-and-advice",
+      "uses": [
+        "g:obligation-and-advice",
+        "w:safety:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:safety:noun",
+          "answer": "safety",
+          "accepted": [],
+          "cue": "(being safe)",
+          "wrong": [
+            "danger",
+            "speed",
+            "noise"
+          ]
+        },
+        {
+          "item": "g:obligation-and-advice",
+          "answer": "must wear",
+          "accepted": [],
+          "cue": "(must / wear)",
+          "wrong": [
+            "must wearing",
+            "must wears",
+            "must to wear"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-037",
+      "text": "Road safety is important for everyone.",
+      "uses": [
+        "w:safety:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:safety:noun",
+          "answer": "safety",
+          "accepted": [],
+          "cue": "(being safe)",
+          "wrong": [
+            "danger",
+            "speed",
+            "noise"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-038",
+      "text": "He took responsibility for the accident.",
+      "uses": [
+        "c:responsibility-for",
+        "w:responsibility:noun",
+        "c:take-responsibility"
+      ],
+      "blanks": [
+        {
+          "item": "c:take-responsibility",
+          "answer": "took",
+          "accepted": [
+            "accepted",
+            "assumed"
+          ],
+          "cue": "(agree to have)",
+          "wrong": [
+            "made",
+            "did",
+            "got"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-039",
+      "text": "You should take responsibility for your mistakes.",
+      "grammar": "g:obligation-and-advice",
+      "uses": [
+        "g:obligation-and-advice",
+        "c:responsibility-for",
+        "w:responsibility:noun",
+        "c:take-responsibility"
+      ],
+      "blanks": [
+        {
+          "item": "c:take-responsibility",
+          "answer": "take",
+          "accepted": [
+            "accept",
+            "assume"
+          ],
+          "cue": "(agree to have)",
+          "wrong": [
+            "make",
+            "do",
+            "get"
+          ]
+        },
+        {
+          "item": "g:obligation-and-advice",
+          "answer": "should take",
+          "accepted": [],
+          "cue": "(should / take)",
+          "wrong": [
+            "should taking",
+            "should takes",
+            "should to take"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-040",
+      "text": "Every child has a legal right to go to school.",
+      "uses": [
+        "c:legal-right"
+      ],
+      "blanks": [
+        {
+          "item": "c:legal-right",
+          "answer": "legal",
+          "accepted": [],
+          "cue": "(given by law)",
+          "wrong": [
+            "lawyer",
+            "true",
+            "straight"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-041",
+      "text": "They do not have to leave, because they have a legal right to stay.",
+      "grammar": "g:obligation-and-advice",
+      "uses": [
+        "g:obligation-and-advice",
+        "c:legal-right"
+      ],
+      "blanks": [
+        {
+          "item": "c:legal-right",
+          "answer": "legal",
+          "accepted": [],
+          "cue": "(given by law)",
+          "wrong": [
+            "lawyer",
+            "true",
+            "straight"
+          ]
+        },
+        {
+          "item": "g:obligation-and-advice",
+          "answer": "do not have to leave",
+          "accepted": [],
+          "cue": "(do not have to / leave)",
+          "wrong": [
+            "do not have to leaving",
+            "do not have to leaves",
+            "do not have to left"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-042",
+      "text": "The police must stop this kind of crime.",
+      "grammar": "g:obligation-and-advice",
+      "uses": [
+        "g:obligation-and-advice",
+        "w:crime:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:crime:noun",
+          "answer": "crime",
+          "accepted": [],
+          "cue": "(something against the law)",
+          "wrong": [
+            "law",
+            "prize",
+            "duty"
+          ]
+        },
+        {
+          "item": "g:obligation-and-advice",
+          "answer": "must stop",
+          "accepted": [],
+          "cue": "(must / stop)",
+          "wrong": [
+            "must stopping",
+            "must stops",
+            "must to stop"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-043",
+      "text": "There is less crime in small towns.",
+      "uses": [
+        "w:crime:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:crime:noun",
+          "answer": "crime",
+          "accepted": [],
+          "cue": "(something against the law)",
+          "wrong": [
+            "law",
+            "prize",
+            "duty"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-044",
+      "text": "We should listen to the victims of crime.",
+      "grammar": "g:obligation-and-advice",
+      "uses": [
+        "g:obligation-and-advice",
+        "w:crime:noun",
+        "w:victim:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:victim:noun",
+          "answer": "victims",
+          "accepted": [],
+          "cue": "(a person hurt by a crime)",
+          "wrong": [
+            "thiefs",
+            "judges",
+            "witnesses"
+          ]
+        },
+        {
+          "item": "g:obligation-and-advice",
+          "answer": "should listen",
+          "accepted": [],
+          "cue": "(should / listen)",
+          "wrong": [
+            "should listening",
+            "should listens",
+            "should to listen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-045",
+      "text": "The victim of the attack is in hospital.",
+      "uses": [
+        "w:victim:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:victim:noun",
+          "answer": "victim",
+          "accepted": [],
+          "cue": "(a person hurt by a crime)",
+          "wrong": [
+            "thief",
+            "judge",
+            "witness"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-046",
+      "text": "The punishment should be the same for everyone.",
+      "grammar": "g:obligation-and-advice",
+      "uses": [
+        "g:obligation-and-advice",
+        "w:punishment:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:punishment:noun",
+          "answer": "punishment",
+          "accepted": [],
+          "cue": "(what happens when you break a rule)",
+          "wrong": [
+            "prize",
+            "crime",
+            "reason"
+          ]
+        },
+        {
+          "item": "g:obligation-and-advice",
+          "answer": "should be",
+          "accepted": [],
+          "cue": "((should / be))",
+          "wrong": [
+            "should being",
+            "should is",
+            "should to be"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-047",
+      "text": "What is the right punishment for this crime?",
+      "uses": [
+        "w:crime:noun",
+        "w:punishment:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:punishment:noun",
+          "answer": "punishment",
+          "accepted": [],
+          "cue": "(what happens when you break a rule)",
+          "wrong": [
+            "prize",
+            "crime",
+            "reason"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-048",
+      "text": "You have to pay a fine if you park here.",
+      "grammar": "g:obligation-and-advice",
+      "uses": [
+        "g:obligation-and-advice",
+        "w:fine:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:fine:noun",
+          "answer": "fine",
+          "accepted": [],
+          "cue": "(money you pay for breaking a rule)",
+          "wrong": [
+            "gift",
+            "wage",
+            "discount"
+          ]
+        },
+        {
+          "item": "g:obligation-and-advice",
+          "answer": "have to pay",
+          "accepted": [],
+          "cue": "(have to / pay)",
+          "wrong": [
+            "have to paying",
+            "have to pays",
+            "have to paid"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-049",
+      "text": "He got a fine for driving too fast.",
+      "uses": [
+        "w:fine:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:fine:noun",
+          "answer": "fine",
+          "accepted": [],
+          "cue": "(money you pay for breaking a rule)",
+          "wrong": [
+            "gift",
+            "wage",
+            "discount"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-050",
+      "text": "Every citizen should know this.",
+      "grammar": "g:obligation-and-advice",
+      "uses": [
+        "g:obligation-and-advice",
+        "w:citizen:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:citizen:noun",
+          "answer": "citizen",
+          "accepted": [],
+          "cue": "(a person who belongs to a country)",
+          "wrong": [
+            "tourist",
+            "king",
+            "stranger"
+          ]
+        },
+        {
+          "item": "g:obligation-and-advice",
+          "answer": "should know",
+          "accepted": [],
+          "cue": "(should / know)",
+          "wrong": [
+            "should knowing",
+            "should knows",
+            "should to know"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-051",
+      "text": "She became a British citizen last year.",
+      "uses": [
+        "w:citizen:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:citizen:noun",
+          "answer": "citizen",
+          "accepted": [],
+          "cue": "(a person who belongs to a country)",
+          "wrong": [
+            "tourist",
+            "king",
+            "stranger"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-052",
+      "text": "He committed a crime when he was young.",
+      "uses": [
+        "w:crime:noun",
+        "c:commit-a-crime"
+      ],
+      "blanks": [
+        {
+          "item": "c:commit-a-crime",
+          "answer": "committed",
+          "accepted": [],
+          "cue": "(do)",
+          "wrong": [
+            "made",
+            "did",
+            "created"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-053",
+      "text": "People who commit a crime have to face a judge.",
+      "grammar": "g:obligation-and-advice",
+      "uses": [
+        "g:obligation-and-advice",
+        "w:crime:noun",
+        "c:commit-a-crime"
+      ],
+      "blanks": [
+        {
+          "item": "c:commit-a-crime",
+          "answer": "commit",
+          "accepted": [],
+          "cue": "(do)",
+          "wrong": [
+            "make",
+            "do",
+            "create"
+          ]
+        },
+        {
+          "item": "g:obligation-and-advice",
+          "answer": "have to face",
+          "accepted": [],
+          "cue": "(have to / face)",
+          "wrong": [
+            "have to facing",
+            "have to faces",
+            "have to faced"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-054",
+      "text": "She has great respect for her teacher.",
+      "uses": [
+        "w:respect:verb",
+        "c:respect-for"
+      ],
+      "blanks": [
+        {
+          "item": "c:respect-for",
+          "answer": "for",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "to",
+            "of",
+            "at"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-055",
+      "text": "We should show respect for older people.",
+      "grammar": "g:obligation-and-advice",
+      "uses": [
+        "g:obligation-and-advice",
+        "w:respect:verb",
+        "c:respect-for"
+      ],
+      "blanks": [
+        {
+          "item": "c:respect-for",
+          "answer": "for",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "to",
+            "of",
+            "at"
+          ]
+        },
+        {
+          "item": "g:obligation-and-advice",
+          "answer": "should show",
+          "accepted": [],
+          "cue": "(should / show)",
+          "wrong": [
+            "should showing",
+            "should shows",
+            "should to show"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-056",
+      "text": "You should do something for your local community.",
+      "grammar": "g:obligation-and-advice",
+      "uses": [
+        "g:obligation-and-advice",
+        "w:local:adjective",
+        "w:community:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:community:noun",
+          "answer": "community",
+          "accepted": [],
+          "cue": "(the people who live in one area)",
+          "wrong": [
+            "company",
+            "kitchen",
+            "crowd"
+          ]
+        },
+        {
+          "item": "g:obligation-and-advice",
+          "answer": "should do",
+          "accepted": [],
+          "cue": "(should / do)",
+          "wrong": [
+            "should doing",
+            "should does",
+            "should to do"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-057",
+      "text": "It is a small and friendly community.",
+      "uses": [
+        "w:community:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:community:noun",
+          "answer": "community",
+          "accepted": [],
+          "cue": "(the people who live in one area)",
+          "wrong": [
+            "company",
+            "kitchen",
+            "crowd"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-058",
+      "text": "Everyone should have equal rights.",
+      "grammar": "g:obligation-and-advice",
+      "uses": [
+        "g:obligation-and-advice",
+        "w:equal:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:equal:adjective",
+          "answer": "equal",
+          "accepted": [],
+          "cue": "(the same for everyone)",
+          "wrong": [
+            "different",
+            "strange",
+            "single"
+          ]
+        },
+        {
+          "item": "g:obligation-and-advice",
+          "answer": "should have",
+          "accepted": [],
+          "cue": "(should / have)",
+          "wrong": [
+            "should having",
+            "should has",
+            "should to have"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-059",
+      "text": "Cut the cake into six equal parts.",
+      "uses": [
+        "w:equal:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:equal:adjective",
+          "answer": "equal",
+          "accepted": [],
+          "cue": "(the same for everyone)",
+          "wrong": [
+            "different",
+            "strange",
+            "single"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-060",
+      "text": "You have to show your bag to security.",
+      "grammar": "g:obligation-and-advice",
+      "uses": [
+        "g:obligation-and-advice",
+        "w:security:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:security:noun",
+          "answer": "security",
+          "accepted": [],
+          "cue": "(keeping a place safe)",
+          "wrong": [
+            "holiday",
+            "noise",
+            "weather"
+          ]
+        },
+        {
+          "item": "g:obligation-and-advice",
+          "answer": "have to show",
+          "accepted": [],
+          "cue": "(have to / show)",
+          "wrong": [
+            "have to showing",
+            "have to shows",
+            "have to showed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-061",
+      "text": "Security at the airport is very strict.",
+      "uses": [
+        "w:strict:adjective",
+        "w:security:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:security:noun",
+          "answer": "Security",
+          "accepted": [],
+          "cue": "(keeping a place safe)",
+          "wrong": [
+            "Holiday",
+            "Noise",
+            "Weather"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-062",
+      "text": "You do not have to vote, but it is important.",
+      "grammar": "g:obligation-and-advice",
+      "uses": [
+        "g:obligation-and-advice",
+        "w:vote:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:vote:verb",
+          "answer": "vote",
+          "accepted": [],
+          "cue": "(choose in an election)",
+          "wrong": [
+            "pay",
+            "argue",
+            "travel"
+          ]
+        },
+        {
+          "item": "g:obligation-and-advice",
+          "answer": "do not have to vote",
+          "accepted": [],
+          "cue": "(do not have to / vote)",
+          "wrong": [
+            "do not have to voting",
+            "do not have to votes",
+            "do not have to voted"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-063",
+      "text": "Most people voted for the new plan.",
+      "uses": [
+        "w:vote:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:vote:verb",
+          "answer": "voted",
+          "accepted": [],
+          "cue": "(choose in an election)",
+          "wrong": [
+            "paid",
+            "argued",
+            "travelled"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-064",
+      "text": "You should ask first, because it is a grey area.",
+      "grammar": "g:obligation-and-advice",
+      "uses": [
+        "g:obligation-and-advice",
+        "w:area:noun",
+        "w:a-grey-area:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:a-grey-area:phrase",
+          "answer": "a grey area",
+          "accepted": [],
+          "cue": "(something not clear)",
+          "wrong": [
+            "a good idea",
+            "a waste of time",
+            "a piece of cake"
+          ]
+        },
+        {
+          "item": "g:obligation-and-advice",
+          "answer": "should ask",
+          "accepted": [],
+          "cue": "(should / ask)",
+          "wrong": [
+            "should asking",
+            "should asks",
+            "should to ask"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-065",
+      "text": "The rules about parking are still a grey area.",
+      "uses": [
+        "w:area:noun",
+        "w:a-grey-area:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:a-grey-area:phrase",
+          "answer": "a grey area",
+          "accepted": [],
+          "cue": "(something not clear)",
+          "wrong": [
+            "a good idea",
+            "a waste of time",
+            "a piece of cake"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-066",
+      "text": "All restaurants comply with the safety rules.",
+      "uses": [
+        "w:safety:noun",
+        "c:comply-with"
+      ],
+      "blanks": [
+        {
+          "item": "c:comply-with",
+          "answer": "with",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "to",
+            "for",
+            "at"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-rules-and-society-067",
+      "text": "Drivers must comply with the law.",
+      "grammar": "g:obligation-and-advice",
+      "uses": [
+        "g:obligation-and-advice",
+        "w:law:noun",
+        "c:comply-with"
+      ],
+      "blanks": [
+        {
+          "item": "c:comply-with",
+          "answer": "with",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "to",
+            "for",
+            "at"
+          ]
+        },
+        {
+          "item": "g:obligation-and-advice",
+          "answer": "must comply",
+          "accepted": [],
+          "cue": "(must / comply)",
+          "wrong": [
+            "must complying",
+            "must complies",
+            "must to comply"
+          ]
+        }
+      ]
+    }
+  ]
+}

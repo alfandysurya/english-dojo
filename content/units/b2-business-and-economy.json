@@ -1,0 +1,2802 @@
+{
+  "unit": {
+    "id": "b2-business-and-economy",
+    "title": "Business and the economy",
+    "level": "B2",
+    "order": 10,
+    "topic": "business",
+    "grammar": "g:participle-clause",
+    "lessons": [
+      {
+        "id": "b2-business-and-economy-l1",
+        "newItems": [
+          "g:participle-clause"
+        ],
+        "sentences": [
+          "s:b2-business-and-economy-001",
+          "s:b2-business-and-economy-002",
+          "s:b2-business-and-economy-003",
+          "s:b2-business-and-economy-004",
+          "s:b2-business-and-economy-005",
+          "s:b2-business-and-economy-006",
+          "s:b2-business-and-economy-007",
+          "s:b2-business-and-economy-008",
+          "s:b2-business-and-economy-009",
+          "s:b2-business-and-economy-010",
+          "s:b2-business-and-economy-011",
+          "s:b2-business-and-economy-012",
+          "s:b2-business-and-economy-013"
+        ]
+      },
+      {
+        "id": "b2-business-and-economy-l2",
+        "newItems": [
+          "w:entrepreneur:noun",
+          "w:profit:noun",
+          "w:competitor:noun",
+          "w:invest:verb",
+          "w:strategy:noun",
+          "c:run-a-business",
+          "c:economic-growth"
+        ],
+        "sentences": [
+          "s:b2-business-and-economy-014",
+          "s:b2-business-and-economy-015",
+          "s:b2-business-and-economy-016",
+          "s:b2-business-and-economy-017",
+          "s:b2-business-and-economy-018",
+          "s:b2-business-and-economy-019",
+          "s:b2-business-and-economy-020",
+          "s:b2-business-and-economy-021",
+          "s:b2-business-and-economy-022",
+          "s:b2-business-and-economy-023",
+          "s:b2-business-and-economy-024",
+          "s:b2-business-and-economy-025",
+          "s:b2-business-and-economy-026",
+          "s:b2-business-and-economy-027"
+        ]
+      },
+      {
+        "id": "b2-business-and-economy-l3",
+        "newItems": [
+          "w:revenue:noun",
+          "w:negotiate:verb",
+          "w:thrive:verb",
+          "w:recession:noun",
+          "w:unemployment:noun",
+          "c:make-a-profit",
+          "c:fierce-competition"
+        ],
+        "sentences": [
+          "s:b2-business-and-economy-028",
+          "s:b2-business-and-economy-029",
+          "s:b2-business-and-economy-030",
+          "s:b2-business-and-economy-031",
+          "s:b2-business-and-economy-032",
+          "s:b2-business-and-economy-033",
+          "s:b2-business-and-economy-034",
+          "s:b2-business-and-economy-035",
+          "s:b2-business-and-economy-036",
+          "s:b2-business-and-economy-037",
+          "s:b2-business-and-economy-038",
+          "s:b2-business-and-economy-039",
+          "s:b2-business-and-economy-040",
+          "s:b2-business-and-economy-041"
+        ]
+      },
+      {
+        "id": "b2-business-and-economy-l4",
+        "newItems": [
+          "w:export:verb",
+          "w:manufacture:verb",
+          "w:corporate:adjective",
+          "w:bankrupt:adjective",
+          "w:supplier:noun",
+          "c:invest-heavily"
+        ],
+        "sentences": [
+          "s:b2-business-and-economy-042",
+          "s:b2-business-and-economy-043",
+          "s:b2-business-and-economy-044",
+          "s:b2-business-and-economy-045",
+          "s:b2-business-and-economy-046",
+          "s:b2-business-and-economy-047",
+          "s:b2-business-and-economy-048",
+          "s:b2-business-and-economy-049",
+          "s:b2-business-and-economy-050",
+          "s:b2-business-and-economy-051",
+          "s:b2-business-and-economy-052",
+          "s:b2-business-and-economy-053"
+        ]
+      },
+      {
+        "id": "b2-business-and-economy-l5",
+        "newItems": [
+          "w:stimulate:verb",
+          "w:prosperous:adjective",
+          "w:merge:verb",
+          "w:venture:noun",
+          "w:gain-ground:phrase",
+          "c:reach-an-agreement"
+        ],
+        "sentences": [
+          "s:b2-business-and-economy-054",
+          "s:b2-business-and-economy-055",
+          "s:b2-business-and-economy-056",
+          "s:b2-business-and-economy-057",
+          "s:b2-business-and-economy-058",
+          "s:b2-business-and-economy-059",
+          "s:b2-business-and-economy-060",
+          "s:b2-business-and-economy-061",
+          "s:b2-business-and-economy-062",
+          "s:b2-business-and-economy-063",
+          "s:b2-business-and-economy-064",
+          "s:b2-business-and-economy-065"
+        ]
+      },
+      {
+        "id": "b2-business-and-economy-l6",
+        "newItems": [],
+        "sentences": [
+          "s:b2-business-and-economy-014",
+          "s:b2-business-and-economy-018",
+          "s:b2-business-and-economy-025",
+          "s:b2-business-and-economy-030",
+          "s:b2-business-and-economy-036",
+          "s:b2-business-and-economy-041",
+          "s:b2-business-and-economy-046",
+          "s:b2-business-and-economy-053",
+          "s:b2-business-and-economy-058",
+          "s:b2-working-from-home-054",
+          "s:b2-technology-and-inventions-018",
+          "s:b2-politics-and-power-069"
+        ]
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g:participle-clause",
+      "level": "B2",
+      "topic": "business",
+      "tags": [
+        "task1",
+        "task2",
+        "speaking"
+      ],
+      "source": "Grammar list in the PRD; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "grammar",
+      "title": "Participle clause",
+      "rule": "Use V-ing or V3 instead of a full clause when both parts have the same subject.",
+      "form": "V-ing …, subject + verb (active); V3 …, subject + verb (passive)",
+      "area": "clauses",
+      "mistake": {
+        "wrong": "Open the door, she saw a stranger.",
+        "right": "Opening the door, she saw a stranger.",
+        "why": "The first part has no subject, so the verb must be V-ing."
+      },
+      "examples": [
+        "s:b2-business-and-economy-001",
+        "s:b2-business-and-economy-002",
+        "s:b2-business-and-economy-003"
+      ],
+      "practice": [
+        "s:b2-business-and-economy-004",
+        "s:b2-business-and-economy-005",
+        "s:b2-business-and-economy-006",
+        "s:b2-business-and-economy-007",
+        "s:b2-business-and-economy-008",
+        "s:b2-business-and-economy-009",
+        "s:b2-business-and-economy-010",
+        "s:b2-business-and-economy-011",
+        "s:b2-business-and-economy-012",
+        "s:b2-business-and-economy-013",
+        "s:b2-business-and-economy-014",
+        "s:b2-business-and-economy-016",
+        "s:b2-business-and-economy-018",
+        "s:b2-business-and-economy-020",
+        "s:b2-business-and-economy-022",
+        "s:b2-business-and-economy-025",
+        "s:b2-business-and-economy-027",
+        "s:b2-business-and-economy-028",
+        "s:b2-business-and-economy-030",
+        "s:b2-business-and-economy-032",
+        "s:b2-business-and-economy-034",
+        "s:b2-business-and-economy-036",
+        "s:b2-business-and-economy-039",
+        "s:b2-business-and-economy-041",
+        "s:b2-business-and-economy-042",
+        "s:b2-business-and-economy-044",
+        "s:b2-business-and-economy-046",
+        "s:b2-business-and-economy-048",
+        "s:b2-business-and-economy-050",
+        "s:b2-business-and-economy-053",
+        "s:b2-business-and-economy-054",
+        "s:b2-business-and-economy-056",
+        "s:b2-business-and-economy-058",
+        "s:b2-business-and-economy-060",
+        "s:b2-business-and-economy-062",
+        "s:b2-business-and-economy-065"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "id": "w:entrepreneur:noun",
+      "level": "B2",
+      "topic": "business",
+      "tags": [
+        "task2"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "entrepreneur",
+      "type": "noun",
+      "meaning": "a person who starts a business",
+      "spellings": [
+        "entrepreneur"
+      ],
+      "synonyms": [
+        {
+          "text": "business owner"
+        },
+        {
+          "text": "founder"
+        }
+      ],
+      "family": [
+        "entrepreneurial"
+      ],
+      "examples": [
+        "s:b2-business-and-economy-014",
+        "s:b2-business-and-economy-015"
+      ]
+    },
+    {
+      "id": "w:profit:noun",
+      "level": "B2",
+      "topic": "business",
+      "tags": [
+        "task1",
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Collocation.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "profit",
+      "type": "noun",
+      "meaning": "the money you make after you pay your costs",
+      "spellings": [
+        "profit"
+      ],
+      "synonyms": [
+        {
+          "text": "gain"
+        },
+        {
+          "text": "earnings"
+        }
+      ],
+      "family": [
+        "profitable"
+      ],
+      "examples": [
+        "s:b2-business-and-economy-016",
+        "s:b2-business-and-economy-017"
+      ]
+    },
+    {
+      "id": "w:competitor:noun",
+      "level": "B2",
+      "topic": "business",
+      "tags": [
+        "task2"
+      ],
+      "source": "Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "competitor",
+      "type": "noun",
+      "meaning": "a company or person that tries to do better than you",
+      "spellings": [
+        "competitor"
+      ],
+      "synonyms": [
+        {
+          "text": "rival"
+        }
+      ],
+      "family": [
+        "compete",
+        "competition",
+        "competitive"
+      ],
+      "examples": [
+        "s:b2-business-and-economy-018",
+        "s:b2-business-and-economy-019"
+      ]
+    },
+    {
+      "id": "w:invest:verb",
+      "level": "B2",
+      "topic": "business",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "invest",
+      "type": "verb",
+      "meaning": "to put money into something to make more money",
+      "verb": {
+        "v1": "invest",
+        "v2": [
+          "invested"
+        ],
+        "v3": [
+          "invested"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "invest"
+      ],
+      "synonyms": [
+        {
+          "text": "put money into"
+        }
+      ],
+      "family": [
+        "investment",
+        "investor"
+      ],
+      "examples": [
+        "s:b2-business-and-economy-020",
+        "s:b2-business-and-economy-021"
+      ]
+    },
+    {
+      "id": "w:strategy:noun",
+      "level": "B2",
+      "topic": "business",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "strategy",
+      "type": "noun",
+      "meaning": "a plan for reaching a goal",
+      "spellings": [
+        "strategy"
+      ],
+      "synonyms": [
+        {
+          "text": "plan"
+        },
+        {
+          "text": "approach"
+        }
+      ],
+      "family": [
+        "strategic"
+      ],
+      "examples": [
+        "s:b2-business-and-economy-022",
+        "s:b2-business-and-economy-023"
+      ]
+    },
+    {
+      "id": "w:revenue:noun",
+      "level": "B2",
+      "topic": "business",
+      "tags": [
+        "task1",
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Collocation.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "revenue",
+      "type": "noun",
+      "meaning": "the money that a company or government receives",
+      "spellings": [
+        "revenue"
+      ],
+      "synonyms": [
+        {
+          "text": "income"
+        },
+        {
+          "text": "takings"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-business-and-economy-028",
+        "s:b2-business-and-economy-029"
+      ]
+    },
+    {
+      "id": "w:negotiate:verb",
+      "level": "B2",
+      "topic": "business",
+      "tags": [
+        "task2"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "negotiate",
+      "type": "verb",
+      "meaning": "to talk in order to reach an agreement",
+      "verb": {
+        "v1": "negotiate",
+        "v2": [
+          "negotiated"
+        ],
+        "v3": [
+          "negotiated"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "negotiate"
+      ],
+      "synonyms": [
+        {
+          "text": "discuss terms"
+        },
+        {
+          "text": "bargain"
+        }
+      ],
+      "family": [
+        "negotiation",
+        "negotiator"
+      ],
+      "examples": [
+        "s:b2-business-and-economy-030",
+        "s:b2-business-and-economy-031"
+      ]
+    },
+    {
+      "id": "w:thrive:verb",
+      "level": "B2",
+      "topic": "business",
+      "tags": [
+        "task2"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "thrive",
+      "type": "verb",
+      "meaning": "to grow well and be successful",
+      "verb": {
+        "v1": "thrive",
+        "v2": [
+          "thrived"
+        ],
+        "v3": [
+          "thrived"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "thrive"
+      ],
+      "synonyms": [
+        {
+          "text": "do well"
+        },
+        {
+          "text": "prosper"
+        }
+      ],
+      "family": [
+        "thriving"
+      ],
+      "examples": [
+        "s:b2-business-and-economy-032",
+        "s:b2-business-and-economy-033"
+      ]
+    },
+    {
+      "id": "w:recession:noun",
+      "level": "B2",
+      "topic": "business",
+      "tags": [
+        "task1",
+        "task2"
+      ],
+      "source": "Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "recession",
+      "type": "noun",
+      "meaning": "a time when a country’s economy does badly",
+      "spellings": [
+        "recession"
+      ],
+      "synonyms": [
+        {
+          "text": "economic decline"
+        },
+        {
+          "text": "downturn"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-business-and-economy-034",
+        "s:b2-business-and-economy-035"
+      ]
+    },
+    {
+      "id": "w:unemployment:noun",
+      "level": "B2",
+      "topic": "business",
+      "tags": [
+        "task1",
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "unemployment",
+      "type": "noun",
+      "meaning": "when people have no jobs",
+      "spellings": [
+        "unemployment"
+      ],
+      "synonyms": [
+        {
+          "text": "joblessness"
+        }
+      ],
+      "family": [
+        "unemployed"
+      ],
+      "examples": [
+        "s:b2-business-and-economy-036",
+        "s:b2-business-and-economy-037"
+      ]
+    },
+    {
+      "id": "w:export:verb",
+      "level": "B2",
+      "topic": "business",
+      "tags": [
+        "task1",
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "export",
+      "type": "verb",
+      "meaning": "to sell things to another country",
+      "verb": {
+        "v1": "export",
+        "v2": [
+          "exported"
+        ],
+        "v3": [
+          "exported"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "export"
+      ],
+      "synonyms": [
+        {
+          "text": "sell abroad"
+        }
+      ],
+      "family": [
+        "export (noun)",
+        "exporter"
+      ],
+      "examples": [
+        "s:b2-business-and-economy-042",
+        "s:b2-business-and-economy-043"
+      ]
+    },
+    {
+      "id": "w:manufacture:verb",
+      "level": "B2",
+      "topic": "business",
+      "tags": [
+        "task1",
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "manufacture",
+      "type": "verb",
+      "meaning": "to make things in a factory",
+      "verb": {
+        "v1": "manufacture",
+        "v2": [
+          "manufactured"
+        ],
+        "v3": [
+          "manufactured"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "manufacture"
+      ],
+      "synonyms": [
+        {
+          "text": "produce"
+        },
+        {
+          "text": "make"
+        }
+      ],
+      "family": [
+        "manufacturer",
+        "manufacturing"
+      ],
+      "examples": [
+        "s:b2-business-and-economy-044",
+        "s:b2-business-and-economy-045"
+      ]
+    },
+    {
+      "id": "w:corporate:adjective",
+      "level": "B2",
+      "topic": "business",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "corporate",
+      "type": "adjective",
+      "meaning": "about a large company",
+      "spellings": [
+        "corporate"
+      ],
+      "synonyms": [
+        {
+          "text": "company"
+        },
+        {
+          "text": "business"
+        }
+      ],
+      "family": [
+        "corporation"
+      ],
+      "examples": [
+        "s:b2-business-and-economy-046",
+        "s:b2-business-and-economy-047"
+      ]
+    },
+    {
+      "id": "w:bankrupt:adjective",
+      "level": "B2",
+      "topic": "business",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "bankrupt",
+      "type": "adjective",
+      "meaning": "not able to pay your debts",
+      "spellings": [
+        "bankrupt"
+      ],
+      "synonyms": [
+        {
+          "text": "out of money"
+        },
+        {
+          "text": "insolvent"
+        }
+      ],
+      "family": [
+        "bankruptcy"
+      ],
+      "examples": [
+        "s:b2-business-and-economy-048",
+        "s:b2-business-and-economy-049"
+      ]
+    },
+    {
+      "id": "w:supplier:noun",
+      "level": "B2",
+      "topic": "business",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "supplier",
+      "type": "noun",
+      "meaning": "a company that sells things to other companies",
+      "spellings": [
+        "supplier"
+      ],
+      "synonyms": [
+        {
+          "text": "provider"
+        }
+      ],
+      "family": [
+        "supply"
+      ],
+      "examples": [
+        "s:b2-business-and-economy-050",
+        "s:b2-business-and-economy-051"
+      ]
+    },
+    {
+      "id": "w:stimulate:verb",
+      "level": "B2",
+      "topic": "business",
+      "tags": [
+        "task2"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "stimulate",
+      "type": "verb",
+      "meaning": "to make something grow or become more active",
+      "verb": {
+        "v1": "stimulate",
+        "v2": [
+          "stimulated"
+        ],
+        "v3": [
+          "stimulated"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "stimulate"
+      ],
+      "synonyms": [
+        {
+          "text": "boost"
+        },
+        {
+          "text": "encourage"
+        }
+      ],
+      "family": [
+        "stimulation",
+        "stimulus"
+      ],
+      "examples": [
+        "s:b2-business-and-economy-054",
+        "s:b2-business-and-economy-055"
+      ]
+    },
+    {
+      "id": "w:prosperous:adjective",
+      "level": "B2",
+      "topic": "business",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "prosperous",
+      "type": "adjective",
+      "meaning": "rich and successful",
+      "spellings": [
+        "prosperous"
+      ],
+      "synonyms": [
+        {
+          "text": "wealthy"
+        },
+        {
+          "text": "well-off"
+        }
+      ],
+      "family": [
+        "prosperity",
+        "prosper"
+      ],
+      "examples": [
+        "s:b2-business-and-economy-056",
+        "s:b2-business-and-economy-057"
+      ]
+    },
+    {
+      "id": "w:merge:verb",
+      "level": "B2",
+      "topic": "business",
+      "tags": [
+        "task2"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "merge",
+      "type": "verb",
+      "meaning": "to join together and become one",
+      "verb": {
+        "v1": "merge",
+        "v2": [
+          "merged"
+        ],
+        "v3": [
+          "merged"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "merge"
+      ],
+      "synonyms": [
+        {
+          "text": "combine"
+        },
+        {
+          "text": "join together"
+        }
+      ],
+      "family": [
+        "merger"
+      ],
+      "examples": [
+        "s:b2-business-and-economy-058",
+        "s:b2-business-and-economy-059"
+      ]
+    },
+    {
+      "id": "w:venture:noun",
+      "level": "B2",
+      "topic": "business",
+      "tags": [
+        "task2"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "venture",
+      "type": "noun",
+      "meaning": "a new business activity that may be risky",
+      "spellings": [
+        "venture"
+      ],
+      "synonyms": [
+        {
+          "text": "business project"
+        },
+        {
+          "text": "enterprise"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-business-and-economy-060",
+        "s:b2-business-and-economy-061"
+      ]
+    },
+    {
+      "id": "w:gain-ground:phrase",
+      "level": "B2",
+      "topic": "business",
+      "tags": [
+        "speaking",
+        "idiom"
+      ],
+      "source": "IDIOMS FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "gain ground",
+      "type": "phrase",
+      "meaning": "to become more successful or popular",
+      "spellings": [
+        "gain ground"
+      ],
+      "synonyms": [
+        {
+          "text": "make progress"
+        },
+        {
+          "text": "become stronger"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-business-and-economy-062",
+        "s:b2-business-and-economy-063"
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "id": "c:run-a-business",
+      "level": "B2",
+      "topic": "business",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "run a business",
+      "meaning": "to manage a business",
+      "gap": "run",
+      "accepted": [
+        "manage",
+        "own",
+        "operate"
+      ],
+      "wrongPartners": [
+        "walk",
+        "go",
+        "play"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b2-business-and-economy-024",
+        "s:b2-business-and-economy-025"
+      ]
+    },
+    {
+      "id": "c:economic-growth",
+      "level": "B2",
+      "topic": "business",
+      "tags": [
+        "task1",
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "economic growth",
+      "meaning": "when a country produces and earns more",
+      "gap": "economic",
+      "accepted": [],
+      "wrongPartners": [
+        "economical",
+        "economist",
+        "money"
+      ],
+      "pattern": "adj+noun",
+      "examples": [
+        "s:b2-business-and-economy-026",
+        "s:b2-business-and-economy-027"
+      ]
+    },
+    {
+      "id": "c:make-a-profit",
+      "level": "B2",
+      "topic": "business",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "make a profit",
+      "meaning": "to earn more money than you spend",
+      "gap": "make",
+      "accepted": [
+        "earn",
+        "turn"
+      ],
+      "wrongPartners": [
+        "do",
+        "win",
+        "have"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b2-business-and-economy-038",
+        "s:b2-business-and-economy-039"
+      ]
+    },
+    {
+      "id": "c:fierce-competition",
+      "level": "B2",
+      "topic": "business",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "fierce competition",
+      "meaning": "when companies try very hard to beat each other",
+      "gap": "fierce",
+      "accepted": [
+        "strong",
+        "tough",
+        "intense"
+      ],
+      "wrongPartners": [
+        "hard",
+        "violent",
+        "angry"
+      ],
+      "pattern": "adj+noun",
+      "examples": [
+        "s:b2-business-and-economy-040",
+        "s:b2-business-and-economy-041"
+      ]
+    },
+    {
+      "id": "c:invest-heavily",
+      "level": "B2",
+      "topic": "business",
+      "tags": [
+        "task2"
+      ],
+      "source": "Collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "invest heavily",
+      "meaning": "to put a lot of money into something",
+      "gap": "heavily",
+      "accepted": [],
+      "wrongPartners": [
+        "hardly",
+        "strongly",
+        "deeply"
+      ],
+      "pattern": "verb+adv",
+      "examples": [
+        "s:b2-business-and-economy-052",
+        "s:b2-business-and-economy-053"
+      ]
+    },
+    {
+      "id": "c:reach-an-agreement",
+      "level": "B2",
+      "topic": "business",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "reach an agreement",
+      "meaning": "to agree after talking",
+      "gap": "reach",
+      "accepted": [
+        "come to",
+        "make"
+      ],
+      "wrongPartners": [
+        "arrive",
+        "do",
+        "get at"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b2-business-and-economy-064",
+        "s:b2-business-and-economy-065"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s:b2-business-and-economy-001",
+      "text": "Walking home, I saw an old friend.",
+      "grammar": "g:participle-clause",
+      "uses": [
+        "g:participle-clause"
+      ],
+      "blanks": [
+        {
+          "item": "g:participle-clause",
+          "answer": "Walking",
+          "accepted": [],
+          "cue": "(walk)",
+          "wrong": [
+            "Walked",
+            "Walks",
+            "To walking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-002",
+      "text": "Made in Italy, the shoes were expensive.",
+      "grammar": "g:participle-clause",
+      "uses": [
+        "g:participle-clause"
+      ],
+      "blanks": [
+        {
+          "item": "g:participle-clause",
+          "answer": "Made",
+          "accepted": [],
+          "cue": "(make)",
+          "wrong": [
+            "Making",
+            "Make",
+            "Makes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-003",
+      "text": "Feeling ill, he went to bed.",
+      "grammar": "g:participle-clause",
+      "uses": [
+        "g:participle-clause"
+      ],
+      "blanks": [
+        {
+          "item": "g:participle-clause",
+          "answer": "Feeling",
+          "accepted": [],
+          "cue": "(feel)",
+          "wrong": [
+            "Felt",
+            "Feels",
+            "To feeling"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-004",
+      "text": "Opening the letter, she started to cry.",
+      "grammar": "g:participle-clause",
+      "uses": [
+        "g:participle-clause"
+      ],
+      "blanks": [
+        {
+          "item": "g:participle-clause",
+          "answer": "Opening",
+          "accepted": [],
+          "cue": "(open)",
+          "wrong": [
+            "Opened",
+            "Opens",
+            "To opening"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-005",
+      "text": "Built in 1850, the house is very cold.",
+      "grammar": "g:participle-clause",
+      "uses": [
+        "g:participle-clause"
+      ],
+      "blanks": [
+        {
+          "item": "g:participle-clause",
+          "answer": "Built",
+          "accepted": [],
+          "cue": "(build)",
+          "wrong": [
+            "Building",
+            "Build",
+            "Builds"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-006",
+      "text": "Running for the bus, he fell.",
+      "grammar": "g:participle-clause",
+      "uses": [
+        "g:participle-clause"
+      ],
+      "blanks": [
+        {
+          "item": "g:participle-clause",
+          "answer": "Running",
+          "accepted": [],
+          "cue": "((run))",
+          "wrong": [
+            "Ran",
+            "Runs",
+            "To running"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-007",
+      "text": "Written in French, the letter was hard to read.",
+      "grammar": "g:participle-clause",
+      "uses": [
+        "g:participle-clause"
+      ],
+      "blanks": [
+        {
+          "item": "g:participle-clause",
+          "answer": "Written",
+          "accepted": [],
+          "cue": "(write)",
+          "wrong": [
+            "Writing",
+            "Write",
+            "Writes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-008",
+      "text": "Knowing the answer, she put up her hand.",
+      "grammar": "g:participle-clause",
+      "uses": [
+        "g:participle-clause"
+      ],
+      "blanks": [
+        {
+          "item": "g:participle-clause",
+          "answer": "Knowing",
+          "accepted": [],
+          "cue": "(know)",
+          "wrong": [
+            "Known",
+            "Knows",
+            "To knowing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-009",
+      "text": "Hearing a noise, I got out of bed.",
+      "grammar": "g:participle-clause",
+      "uses": [
+        "g:participle-clause"
+      ],
+      "blanks": [
+        {
+          "item": "g:participle-clause",
+          "answer": "Hearing",
+          "accepted": [],
+          "cue": "(hear)",
+          "wrong": [
+            "Heard",
+            "Hears",
+            "To hearing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-010",
+      "text": "Washed in hot water, the shirt became smaller.",
+      "grammar": "g:participle-clause",
+      "uses": [
+        "g:participle-clause"
+      ],
+      "blanks": [
+        {
+          "item": "g:participle-clause",
+          "answer": "Washed",
+          "accepted": [],
+          "cue": "(wash)",
+          "wrong": [
+            "Washing",
+            "Wash",
+            "Washes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-011",
+      "text": "Looking out of the window, he saw snow.",
+      "grammar": "g:participle-clause",
+      "uses": [
+        "g:participle-clause"
+      ],
+      "blanks": [
+        {
+          "item": "g:participle-clause",
+          "answer": "Looking",
+          "accepted": [],
+          "cue": "(look)",
+          "wrong": [
+            "Looked",
+            "Looks",
+            "To looking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-012",
+      "text": "Painted red, the room looks smaller.",
+      "grammar": "g:participle-clause",
+      "uses": [
+        "g:participle-clause"
+      ],
+      "blanks": [
+        {
+          "item": "g:participle-clause",
+          "answer": "Painted",
+          "accepted": [],
+          "cue": "(paint)",
+          "wrong": [
+            "Painting",
+            "Paint",
+            "Paints"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-013",
+      "text": "Being tired, we went home early.",
+      "grammar": "g:participle-clause",
+      "uses": [
+        "g:participle-clause"
+      ],
+      "blanks": [
+        {
+          "item": "g:participle-clause",
+          "answer": "Being",
+          "accepted": [],
+          "cue": "((be))",
+          "wrong": [
+            "Been",
+            "Is",
+            "To being"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-014",
+      "text": "Seeing a need for clean taxis, the entrepreneur started a company.",
+      "grammar": "g:participle-clause",
+      "uses": [
+        "g:participle-clause",
+        "w:entrepreneur:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:entrepreneur:noun",
+          "answer": "entrepreneur",
+          "accepted": [],
+          "cue": "(a person who starts a business)",
+          "wrong": [
+            "customer",
+            "employee",
+            "politician"
+          ]
+        },
+        {
+          "item": "g:participle-clause",
+          "answer": "Seeing",
+          "accepted": [],
+          "cue": "(see)",
+          "wrong": [
+            "Seen",
+            "Sees",
+            "To seeing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-015",
+      "text": "She is a young entrepreneur with a great idea.",
+      "uses": [
+        "w:entrepreneur:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:entrepreneur:noun",
+          "answer": "entrepreneur",
+          "accepted": [],
+          "cue": "(a person who starts a business)",
+          "wrong": [
+            "customer",
+            "employee",
+            "politician"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-016",
+      "text": "Selling coffee to offices, he made a big profit.",
+      "grammar": "g:participle-clause",
+      "uses": [
+        "g:participle-clause",
+        "w:profit:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:profit:noun",
+          "answer": "profit",
+          "accepted": [],
+          "cue": "(money made after costs)",
+          "wrong": [
+            "debt",
+            "price",
+            "loss"
+          ]
+        },
+        {
+          "item": "g:participle-clause",
+          "answer": "Selling",
+          "accepted": [],
+          "cue": "(sell)",
+          "wrong": [
+            "Sold",
+            "Sells",
+            "To selling"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-017",
+      "text": "The shop’s profit doubled last year.",
+      "uses": [
+        "w:double:verb",
+        "w:profit:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:profit:noun",
+          "answer": "profit",
+          "accepted": [],
+          "cue": "(money made after costs)",
+          "wrong": [
+            "debt",
+            "price",
+            "loss"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-018",
+      "text": "Knowing its competitor well, the company cut its prices.",
+      "grammar": "g:participle-clause",
+      "uses": [
+        "g:participle-clause",
+        "w:competitor:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:competitor:noun",
+          "answer": "competitor",
+          "accepted": [],
+          "cue": "(a rival company)",
+          "wrong": [
+            "customer",
+            "partner",
+            "colleague"
+          ]
+        },
+        {
+          "item": "g:participle-clause",
+          "answer": "Knowing",
+          "accepted": [],
+          "cue": "(know)",
+          "wrong": [
+            "Known",
+            "Knows",
+            "To knowing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-019",
+      "text": "Our main competitor sells cheaper shoes.",
+      "uses": [
+        "w:competitor:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:competitor:noun",
+          "answer": "competitor",
+          "accepted": [],
+          "cue": "(a rival company)",
+          "wrong": [
+            "customer",
+            "partner",
+            "colleague"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-020",
+      "text": "Hoping to get rich, he invested in gold.",
+      "grammar": "g:participle-clause",
+      "uses": [
+        "g:participle-clause",
+        "w:invest:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:invest:verb",
+          "answer": "invested",
+          "accepted": [],
+          "cue": "(put money into something)",
+          "wrong": [
+            "borrowed",
+            "wasted",
+            "owed"
+          ]
+        },
+        {
+          "item": "g:participle-clause",
+          "answer": "Hoping",
+          "accepted": [],
+          "cue": "(hope)",
+          "wrong": [
+            "Hoped",
+            "Hopes",
+            "To hoping"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-021",
+      "text": "They invested a million dollars in the hotel.",
+      "uses": [
+        "w:invest:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:invest:verb",
+          "answer": "invested",
+          "accepted": [],
+          "cue": "(put money into something)",
+          "wrong": [
+            "borrowed",
+            "wasted",
+            "owed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-022",
+      "text": "Losing customers, the shop needed a new strategy.",
+      "grammar": "g:participle-clause",
+      "uses": [
+        "g:participle-clause",
+        "w:customer:noun",
+        "w:strategy:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:strategy:noun",
+          "answer": "strategy",
+          "accepted": [],
+          "cue": "(a plan for reaching a goal)",
+          "wrong": [
+            "mistake",
+            "profit",
+            "office"
+          ]
+        },
+        {
+          "item": "g:participle-clause",
+          "answer": "Losing",
+          "accepted": [],
+          "cue": "(lose)",
+          "wrong": [
+            "Lost",
+            "Loses",
+            "To losing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-023",
+      "text": "What is your strategy for the exam?",
+      "uses": [
+        "w:strategy:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:strategy:noun",
+          "answer": "strategy",
+          "accepted": [],
+          "cue": "(a plan for reaching a goal)",
+          "wrong": [
+            "mistake",
+            "profit",
+            "office"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-024",
+      "text": "It is not easy to run a business.",
+      "uses": [
+        "c:run-a-business"
+      ],
+      "blanks": [
+        {
+          "item": "c:run-a-business",
+          "answer": "run",
+          "accepted": [
+            "manage",
+            "own",
+            "operate"
+          ],
+          "cue": "(be in charge of)",
+          "wrong": [
+            "walk",
+            "go",
+            "play"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-025",
+      "text": "Wanting more freedom, she started to run her own business.",
+      "grammar": "g:participle-clause",
+      "uses": [
+        "g:participle-clause",
+        "c:run-a-business"
+      ],
+      "blanks": [
+        {
+          "item": "c:run-a-business",
+          "answer": "run",
+          "accepted": [
+            "manage",
+            "own",
+            "operate"
+          ],
+          "cue": "(be in charge of)",
+          "wrong": [
+            "walk",
+            "go",
+            "play"
+          ]
+        },
+        {
+          "item": "g:participle-clause",
+          "answer": "Wanting",
+          "accepted": [],
+          "cue": "(want)",
+          "wrong": [
+            "Wanted",
+            "Wants",
+            "To wanting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-026",
+      "text": "The country needs economic growth.",
+      "uses": [
+        "c:economic-growth"
+      ],
+      "blanks": [
+        {
+          "item": "c:economic-growth",
+          "answer": "economic",
+          "accepted": [],
+          "cue": "(of the economy)",
+          "wrong": [
+            "economical",
+            "economist",
+            "money"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-027",
+      "text": "Based on oil, the country’s economic growth was fast.",
+      "grammar": "g:participle-clause",
+      "uses": [
+        "g:participle-clause",
+        "c:economic-growth"
+      ],
+      "blanks": [
+        {
+          "item": "c:economic-growth",
+          "answer": "economic",
+          "accepted": [],
+          "cue": "(of the economy)",
+          "wrong": [
+            "economical",
+            "economist",
+            "money"
+          ]
+        },
+        {
+          "item": "g:participle-clause",
+          "answer": "Based",
+          "accepted": [],
+          "cue": "(base)",
+          "wrong": [
+            "Basing",
+            "Base",
+            "Bases"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-028",
+      "text": "Needing more revenue, the city raised taxes.",
+      "grammar": "g:participle-clause",
+      "uses": [
+        "g:participle-clause",
+        "w:revenue:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:revenue:noun",
+          "answer": "revenue",
+          "accepted": [],
+          "cue": "(money that a company receives)",
+          "wrong": [
+            "cost",
+            "loss",
+            "debt"
+          ]
+        },
+        {
+          "item": "g:participle-clause",
+          "answer": "Needing",
+          "accepted": [],
+          "cue": "(need)",
+          "wrong": [
+            "Needed",
+            "Needs",
+            "To needing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-029",
+      "text": "Most of the club’s revenue comes from tickets.",
+      "uses": [
+        "w:revenue:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:revenue:noun",
+          "answer": "revenue",
+          "accepted": [],
+          "cue": "(money that a company receives)",
+          "wrong": [
+            "cost",
+            "loss",
+            "debt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-030",
+      "text": "Trying to get a lower price, she negotiated for hours.",
+      "grammar": "g:participle-clause",
+      "uses": [
+        "g:participle-clause",
+        "w:negotiate:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:negotiate:verb",
+          "answer": "negotiated",
+          "accepted": [],
+          "cue": "(talk to reach an agreement)",
+          "wrong": [
+            "refused",
+            "argued",
+            "obeyed"
+          ]
+        },
+        {
+          "item": "g:participle-clause",
+          "answer": "Trying",
+          "accepted": [],
+          "cue": "(try)",
+          "wrong": [
+            "Tried",
+            "Tries",
+            "To trying"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-031",
+      "text": "They are negotiating a new contract.",
+      "uses": [
+        "w:negotiate:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:negotiate:verb",
+          "answer": "negotiating",
+          "accepted": [],
+          "cue": "(talk to reach an agreement)",
+          "wrong": [
+            "refusing",
+            "arguing",
+            "obeying"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-032",
+      "text": "Finding new customers, the business thrived.",
+      "grammar": "g:participle-clause",
+      "uses": [
+        "g:participle-clause",
+        "w:customer:noun",
+        "w:thrive:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:thrive:verb",
+          "answer": "thrived",
+          "accepted": [],
+          "cue": "(grow and be successful)",
+          "wrong": [
+            "failed",
+            "struggled",
+            "shrank"
+          ]
+        },
+        {
+          "item": "g:participle-clause",
+          "answer": "Finding",
+          "accepted": [],
+          "cue": "(find)",
+          "wrong": [
+            "Found",
+            "Finds",
+            "To finding"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-033",
+      "text": "Small shops can thrive in this town.",
+      "uses": [
+        "w:thrive:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:thrive:verb",
+          "answer": "thrive",
+          "accepted": [],
+          "cue": "(grow and be successful)",
+          "wrong": [
+            "fail",
+            "struggle",
+            "shrink"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-034",
+      "text": "Hit by the recession, many shops closed.",
+      "grammar": "g:participle-clause",
+      "uses": [
+        "g:participle-clause",
+        "w:recession:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:recession:noun",
+          "answer": "recession",
+          "accepted": [],
+          "cue": "(a time when the economy does badly)",
+          "wrong": [
+            "growth",
+            "celebration",
+            "strategy"
+          ]
+        },
+        {
+          "item": "g:participle-clause",
+          "answer": "Hit",
+          "accepted": [],
+          "cue": "(hit)",
+          "wrong": [
+            "Hitting",
+            "Hits",
+            "To hitting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-035",
+      "text": "Many people lost their jobs in the recession.",
+      "uses": [
+        "w:recession:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:recession:noun",
+          "answer": "recession",
+          "accepted": [],
+          "cue": "(a time when the economy does badly)",
+          "wrong": [
+            "growth",
+            "celebration",
+            "strategy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-036",
+      "text": "Closed by its owner, the factory left high unemployment behind.",
+      "grammar": "g:participle-clause",
+      "uses": [
+        "g:participle-clause",
+        "w:unemployment:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:unemployment:noun",
+          "answer": "unemployment",
+          "accepted": [],
+          "cue": "(not having a job)",
+          "wrong": [
+            "promotion",
+            "retirement",
+            "overtime"
+          ]
+        },
+        {
+          "item": "g:participle-clause",
+          "answer": "Closed",
+          "accepted": [],
+          "cue": "(close)",
+          "wrong": [
+            "Closing",
+            "Close",
+            "Closes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-037",
+      "text": "Unemployment is high among young people.",
+      "uses": [
+        "w:unemployment:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:unemployment:noun",
+          "answer": "Unemployment",
+          "accepted": [],
+          "cue": "(not having a job)",
+          "wrong": [
+            "Promotion",
+            "Retirement",
+            "Overtime"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-038",
+      "text": "The café does not make a profit in winter.",
+      "uses": [
+        "w:profit:noun",
+        "c:make-a-profit"
+      ],
+      "blanks": [
+        {
+          "item": "c:make-a-profit",
+          "answer": "make",
+          "accepted": [
+            "earn",
+            "turn"
+          ],
+          "cue": "(end up with)",
+          "wrong": [
+            "do",
+            "win",
+            "have"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-039",
+      "text": "Working day and night, they finally made a profit.",
+      "grammar": "g:participle-clause",
+      "uses": [
+        "g:participle-clause",
+        "w:finally:adverb",
+        "w:profit:noun",
+        "c:make-a-profit"
+      ],
+      "blanks": [
+        {
+          "item": "c:make-a-profit",
+          "answer": "made",
+          "accepted": [
+            "earned",
+            "turned"
+          ],
+          "cue": "(end up with)",
+          "wrong": [
+            "did",
+            "won",
+            "had"
+          ]
+        },
+        {
+          "item": "g:participle-clause",
+          "answer": "Working",
+          "accepted": [],
+          "cue": "(work)",
+          "wrong": [
+            "Worked",
+            "Works",
+            "To working"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-040",
+      "text": "There is fierce competition between the two banks.",
+      "uses": [
+        "c:fierce-competition"
+      ],
+      "blanks": [
+        {
+          "item": "c:fierce-competition",
+          "answer": "fierce",
+          "accepted": [
+            "strong",
+            "tough",
+            "intense"
+          ],
+          "cue": "(very strong)",
+          "wrong": [
+            "hard",
+            "violent",
+            "angry"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-041",
+      "text": "Facing fierce competition, the shop lowered its prices.",
+      "grammar": "g:participle-clause",
+      "uses": [
+        "g:participle-clause",
+        "c:fierce-competition"
+      ],
+      "blanks": [
+        {
+          "item": "c:fierce-competition",
+          "answer": "fierce",
+          "accepted": [
+            "strong",
+            "tough",
+            "intense"
+          ],
+          "cue": "(very strong)",
+          "wrong": [
+            "hard",
+            "violent",
+            "angry"
+          ]
+        },
+        {
+          "item": "g:participle-clause",
+          "answer": "Facing",
+          "accepted": [],
+          "cue": "(face)",
+          "wrong": [
+            "Faced",
+            "Faces",
+            "To facing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-042",
+      "text": "Grown on small farms, the flowers are exported to Europe.",
+      "grammar": "g:participle-clause",
+      "uses": [
+        "g:participle-clause",
+        "w:export:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:export:verb",
+          "answer": "exported",
+          "accepted": [],
+          "cue": "(sell to other countries)",
+          "wrong": [
+            "imported",
+            "consumed",
+            "stored"
+          ]
+        },
+        {
+          "item": "g:participle-clause",
+          "answer": "Grown",
+          "accepted": [],
+          "cue": "(grow)",
+          "wrong": [
+            "Growing",
+            "Grow",
+            "Grows"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-043",
+      "text": "Brazil exports a lot of coffee.",
+      "uses": [
+        "w:export:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:export:verb",
+          "answer": "exports",
+          "accepted": [],
+          "cue": "(sell to other countries)",
+          "wrong": [
+            "imports",
+            "consumes",
+            "stores"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-044",
+      "text": "Using new machines, they can manufacture 500 cars a day.",
+      "grammar": "g:participle-clause",
+      "uses": [
+        "g:participle-clause",
+        "w:manufacture:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:manufacture:verb",
+          "answer": "manufacture",
+          "accepted": [],
+          "cue": "(make in a factory)",
+          "wrong": [
+            "sell",
+            "design",
+            "repair"
+          ]
+        },
+        {
+          "item": "g:participle-clause",
+          "answer": "Using",
+          "accepted": [],
+          "cue": "(use)",
+          "wrong": [
+            "Used",
+            "Uses",
+            "To using"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-045",
+      "text": "The company manufactures glass.",
+      "uses": [
+        "w:manufacture:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:manufacture:verb",
+          "answer": "manufactures",
+          "accepted": [],
+          "cue": "(make in a factory)",
+          "wrong": [
+            "sells",
+            "designs",
+            "repairs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-046",
+      "text": "Leaving the corporate world, he opened a small café.",
+      "grammar": "g:participle-clause",
+      "uses": [
+        "g:participle-clause",
+        "w:corporate:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:corporate:adjective",
+          "answer": "corporate",
+          "accepted": [],
+          "cue": "(about a large company)",
+          "wrong": [
+            "personal",
+            "public",
+            "rural"
+          ]
+        },
+        {
+          "item": "g:participle-clause",
+          "answer": "Leaving",
+          "accepted": [],
+          "cue": "(leave)",
+          "wrong": [
+            "Left",
+            "Leaves",
+            "To leaving"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-047",
+      "text": "She does not like corporate life.",
+      "uses": [
+        "w:corporate:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:corporate:adjective",
+          "answer": "corporate",
+          "accepted": [],
+          "cue": "(about a large company)",
+          "wrong": [
+            "personal",
+            "public",
+            "rural"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-048",
+      "text": "Owing millions, the company went bankrupt.",
+      "grammar": "g:participle-clause",
+      "uses": [
+        "g:participle-clause",
+        "w:bankrupt:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:bankrupt:adjective",
+          "answer": "bankrupt",
+          "accepted": [],
+          "cue": "(unable to pay your debts)",
+          "wrong": [
+            "wealthy",
+            "careful",
+            "generous"
+          ]
+        },
+        {
+          "item": "g:participle-clause",
+          "answer": "Owing",
+          "accepted": [],
+          "cue": "(owe)",
+          "wrong": [
+            "Owed",
+            "Owes",
+            "To owing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-049",
+      "text": "The airline is now bankrupt.",
+      "uses": [
+        "w:bankrupt:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:bankrupt:adjective",
+          "answer": "bankrupt",
+          "accepted": [],
+          "cue": "(unable to pay your debts)",
+          "wrong": [
+            "wealthy",
+            "careful",
+            "generous"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-050",
+      "text": "Looking for lower prices, we changed our supplier.",
+      "grammar": "g:participle-clause",
+      "uses": [
+        "g:participle-clause",
+        "w:supplier:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:supplier:noun",
+          "answer": "supplier",
+          "accepted": [],
+          "cue": "(a company that provides goods)",
+          "wrong": [
+            "customer",
+            "competitor",
+            "tenant"
+          ]
+        },
+        {
+          "item": "g:participle-clause",
+          "answer": "Looking",
+          "accepted": [],
+          "cue": "(look)",
+          "wrong": [
+            "Looked",
+            "Looks",
+            "To looking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-051",
+      "text": "The restaurant’s fish supplier is always on time.",
+      "uses": [
+        "w:supplier:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:supplier:noun",
+          "answer": "supplier",
+          "accepted": [],
+          "cue": "(a company that provides goods)",
+          "wrong": [
+            "customer",
+            "competitor",
+            "tenant"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-052",
+      "text": "The government has invested heavily in trains.",
+      "uses": [
+        "w:government:noun",
+        "w:invest:verb",
+        "c:invest-heavily"
+      ],
+      "blanks": [
+        {
+          "item": "c:invest-heavily",
+          "answer": "heavily",
+          "accepted": [],
+          "cue": "(a lot)",
+          "wrong": [
+            "hardly",
+            "strongly",
+            "deeply"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-053",
+      "text": "Investing heavily in robots, the company soon doubled its profits.",
+      "grammar": "g:participle-clause",
+      "uses": [
+        "g:participle-clause",
+        "w:double:verb",
+        "w:robot:noun",
+        "w:profit:noun",
+        "w:invest:verb",
+        "c:invest-heavily"
+      ],
+      "blanks": [
+        {
+          "item": "c:invest-heavily",
+          "answer": "heavily",
+          "accepted": [],
+          "cue": "(a lot)",
+          "wrong": [
+            "hardly",
+            "strongly",
+            "deeply"
+          ]
+        },
+        {
+          "item": "g:participle-clause",
+          "answer": "Investing",
+          "accepted": [],
+          "cue": "(invest)",
+          "wrong": [
+            "Invested",
+            "Invests",
+            "To investing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-054",
+      "text": "Cutting taxes, the government hoped to stimulate the economy.",
+      "grammar": "g:participle-clause",
+      "uses": [
+        "g:participle-clause",
+        "w:government:noun",
+        "w:stimulate:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:stimulate:verb",
+          "answer": "stimulate",
+          "accepted": [],
+          "cue": "(make something more active)",
+          "wrong": [
+            "prevent",
+            "limit",
+            "delay"
+          ]
+        },
+        {
+          "item": "g:participle-clause",
+          "answer": "Cutting",
+          "accepted": [],
+          "cue": "(cut)",
+          "wrong": [
+            "Cuts",
+            "To cutting",
+            "Having cutting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-055",
+      "text": "Low prices stimulate demand.",
+      "uses": [
+        "w:demand:noun",
+        "w:stimulate:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:stimulate:verb",
+          "answer": "stimulate",
+          "accepted": [],
+          "cue": "(make something more active)",
+          "wrong": [
+            "prevent",
+            "limit",
+            "delay"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-056",
+      "text": "Surrounded by good farmland, the town became prosperous.",
+      "grammar": "g:participle-clause",
+      "uses": [
+        "g:participle-clause",
+        "w:surround:verb",
+        "w:prosperous:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:prosperous:adjective",
+          "answer": "prosperous",
+          "accepted": [],
+          "cue": "(rich and successful)",
+          "wrong": [
+            "poor",
+            "dangerous",
+            "lazy"
+          ]
+        },
+        {
+          "item": "g:participle-clause",
+          "answer": "Surrounded",
+          "accepted": [],
+          "cue": "(surround)",
+          "wrong": [
+            "Surrounding",
+            "Surround",
+            "Surrounds"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-057",
+      "text": "It is a prosperous area with many big houses.",
+      "uses": [
+        "w:area:noun",
+        "w:prosperous:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:prosperous:adjective",
+          "answer": "prosperous",
+          "accepted": [],
+          "cue": "(rich and successful)",
+          "wrong": [
+            "poor",
+            "dangerous",
+            "lazy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-058",
+      "text": "Needing to save money, the two banks merged.",
+      "grammar": "g:participle-clause",
+      "uses": [
+        "g:participle-clause",
+        "c:save-money",
+        "w:merge:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:merge:verb",
+          "answer": "merged",
+          "accepted": [],
+          "cue": "(join together)",
+          "wrong": [
+            "separated",
+            "competed",
+            "closed"
+          ]
+        },
+        {
+          "item": "g:participle-clause",
+          "answer": "Needing",
+          "accepted": [],
+          "cue": "(need)",
+          "wrong": [
+            "Needed",
+            "Needs",
+            "To needing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-059",
+      "text": "The two schools will merge next year.",
+      "uses": [
+        "w:merge:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:merge:verb",
+          "answer": "merge",
+          "accepted": [],
+          "cue": "(join together)",
+          "wrong": [
+            "separate",
+            "compete",
+            "close"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-060",
+      "text": "Started by two students, the venture now makes a good profit.",
+      "grammar": "g:participle-clause",
+      "uses": [
+        "g:participle-clause",
+        "w:profit:noun",
+        "w:venture:noun",
+        "c:make-a-profit"
+      ],
+      "blanks": [
+        {
+          "item": "w:venture:noun",
+          "answer": "venture",
+          "accepted": [],
+          "cue": "(a new, risky business activity)",
+          "wrong": [
+            "holiday",
+            "routine",
+            "tradition"
+          ]
+        },
+        {
+          "item": "g:participle-clause",
+          "answer": "Started",
+          "accepted": [],
+          "cue": "(start)",
+          "wrong": [
+            "Starting",
+            "Start",
+            "Starts"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-061",
+      "text": "Their first venture was a food truck.",
+      "uses": [
+        "w:venture:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:venture:noun",
+          "answer": "venture",
+          "accepted": [],
+          "cue": "(a new, risky business activity)",
+          "wrong": [
+            "holiday",
+            "routine",
+            "tradition"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-062",
+      "text": "Selling better phones, the company is gaining ground.",
+      "grammar": "g:participle-clause",
+      "uses": [
+        "g:participle-clause",
+        "w:gain-ground:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:gain-ground:phrase",
+          "answer": "gaining ground",
+          "accepted": [],
+          "cue": "(become more successful)",
+          "wrong": [
+            "losing heart",
+            "breaking down",
+            "taking a break"
+          ]
+        },
+        {
+          "item": "g:participle-clause",
+          "answer": "Selling",
+          "accepted": [],
+          "cue": "(sell)",
+          "wrong": [
+            "Sold",
+            "Sells",
+            "To selling"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-063",
+      "text": "Online shops are gaining ground every year.",
+      "uses": [
+        "w:gain-ground:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:gain-ground:phrase",
+          "answer": "gaining ground",
+          "accepted": [],
+          "cue": "(become more successful)",
+          "wrong": [
+            "losing heart",
+            "breaking down",
+            "taking a break"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-064",
+      "text": "The two sides reached an agreement on pay.",
+      "uses": [
+        "c:reach-an-agreement"
+      ],
+      "blanks": [
+        {
+          "item": "c:reach-an-agreement",
+          "answer": "reached",
+          "accepted": [
+            "came to",
+            "made"
+          ],
+          "cue": "(arrive at)",
+          "wrong": [
+            "arrived",
+            "did",
+            "got at"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-business-and-economy-065",
+      "text": "Talking all night, they finally reached an agreement.",
+      "grammar": "g:participle-clause",
+      "uses": [
+        "g:participle-clause",
+        "w:finally:adverb",
+        "c:reach-an-agreement"
+      ],
+      "blanks": [
+        {
+          "item": "c:reach-an-agreement",
+          "answer": "reached",
+          "accepted": [
+            "came to",
+            "made"
+          ],
+          "cue": "(arrive at)",
+          "wrong": [
+            "arrived",
+            "did",
+            "got at"
+          ]
+        },
+        {
+          "item": "g:participle-clause",
+          "answer": "Talking",
+          "accepted": [],
+          "cue": "(talk)",
+          "wrong": [
+            "Talked",
+            "Talks",
+            "To talking"
+          ]
+        }
+      ]
+    }
+  ]
+}

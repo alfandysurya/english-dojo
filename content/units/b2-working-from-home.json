@@ -1,0 +1,2838 @@
+{
+  "unit": {
+    "id": "b2-working-from-home",
+    "title": "Working from home",
+    "level": "B2",
+    "order": 9,
+    "topic": "work",
+    "grammar": "g:although-and-despite",
+    "lessons": [
+      {
+        "id": "b2-working-from-home-l1",
+        "newItems": [
+          "g:although-and-despite"
+        ],
+        "sentences": [
+          "s:b2-working-from-home-001",
+          "s:b2-working-from-home-002",
+          "s:b2-working-from-home-003",
+          "s:b2-working-from-home-004",
+          "s:b2-working-from-home-005",
+          "s:b2-working-from-home-006",
+          "s:b2-working-from-home-007",
+          "s:b2-working-from-home-008",
+          "s:b2-working-from-home-009",
+          "s:b2-working-from-home-010",
+          "s:b2-working-from-home-011",
+          "s:b2-working-from-home-012",
+          "s:b2-working-from-home-013"
+        ]
+      },
+      {
+        "id": "b2-working-from-home-l2",
+        "newItems": [
+          "w:flexible:adjective",
+          "w:workload:noun",
+          "w:schedule:noun",
+          "w:freelance:adjective",
+          "w:supervisor:noun",
+          "c:strike-a-balance",
+          "c:highly-motivated"
+        ],
+        "sentences": [
+          "s:b2-working-from-home-014",
+          "s:b2-working-from-home-015",
+          "s:b2-working-from-home-016",
+          "s:b2-working-from-home-017",
+          "s:b2-working-from-home-018",
+          "s:b2-working-from-home-019",
+          "s:b2-working-from-home-020",
+          "s:b2-working-from-home-021",
+          "s:b2-working-from-home-022",
+          "s:b2-working-from-home-023",
+          "s:b2-working-from-home-024",
+          "s:b2-working-from-home-025",
+          "s:b2-working-from-home-026",
+          "s:b2-working-from-home-027"
+        ]
+      },
+      {
+        "id": "b2-working-from-home-l3",
+        "newItems": [
+          "w:productivity:noun",
+          "w:distraction:noun",
+          "w:overtime:noun",
+          "w:autonomy:noun",
+          "w:collaborate:verb",
+          "c:boost-productivity",
+          "c:cope-with"
+        ],
+        "sentences": [
+          "s:b2-working-from-home-028",
+          "s:b2-working-from-home-029",
+          "s:b2-working-from-home-030",
+          "s:b2-working-from-home-031",
+          "s:b2-working-from-home-032",
+          "s:b2-working-from-home-033",
+          "s:b2-working-from-home-034",
+          "s:b2-working-from-home-035",
+          "s:b2-working-from-home-036",
+          "s:b2-working-from-home-037",
+          "s:b2-working-from-home-038",
+          "s:b2-working-from-home-039",
+          "s:b2-working-from-home-040",
+          "s:b2-working-from-home-041"
+        ]
+      },
+      {
+        "id": "b2-working-from-home-l4",
+        "newItems": [
+          "w:commitment:noun",
+          "w:nevertheless:adverb",
+          "w:self-employed:adjective",
+          "w:burnout:noun",
+          "w:rewarding:adjective",
+          "c:flexible-hours"
+        ],
+        "sentences": [
+          "s:b2-working-from-home-042",
+          "s:b2-working-from-home-043",
+          "s:b2-working-from-home-044",
+          "s:b2-working-from-home-045",
+          "s:b2-working-from-home-046",
+          "s:b2-working-from-home-047",
+          "s:b2-working-from-home-048",
+          "s:b2-working-from-home-049",
+          "s:b2-working-from-home-050",
+          "s:b2-working-from-home-051",
+          "s:b2-working-from-home-052",
+          "s:b2-working-from-home-053"
+        ]
+      },
+      {
+        "id": "b2-working-from-home-l5",
+        "newItems": [
+          "w:tedious:adjective",
+          "w:prioritise:verb",
+          "w:motivation:noun",
+          "w:whereas:conjunction",
+          "w:in-the-loop:phrase",
+          "c:set-goals"
+        ],
+        "sentences": [
+          "s:b2-working-from-home-054",
+          "s:b2-working-from-home-055",
+          "s:b2-working-from-home-056",
+          "s:b2-working-from-home-057",
+          "s:b2-working-from-home-058",
+          "s:b2-working-from-home-059",
+          "s:b2-working-from-home-060",
+          "s:b2-working-from-home-061",
+          "s:b2-working-from-home-062",
+          "s:b2-working-from-home-063",
+          "s:b2-working-from-home-064",
+          "s:b2-working-from-home-065"
+        ]
+      },
+      {
+        "id": "b2-working-from-home-l6",
+        "newItems": [],
+        "sentences": [
+          "s:b2-working-from-home-014",
+          "s:b2-working-from-home-018",
+          "s:b2-working-from-home-025",
+          "s:b2-working-from-home-030",
+          "s:b2-working-from-home-036",
+          "s:b2-working-from-home-041",
+          "s:b2-working-from-home-046",
+          "s:b2-working-from-home-053",
+          "s:b2-working-from-home-058",
+          "s:b2-technology-and-inventions-044",
+          "s:b2-politics-and-power-042",
+          "s:b2-education-choices-022"
+        ]
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g:although-and-despite",
+      "level": "B2",
+      "topic": "work",
+      "tags": [
+        "task1",
+        "task2",
+        "speaking"
+      ],
+      "source": "Grammar list in the PRD; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "grammar",
+      "title": "Contrast: although and despite",
+      "rule": "Use both to show a surprising contrast. A subject and verb follow “although”; a noun or V-ing follows “despite”.",
+      "form": "although / even though + clause; despite / in spite of + noun or V-ing",
+      "area": "linking",
+      "mistake": {
+        "wrong": "Despite it was cold, we went out.",
+        "right": "Although it was cold, we went out.",
+        "why": "“It was cold” has a subject and verb, so use “although”."
+      },
+      "examples": [
+        "s:b2-working-from-home-001",
+        "s:b2-working-from-home-002",
+        "s:b2-working-from-home-003"
+      ],
+      "practice": [
+        "s:b2-working-from-home-004",
+        "s:b2-working-from-home-005",
+        "s:b2-working-from-home-006",
+        "s:b2-working-from-home-007",
+        "s:b2-working-from-home-008",
+        "s:b2-working-from-home-009",
+        "s:b2-working-from-home-010",
+        "s:b2-working-from-home-011",
+        "s:b2-working-from-home-012",
+        "s:b2-working-from-home-013",
+        "s:b2-working-from-home-014",
+        "s:b2-working-from-home-016",
+        "s:b2-working-from-home-018",
+        "s:b2-working-from-home-020",
+        "s:b2-working-from-home-022",
+        "s:b2-working-from-home-025",
+        "s:b2-working-from-home-027",
+        "s:b2-working-from-home-028",
+        "s:b2-working-from-home-030",
+        "s:b2-working-from-home-032",
+        "s:b2-working-from-home-034",
+        "s:b2-working-from-home-036",
+        "s:b2-working-from-home-039",
+        "s:b2-working-from-home-041",
+        "s:b2-working-from-home-042",
+        "s:b2-working-from-home-044",
+        "s:b2-working-from-home-046",
+        "s:b2-working-from-home-048",
+        "s:b2-working-from-home-050",
+        "s:b2-working-from-home-053",
+        "s:b2-working-from-home-054",
+        "s:b2-working-from-home-056",
+        "s:b2-working-from-home-058",
+        "s:b2-working-from-home-060",
+        "s:b2-working-from-home-062",
+        "s:b2-working-from-home-065"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "id": "w:flexible:adjective",
+      "level": "B2",
+      "topic": "work",
+      "tags": [
+        "task2",
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "flexible",
+      "type": "adjective",
+      "meaning": "able to change easily",
+      "spellings": [
+        "flexible"
+      ],
+      "synonyms": [
+        {
+          "text": "adaptable"
+        },
+        {
+          "text": "changeable"
+        }
+      ],
+      "family": [
+        "flexibly",
+        "flexibility"
+      ],
+      "examples": [
+        "s:b2-working-from-home-014",
+        "s:b2-working-from-home-015"
+      ]
+    },
+    {
+      "id": "w:workload:noun",
+      "level": "B2",
+      "topic": "work",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "workload",
+      "type": "noun",
+      "meaning": "the amount of work a person has to do",
+      "spellings": [
+        "workload"
+      ],
+      "synonyms": [
+        {
+          "text": "amount of work"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-working-from-home-016",
+        "s:b2-working-from-home-017"
+      ]
+    },
+    {
+      "id": "w:schedule:noun",
+      "level": "B2",
+      "topic": "work",
+      "tags": [
+        "task2",
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Collocation.pdf, Linking words for IELTS.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "schedule",
+      "type": "noun",
+      "meaning": "a plan of what will happen and when",
+      "spellings": [
+        "schedule"
+      ],
+      "synonyms": [
+        {
+          "text": "timetable"
+        },
+        {
+          "text": "plan"
+        }
+      ],
+      "family": [
+        "schedule (verb)"
+      ],
+      "examples": [
+        "s:b2-working-from-home-018",
+        "s:b2-working-from-home-019"
+      ]
+    },
+    {
+      "id": "w:freelance:adjective",
+      "level": "B2",
+      "topic": "work",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "freelance",
+      "type": "adjective",
+      "meaning": "working for different companies, not for one employer",
+      "spellings": [
+        "freelance"
+      ],
+      "synonyms": [
+        {
+          "text": "self-employed"
+        },
+        {
+          "text": "independent"
+        }
+      ],
+      "family": [
+        "freelancer"
+      ],
+      "examples": [
+        "s:b2-working-from-home-020",
+        "s:b2-working-from-home-021"
+      ]
+    },
+    {
+      "id": "w:supervisor:noun",
+      "level": "B2",
+      "topic": "work",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "supervisor",
+      "type": "noun",
+      "meaning": "a person who checks the work of others",
+      "spellings": [
+        "supervisor"
+      ],
+      "synonyms": [
+        {
+          "text": "manager"
+        },
+        {
+          "text": "boss"
+        }
+      ],
+      "family": [
+        "supervise",
+        "supervision"
+      ],
+      "examples": [
+        "s:b2-working-from-home-022",
+        "s:b2-working-from-home-023"
+      ]
+    },
+    {
+      "id": "w:productivity:noun",
+      "level": "B2",
+      "topic": "work",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "productivity",
+      "type": "noun",
+      "meaning": "how much work is done in a certain time",
+      "spellings": [
+        "productivity"
+      ],
+      "synonyms": [
+        {
+          "text": "output"
+        },
+        {
+          "text": "rate of work"
+        }
+      ],
+      "family": [
+        "productive",
+        "produce"
+      ],
+      "examples": [
+        "s:b2-working-from-home-028",
+        "s:b2-working-from-home-029"
+      ]
+    },
+    {
+      "id": "w:distraction:noun",
+      "level": "B2",
+      "topic": "work",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "distraction",
+      "type": "noun",
+      "meaning": "something that stops you concentrating",
+      "spellings": [
+        "distraction"
+      ],
+      "synonyms": [
+        {
+          "text": "interruption"
+        }
+      ],
+      "family": [
+        "distract",
+        "distracted"
+      ],
+      "examples": [
+        "s:b2-working-from-home-030",
+        "s:b2-working-from-home-031"
+      ]
+    },
+    {
+      "id": "w:overtime:noun",
+      "level": "B2",
+      "topic": "work",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "overtime",
+      "type": "noun",
+      "meaning": "time you work after your normal hours",
+      "spellings": [
+        "overtime"
+      ],
+      "synonyms": [
+        {
+          "text": "extra hours"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-working-from-home-032",
+        "s:b2-working-from-home-033"
+      ]
+    },
+    {
+      "id": "w:autonomy:noun",
+      "level": "B2",
+      "topic": "work",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "autonomy",
+      "type": "noun",
+      "meaning": "the freedom to make your own decisions",
+      "spellings": [
+        "autonomy"
+      ],
+      "synonyms": [
+        {
+          "text": "independence"
+        },
+        {
+          "text": "freedom"
+        }
+      ],
+      "family": [
+        "autonomous"
+      ],
+      "examples": [
+        "s:b2-working-from-home-034",
+        "s:b2-working-from-home-035"
+      ]
+    },
+    {
+      "id": "w:collaborate:verb",
+      "level": "B2",
+      "topic": "work",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "collaborate",
+      "type": "verb",
+      "meaning": "to work together with others",
+      "verb": {
+        "v1": "collaborate",
+        "v2": [
+          "collaborated"
+        ],
+        "v3": [
+          "collaborated"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "collaborate"
+      ],
+      "synonyms": [
+        {
+          "text": "work together"
+        },
+        {
+          "text": "cooperate"
+        }
+      ],
+      "family": [
+        "collaboration",
+        "collaborative"
+      ],
+      "examples": [
+        "s:b2-working-from-home-036",
+        "s:b2-working-from-home-037"
+      ]
+    },
+    {
+      "id": "w:commitment:noun",
+      "level": "B2",
+      "topic": "work",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "commitment",
+      "type": "noun",
+      "meaning": "a promise to give time and energy to something",
+      "spellings": [
+        "commitment"
+      ],
+      "synonyms": [
+        {
+          "text": "dedication"
+        },
+        {
+          "text": "devotion"
+        }
+      ],
+      "family": [
+        "commit",
+        "committed"
+      ],
+      "examples": [
+        "s:b2-working-from-home-042",
+        "s:b2-working-from-home-043"
+      ]
+    },
+    {
+      "id": "w:nevertheless:adverb",
+      "level": "B2",
+      "topic": "work",
+      "tags": [
+        "task2",
+        "linking",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "nevertheless",
+      "type": "adverb",
+      "meaning": "in spite of what was just said",
+      "spellings": [
+        "nevertheless"
+      ],
+      "synonyms": [
+        {
+          "text": "however"
+        },
+        {
+          "text": "still"
+        },
+        {
+          "text": "even so"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-working-from-home-044",
+        "s:b2-working-from-home-045"
+      ]
+    },
+    {
+      "id": "w:self-employed:adjective",
+      "level": "B2",
+      "topic": "work",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "self-employed",
+      "type": "adjective",
+      "meaning": "working for yourself, not for a company",
+      "spellings": [
+        "self-employed"
+      ],
+      "synonyms": [
+        {
+          "text": "freelance"
+        },
+        {
+          "text": "your own boss"
+        }
+      ],
+      "family": [
+        "self-employment"
+      ],
+      "examples": [
+        "s:b2-working-from-home-046",
+        "s:b2-working-from-home-047"
+      ]
+    },
+    {
+      "id": "w:burnout:noun",
+      "level": "B2",
+      "topic": "work",
+      "tags": [
+        "task2"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "burnout",
+      "type": "noun",
+      "meaning": "extreme tiredness from working too much",
+      "spellings": [
+        "burnout"
+      ],
+      "synonyms": [
+        {
+          "text": "exhaustion"
+        }
+      ],
+      "family": [
+        "burnt-out"
+      ],
+      "examples": [
+        "s:b2-working-from-home-048",
+        "s:b2-working-from-home-049"
+      ]
+    },
+    {
+      "id": "w:rewarding:adjective",
+      "level": "B2",
+      "topic": "work",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "rewarding",
+      "type": "adjective",
+      "meaning": "making you feel that the work was worth doing",
+      "spellings": [
+        "rewarding"
+      ],
+      "synonyms": [
+        {
+          "text": "satisfying"
+        },
+        {
+          "text": "worthwhile"
+        }
+      ],
+      "family": [
+        "reward"
+      ],
+      "examples": [
+        "s:b2-working-from-home-050",
+        "s:b2-working-from-home-051"
+      ]
+    },
+    {
+      "id": "w:tedious:adjective",
+      "level": "B2",
+      "topic": "work",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "tedious",
+      "type": "adjective",
+      "meaning": "long and boring",
+      "spellings": [
+        "tedious"
+      ],
+      "synonyms": [
+        {
+          "text": "boring"
+        },
+        {
+          "text": "dull"
+        }
+      ],
+      "family": [
+        "tedium"
+      ],
+      "examples": [
+        "s:b2-working-from-home-054",
+        "s:b2-working-from-home-055"
+      ]
+    },
+    {
+      "id": "w:prioritise:verb",
+      "level": "B2",
+      "topic": "work",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "prioritise",
+      "type": "verb",
+      "meaning": "to do the most important things first",
+      "verb": {
+        "v1": "prioritise",
+        "v2": [
+          "prioritised"
+        ],
+        "v3": [
+          "prioritised"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "prioritise",
+        "prioritize"
+      ],
+      "synonyms": [
+        {
+          "text": "put first"
+        }
+      ],
+      "family": [
+        "priority"
+      ],
+      "examples": [
+        "s:b2-working-from-home-056",
+        "s:b2-working-from-home-057"
+      ]
+    },
+    {
+      "id": "w:motivation:noun",
+      "level": "B2",
+      "topic": "work",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "motivation",
+      "type": "noun",
+      "meaning": "the feeling that makes you want to do something",
+      "spellings": [
+        "motivation"
+      ],
+      "synonyms": [
+        {
+          "text": "drive"
+        },
+        {
+          "text": "enthusiasm"
+        }
+      ],
+      "family": [
+        "motivate",
+        "motivated"
+      ],
+      "examples": [
+        "s:b2-working-from-home-058",
+        "s:b2-working-from-home-059"
+      ]
+    },
+    {
+      "id": "w:whereas:conjunction",
+      "level": "B2",
+      "topic": "work",
+      "tags": [
+        "task1",
+        "task2",
+        "linking",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "whereas",
+      "type": "conjunction",
+      "meaning": "used to compare two different facts",
+      "spellings": [
+        "whereas"
+      ],
+      "synonyms": [
+        {
+          "text": "while"
+        },
+        {
+          "text": "but"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-working-from-home-060",
+        "s:b2-working-from-home-061"
+      ]
+    },
+    {
+      "id": "w:in-the-loop:phrase",
+      "level": "B2",
+      "topic": "work",
+      "tags": [
+        "speaking",
+        "idiom"
+      ],
+      "source": "IDIOMS FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "in the loop",
+      "type": "phrase",
+      "meaning": "knowing what is happening in a group",
+      "spellings": [
+        "in the loop"
+      ],
+      "synonyms": [
+        {
+          "text": "informed"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-working-from-home-062",
+        "s:b2-working-from-home-063"
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "id": "c:strike-a-balance",
+      "level": "B2",
+      "topic": "work",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "strike a balance",
+      "meaning": "to give the right amount of attention to two things",
+      "gap": "strike",
+      "accepted": [
+        "find",
+        "achieve",
+        "reach"
+      ],
+      "wrongPartners": [
+        "hit out",
+        "do",
+        "beat"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b2-working-from-home-024",
+        "s:b2-working-from-home-025"
+      ]
+    },
+    {
+      "id": "c:highly-motivated",
+      "level": "B2",
+      "topic": "work",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "highly motivated",
+      "meaning": "wanting very much to do something well",
+      "gap": "highly",
+      "accepted": [
+        "very",
+        "extremely"
+      ],
+      "wrongPartners": [
+        "strongly",
+        "heavily",
+        "deeply"
+      ],
+      "pattern": "adv+adj",
+      "examples": [
+        "s:b2-working-from-home-026",
+        "s:b2-working-from-home-027"
+      ]
+    },
+    {
+      "id": "c:boost-productivity",
+      "level": "B2",
+      "topic": "work",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "boost productivity",
+      "meaning": "to increase the amount of work that is done",
+      "gap": "boost",
+      "accepted": [
+        "increase",
+        "improve",
+        "raise"
+      ],
+      "wrongPartners": [
+        "grow up",
+        "rise",
+        "go up"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b2-working-from-home-038",
+        "s:b2-working-from-home-039"
+      ]
+    },
+    {
+      "id": "c:cope-with",
+      "level": "B2",
+      "topic": "work",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "cope with",
+      "meaning": "to manage a difficult thing well",
+      "gap": "with",
+      "accepted": [],
+      "wrongPartners": [
+        "of",
+        "for",
+        "to"
+      ],
+      "pattern": "verb+prep",
+      "examples": [
+        "s:b2-working-from-home-040",
+        "s:b2-working-from-home-041"
+      ]
+    },
+    {
+      "id": "c:flexible-hours",
+      "level": "B2",
+      "topic": "work",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "flexible hours",
+      "meaning": "working times that can change",
+      "gap": "flexible",
+      "accepted": [],
+      "wrongPartners": [
+        "bending",
+        "soft",
+        "easygoing"
+      ],
+      "pattern": "adj+noun",
+      "examples": [
+        "s:b2-working-from-home-052",
+        "s:b2-working-from-home-053"
+      ]
+    },
+    {
+      "id": "c:set-goals",
+      "level": "B2",
+      "topic": "work",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "set goals",
+      "meaning": "to decide what you want to achieve",
+      "gap": "set",
+      "accepted": [],
+      "wrongPartners": [
+        "put",
+        "do",
+        "place"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b2-working-from-home-064",
+        "s:b2-working-from-home-065"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s:b2-working-from-home-001",
+      "text": "Although she was tired, she kept working.",
+      "grammar": "g:although-and-despite",
+      "uses": [
+        "g:although-and-despite"
+      ],
+      "blanks": [
+        {
+          "item": "g:although-and-despite",
+          "answer": "Although",
+          "accepted": [
+            "Even though",
+            "Though"
+          ],
+          "cue": "(contrast, before a subject and verb)",
+          "wrong": [
+            "Despite",
+            "In spite of",
+            "However"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-002",
+      "text": "Despite the rain, they played football.",
+      "grammar": "g:although-and-despite",
+      "uses": [
+        "g:although-and-despite"
+      ],
+      "blanks": [
+        {
+          "item": "g:although-and-despite",
+          "answer": "Despite",
+          "accepted": [
+            "In spite of"
+          ],
+          "cue": "(contrast, before a noun)",
+          "wrong": [
+            "Although",
+            "Even though",
+            "However"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-003",
+      "text": "He passed in spite of being ill.",
+      "grammar": "g:although-and-despite",
+      "uses": [
+        "g:although-and-despite"
+      ],
+      "blanks": [
+        {
+          "item": "g:although-and-despite",
+          "answer": "in spite of",
+          "accepted": [
+            "despite"
+          ],
+          "cue": "(contrast, before V-ing)",
+          "wrong": [
+            "although",
+            "even though",
+            "however"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-004",
+      "text": "Although the food was cheap, it was very good.",
+      "grammar": "g:although-and-despite",
+      "uses": [
+        "g:although-and-despite"
+      ],
+      "blanks": [
+        {
+          "item": "g:although-and-despite",
+          "answer": "Although",
+          "accepted": [
+            "Even though",
+            "Though"
+          ],
+          "cue": "(contrast, before a subject and verb)",
+          "wrong": [
+            "Despite",
+            "In spite of",
+            "However"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-005",
+      "text": "Despite the noise, the baby slept.",
+      "grammar": "g:although-and-despite",
+      "uses": [
+        "g:although-and-despite"
+      ],
+      "blanks": [
+        {
+          "item": "g:although-and-despite",
+          "answer": "Despite",
+          "accepted": [
+            "In spite of"
+          ],
+          "cue": "(contrast, before a noun)",
+          "wrong": [
+            "Although",
+            "Even though",
+            "However"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-006",
+      "text": "I like him even though he is sometimes rude.",
+      "grammar": "g:although-and-despite",
+      "uses": [
+        "g:although-and-despite"
+      ],
+      "blanks": [
+        {
+          "item": "g:although-and-despite",
+          "answer": "even though",
+          "accepted": [
+            "although",
+            "though"
+          ],
+          "cue": "(contrast, before a subject and verb)",
+          "wrong": [
+            "despite",
+            "in spite of",
+            "however"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-007",
+      "text": "They got lost despite having a map.",
+      "grammar": "g:although-and-despite",
+      "uses": [
+        "g:although-and-despite"
+      ],
+      "blanks": [
+        {
+          "item": "g:although-and-despite",
+          "answer": "despite",
+          "accepted": [
+            "in spite of"
+          ],
+          "cue": "(contrast, before V-ing)",
+          "wrong": [
+            "although",
+            "even though",
+            "however"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-008",
+      "text": "Although it was late, the shop was open.",
+      "grammar": "g:although-and-despite",
+      "uses": [
+        "g:although-and-despite"
+      ],
+      "blanks": [
+        {
+          "item": "g:although-and-despite",
+          "answer": "Although",
+          "accepted": [
+            "Even though",
+            "Though"
+          ],
+          "cue": "(contrast, before a subject and verb)",
+          "wrong": [
+            "Despite",
+            "In spite of",
+            "However"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-009",
+      "text": "In spite of his age, he runs every day.",
+      "grammar": "g:although-and-despite",
+      "uses": [
+        "g:although-and-despite"
+      ],
+      "blanks": [
+        {
+          "item": "g:although-and-despite",
+          "answer": "In spite of",
+          "accepted": [
+            "Despite"
+          ],
+          "cue": "(contrast, before a noun)",
+          "wrong": [
+            "Although",
+            "Even though",
+            "However"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-010",
+      "text": "She went to work even though she was ill.",
+      "grammar": "g:although-and-despite",
+      "uses": [
+        "g:although-and-despite"
+      ],
+      "blanks": [
+        {
+          "item": "g:although-and-despite",
+          "answer": "even though",
+          "accepted": [
+            "although",
+            "though"
+          ],
+          "cue": "(contrast, before a subject and verb)",
+          "wrong": [
+            "despite",
+            "in spite of",
+            "however"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-011",
+      "text": "Despite studying hard, he did not pass.",
+      "grammar": "g:although-and-despite",
+      "uses": [
+        "g:although-and-despite"
+      ],
+      "blanks": [
+        {
+          "item": "g:although-and-despite",
+          "answer": "Despite",
+          "accepted": [
+            "In spite of"
+          ],
+          "cue": "(contrast, before V-ing)",
+          "wrong": [
+            "Although",
+            "Even though",
+            "However"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-012",
+      "text": "We enjoyed the trip although the weather was bad.",
+      "grammar": "g:although-and-despite",
+      "uses": [
+        "g:although-and-despite"
+      ],
+      "blanks": [
+        {
+          "item": "g:although-and-despite",
+          "answer": "although",
+          "accepted": [
+            "even though",
+            "though"
+          ],
+          "cue": "(contrast, before a subject and verb)",
+          "wrong": [
+            "despite",
+            "in spite of",
+            "however"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-013",
+      "text": "She bought the car in spite of the high price.",
+      "grammar": "g:although-and-despite",
+      "uses": [
+        "g:although-and-despite"
+      ],
+      "blanks": [
+        {
+          "item": "g:although-and-despite",
+          "answer": "in spite of",
+          "accepted": [
+            "despite"
+          ],
+          "cue": "(contrast, before a noun)",
+          "wrong": [
+            "although",
+            "even though",
+            "however"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-014",
+      "text": "Although my hours are flexible, I start at nine.",
+      "grammar": "g:although-and-despite",
+      "uses": [
+        "g:although-and-despite",
+        "w:flexible:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:flexible:adjective",
+          "answer": "flexible",
+          "accepted": [],
+          "cue": "(able to change easily)",
+          "wrong": [
+            "fixed",
+            "strict",
+            "careful"
+          ]
+        },
+        {
+          "item": "g:although-and-despite",
+          "answer": "Although",
+          "accepted": [
+            "Even though",
+            "Though"
+          ],
+          "cue": "(contrast, before a subject and verb)",
+          "wrong": [
+            "Despite",
+            "In spite of",
+            "However"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-015",
+      "text": "We need a more flexible plan.",
+      "uses": [
+        "w:flexible:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:flexible:adjective",
+          "answer": "flexible",
+          "accepted": [],
+          "cue": "(able to change easily)",
+          "wrong": [
+            "fixed",
+            "strict",
+            "careful"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-016",
+      "text": "Despite her heavy workload, she is always happy.",
+      "grammar": "g:although-and-despite",
+      "uses": [
+        "g:although-and-despite",
+        "w:workload:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:workload:noun",
+          "answer": "workload",
+          "accepted": [],
+          "cue": "(the amount of work you have)",
+          "wrong": [
+            "salary",
+            "office",
+            "holiday"
+          ]
+        },
+        {
+          "item": "g:although-and-despite",
+          "answer": "Despite",
+          "accepted": [
+            "In spite of"
+          ],
+          "cue": "(contrast, before a noun)",
+          "wrong": [
+            "Although",
+            "Even though",
+            "However"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-017",
+      "text": "My workload is smaller in summer.",
+      "uses": [
+        "w:workload:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:workload:noun",
+          "answer": "workload",
+          "accepted": [],
+          "cue": "(the amount of work you have)",
+          "wrong": [
+            "salary",
+            "office",
+            "holiday"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-018",
+      "text": "Despite his busy schedule, he called me.",
+      "grammar": "g:although-and-despite",
+      "uses": [
+        "g:although-and-despite",
+        "w:schedule:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:schedule:noun",
+          "answer": "schedule",
+          "accepted": [],
+          "cue": "(a plan of times)",
+          "wrong": [
+            "salary",
+            "office",
+            "result"
+          ]
+        },
+        {
+          "item": "g:although-and-despite",
+          "answer": "Despite",
+          "accepted": [
+            "In spite of"
+          ],
+          "cue": "(contrast, before a noun)",
+          "wrong": [
+            "Although",
+            "Even though",
+            "However"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-019",
+      "text": "The train schedule has changed.",
+      "uses": [
+        "w:schedule:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:schedule:noun",
+          "answer": "schedule",
+          "accepted": [],
+          "cue": "(a plan of times)",
+          "wrong": [
+            "salary",
+            "office",
+            "result"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-020",
+      "text": "She became a freelance writer even though it was risky.",
+      "grammar": "g:although-and-despite",
+      "uses": [
+        "g:although-and-despite",
+        "w:freelance:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:freelance:adjective",
+          "answer": "freelance",
+          "accepted": [],
+          "cue": "(working for different companies)",
+          "wrong": [
+            "full-time",
+            "permanent",
+            "retired"
+          ]
+        },
+        {
+          "item": "g:although-and-despite",
+          "answer": "even though",
+          "accepted": [
+            "although",
+            "though"
+          ],
+          "cue": "(contrast, before a subject and verb)",
+          "wrong": [
+            "despite",
+            "in spite of",
+            "however"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-021",
+      "text": "He works as a freelance photographer.",
+      "uses": [
+        "w:freelance:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:freelance:adjective",
+          "answer": "freelance",
+          "accepted": [],
+          "cue": "(working for different companies)",
+          "wrong": [
+            "full-time",
+            "permanent",
+            "retired"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-022",
+      "text": "Although my supervisor is strict, I like her.",
+      "grammar": "g:although-and-despite",
+      "uses": [
+        "g:although-and-despite",
+        "w:strict:adjective",
+        "w:supervisor:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:supervisor:noun",
+          "answer": "supervisor",
+          "accepted": [],
+          "cue": "(a person who checks others’ work)",
+          "wrong": [
+            "customer",
+            "trainee",
+            "visitor"
+          ]
+        },
+        {
+          "item": "g:although-and-despite",
+          "answer": "Although",
+          "accepted": [
+            "Even though",
+            "Though"
+          ],
+          "cue": "(contrast, before a subject and verb)",
+          "wrong": [
+            "Despite",
+            "In spite of",
+            "However"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-023",
+      "text": "Ask your supervisor before you leave.",
+      "uses": [
+        "w:supervisor:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:supervisor:noun",
+          "answer": "supervisor",
+          "accepted": [],
+          "cue": "(a person who checks others’ work)",
+          "wrong": [
+            "customer",
+            "trainee",
+            "visitor"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-024",
+      "text": "It is hard to strike a balance between work and family.",
+      "uses": [
+        "c:strike-a-balance"
+      ],
+      "blanks": [
+        {
+          "item": "c:strike-a-balance",
+          "answer": "strike",
+          "accepted": [
+            "find",
+            "achieve",
+            "reach"
+          ],
+          "cue": "(succeed in finding; also means “hit”)",
+          "wrong": [
+            "hit out",
+            "do",
+            "beat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-025",
+      "text": "Despite working long hours, she has struck a good balance.",
+      "grammar": "g:although-and-despite",
+      "uses": [
+        "g:although-and-despite",
+        "c:strike-a-balance"
+      ],
+      "blanks": [
+        {
+          "item": "c:strike-a-balance",
+          "answer": "struck",
+          "accepted": [
+            "found",
+            "achieved",
+            "reached"
+          ],
+          "cue": "(succeed in finding; also means “hit”)",
+          "wrong": [
+            "hit out",
+            "done",
+            "beated"
+          ]
+        },
+        {
+          "item": "g:although-and-despite",
+          "answer": "Despite",
+          "accepted": [
+            "In spite of"
+          ],
+          "cue": "(contrast, before V-ing)",
+          "wrong": [
+            "Although",
+            "Even though",
+            "However"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-026",
+      "text": "We are looking for highly motivated workers.",
+      "uses": [
+        "w:motivated:adjective",
+        "c:highly-motivated"
+      ],
+      "blanks": [
+        {
+          "item": "c:highly-motivated",
+          "answer": "highly",
+          "accepted": [
+            "very",
+            "extremely"
+          ],
+          "cue": "(to a high degree)",
+          "wrong": [
+            "strongly",
+            "heavily",
+            "deeply"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-027",
+      "text": "Although he is highly motivated, he often starts late.",
+      "grammar": "g:although-and-despite",
+      "uses": [
+        "g:although-and-despite",
+        "w:motivated:adjective",
+        "c:highly-motivated"
+      ],
+      "blanks": [
+        {
+          "item": "c:highly-motivated",
+          "answer": "highly",
+          "accepted": [
+            "very",
+            "extremely"
+          ],
+          "cue": "(to a high degree)",
+          "wrong": [
+            "strongly",
+            "heavily",
+            "deeply"
+          ]
+        },
+        {
+          "item": "g:although-and-despite",
+          "answer": "Although",
+          "accepted": [
+            "Even though",
+            "Though"
+          ],
+          "cue": "(contrast, before a subject and verb)",
+          "wrong": [
+            "Despite",
+            "In spite of",
+            "However"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-028",
+      "text": "Productivity went up even though the office was closed.",
+      "grammar": "g:although-and-despite",
+      "uses": [
+        "g:although-and-despite",
+        "w:productivity:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:productivity:noun",
+          "answer": "Productivity",
+          "accepted": [],
+          "cue": "(how much work gets done)",
+          "wrong": [
+            "Salary",
+            "Quality",
+            "Safety"
+          ]
+        },
+        {
+          "item": "g:although-and-despite",
+          "answer": "even though",
+          "accepted": [
+            "although",
+            "though"
+          ],
+          "cue": "(contrast, before a subject and verb)",
+          "wrong": [
+            "despite",
+            "in spite of",
+            "however"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-029",
+      "text": "Short breaks can improve productivity.",
+      "uses": [
+        "w:improve:verb",
+        "w:productivity:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:productivity:noun",
+          "answer": "productivity",
+          "accepted": [],
+          "cue": "(how much work gets done)",
+          "wrong": [
+            "salary",
+            "quality",
+            "safety"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-030",
+      "text": "Despite the distractions at home, I finished the report.",
+      "grammar": "g:although-and-despite",
+      "uses": [
+        "g:although-and-despite",
+        "w:distraction:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:distraction:noun",
+          "answer": "distractions",
+          "accepted": [],
+          "cue": "(something that takes your attention away)",
+          "wrong": [
+            "goals",
+            "rewards",
+            "habits"
+          ]
+        },
+        {
+          "item": "g:although-and-despite",
+          "answer": "Despite",
+          "accepted": [
+            "In spite of"
+          ],
+          "cue": "(contrast, before a noun)",
+          "wrong": [
+            "Although",
+            "Even though",
+            "However"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-031",
+      "text": "The television is a big distraction.",
+      "uses": [
+        "w:distraction:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:distraction:noun",
+          "answer": "distraction",
+          "accepted": [],
+          "cue": "(something that takes your attention away)",
+          "wrong": [
+            "goal",
+            "reward",
+            "habit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-032",
+      "text": "Although she worked a lot of overtime, she earned little.",
+      "grammar": "g:although-and-despite",
+      "uses": [
+        "g:although-and-despite",
+        "w:overtime:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:overtime:noun",
+          "answer": "overtime",
+          "accepted": [],
+          "cue": "(extra hours at work)",
+          "wrong": [
+            "holiday",
+            "wage",
+            "break"
+          ]
+        },
+        {
+          "item": "g:although-and-despite",
+          "answer": "Although",
+          "accepted": [
+            "Even though",
+            "Though"
+          ],
+          "cue": "(contrast, before a subject and verb)",
+          "wrong": [
+            "Despite",
+            "In spite of",
+            "However"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-033",
+      "text": "I did ten hours of overtime last week.",
+      "uses": [
+        "w:overtime:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:overtime:noun",
+          "answer": "overtime",
+          "accepted": [],
+          "cue": "(extra hours at work)",
+          "wrong": [
+            "holiday",
+            "wage",
+            "break"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-034",
+      "text": "Although we have autonomy, we must follow some rules.",
+      "grammar": "g:although-and-despite",
+      "uses": [
+        "g:although-and-despite",
+        "w:autonomy:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:autonomy:noun",
+          "answer": "autonomy",
+          "accepted": [],
+          "cue": "(the freedom to decide for yourself)",
+          "wrong": [
+            "discipline",
+            "support",
+            "safety"
+          ]
+        },
+        {
+          "item": "g:although-and-despite",
+          "answer": "Although",
+          "accepted": [
+            "Even though",
+            "Though"
+          ],
+          "cue": "(contrast, before a subject and verb)",
+          "wrong": [
+            "Despite",
+            "In spite of",
+            "However"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-035",
+      "text": "Working alone gives me more autonomy.",
+      "uses": [
+        "w:autonomy:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:autonomy:noun",
+          "answer": "autonomy",
+          "accepted": [],
+          "cue": "(the freedom to decide for yourself)",
+          "wrong": [
+            "discipline",
+            "support",
+            "safety"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-036",
+      "text": "Despite living far apart, they collaborate well.",
+      "grammar": "g:although-and-despite",
+      "uses": [
+        "g:although-and-despite",
+        "w:collaborate:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:collaborate:verb",
+          "answer": "collaborate",
+          "accepted": [],
+          "cue": "(work together)",
+          "wrong": [
+            "compete",
+            "argue",
+            "resign"
+          ]
+        },
+        {
+          "item": "g:although-and-despite",
+          "answer": "Despite",
+          "accepted": [
+            "In spite of"
+          ],
+          "cue": "(contrast, before V-ing)",
+          "wrong": [
+            "Although",
+            "Even though",
+            "However"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-037",
+      "text": "The two schools are collaborating on a project.",
+      "uses": [
+        "w:collaborate:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:collaborate:verb",
+          "answer": "collaborating",
+          "accepted": [],
+          "cue": "(work together)",
+          "wrong": [
+            "competing",
+            "arguing",
+            "resigning"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-038",
+      "text": "A quiet room can boost productivity.",
+      "uses": [
+        "w:productivity:noun",
+        "c:boost-productivity"
+      ],
+      "blanks": [
+        {
+          "item": "c:boost-productivity",
+          "answer": "boost",
+          "accepted": [
+            "increase",
+            "improve",
+            "raise"
+          ],
+          "cue": "(make higher)",
+          "wrong": [
+            "grow up",
+            "rise",
+            "go up"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-039",
+      "text": "The new hours did not boost productivity in spite of the cost.",
+      "grammar": "g:although-and-despite",
+      "uses": [
+        "g:although-and-despite",
+        "w:productivity:noun",
+        "c:boost-productivity"
+      ],
+      "blanks": [
+        {
+          "item": "c:boost-productivity",
+          "answer": "boost",
+          "accepted": [
+            "increase",
+            "improve",
+            "raise"
+          ],
+          "cue": "(make higher)",
+          "wrong": [
+            "grow up",
+            "rise",
+            "go up"
+          ]
+        },
+        {
+          "item": "g:although-and-despite",
+          "answer": "in spite of",
+          "accepted": [
+            "despite"
+          ],
+          "cue": "(contrast, before a noun)",
+          "wrong": [
+            "although",
+            "even though",
+            "however"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-040",
+      "text": "She finds it hard to cope with stress.",
+      "uses": [
+        "w:stress:noun",
+        "c:cope-with"
+      ],
+      "blanks": [
+        {
+          "item": "c:cope-with",
+          "answer": "with",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "of",
+            "for",
+            "to"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-041",
+      "text": "He is coping with the job even though it is new to him.",
+      "grammar": "g:although-and-despite",
+      "uses": [
+        "g:although-and-despite",
+        "c:cope-with"
+      ],
+      "blanks": [
+        {
+          "item": "c:cope-with",
+          "answer": "with",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "of",
+            "for",
+            "to"
+          ]
+        },
+        {
+          "item": "g:although-and-despite",
+          "answer": "even though",
+          "accepted": [
+            "although",
+            "though"
+          ],
+          "cue": "(contrast, before a subject and verb)",
+          "wrong": [
+            "despite",
+            "in spite of",
+            "however"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-042",
+      "text": "Despite his commitment, he lost his job.",
+      "grammar": "g:although-and-despite",
+      "uses": [
+        "g:although-and-despite",
+        "w:commitment:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:commitment:noun",
+          "answer": "commitment",
+          "accepted": [],
+          "cue": "(giving your time and energy to something)",
+          "wrong": [
+            "holiday",
+            "distraction",
+            "mistake"
+          ]
+        },
+        {
+          "item": "g:although-and-despite",
+          "answer": "Despite",
+          "accepted": [
+            "In spite of"
+          ],
+          "cue": "(contrast, before a noun)",
+          "wrong": [
+            "Although",
+            "Even though",
+            "However"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-043",
+      "text": "Starting a business takes real commitment.",
+      "uses": [
+        "w:commitment:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:commitment:noun",
+          "answer": "commitment",
+          "accepted": [],
+          "cue": "(giving your time and energy to something)",
+          "wrong": [
+            "holiday",
+            "distraction",
+            "mistake"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-044",
+      "text": "The work is hard. Nevertheless, she enjoys it, even though she is tired.",
+      "grammar": "g:although-and-despite",
+      "uses": [
+        "g:although-and-despite",
+        "w:nevertheless:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:nevertheless:adverb",
+          "answer": "Nevertheless",
+          "accepted": [],
+          "cue": "(even so)",
+          "wrong": [
+            "Therefore",
+            "Firstly",
+            "Similarly"
+          ]
+        },
+        {
+          "item": "g:although-and-despite",
+          "answer": "even though",
+          "accepted": [
+            "although",
+            "though"
+          ],
+          "cue": "(contrast, before a subject and verb)",
+          "wrong": [
+            "despite",
+            "in spite of",
+            "however"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-045",
+      "text": "It was a small office. Nevertheless, ten people worked there.",
+      "uses": [
+        "w:nevertheless:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:nevertheless:adverb",
+          "answer": "Nevertheless",
+          "accepted": [],
+          "cue": "(even so)",
+          "wrong": [
+            "Therefore",
+            "Firstly",
+            "Similarly"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-046",
+      "text": "Although he is self-employed, he takes long holidays.",
+      "grammar": "g:although-and-despite",
+      "uses": [
+        "g:although-and-despite",
+        "w:self-employed:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:self-employed:adjective",
+          "answer": "self-employed",
+          "accepted": [],
+          "cue": "(working for yourself)",
+          "wrong": [
+            "retired",
+            "permanent",
+            "full-time"
+          ]
+        },
+        {
+          "item": "g:although-and-despite",
+          "answer": "Although",
+          "accepted": [
+            "Even though",
+            "Though"
+          ],
+          "cue": "(contrast, before a subject and verb)",
+          "wrong": [
+            "Despite",
+            "In spite of",
+            "However"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-047",
+      "text": "My mother is a self-employed builder.",
+      "uses": [
+        "w:self-employed:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:self-employed:adjective",
+          "answer": "self-employed",
+          "accepted": [],
+          "cue": "(working for yourself)",
+          "wrong": [
+            "retired",
+            "permanent",
+            "full-time"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-048",
+      "text": "She carried on despite the signs of burnout.",
+      "grammar": "g:although-and-despite",
+      "uses": [
+        "g:although-and-despite",
+        "w:burnout:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:burnout:noun",
+          "answer": "burnout",
+          "accepted": [],
+          "cue": "(great tiredness from too much work)",
+          "wrong": [
+            "success",
+            "boredom",
+            "confidence"
+          ]
+        },
+        {
+          "item": "g:although-and-despite",
+          "answer": "despite",
+          "accepted": [
+            "in spite of"
+          ],
+          "cue": "(contrast, before a noun)",
+          "wrong": [
+            "although",
+            "even though",
+            "however"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-049",
+      "text": "Too much overtime can cause burnout.",
+      "uses": [
+        "w:overtime:noun",
+        "w:burnout:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:burnout:noun",
+          "answer": "burnout",
+          "accepted": [],
+          "cue": "(great tiredness from too much work)",
+          "wrong": [
+            "success",
+            "boredom",
+            "confidence"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-050",
+      "text": "Teaching is rewarding even though it is hard.",
+      "grammar": "g:although-and-despite",
+      "uses": [
+        "g:although-and-despite",
+        "w:rewarding:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:rewarding:adjective",
+          "answer": "rewarding",
+          "accepted": [],
+          "cue": "(giving you satisfaction)",
+          "wrong": [
+            "boring",
+            "useless",
+            "painful"
+          ]
+        },
+        {
+          "item": "g:although-and-despite",
+          "answer": "even though",
+          "accepted": [
+            "although",
+            "though"
+          ],
+          "cue": "(contrast, before a subject and verb)",
+          "wrong": [
+            "despite",
+            "in spite of",
+            "however"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-051",
+      "text": "Nursing is a rewarding job.",
+      "uses": [
+        "w:rewarding:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:rewarding:adjective",
+          "answer": "rewarding",
+          "accepted": [],
+          "cue": "(giving you satisfaction)",
+          "wrong": [
+            "boring",
+            "useless",
+            "painful"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-052",
+      "text": "Many parents want flexible hours.",
+      "uses": [
+        "w:flexible:adjective",
+        "c:flexible-hours"
+      ],
+      "blanks": [
+        {
+          "item": "c:flexible-hours",
+          "answer": "flexible",
+          "accepted": [],
+          "cue": "(able to change)",
+          "wrong": [
+            "bending",
+            "soft",
+            "easygoing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-053",
+      "text": "Despite having flexible hours, he works every weekend.",
+      "grammar": "g:although-and-despite",
+      "uses": [
+        "g:although-and-despite",
+        "w:flexible:adjective",
+        "c:flexible-hours"
+      ],
+      "blanks": [
+        {
+          "item": "c:flexible-hours",
+          "answer": "flexible",
+          "accepted": [],
+          "cue": "(able to change)",
+          "wrong": [
+            "bending",
+            "soft",
+            "easygoing"
+          ]
+        },
+        {
+          "item": "g:although-and-despite",
+          "answer": "Despite",
+          "accepted": [
+            "In spite of"
+          ],
+          "cue": "(contrast, before V-ing)",
+          "wrong": [
+            "Although",
+            "Even though",
+            "However"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-054",
+      "text": "Although the task was tedious, she finished it.",
+      "grammar": "g:although-and-despite",
+      "uses": [
+        "g:although-and-despite",
+        "w:tedious:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:tedious:adjective",
+          "answer": "tedious",
+          "accepted": [],
+          "cue": "(long and boring)",
+          "wrong": [
+            "exciting",
+            "difficult",
+            "useful"
+          ]
+        },
+        {
+          "item": "g:although-and-despite",
+          "answer": "Although",
+          "accepted": [
+            "Even though",
+            "Though"
+          ],
+          "cue": "(contrast, before a subject and verb)",
+          "wrong": [
+            "Despite",
+            "In spite of",
+            "However"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-055",
+      "text": "Filling in forms is tedious.",
+      "uses": [
+        "w:tedious:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:tedious:adjective",
+          "answer": "tedious",
+          "accepted": [],
+          "cue": "(long and boring)",
+          "wrong": [
+            "exciting",
+            "difficult",
+            "useful"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-056",
+      "text": "Despite having ten jobs to do, he does not prioritise.",
+      "grammar": "g:although-and-despite",
+      "uses": [
+        "g:although-and-despite",
+        "w:prioritise:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:prioritise:verb",
+          "answer": "prioritise",
+          "accepted": [],
+          "cue": "(put the most important things first)",
+          "wrong": [
+            "delay",
+            "refuse",
+            "forget"
+          ]
+        },
+        {
+          "item": "g:although-and-despite",
+          "answer": "Despite",
+          "accepted": [
+            "In spite of"
+          ],
+          "cue": "(contrast, before V-ing)",
+          "wrong": [
+            "Although",
+            "Even though",
+            "However"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-057",
+      "text": "You must prioritise your health.",
+      "uses": [
+        "w:prioritise:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:prioritise:verb",
+          "answer": "prioritise",
+          "accepted": [],
+          "cue": "(put the most important things first)",
+          "wrong": [
+            "delay",
+            "refuse",
+            "forget"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-058",
+      "text": "In spite of her low pay, her motivation is high.",
+      "grammar": "g:although-and-despite",
+      "uses": [
+        "g:although-and-despite",
+        "w:motivation:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:motivation:noun",
+          "answer": "motivation",
+          "accepted": [],
+          "cue": "(the wish to do something)",
+          "wrong": [
+            "laziness",
+            "fear",
+            "skill"
+          ]
+        },
+        {
+          "item": "g:although-and-despite",
+          "answer": "In spite of",
+          "accepted": [
+            "Despite"
+          ],
+          "cue": "(contrast, before a noun)",
+          "wrong": [
+            "Although",
+            "Even though",
+            "However"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-059",
+      "text": "He has lost his motivation to study.",
+      "uses": [
+        "w:motivation:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:motivation:noun",
+          "answer": "motivation",
+          "accepted": [],
+          "cue": "(the wish to do something)",
+          "wrong": [
+            "laziness",
+            "fear",
+            "skill"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-060",
+      "text": "I work at home, whereas my wife goes to an office, although it is far.",
+      "grammar": "g:although-and-despite",
+      "uses": [
+        "g:although-and-despite",
+        "w:whereas:conjunction"
+      ],
+      "blanks": [
+        {
+          "item": "w:whereas:conjunction",
+          "answer": "whereas",
+          "accepted": [],
+          "cue": "(but, when you compare two facts)",
+          "wrong": [
+            "because",
+            "unless",
+            "so"
+          ]
+        },
+        {
+          "item": "g:although-and-despite",
+          "answer": "although",
+          "accepted": [
+            "even though",
+            "though"
+          ],
+          "cue": "(contrast, before a subject and verb)",
+          "wrong": [
+            "despite",
+            "in spite of",
+            "however"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-061",
+      "text": "He likes tea, whereas I prefer coffee.",
+      "uses": [
+        "w:prefer:verb",
+        "w:whereas:conjunction"
+      ],
+      "blanks": [
+        {
+          "item": "w:whereas:conjunction",
+          "answer": "whereas",
+          "accepted": [],
+          "cue": "(but, when you compare two facts)",
+          "wrong": [
+            "because",
+            "unless",
+            "so"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-062",
+      "text": "Although I work at home, my boss keeps me in the loop.",
+      "grammar": "g:although-and-despite",
+      "uses": [
+        "g:although-and-despite",
+        "w:in-the-loop:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:in-the-loop:phrase",
+          "answer": "in the loop",
+          "accepted": [],
+          "cue": "(informed about what is happening)",
+          "wrong": [
+            "over the moon",
+            "out of work",
+            "under the weather"
+          ]
+        },
+        {
+          "item": "g:although-and-despite",
+          "answer": "Although",
+          "accepted": [
+            "Even though",
+            "Though"
+          ],
+          "cue": "(contrast, before a subject and verb)",
+          "wrong": [
+            "Despite",
+            "In spite of",
+            "However"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-063",
+      "text": "Please keep everyone in the loop.",
+      "uses": [
+        "w:in-the-loop:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:in-the-loop:phrase",
+          "answer": "in the loop",
+          "accepted": [],
+          "cue": "(informed about what is happening)",
+          "wrong": [
+            "over the moon",
+            "out of work",
+            "under the weather"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-064",
+      "text": "It helps to set goals for each week.",
+      "uses": [
+        "c:set-goals"
+      ],
+      "blanks": [
+        {
+          "item": "c:set-goals",
+          "answer": "set",
+          "accepted": [],
+          "cue": "(decide on)",
+          "wrong": [
+            "put",
+            "do",
+            "place"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-working-from-home-065",
+      "text": "Although she sets goals, she does not always reach them.",
+      "grammar": "g:although-and-despite",
+      "uses": [
+        "g:although-and-despite",
+        "c:set-goals"
+      ],
+      "blanks": [
+        {
+          "item": "c:set-goals",
+          "answer": "sets",
+          "accepted": [],
+          "cue": "(decide on)",
+          "wrong": [
+            "puts",
+            "does",
+            "places"
+          ]
+        },
+        {
+          "item": "g:although-and-despite",
+          "answer": "Although",
+          "accepted": [
+            "Even though",
+            "Though"
+          ],
+          "cue": "(contrast, before a subject and verb)",
+          "wrong": [
+            "Despite",
+            "In spite of",
+            "However"
+          ]
+        }
+      ]
+    }
+  ]
+}

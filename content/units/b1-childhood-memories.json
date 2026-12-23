@@ -1,0 +1,2828 @@
+{
+  "unit": {
+    "id": "b1-childhood-memories",
+    "title": "Childhood memories",
+    "level": "B1",
+    "order": 2,
+    "topic": "memories",
+    "grammar": "g:past-continuous",
+    "lessons": [
+      {
+        "id": "b1-childhood-memories-l1",
+        "newItems": [
+          "g:past-continuous"
+        ],
+        "sentences": [
+          "s:b1-childhood-memories-001",
+          "s:b1-childhood-memories-002",
+          "s:b1-childhood-memories-003",
+          "s:b1-childhood-memories-004",
+          "s:b1-childhood-memories-005",
+          "s:b1-childhood-memories-006",
+          "s:b1-childhood-memories-007",
+          "s:b1-childhood-memories-008",
+          "s:b1-childhood-memories-009",
+          "s:b1-childhood-memories-010",
+          "s:b1-childhood-memories-011",
+          "s:b1-childhood-memories-012",
+          "s:b1-childhood-memories-013"
+        ]
+      },
+      {
+        "id": "b1-childhood-memories-l2",
+        "newItems": [
+          "w:memory:noun",
+          "w:remind:verb",
+          "w:imagine:verb",
+          "w:spoil:verb",
+          "w:behaviour:noun",
+          "c:early-childhood",
+          "c:spend-time"
+        ],
+        "sentences": [
+          "s:b1-childhood-memories-014",
+          "s:b1-childhood-memories-015",
+          "s:b1-childhood-memories-016",
+          "s:b1-childhood-memories-017",
+          "s:b1-childhood-memories-018",
+          "s:b1-childhood-memories-019",
+          "s:b1-childhood-memories-020",
+          "s:b1-childhood-memories-021",
+          "s:b1-childhood-memories-022",
+          "s:b1-childhood-memories-023",
+          "s:b1-childhood-memories-024",
+          "s:b1-childhood-memories-025",
+          "s:b1-childhood-memories-026",
+          "s:b1-childhood-memories-027"
+        ]
+      },
+      {
+        "id": "b1-childhood-memories-l3",
+        "newItems": [
+          "w:strict:adjective",
+          "w:creative:adjective",
+          "w:encourage:verb",
+          "w:patient:adjective",
+          "w:suddenly:adverb",
+          "c:play-a-role",
+          "c:quality-time"
+        ],
+        "sentences": [
+          "s:b1-childhood-memories-028",
+          "s:b1-childhood-memories-029",
+          "s:b1-childhood-memories-030",
+          "s:b1-childhood-memories-031",
+          "s:b1-childhood-memories-032",
+          "s:b1-childhood-memories-033",
+          "s:b1-childhood-memories-034",
+          "s:b1-childhood-memories-035",
+          "s:b1-childhood-memories-036",
+          "s:b1-childhood-memories-037",
+          "s:b1-childhood-memories-038",
+          "s:b1-childhood-memories-039",
+          "s:b1-childhood-memories-040",
+          "s:b1-childhood-memories-041"
+        ]
+      },
+      {
+        "id": "b1-childhood-memories-l4",
+        "newItems": [
+          "w:attitude:noun",
+          "w:curious:adjective",
+          "w:independent:adjective",
+          "w:discipline:noun",
+          "w:disappointed:adjective",
+          "c:remember-clearly",
+          "c:lead-to"
+        ],
+        "sentences": [
+          "s:b1-childhood-memories-042",
+          "s:b1-childhood-memories-043",
+          "s:b1-childhood-memories-044",
+          "s:b1-childhood-memories-045",
+          "s:b1-childhood-memories-046",
+          "s:b1-childhood-memories-047",
+          "s:b1-childhood-memories-048",
+          "s:b1-childhood-memories-049",
+          "s:b1-childhood-memories-050",
+          "s:b1-childhood-memories-051",
+          "s:b1-childhood-memories-052",
+          "s:b1-childhood-memories-053",
+          "s:b1-childhood-memories-054",
+          "s:b1-childhood-memories-055"
+        ]
+      },
+      {
+        "id": "b1-childhood-memories-l5",
+        "newItems": [
+          "w:experience:noun",
+          "w:realise:verb",
+          "w:grateful:adjective",
+          "w:upset:adjective",
+          "w:ring-a-bell:phrase",
+          "c:far-too-young"
+        ],
+        "sentences": [
+          "s:b1-childhood-memories-056",
+          "s:b1-childhood-memories-057",
+          "s:b1-childhood-memories-058",
+          "s:b1-childhood-memories-059",
+          "s:b1-childhood-memories-060",
+          "s:b1-childhood-memories-061",
+          "s:b1-childhood-memories-062",
+          "s:b1-childhood-memories-063",
+          "s:b1-childhood-memories-064",
+          "s:b1-childhood-memories-065",
+          "s:b1-childhood-memories-066",
+          "s:b1-childhood-memories-067"
+        ]
+      },
+      {
+        "id": "b1-childhood-memories-l6",
+        "newItems": [],
+        "sentences": [
+          "s:b1-childhood-memories-014",
+          "s:b1-childhood-memories-018",
+          "s:b1-childhood-memories-024",
+          "s:b1-childhood-memories-030",
+          "s:b1-childhood-memories-036",
+          "s:b1-childhood-memories-042",
+          "s:b1-childhood-memories-048",
+          "s:b1-childhood-memories-055",
+          "s:b1-childhood-memories-060",
+          "s:b1-friends-and-family-025",
+          "s:b1-friends-and-family-041",
+          "s:b1-friends-and-family-056"
+        ]
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g:past-continuous",
+      "level": "B1",
+      "topic": "memories",
+      "tags": [
+        "task1",
+        "task2",
+        "speaking"
+      ],
+      "source": "Grammar list in the PRD; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "grammar",
+      "title": "Past continuous",
+      "rule": "Use it for something that was in the middle of happening at a time in the past.",
+      "form": "was/were + V-ing",
+      "area": "tenses",
+      "mistake": {
+        "wrong": "I watched TV when she called, and I missed the end.",
+        "right": "I was watching TV when she called, and I missed the end.",
+        "why": "The long action that was already happening needs was/were + V-ing."
+      },
+      "examples": [
+        "s:b1-childhood-memories-001",
+        "s:b1-childhood-memories-002",
+        "s:b1-childhood-memories-003"
+      ],
+      "practice": [
+        "s:b1-childhood-memories-004",
+        "s:b1-childhood-memories-005",
+        "s:b1-childhood-memories-006",
+        "s:b1-childhood-memories-007",
+        "s:b1-childhood-memories-008",
+        "s:b1-childhood-memories-009",
+        "s:b1-childhood-memories-010",
+        "s:b1-childhood-memories-011",
+        "s:b1-childhood-memories-012",
+        "s:b1-childhood-memories-013",
+        "s:b1-childhood-memories-014",
+        "s:b1-childhood-memories-016",
+        "s:b1-childhood-memories-018",
+        "s:b1-childhood-memories-020",
+        "s:b1-childhood-memories-022",
+        "s:b1-childhood-memories-024",
+        "s:b1-childhood-memories-026",
+        "s:b1-childhood-memories-028",
+        "s:b1-childhood-memories-030",
+        "s:b1-childhood-memories-032",
+        "s:b1-childhood-memories-034",
+        "s:b1-childhood-memories-036",
+        "s:b1-childhood-memories-039",
+        "s:b1-childhood-memories-041",
+        "s:b1-childhood-memories-042",
+        "s:b1-childhood-memories-044",
+        "s:b1-childhood-memories-046",
+        "s:b1-childhood-memories-048",
+        "s:b1-childhood-memories-050",
+        "s:b1-childhood-memories-053",
+        "s:b1-childhood-memories-055",
+        "s:b1-childhood-memories-056",
+        "s:b1-childhood-memories-058",
+        "s:b1-childhood-memories-060",
+        "s:b1-childhood-memories-062",
+        "s:b1-childhood-memories-064",
+        "s:b1-childhood-memories-067"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "id": "w:memory:noun",
+      "level": "B1",
+      "topic": "memories",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Academic collocation.pdf, Linking words for IELTS.pdf, VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "memory",
+      "type": "noun",
+      "meaning": "something you remember from the past",
+      "spellings": [
+        "memory"
+      ],
+      "synonyms": [
+        {
+          "text": "recollection",
+          "note": "more formal"
+        }
+      ],
+      "family": [
+        "memorable",
+        "memorise"
+      ],
+      "examples": [
+        "s:b1-childhood-memories-014",
+        "s:b1-childhood-memories-015"
+      ]
+    },
+    {
+      "id": "w:remind:verb",
+      "level": "B1",
+      "topic": "memories",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "remind",
+      "type": "verb",
+      "meaning": "to make someone remember something",
+      "verb": {
+        "v1": "remind",
+        "v2": [
+          "reminded"
+        ],
+        "v3": [
+          "reminded"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "remind"
+      ],
+      "synonyms": [
+        {
+          "text": "bring back to mind"
+        }
+      ],
+      "family": [
+        "reminder"
+      ],
+      "examples": [
+        "s:b1-childhood-memories-016",
+        "s:b1-childhood-memories-017"
+      ]
+    },
+    {
+      "id": "w:imagine:verb",
+      "level": "B1",
+      "topic": "memories",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "imagine",
+      "type": "verb",
+      "meaning": "to make a picture of something in your mind",
+      "verb": {
+        "v1": "imagine",
+        "v2": [
+          "imagined"
+        ],
+        "v3": [
+          "imagined"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "imagine"
+      ],
+      "synonyms": [
+        {
+          "text": "picture"
+        }
+      ],
+      "family": [
+        "imagination",
+        "imaginary"
+      ],
+      "examples": [
+        "s:b1-childhood-memories-018",
+        "s:b1-childhood-memories-019"
+      ]
+    },
+    {
+      "id": "w:spoil:verb",
+      "level": "B1",
+      "topic": "memories",
+      "tags": [
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "spoil",
+      "type": "verb",
+      "meaning": "to give a child everything they want, so they behave badly",
+      "verb": {
+        "v1": "spoil",
+        "v2": [
+          "spoiled"
+        ],
+        "v3": [
+          "spoiled"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "spoil"
+      ],
+      "synonyms": [
+        {
+          "text": "overindulge",
+          "note": "more formal"
+        }
+      ],
+      "family": [
+        "spoilt"
+      ],
+      "examples": [
+        "s:b1-childhood-memories-020",
+        "s:b1-childhood-memories-021"
+      ]
+    },
+    {
+      "id": "w:behaviour:noun",
+      "level": "B1",
+      "topic": "memories",
+      "tags": [
+        "task2",
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "behaviour",
+      "type": "noun",
+      "meaning": "the way someone acts",
+      "spellings": [
+        "behaviour",
+        "behavior"
+      ],
+      "synonyms": [
+        {
+          "text": "conduct",
+          "note": "more formal"
+        }
+      ],
+      "family": [
+        "behave"
+      ],
+      "examples": [
+        "s:b1-childhood-memories-022",
+        "s:b1-childhood-memories-023"
+      ]
+    },
+    {
+      "id": "w:strict:adjective",
+      "level": "B1",
+      "topic": "memories",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "strict",
+      "type": "adjective",
+      "meaning": "wanting people to follow rules all the time",
+      "spellings": [
+        "strict"
+      ],
+      "synonyms": [
+        {
+          "text": "firm",
+          "note": "clear but fair"
+        }
+      ],
+      "family": [
+        "strictly"
+      ],
+      "examples": [
+        "s:b1-childhood-memories-028",
+        "s:b1-childhood-memories-029"
+      ]
+    },
+    {
+      "id": "w:creative:adjective",
+      "level": "B1",
+      "topic": "memories",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Academic collocation.pdf, Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "creative",
+      "type": "adjective",
+      "meaning": "good at making new things or having new ideas",
+      "spellings": [
+        "creative"
+      ],
+      "synonyms": [
+        {
+          "text": "imaginative"
+        },
+        {
+          "text": "inventive"
+        }
+      ],
+      "family": [
+        "create",
+        "creativity",
+        "creation"
+      ],
+      "examples": [
+        "s:b1-childhood-memories-030",
+        "s:b1-childhood-memories-031"
+      ]
+    },
+    {
+      "id": "w:encourage:verb",
+      "level": "B1",
+      "topic": "memories",
+      "tags": [
+        "task2",
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "encourage",
+      "type": "verb",
+      "meaning": "to give someone hope so that they do something",
+      "verb": {
+        "v1": "encourage",
+        "v2": [
+          "encouraged"
+        ],
+        "v3": [
+          "encouraged"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "encourage"
+      ],
+      "synonyms": [
+        {
+          "text": "motivate"
+        },
+        {
+          "text": "inspire"
+        }
+      ],
+      "family": [
+        "encouragement",
+        "encouraging"
+      ],
+      "examples": [
+        "s:b1-childhood-memories-032",
+        "s:b1-childhood-memories-033"
+      ]
+    },
+    {
+      "id": "w:patient:adjective",
+      "level": "B1",
+      "topic": "memories",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "patient",
+      "type": "adjective",
+      "meaning": "able to wait or stay calm without getting angry",
+      "spellings": [
+        "patient"
+      ],
+      "synonyms": [
+        {
+          "text": "calm"
+        }
+      ],
+      "family": [
+        "patience",
+        "impatient",
+        "patiently"
+      ],
+      "examples": [
+        "s:b1-childhood-memories-034",
+        "s:b1-childhood-memories-035"
+      ]
+    },
+    {
+      "id": "w:suddenly:adverb",
+      "level": "B1",
+      "topic": "memories",
+      "tags": [
+        "task1",
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "suddenly",
+      "type": "adverb",
+      "meaning": "quickly, when you do not expect it",
+      "spellings": [
+        "suddenly"
+      ],
+      "synonyms": [
+        {
+          "text": "all at once"
+        },
+        {
+          "text": "unexpectedly"
+        }
+      ],
+      "family": [
+        "sudden"
+      ],
+      "examples": [
+        "s:b1-childhood-memories-036",
+        "s:b1-childhood-memories-037"
+      ]
+    },
+    {
+      "id": "w:attitude:noun",
+      "level": "B1",
+      "topic": "memories",
+      "tags": [
+        "task2",
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "attitude",
+      "type": "noun",
+      "meaning": "what you think and feel about something",
+      "spellings": [
+        "attitude"
+      ],
+      "synonyms": [
+        {
+          "text": "view"
+        },
+        {
+          "text": "way of thinking"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-childhood-memories-042",
+        "s:b1-childhood-memories-043"
+      ]
+    },
+    {
+      "id": "w:curious:adjective",
+      "level": "B1",
+      "topic": "memories",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "curious",
+      "type": "adjective",
+      "meaning": "wanting to know or learn about things",
+      "spellings": [
+        "curious"
+      ],
+      "synonyms": [
+        {
+          "text": "interested"
+        },
+        {
+          "text": "inquisitive"
+        }
+      ],
+      "family": [
+        "curiosity",
+        "curiously"
+      ],
+      "examples": [
+        "s:b1-childhood-memories-044",
+        "s:b1-childhood-memories-045"
+      ]
+    },
+    {
+      "id": "w:independent:adjective",
+      "level": "B1",
+      "topic": "memories",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Academic collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "independent",
+      "type": "adjective",
+      "meaning": "able to do things without help",
+      "spellings": [
+        "independent"
+      ],
+      "synonyms": [
+        {
+          "text": "self-reliant"
+        }
+      ],
+      "family": [
+        "independence",
+        "independently",
+        "depend"
+      ],
+      "examples": [
+        "s:b1-childhood-memories-046",
+        "s:b1-childhood-memories-047"
+      ]
+    },
+    {
+      "id": "w:discipline:noun",
+      "level": "B1",
+      "topic": "memories",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "discipline",
+      "type": "noun",
+      "meaning": "teaching people to follow rules, often with punishment",
+      "spellings": [
+        "discipline"
+      ],
+      "synonyms": [
+        {
+          "text": "control"
+        }
+      ],
+      "family": [
+        "disciplined",
+        "self-discipline"
+      ],
+      "examples": [
+        "s:b1-childhood-memories-048",
+        "s:b1-childhood-memories-049"
+      ]
+    },
+    {
+      "id": "w:disappointed:adjective",
+      "level": "B1",
+      "topic": "memories",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "disappointed",
+      "type": "adjective",
+      "meaning": "sad because something was not as good as you hoped",
+      "spellings": [
+        "disappointed"
+      ],
+      "synonyms": [
+        {
+          "text": "let down"
+        }
+      ],
+      "family": [
+        "disappoint",
+        "disappointing",
+        "disappointment"
+      ],
+      "examples": [
+        "s:b1-childhood-memories-050",
+        "s:b1-childhood-memories-051"
+      ]
+    },
+    {
+      "id": "w:experience:noun",
+      "level": "B1",
+      "topic": "memories",
+      "tags": [
+        "task2",
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Linking words for IELTS.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "experience",
+      "type": "noun",
+      "meaning": "something that happens to you",
+      "spellings": [
+        "experience"
+      ],
+      "synonyms": [
+        {
+          "text": "event",
+          "note": "something that happens"
+        }
+      ],
+      "family": [
+        "experienced",
+        "inexperienced"
+      ],
+      "examples": [
+        "s:b1-childhood-memories-056",
+        "s:b1-childhood-memories-057"
+      ]
+    },
+    {
+      "id": "w:realise:verb",
+      "level": "B1",
+      "topic": "memories",
+      "tags": [
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "realise",
+      "type": "verb",
+      "meaning": "to start to know or understand something",
+      "verb": {
+        "v1": "realise",
+        "v2": [
+          "realised"
+        ],
+        "v3": [
+          "realised"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "realise",
+        "realize"
+      ],
+      "synonyms": [
+        {
+          "text": "become aware"
+        },
+        {
+          "text": "notice",
+          "note": "to see or hear something"
+        }
+      ],
+      "family": [
+        "realisation"
+      ],
+      "examples": [
+        "s:b1-childhood-memories-058",
+        "s:b1-childhood-memories-059"
+      ]
+    },
+    {
+      "id": "w:grateful:adjective",
+      "level": "B1",
+      "topic": "memories",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "grateful",
+      "type": "adjective",
+      "meaning": "wanting to say thank you to someone",
+      "spellings": [
+        "grateful"
+      ],
+      "synonyms": [
+        {
+          "text": "thankful"
+        }
+      ],
+      "family": [
+        "gratitude",
+        "ungrateful"
+      ],
+      "examples": [
+        "s:b1-childhood-memories-060",
+        "s:b1-childhood-memories-061"
+      ]
+    },
+    {
+      "id": "w:upset:adjective",
+      "level": "B1",
+      "topic": "memories",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "upset",
+      "type": "adjective",
+      "meaning": "sad or worried because something bad happened",
+      "spellings": [
+        "upset"
+      ],
+      "synonyms": [
+        {
+          "text": "unhappy"
+        }
+      ],
+      "family": [
+        "upset (verb)",
+        "upsetting"
+      ],
+      "examples": [
+        "s:b1-childhood-memories-062",
+        "s:b1-childhood-memories-063"
+      ]
+    },
+    {
+      "id": "w:ring-a-bell:phrase",
+      "level": "B1",
+      "topic": "memories",
+      "tags": [
+        "speaking",
+        "idiom"
+      ],
+      "source": "IDIOMS FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "ring a bell",
+      "type": "phrase",
+      "meaning": "to sound like something you have heard before",
+      "spellings": [
+        "ring a bell"
+      ],
+      "synonyms": [
+        {
+          "text": "sound familiar"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-childhood-memories-064",
+        "s:b1-childhood-memories-065"
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "id": "c:early-childhood",
+      "level": "B1",
+      "topic": "memories",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "early childhood",
+      "meaning": "the first years of a child’s life",
+      "gap": "early",
+      "accepted": [
+        "young"
+      ],
+      "wrongPartners": [
+        "soon",
+        "first",
+        "fast"
+      ],
+      "pattern": "adj+noun",
+      "examples": [
+        "s:b1-childhood-memories-024",
+        "s:b1-childhood-memories-025"
+      ]
+    },
+    {
+      "id": "c:spend-time",
+      "level": "B1",
+      "topic": "memories",
+      "tags": [
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "spend time",
+      "meaning": "to use time doing something",
+      "gap": "spend",
+      "accepted": [],
+      "wrongPartners": [
+        "do",
+        "make",
+        "pay"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b1-childhood-memories-026",
+        "s:b1-childhood-memories-027"
+      ]
+    },
+    {
+      "id": "c:play-a-role",
+      "level": "B1",
+      "topic": "memories",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "play a role",
+      "meaning": "to be one of the things that matter or cause something",
+      "gap": "play",
+      "accepted": [
+        "have"
+      ],
+      "wrongPartners": [
+        "make",
+        "do",
+        "act"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b1-childhood-memories-038",
+        "s:b1-childhood-memories-039"
+      ]
+    },
+    {
+      "id": "c:quality-time",
+      "level": "B1",
+      "topic": "memories",
+      "tags": [
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "quality time",
+      "meaning": "time when you give all your attention to someone",
+      "gap": "quality",
+      "accepted": [],
+      "wrongPartners": [
+        "best",
+        "rich",
+        "careful"
+      ],
+      "pattern": "adj+noun",
+      "examples": [
+        "s:b1-childhood-memories-040",
+        "s:b1-childhood-memories-041"
+      ]
+    },
+    {
+      "id": "c:remember-clearly",
+      "level": "B1",
+      "topic": "memories",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "remember clearly",
+      "meaning": "to have a very good picture of something in your mind",
+      "gap": "clearly",
+      "accepted": [
+        "well",
+        "vividly",
+        "perfectly"
+      ],
+      "wrongPartners": [
+        "loudly",
+        "highly",
+        "strongly"
+      ],
+      "pattern": "verb+adv",
+      "examples": [
+        "s:b1-childhood-memories-052",
+        "s:b1-childhood-memories-053"
+      ]
+    },
+    {
+      "id": "c:lead-to",
+      "level": "B1",
+      "topic": "memories",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Collocation.pdf, Linking words for IELTS.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "lead to",
+      "meaning": "to cause something to happen later",
+      "gap": "to",
+      "accepted": [],
+      "wrongPartners": [
+        "at",
+        "for",
+        "in"
+      ],
+      "pattern": "verb+prep",
+      "examples": [
+        "s:b1-childhood-memories-054",
+        "s:b1-childhood-memories-055"
+      ]
+    },
+    {
+      "id": "c:far-too-young",
+      "level": "B1",
+      "topic": "memories",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "far too young",
+      "meaning": "not old enough for something at all",
+      "gap": "far",
+      "accepted": [
+        "much"
+      ],
+      "wrongPartners": [
+        "very",
+        "more",
+        "many"
+      ],
+      "pattern": "adv+adj",
+      "examples": [
+        "s:b1-childhood-memories-066",
+        "s:b1-childhood-memories-067"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s:b1-childhood-memories-001",
+      "text": "I was sleeping when you called.",
+      "grammar": "g:past-continuous",
+      "uses": [
+        "g:past-continuous"
+      ],
+      "blanks": [
+        {
+          "item": "g:past-continuous",
+          "answer": "was sleeping",
+          "accepted": [],
+          "cue": "(sleep, -ing form)",
+          "wrong": [
+            "were sleeping",
+            "was sleep",
+            "is sleeping"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-002",
+      "text": "They were having dinner at eight o’clock.",
+      "grammar": "g:past-continuous",
+      "uses": [
+        "g:past-continuous"
+      ],
+      "blanks": [
+        {
+          "item": "g:past-continuous",
+          "answer": "were having",
+          "accepted": [],
+          "cue": "(have, -ing form)",
+          "wrong": [
+            "was having",
+            "were have",
+            "are having"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-003",
+      "text": "She was not listening to the teacher.",
+      "grammar": "g:past-continuous",
+      "uses": [
+        "g:past-continuous"
+      ],
+      "blanks": [
+        {
+          "item": "g:past-continuous",
+          "answer": "was not listening",
+          "accepted": [],
+          "cue": "(listen, -ing form)",
+          "wrong": [
+            "were not listening",
+            "was not listen",
+            "is not listening"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-004",
+      "text": "It was raining when we left the house.",
+      "grammar": "g:past-continuous",
+      "uses": [
+        "g:past-continuous"
+      ],
+      "blanks": [
+        {
+          "item": "g:past-continuous",
+          "answer": "was raining",
+          "accepted": [],
+          "cue": "(rain, -ing form)",
+          "wrong": [
+            "were raining",
+            "was rain",
+            "is raining"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-005",
+      "text": "We were playing football when he fell.",
+      "grammar": "g:past-continuous",
+      "uses": [
+        "g:past-continuous"
+      ],
+      "blanks": [
+        {
+          "item": "g:past-continuous",
+          "answer": "were playing",
+          "accepted": [],
+          "cue": "(play, -ing form)",
+          "wrong": [
+            "was playing",
+            "were play",
+            "are playing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-006",
+      "text": "My mother was cooking when I came home.",
+      "grammar": "g:past-continuous",
+      "uses": [
+        "g:past-continuous"
+      ],
+      "blanks": [
+        {
+          "item": "g:past-continuous",
+          "answer": "was cooking",
+          "accepted": [],
+          "cue": "(cook, -ing form)",
+          "wrong": [
+            "were cooking",
+            "was cook",
+            "is cooking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-007",
+      "text": "The children were running in the garden.",
+      "grammar": "g:past-continuous",
+      "uses": [
+        "g:past-continuous"
+      ],
+      "blanks": [
+        {
+          "item": "g:past-continuous",
+          "answer": "were running",
+          "accepted": [],
+          "cue": "(run, -ing form)",
+          "wrong": [
+            "was running",
+            "were run",
+            "are running"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-008",
+      "text": "I was walking to school when I saw her.",
+      "grammar": "g:past-continuous",
+      "uses": [
+        "g:past-continuous"
+      ],
+      "blanks": [
+        {
+          "item": "g:past-continuous",
+          "answer": "was walking",
+          "accepted": [],
+          "cue": "(walk, -ing form)",
+          "wrong": [
+            "were walking",
+            "was walk",
+            "is walking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-009",
+      "text": "He was not working when I went in.",
+      "grammar": "g:past-continuous",
+      "uses": [
+        "g:past-continuous"
+      ],
+      "blanks": [
+        {
+          "item": "g:past-continuous",
+          "answer": "was not working",
+          "accepted": [],
+          "cue": "(work, -ing form)",
+          "wrong": [
+            "were not working",
+            "was not work",
+            "is not working"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-010",
+      "text": "At six, we were still driving home.",
+      "grammar": "g:past-continuous",
+      "uses": [
+        "g:past-continuous"
+      ],
+      "blanks": [
+        {
+          "item": "g:past-continuous",
+          "answer": "were still driving",
+          "accepted": [],
+          "cue": "(drive, still, -ing form)",
+          "wrong": [
+            "was still driving",
+            "were still drive",
+            "are still driving"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-011",
+      "text": "You were singing when the phone rang.",
+      "grammar": "g:past-continuous",
+      "uses": [
+        "g:past-continuous"
+      ],
+      "blanks": [
+        {
+          "item": "g:past-continuous",
+          "answer": "were singing",
+          "accepted": [],
+          "cue": "(sing, -ing form)",
+          "wrong": [
+            "was singing",
+            "were sing",
+            "are singing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-012",
+      "text": "They were waiting for the bus at nine.",
+      "grammar": "g:past-continuous",
+      "uses": [
+        "g:past-continuous"
+      ],
+      "blanks": [
+        {
+          "item": "g:past-continuous",
+          "answer": "were waiting",
+          "accepted": [],
+          "cue": "(wait, -ing form)",
+          "wrong": [
+            "was waiting",
+            "were wait",
+            "are waiting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-013",
+      "text": "She was reading when the lights went out.",
+      "grammar": "g:past-continuous",
+      "uses": [
+        "g:past-continuous"
+      ],
+      "blanks": [
+        {
+          "item": "g:past-continuous",
+          "answer": "was reading",
+          "accepted": [],
+          "cue": "(read, -ing form)",
+          "wrong": [
+            "were reading",
+            "was read",
+            "is reading"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-014",
+      "text": "I was telling her about my first memory.",
+      "grammar": "g:past-continuous",
+      "uses": [
+        "g:past-continuous",
+        "w:memory:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:memory:noun",
+          "answer": "memory",
+          "accepted": [],
+          "cue": "(something you remember)",
+          "wrong": [
+            "message",
+            "letter",
+            "lesson"
+          ]
+        },
+        {
+          "item": "g:past-continuous",
+          "answer": "was telling",
+          "accepted": [],
+          "cue": "(tell, -ing form)",
+          "wrong": [
+            "were telling",
+            "was tell",
+            "is telling"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-015",
+      "text": "I have a happy memory of that summer.",
+      "uses": [
+        "w:memory:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:memory:noun",
+          "answer": "memory",
+          "accepted": [],
+          "cue": "(something you remember)",
+          "wrong": [
+            "message",
+            "letter",
+            "lesson"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-016",
+      "text": "She was reminding us about the party.",
+      "grammar": "g:past-continuous",
+      "uses": [
+        "g:past-continuous",
+        "w:remind:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:remind:verb",
+          "answer": "reminding",
+          "accepted": [],
+          "cue": "(make someone remember)",
+          "wrong": [
+            "asking",
+            "teaching",
+            "showing"
+          ]
+        },
+        {
+          "item": "g:past-continuous",
+          "answer": "was reminding",
+          "accepted": [],
+          "cue": "(remind, -ing form)",
+          "wrong": [
+            "were reminding",
+            "was remind",
+            "is reminding"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-017",
+      "text": "This song reminds me of my old school.",
+      "uses": [
+        "w:remind:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:remind:verb",
+          "answer": "reminds",
+          "accepted": [],
+          "cue": "(make someone remember)",
+          "wrong": [
+            "asks",
+            "teaches",
+            "shows"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-018",
+      "text": "We were imagining life on the moon.",
+      "grammar": "g:past-continuous",
+      "uses": [
+        "g:past-continuous",
+        "w:imagine:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:imagine:verb",
+          "answer": "imagining",
+          "accepted": [],
+          "cue": "(see in your mind)",
+          "wrong": [
+            "remembering",
+            "forgetting",
+            "explaining"
+          ]
+        },
+        {
+          "item": "g:past-continuous",
+          "answer": "were imagining",
+          "accepted": [],
+          "cue": "(imagine, -ing form)",
+          "wrong": [
+            "was imagining",
+            "were imagine",
+            "are imagining"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-019",
+      "text": "I cannot imagine my life without music.",
+      "uses": [
+        "w:imagine:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:imagine:verb",
+          "answer": "imagine",
+          "accepted": [],
+          "cue": "(see in your mind)",
+          "wrong": [
+            "remember",
+            "forget",
+            "explain"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-020",
+      "text": "The grandparents were spoiling the baby.",
+      "grammar": "g:past-continuous",
+      "uses": [
+        "g:past-continuous",
+        "w:spoil:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:spoil:verb",
+          "answer": "spoiling",
+          "accepted": [],
+          "cue": "(give a child too much)",
+          "wrong": [
+            "teaching",
+            "helping",
+            "visiting"
+          ]
+        },
+        {
+          "item": "g:past-continuous",
+          "answer": "were spoiling",
+          "accepted": [],
+          "cue": "(spoil, -ing form)",
+          "wrong": [
+            "was spoiling",
+            "were spoil",
+            "are spoiling"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-021",
+      "text": "Do not spoil your children with too many toys.",
+      "uses": [
+        "w:spoil:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:spoil:verb",
+          "answer": "spoil",
+          "accepted": [],
+          "cue": "(give a child too much)",
+          "wrong": [
+            "teach",
+            "help",
+            "visit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-022",
+      "text": "The teacher was talking about his bad behaviour.",
+      "grammar": "g:past-continuous",
+      "uses": [
+        "g:past-continuous",
+        "w:behaviour:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:behaviour:noun",
+          "answer": "behaviour",
+          "accepted": [],
+          "cue": "(the way someone acts)",
+          "wrong": [
+            "weight",
+            "clothes",
+            "health"
+          ]
+        },
+        {
+          "item": "g:past-continuous",
+          "answer": "was talking",
+          "accepted": [],
+          "cue": "(talk, -ing form)",
+          "wrong": [
+            "were talking",
+            "was talk",
+            "is talking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-023",
+      "text": "Her behaviour at school was very good.",
+      "uses": [
+        "w:behaviour:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:behaviour:noun",
+          "answer": "behaviour",
+          "accepted": [],
+          "cue": "(the way someone acts)",
+          "wrong": [
+            "weight",
+            "clothes",
+            "health"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-024",
+      "text": "He was talking about his early childhood.",
+      "grammar": "g:past-continuous",
+      "uses": [
+        "g:past-continuous",
+        "w:childhood:noun",
+        "c:early-childhood"
+      ],
+      "blanks": [
+        {
+          "item": "c:early-childhood",
+          "answer": "early",
+          "accepted": [
+            "young"
+          ],
+          "cue": "(the first years of)",
+          "wrong": [
+            "soon",
+            "first",
+            "fast"
+          ]
+        },
+        {
+          "item": "g:past-continuous",
+          "answer": "was talking",
+          "accepted": [],
+          "cue": "(talk, -ing form)",
+          "wrong": [
+            "were talking",
+            "was talk",
+            "is talking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-025",
+      "text": "Children learn very fast in early childhood.",
+      "uses": [
+        "w:childhood:noun",
+        "c:early-childhood"
+      ],
+      "blanks": [
+        {
+          "item": "c:early-childhood",
+          "answer": "early",
+          "accepted": [
+            "young"
+          ],
+          "cue": "(the first years of)",
+          "wrong": [
+            "soon",
+            "first",
+            "fast"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-026",
+      "text": "I was spending time with my grandparents when it happened.",
+      "grammar": "g:past-continuous",
+      "uses": [
+        "g:past-continuous",
+        "c:spend-time"
+      ],
+      "blanks": [
+        {
+          "item": "c:spend-time",
+          "answer": "spending",
+          "accepted": [],
+          "cue": "(use)",
+          "wrong": [
+            "doing",
+            "making",
+            "paying"
+          ]
+        },
+        {
+          "item": "g:past-continuous",
+          "answer": "was spending",
+          "accepted": [],
+          "cue": "(spend, -ing form)",
+          "wrong": [
+            "were spending",
+            "was spend",
+            "is spending"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-027",
+      "text": "We spend time outside every day.",
+      "uses": [
+        "c:spend-time"
+      ],
+      "blanks": [
+        {
+          "item": "c:spend-time",
+          "answer": "spend",
+          "accepted": [],
+          "cue": "(use)",
+          "wrong": [
+            "do",
+            "make",
+            "pay"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-028",
+      "text": "We were always hiding from our strict teacher.",
+      "grammar": "g:past-continuous",
+      "uses": [
+        "g:past-continuous",
+        "w:strict:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:strict:adjective",
+          "answer": "strict",
+          "accepted": [],
+          "cue": "(wanting people to follow rules)",
+          "wrong": [
+            "friendly",
+            "lazy",
+            "funny"
+          ]
+        },
+        {
+          "item": "g:past-continuous",
+          "answer": "were always hiding",
+          "accepted": [],
+          "cue": "(hide, always, -ing form)",
+          "wrong": [
+            "was always hiding",
+            "were always hide",
+            "are always hiding"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-029",
+      "text": "My father was strict about bedtime.",
+      "uses": [
+        "w:strict:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:strict:adjective",
+          "answer": "strict",
+          "accepted": [],
+          "cue": "(wanting people to follow rules)",
+          "wrong": [
+            "friendly",
+            "lazy",
+            "funny"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-030",
+      "text": "The children were being very creative with paper.",
+      "grammar": "g:past-continuous",
+      "uses": [
+        "g:past-continuous",
+        "w:creative:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:creative:adjective",
+          "answer": "creative",
+          "accepted": [],
+          "cue": "(good at new ideas)",
+          "wrong": [
+            "busy",
+            "polite",
+            "strict"
+          ]
+        },
+        {
+          "item": "g:past-continuous",
+          "answer": "were being",
+          "accepted": [],
+          "cue": "(be, -ing form)",
+          "wrong": [
+            "was being",
+            "were be",
+            "are being"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-031",
+      "text": "She is a creative cook.",
+      "uses": [
+        "w:creative:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:creative:adjective",
+          "answer": "creative",
+          "accepted": [],
+          "cue": "(good at new ideas)",
+          "wrong": [
+            "busy",
+            "polite",
+            "strict"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-032",
+      "text": "My parents were encouraging me to paint.",
+      "grammar": "g:past-continuous",
+      "uses": [
+        "g:past-continuous",
+        "w:encourage:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:encourage:verb",
+          "answer": "encouraging",
+          "accepted": [],
+          "cue": "(give someone hope)",
+          "wrong": [
+            "reminding",
+            "stopping",
+            "telling"
+          ]
+        },
+        {
+          "item": "g:past-continuous",
+          "answer": "were encouraging",
+          "accepted": [],
+          "cue": "(encourage, -ing form)",
+          "wrong": [
+            "was encouraging",
+            "were encourage",
+            "are encouraging"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-033",
+      "text": "Teachers should encourage shy students.",
+      "uses": [
+        "w:encourage:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:encourage:verb",
+          "answer": "encourage",
+          "accepted": [],
+          "cue": "(give someone hope)",
+          "wrong": [
+            "remind",
+            "stop",
+            "tell"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-034",
+      "text": "She was being very patient with the noisy baby.",
+      "grammar": "g:past-continuous",
+      "uses": [
+        "g:past-continuous",
+        "w:patient:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:patient:adjective",
+          "answer": "patient",
+          "accepted": [],
+          "cue": "(able to wait)",
+          "wrong": [
+            "angry",
+            "hungry",
+            "strict"
+          ]
+        },
+        {
+          "item": "g:past-continuous",
+          "answer": "was being",
+          "accepted": [],
+          "cue": "(be, -ing form)",
+          "wrong": [
+            "were being",
+            "was be",
+            "is being"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-035",
+      "text": "You must be patient when you teach a child.",
+      "uses": [
+        "w:patient:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:patient:adjective",
+          "answer": "patient",
+          "accepted": [],
+          "cue": "(able to wait)",
+          "wrong": [
+            "angry",
+            "hungry",
+            "strict"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-036",
+      "text": "We were walking home when it suddenly got dark.",
+      "grammar": "g:past-continuous",
+      "uses": [
+        "g:past-continuous",
+        "w:suddenly:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:suddenly:adverb",
+          "answer": "suddenly",
+          "accepted": [],
+          "cue": "(quickly and not expected)",
+          "wrong": [
+            "slowly",
+            "often",
+            "carefully"
+          ]
+        },
+        {
+          "item": "g:past-continuous",
+          "answer": "were walking",
+          "accepted": [],
+          "cue": "(walk, -ing form)",
+          "wrong": [
+            "was walking",
+            "were walk",
+            "are walking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-037",
+      "text": "The music suddenly stopped.",
+      "uses": [
+        "w:suddenly:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:suddenly:adverb",
+          "answer": "suddenly",
+          "accepted": [],
+          "cue": "(quickly and not expected)",
+          "wrong": [
+            "slowly",
+            "often",
+            "carefully"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-038",
+      "text": "Parents play a big role in a child’s life.",
+      "uses": [
+        "c:play-a-role"
+      ],
+      "blanks": [
+        {
+          "item": "c:play-a-role",
+          "answer": "play",
+          "accepted": [
+            "have"
+          ],
+          "cue": "(be part of)",
+          "wrong": [
+            "make",
+            "do",
+            "act"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-039",
+      "text": "He was playing a small role in the school show.",
+      "grammar": "g:past-continuous",
+      "uses": [
+        "g:past-continuous",
+        "c:play-a-role"
+      ],
+      "blanks": [
+        {
+          "item": "c:play-a-role",
+          "answer": "playing",
+          "accepted": [
+            "having"
+          ],
+          "cue": "(be part of)",
+          "wrong": [
+            "making",
+            "doing",
+            "acting"
+          ]
+        },
+        {
+          "item": "g:past-continuous",
+          "answer": "was playing",
+          "accepted": [],
+          "cue": "(play, -ing form)",
+          "wrong": [
+            "were playing",
+            "was play",
+            "is playing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-040",
+      "text": "Families need quality time together.",
+      "uses": [
+        "c:quality-time"
+      ],
+      "blanks": [
+        {
+          "item": "c:quality-time",
+          "answer": "quality",
+          "accepted": [],
+          "cue": "(really good)",
+          "wrong": [
+            "best",
+            "rich",
+            "careful"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-041",
+      "text": "We were having quality time when the phone rang.",
+      "grammar": "g:past-continuous",
+      "uses": [
+        "g:past-continuous",
+        "c:quality-time"
+      ],
+      "blanks": [
+        {
+          "item": "c:quality-time",
+          "answer": "quality",
+          "accepted": [],
+          "cue": "(really good)",
+          "wrong": [
+            "best",
+            "rich",
+            "careful"
+          ]
+        },
+        {
+          "item": "g:past-continuous",
+          "answer": "were having",
+          "accepted": [],
+          "cue": "(have, -ing form)",
+          "wrong": [
+            "was having",
+            "were have",
+            "are having"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-042",
+      "text": "I was thinking about her attitude to work.",
+      "grammar": "g:past-continuous",
+      "uses": [
+        "g:past-continuous",
+        "w:attitude:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:attitude:noun",
+          "answer": "attitude",
+          "accepted": [],
+          "cue": "(what you think and feel)",
+          "wrong": [
+            "health",
+            "address",
+            "weight"
+          ]
+        },
+        {
+          "item": "g:past-continuous",
+          "answer": "was thinking",
+          "accepted": [],
+          "cue": "(think, -ing form)",
+          "wrong": [
+            "were thinking",
+            "was think",
+            "is thinking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-043",
+      "text": "He has a good attitude to school.",
+      "uses": [
+        "w:attitude:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:attitude:noun",
+          "answer": "attitude",
+          "accepted": [],
+          "cue": "(what you think and feel)",
+          "wrong": [
+            "health",
+            "address",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-044",
+      "text": "The curious boy was asking a lot of questions.",
+      "grammar": "g:past-continuous",
+      "uses": [
+        "g:past-continuous",
+        "w:curious:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:curious:adjective",
+          "answer": "curious",
+          "accepted": [],
+          "cue": "(wanting to know)",
+          "wrong": [
+            "sleepy",
+            "patient",
+            "tidy"
+          ]
+        },
+        {
+          "item": "g:past-continuous",
+          "answer": "was asking",
+          "accepted": [],
+          "cue": "(ask, -ing form)",
+          "wrong": [
+            "were asking",
+            "was ask",
+            "is asking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-045",
+      "text": "Cats are curious animals.",
+      "uses": [
+        "w:curious:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:curious:adjective",
+          "answer": "curious",
+          "accepted": [],
+          "cue": "(wanting to know)",
+          "wrong": [
+            "sleepy",
+            "patient",
+            "tidy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-046",
+      "text": "She was becoming more independent at that age.",
+      "grammar": "g:past-continuous",
+      "uses": [
+        "g:past-continuous",
+        "w:independent:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:independent:adjective",
+          "answer": "independent",
+          "accepted": [],
+          "cue": "(not needing help)",
+          "wrong": [
+            "curious",
+            "noisy",
+            "similar"
+          ]
+        },
+        {
+          "item": "g:past-continuous",
+          "answer": "was becoming",
+          "accepted": [],
+          "cue": "(become, -ing form)",
+          "wrong": [
+            "were becoming",
+            "was become",
+            "is becoming"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-047",
+      "text": "Independent children learn to cook early.",
+      "uses": [
+        "w:independent:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:independent:adjective",
+          "answer": "Independent",
+          "accepted": [],
+          "cue": "(not needing help)",
+          "wrong": [
+            "Curious",
+            "Noisy",
+            "Similar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-048",
+      "text": "They were arguing about discipline at school.",
+      "grammar": "g:past-continuous",
+      "uses": [
+        "g:past-continuous",
+        "w:discipline:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:discipline:noun",
+          "answer": "discipline",
+          "accepted": [],
+          "cue": "(teaching people to follow rules)",
+          "wrong": [
+            "pleasure",
+            "exercise",
+            "homework"
+          ]
+        },
+        {
+          "item": "g:past-continuous",
+          "answer": "were arguing",
+          "accepted": [],
+          "cue": "(argue, -ing form)",
+          "wrong": [
+            "was arguing",
+            "were argue",
+            "are arguing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-049",
+      "text": "Good discipline helps a class to learn.",
+      "uses": [
+        "w:discipline:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:discipline:noun",
+          "answer": "discipline",
+          "accepted": [],
+          "cue": "(teaching people to follow rules)",
+          "wrong": [
+            "pleasure",
+            "exercise",
+            "homework"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-050",
+      "text": "He was feeling disappointed after the game.",
+      "grammar": "g:past-continuous",
+      "uses": [
+        "g:past-continuous",
+        "w:disappointed:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:disappointed:adjective",
+          "answer": "disappointed",
+          "accepted": [],
+          "cue": "(sad about a result)",
+          "wrong": [
+            "excited",
+            "proud",
+            "curious"
+          ]
+        },
+        {
+          "item": "g:past-continuous",
+          "answer": "was feeling",
+          "accepted": [],
+          "cue": "(feel, -ing form)",
+          "wrong": [
+            "were feeling",
+            "was feel",
+            "is feeling"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-051",
+      "text": "I was disappointed with the film.",
+      "uses": [
+        "w:disappointed:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:disappointed:adjective",
+          "answer": "disappointed",
+          "accepted": [],
+          "cue": "(sad about a result)",
+          "wrong": [
+            "excited",
+            "proud",
+            "curious"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-052",
+      "text": "I remember clearly what you said.",
+      "uses": [
+        "c:remember-clearly"
+      ],
+      "blanks": [
+        {
+          "item": "c:remember-clearly",
+          "answer": "clearly",
+          "accepted": [
+            "well",
+            "vividly",
+            "perfectly"
+          ],
+          "cue": "(very well)",
+          "wrong": [
+            "loudly",
+            "highly",
+            "strongly"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-053",
+      "text": "He was telling us what he clearly remembered.",
+      "grammar": "g:past-continuous",
+      "uses": [
+        "g:past-continuous",
+        "c:remember-clearly"
+      ],
+      "blanks": [
+        {
+          "item": "c:remember-clearly",
+          "answer": "clearly",
+          "accepted": [
+            "well",
+            "vividly",
+            "perfectly"
+          ],
+          "cue": "(very well)",
+          "wrong": [
+            "loudly",
+            "highly",
+            "strongly"
+          ]
+        },
+        {
+          "item": "g:past-continuous",
+          "answer": "was telling",
+          "accepted": [],
+          "cue": "(tell, -ing form)",
+          "wrong": [
+            "were telling",
+            "was tell",
+            "is telling"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-054",
+      "text": "Too many sweets can lead to bad teeth.",
+      "uses": [
+        "c:lead-to"
+      ],
+      "blanks": [
+        {
+          "item": "c:lead-to",
+          "answer": "to",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "at",
+            "for",
+            "in"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-055",
+      "text": "The noise was leading to problems with the neighbours.",
+      "grammar": "g:past-continuous",
+      "uses": [
+        "g:past-continuous",
+        "c:lead-to"
+      ],
+      "blanks": [
+        {
+          "item": "c:lead-to",
+          "answer": "to",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "at",
+            "for",
+            "in"
+          ]
+        },
+        {
+          "item": "g:past-continuous",
+          "answer": "was leading",
+          "accepted": [],
+          "cue": "(lead, -ing form)",
+          "wrong": [
+            "were leading",
+            "was lead",
+            "is leading"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-056",
+      "text": "She was describing her first experience of snow.",
+      "grammar": "g:past-continuous",
+      "uses": [
+        "g:past-continuous",
+        "w:experience:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:experience:noun",
+          "answer": "experience",
+          "accepted": [],
+          "cue": "(something that happens to you)",
+          "wrong": [
+            "dream",
+            "present",
+            "lesson"
+          ]
+        },
+        {
+          "item": "g:past-continuous",
+          "answer": "was describing",
+          "accepted": [],
+          "cue": "(describe, -ing form)",
+          "wrong": [
+            "were describing",
+            "was describe",
+            "is describing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-057",
+      "text": "The trip was a wonderful experience.",
+      "uses": [
+        "w:experience:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:experience:noun",
+          "answer": "experience",
+          "accepted": [],
+          "cue": "(something that happens to you)",
+          "wrong": [
+            "dream",
+            "present",
+            "lesson"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-058",
+      "text": "I was slowly realising my mistake.",
+      "grammar": "g:past-continuous",
+      "uses": [
+        "g:past-continuous",
+        "w:realise:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:realise:verb",
+          "answer": "realising",
+          "accepted": [],
+          "cue": "(start to understand)",
+          "wrong": [
+            "forgetting",
+            "explaining",
+            "repeating"
+          ]
+        },
+        {
+          "item": "g:past-continuous",
+          "answer": "was slowly realising",
+          "accepted": [],
+          "cue": "(realise, slowly, -ing form)",
+          "wrong": [
+            "were slowly realising",
+            "was slowly realise",
+            "am slowly realising"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-059",
+      "text": "He realised that he was lost.",
+      "uses": [
+        "w:realise:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:realise:verb",
+          "answer": "realised",
+          "accepted": [],
+          "cue": "(start to understand)",
+          "wrong": [
+            "forgot",
+            "explained",
+            "repeated"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-060",
+      "text": "She was smiling because she was grateful.",
+      "grammar": "g:past-continuous",
+      "uses": [
+        "g:past-continuous",
+        "w:grateful:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:grateful:adjective",
+          "answer": "grateful",
+          "accepted": [],
+          "cue": "(wanting to say thank you)",
+          "wrong": [
+            "angry",
+            "nervous",
+            "bored"
+          ]
+        },
+        {
+          "item": "g:past-continuous",
+          "answer": "was smiling",
+          "accepted": [],
+          "cue": "(smile, -ing form)",
+          "wrong": [
+            "were smiling",
+            "was smile",
+            "is smiling"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-061",
+      "text": "I am grateful for all your help.",
+      "uses": [
+        "w:grateful:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:grateful:adjective",
+          "answer": "grateful",
+          "accepted": [],
+          "cue": "(wanting to say thank you)",
+          "wrong": [
+            "angry",
+            "nervous",
+            "bored"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-062",
+      "text": "The little boy was upset and was crying.",
+      "grammar": "g:past-continuous",
+      "uses": [
+        "g:past-continuous",
+        "w:upset:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:upset:adjective",
+          "answer": "upset",
+          "accepted": [],
+          "cue": "(sad or worried)",
+          "wrong": [
+            "pleased",
+            "bored",
+            "grateful"
+          ]
+        },
+        {
+          "item": "g:past-continuous",
+          "answer": "was crying",
+          "accepted": [],
+          "cue": "(cry, -ing form)",
+          "wrong": [
+            "were crying",
+            "was cry",
+            "is crying"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-063",
+      "text": "She was upset about the bad news.",
+      "uses": [
+        "w:upset:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:upset:adjective",
+          "answer": "upset",
+          "accepted": [],
+          "cue": "(sad or worried)",
+          "wrong": [
+            "pleased",
+            "bored",
+            "grateful"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-064",
+      "text": "I was trying to remember, because the name rang a bell.",
+      "grammar": "g:past-continuous",
+      "uses": [
+        "g:past-continuous",
+        "w:ring-a-bell:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:ring-a-bell:phrase",
+          "answer": "rang a bell",
+          "accepted": [],
+          "cue": "(sound familiar)",
+          "wrong": [
+            "told a story",
+            "wasted your time",
+            "made a noise"
+          ]
+        },
+        {
+          "item": "g:past-continuous",
+          "answer": "was trying",
+          "accepted": [],
+          "cue": "(try, -ing form)",
+          "wrong": [
+            "were trying",
+            "was try",
+            "is trying"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-065",
+      "text": "His face does not ring a bell.",
+      "uses": [
+        "w:ring-a-bell:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:ring-a-bell:phrase",
+          "answer": "ring a bell",
+          "accepted": [],
+          "cue": "(sound familiar)",
+          "wrong": [
+            "tell a story",
+            "waste your time",
+            "make a noise"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-066",
+      "text": "I was far too young to understand.",
+      "uses": [
+        "c:far-too-young"
+      ],
+      "blanks": [
+        {
+          "item": "c:far-too-young",
+          "answer": "far",
+          "accepted": [
+            "much"
+          ],
+          "cue": "(to a great degree)",
+          "wrong": [
+            "very",
+            "more",
+            "many"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-childhood-memories-067",
+      "text": "He was driving, but he was far too young.",
+      "grammar": "g:past-continuous",
+      "uses": [
+        "g:past-continuous",
+        "c:far-too-young"
+      ],
+      "blanks": [
+        {
+          "item": "c:far-too-young",
+          "answer": "far",
+          "accepted": [
+            "much"
+          ],
+          "cue": "(to a great degree)",
+          "wrong": [
+            "very",
+            "more",
+            "many"
+          ]
+        },
+        {
+          "item": "g:past-continuous",
+          "answer": "was driving",
+          "accepted": [],
+          "cue": "(drive, -ing form)",
+          "wrong": [
+            "were driving",
+            "was drive",
+            "is driving"
+          ]
+        }
+      ]
+    }
+  ]
+}

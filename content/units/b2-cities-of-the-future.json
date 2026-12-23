@@ -1,0 +1,2849 @@
+{
+  "unit": {
+    "id": "b2-cities-of-the-future",
+    "title": "Cities of the future",
+    "level": "B2",
+    "order": 4,
+    "topic": "cities",
+    "grammar": "g:future-continuous-and-future-perfect",
+    "lessons": [
+      {
+        "id": "b2-cities-of-the-future-l1",
+        "newItems": [
+          "g:future-continuous-and-future-perfect"
+        ],
+        "sentences": [
+          "s:b2-cities-of-the-future-001",
+          "s:b2-cities-of-the-future-002",
+          "s:b2-cities-of-the-future-003",
+          "s:b2-cities-of-the-future-004",
+          "s:b2-cities-of-the-future-005",
+          "s:b2-cities-of-the-future-006",
+          "s:b2-cities-of-the-future-007",
+          "s:b2-cities-of-the-future-008",
+          "s:b2-cities-of-the-future-009",
+          "s:b2-cities-of-the-future-010",
+          "s:b2-cities-of-the-future-011",
+          "s:b2-cities-of-the-future-012",
+          "s:b2-cities-of-the-future-013"
+        ]
+      },
+      {
+        "id": "b2-cities-of-the-future-l2",
+        "newItems": [
+          "w:urbanisation:noun",
+          "w:infrastructure:noun",
+          "w:congestion:noun",
+          "w:commute:verb",
+          "w:vehicle:noun",
+          "c:ease-congestion",
+          "c:urban-development"
+        ],
+        "sentences": [
+          "s:b2-cities-of-the-future-014",
+          "s:b2-cities-of-the-future-015",
+          "s:b2-cities-of-the-future-016",
+          "s:b2-cities-of-the-future-017",
+          "s:b2-cities-of-the-future-018",
+          "s:b2-cities-of-the-future-019",
+          "s:b2-cities-of-the-future-020",
+          "s:b2-cities-of-the-future-021",
+          "s:b2-cities-of-the-future-022",
+          "s:b2-cities-of-the-future-023",
+          "s:b2-cities-of-the-future-024",
+          "s:b2-cities-of-the-future-025",
+          "s:b2-cities-of-the-future-026",
+          "s:b2-cities-of-the-future-027"
+        ]
+      },
+      {
+        "id": "b2-cities-of-the-future-l3",
+        "newItems": [
+          "w:migration:noun",
+          "w:life-expectancy:noun",
+          "w:ageing:adjective",
+          "w:birth-rate:noun",
+          "w:rapid:adjective",
+          "c:sparsely-populated",
+          "c:grow-rapidly"
+        ],
+        "sentences": [
+          "s:b2-cities-of-the-future-028",
+          "s:b2-cities-of-the-future-029",
+          "s:b2-cities-of-the-future-030",
+          "s:b2-cities-of-the-future-031",
+          "s:b2-cities-of-the-future-032",
+          "s:b2-cities-of-the-future-033",
+          "s:b2-cities-of-the-future-034",
+          "s:b2-cities-of-the-future-035",
+          "s:b2-cities-of-the-future-036",
+          "s:b2-cities-of-the-future-037",
+          "s:b2-cities-of-the-future-038",
+          "s:b2-cities-of-the-future-039",
+          "s:b2-cities-of-the-future-040",
+          "s:b2-cities-of-the-future-041"
+        ]
+      },
+      {
+        "id": "b2-cities-of-the-future-l4",
+        "newItems": [
+          "w:accommodate:verb",
+          "w:transform:verb",
+          "w:generate:verb",
+          "w:shortage:noun",
+          "w:housing:noun",
+          "c:the-demand-for",
+          "c:meet-the-needs-of"
+        ],
+        "sentences": [
+          "s:b2-cities-of-the-future-042",
+          "s:b2-cities-of-the-future-043",
+          "s:b2-cities-of-the-future-044",
+          "s:b2-cities-of-the-future-045",
+          "s:b2-cities-of-the-future-046",
+          "s:b2-cities-of-the-future-047",
+          "s:b2-cities-of-the-future-048",
+          "s:b2-cities-of-the-future-049",
+          "s:b2-cities-of-the-future-050",
+          "s:b2-cities-of-the-future-051",
+          "s:b2-cities-of-the-future-052",
+          "s:b2-cities-of-the-future-053",
+          "s:b2-cities-of-the-future-054",
+          "s:b2-cities-of-the-future-055"
+        ]
+      },
+      {
+        "id": "b2-cities-of-the-future-l5",
+        "newItems": [
+          "w:automation:noun",
+          "w:vast:adjective",
+          "w:adequate:adjective",
+          "w:overpopulation:noun",
+          "w:in-the-pipeline:phrase",
+          "c:face-a-problem"
+        ],
+        "sentences": [
+          "s:b2-cities-of-the-future-056",
+          "s:b2-cities-of-the-future-057",
+          "s:b2-cities-of-the-future-058",
+          "s:b2-cities-of-the-future-059",
+          "s:b2-cities-of-the-future-060",
+          "s:b2-cities-of-the-future-061",
+          "s:b2-cities-of-the-future-062",
+          "s:b2-cities-of-the-future-063",
+          "s:b2-cities-of-the-future-064",
+          "s:b2-cities-of-the-future-065",
+          "s:b2-cities-of-the-future-066",
+          "s:b2-cities-of-the-future-067"
+        ]
+      },
+      {
+        "id": "b2-cities-of-the-future-l6",
+        "newItems": [],
+        "sentences": [
+          "s:b2-cities-of-the-future-014",
+          "s:b2-cities-of-the-future-018",
+          "s:b2-cities-of-the-future-025",
+          "s:b2-cities-of-the-future-030",
+          "s:b2-cities-of-the-future-036",
+          "s:b2-cities-of-the-future-042",
+          "s:b2-cities-of-the-future-048",
+          "s:b2-cities-of-the-future-055",
+          "s:b2-cities-of-the-future-060",
+          "s:b2-history-and-heritage-039",
+          "s:b2-protecting-nature-024",
+          "s:b2-cost-of-living-041"
+        ]
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g:future-continuous-and-future-perfect",
+      "level": "B2",
+      "topic": "cities",
+      "tags": [
+        "task1",
+        "task2",
+        "speaking"
+      ],
+      "source": "Grammar list in the PRD; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "grammar",
+      "title": "Future continuous and future perfect",
+      "rule": "Use will be + V-ing for something in progress at a future time, and will have + V3 for something finished before a future time.",
+      "form": "will be + V-ing; will have + V3",
+      "area": "tenses",
+      "mistake": {
+        "wrong": "By 2050, the city will grow by half.",
+        "right": "By 2050, the city will have grown by half.",
+        "why": "“By 2050” means before that time, so the result needs will have + V3."
+      },
+      "examples": [
+        "s:b2-cities-of-the-future-001",
+        "s:b2-cities-of-the-future-002",
+        "s:b2-cities-of-the-future-003"
+      ],
+      "practice": [
+        "s:b2-cities-of-the-future-004",
+        "s:b2-cities-of-the-future-005",
+        "s:b2-cities-of-the-future-006",
+        "s:b2-cities-of-the-future-007",
+        "s:b2-cities-of-the-future-008",
+        "s:b2-cities-of-the-future-009",
+        "s:b2-cities-of-the-future-010",
+        "s:b2-cities-of-the-future-011",
+        "s:b2-cities-of-the-future-012",
+        "s:b2-cities-of-the-future-013",
+        "s:b2-cities-of-the-future-014",
+        "s:b2-cities-of-the-future-016",
+        "s:b2-cities-of-the-future-018",
+        "s:b2-cities-of-the-future-020",
+        "s:b2-cities-of-the-future-022",
+        "s:b2-cities-of-the-future-025",
+        "s:b2-cities-of-the-future-027",
+        "s:b2-cities-of-the-future-028",
+        "s:b2-cities-of-the-future-030",
+        "s:b2-cities-of-the-future-032",
+        "s:b2-cities-of-the-future-034",
+        "s:b2-cities-of-the-future-036",
+        "s:b2-cities-of-the-future-039",
+        "s:b2-cities-of-the-future-041",
+        "s:b2-cities-of-the-future-042",
+        "s:b2-cities-of-the-future-044",
+        "s:b2-cities-of-the-future-046",
+        "s:b2-cities-of-the-future-048",
+        "s:b2-cities-of-the-future-050",
+        "s:b2-cities-of-the-future-053",
+        "s:b2-cities-of-the-future-055",
+        "s:b2-cities-of-the-future-056",
+        "s:b2-cities-of-the-future-058",
+        "s:b2-cities-of-the-future-060",
+        "s:b2-cities-of-the-future-062",
+        "s:b2-cities-of-the-future-064",
+        "s:b2-cities-of-the-future-067"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "id": "w:urbanisation:noun",
+      "level": "B2",
+      "topic": "cities",
+      "tags": [
+        "task1",
+        "task2"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "urbanisation",
+      "type": "noun",
+      "meaning": "the process in which more and more people move to live in cities",
+      "spellings": [
+        "urbanisation",
+        "urbanization"
+      ],
+      "synonyms": [
+        {
+          "text": "growth of cities"
+        }
+      ],
+      "family": [
+        "urban",
+        "urbanise"
+      ],
+      "examples": [
+        "s:b2-cities-of-the-future-014",
+        "s:b2-cities-of-the-future-015"
+      ]
+    },
+    {
+      "id": "w:infrastructure:noun",
+      "level": "B2",
+      "topic": "cities",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "infrastructure",
+      "type": "noun",
+      "meaning": "the basic systems a country needs, such as roads, power and water",
+      "spellings": [
+        "infrastructure"
+      ],
+      "synonyms": [
+        {
+          "text": "basic systems"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-cities-of-the-future-016",
+        "s:b2-cities-of-the-future-017"
+      ]
+    },
+    {
+      "id": "w:congestion:noun",
+      "level": "B2",
+      "topic": "cities",
+      "tags": [
+        "task1",
+        "task2"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "congestion",
+      "type": "noun",
+      "meaning": "when roads are too full of traffic",
+      "spellings": [
+        "congestion"
+      ],
+      "synonyms": [
+        {
+          "text": "traffic jams"
+        },
+        {
+          "text": "overcrowding"
+        }
+      ],
+      "family": [
+        "congested"
+      ],
+      "examples": [
+        "s:b2-cities-of-the-future-018",
+        "s:b2-cities-of-the-future-019"
+      ]
+    },
+    {
+      "id": "w:commute:verb",
+      "level": "B2",
+      "topic": "cities",
+      "tags": [
+        "task1",
+        "task2",
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "commute",
+      "type": "verb",
+      "meaning": "to travel regularly between home and work",
+      "verb": {
+        "v1": "commute",
+        "v2": [
+          "commuted"
+        ],
+        "v3": [
+          "commuted"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "commute"
+      ],
+      "synonyms": [
+        {
+          "text": "travel to work"
+        }
+      ],
+      "family": [
+        "commuter",
+        "commute (noun)"
+      ],
+      "examples": [
+        "s:b2-cities-of-the-future-020",
+        "s:b2-cities-of-the-future-021"
+      ]
+    },
+    {
+      "id": "w:vehicle:noun",
+      "level": "B2",
+      "topic": "cities",
+      "tags": [
+        "task1",
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "vehicle",
+      "type": "noun",
+      "meaning": "a machine that carries people or things on roads",
+      "spellings": [
+        "vehicle"
+      ],
+      "synonyms": [
+        {
+          "text": "car, bus or lorry"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-cities-of-the-future-022",
+        "s:b2-cities-of-the-future-023"
+      ]
+    },
+    {
+      "id": "w:migration:noun",
+      "level": "B2",
+      "topic": "cities",
+      "tags": [
+        "task1",
+        "task2"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "migration",
+      "type": "noun",
+      "meaning": "the movement of many people or animals from one place to another",
+      "spellings": [
+        "migration"
+      ],
+      "synonyms": [
+        {
+          "text": "movement of people"
+        }
+      ],
+      "family": [
+        "migrate",
+        "migrant"
+      ],
+      "examples": [
+        "s:b2-cities-of-the-future-028",
+        "s:b2-cities-of-the-future-029"
+      ]
+    },
+    {
+      "id": "w:life-expectancy:noun",
+      "level": "B2",
+      "topic": "cities",
+      "tags": [
+        "task1",
+        "task2"
+      ],
+      "source": "Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "life expectancy",
+      "type": "noun",
+      "meaning": "the number of years a person will probably live",
+      "spellings": [
+        "life expectancy"
+      ],
+      "synonyms": [
+        {
+          "text": "average length of life"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-cities-of-the-future-030",
+        "s:b2-cities-of-the-future-031"
+      ]
+    },
+    {
+      "id": "w:ageing:adjective",
+      "level": "B2",
+      "topic": "cities",
+      "tags": [
+        "task1",
+        "task2"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "ageing",
+      "type": "adjective",
+      "meaning": "becoming older",
+      "spellings": [
+        "ageing",
+        "aging"
+      ],
+      "synonyms": [
+        {
+          "text": "getting older"
+        }
+      ],
+      "family": [
+        "age",
+        "aged"
+      ],
+      "examples": [
+        "s:b2-cities-of-the-future-032",
+        "s:b2-cities-of-the-future-033"
+      ]
+    },
+    {
+      "id": "w:birth-rate:noun",
+      "level": "B2",
+      "topic": "cities",
+      "tags": [
+        "task1"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "birth rate",
+      "type": "noun",
+      "meaning": "the number of babies born in a year for every 1,000 people",
+      "spellings": [
+        "birth rate"
+      ],
+      "synonyms": [
+        {
+          "text": "number of births"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-cities-of-the-future-034",
+        "s:b2-cities-of-the-future-035"
+      ]
+    },
+    {
+      "id": "w:rapid:adjective",
+      "level": "B2",
+      "topic": "cities",
+      "tags": [
+        "task1"
+      ],
+      "source": "Academic collocation.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "rapid",
+      "type": "adjective",
+      "meaning": "happening very quickly",
+      "spellings": [
+        "rapid"
+      ],
+      "synonyms": [
+        {
+          "text": "fast"
+        },
+        {
+          "text": "quick"
+        }
+      ],
+      "family": [
+        "rapidly"
+      ],
+      "examples": [
+        "s:b2-cities-of-the-future-036",
+        "s:b2-cities-of-the-future-037"
+      ]
+    },
+    {
+      "id": "w:accommodate:verb",
+      "level": "B2",
+      "topic": "cities",
+      "tags": [
+        "task1",
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "accommodate",
+      "type": "verb",
+      "meaning": "to have enough space for someone or something",
+      "verb": {
+        "v1": "accommodate",
+        "v2": [
+          "accommodated"
+        ],
+        "v3": [
+          "accommodated"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "accommodate"
+      ],
+      "synonyms": [
+        {
+          "text": "hold"
+        },
+        {
+          "text": "have room for"
+        }
+      ],
+      "family": [
+        "accommodation"
+      ],
+      "examples": [
+        "s:b2-cities-of-the-future-042",
+        "s:b2-cities-of-the-future-043"
+      ]
+    },
+    {
+      "id": "w:transform:verb",
+      "level": "B2",
+      "topic": "cities",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "transform",
+      "type": "verb",
+      "meaning": "to change something completely",
+      "verb": {
+        "v1": "transform",
+        "v2": [
+          "transformed"
+        ],
+        "v3": [
+          "transformed"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "transform"
+      ],
+      "synonyms": [
+        {
+          "text": "change completely"
+        }
+      ],
+      "family": [
+        "transformation"
+      ],
+      "examples": [
+        "s:b2-cities-of-the-future-044",
+        "s:b2-cities-of-the-future-045"
+      ]
+    },
+    {
+      "id": "w:generate:verb",
+      "level": "B2",
+      "topic": "cities",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "generate",
+      "type": "verb",
+      "meaning": "to produce energy, or to make something exist",
+      "verb": {
+        "v1": "generate",
+        "v2": [
+          "generated"
+        ],
+        "v3": [
+          "generated"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "generate"
+      ],
+      "synonyms": [
+        {
+          "text": "produce"
+        },
+        {
+          "text": "create"
+        }
+      ],
+      "family": [
+        "generator",
+        "generation"
+      ],
+      "examples": [
+        "s:b2-cities-of-the-future-046",
+        "s:b2-cities-of-the-future-047"
+      ]
+    },
+    {
+      "id": "w:shortage:noun",
+      "level": "B2",
+      "topic": "cities",
+      "tags": [
+        "task2"
+      ],
+      "source": "Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "shortage",
+      "type": "noun",
+      "meaning": "when there is not enough of something",
+      "spellings": [
+        "shortage"
+      ],
+      "synonyms": [
+        {
+          "text": "lack"
+        }
+      ],
+      "family": [
+        "short"
+      ],
+      "examples": [
+        "s:b2-cities-of-the-future-048",
+        "s:b2-cities-of-the-future-049"
+      ]
+    },
+    {
+      "id": "w:housing:noun",
+      "level": "B2",
+      "topic": "cities",
+      "tags": [
+        "task2"
+      ],
+      "source": "Collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "housing",
+      "type": "noun",
+      "meaning": "houses and flats for people to live in",
+      "spellings": [
+        "housing"
+      ],
+      "synonyms": [
+        {
+          "text": "homes"
+        }
+      ],
+      "family": [
+        "house"
+      ],
+      "examples": [
+        "s:b2-cities-of-the-future-050",
+        "s:b2-cities-of-the-future-051"
+      ]
+    },
+    {
+      "id": "w:automation:noun",
+      "level": "B2",
+      "topic": "cities",
+      "tags": [
+        "task2"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "automation",
+      "type": "noun",
+      "meaning": "using machines and computers to do work instead of people",
+      "spellings": [
+        "automation"
+      ],
+      "synonyms": [
+        {
+          "text": "using machines"
+        }
+      ],
+      "family": [
+        "automate",
+        "automatic"
+      ],
+      "examples": [
+        "s:b2-cities-of-the-future-056",
+        "s:b2-cities-of-the-future-057"
+      ]
+    },
+    {
+      "id": "w:vast:adjective",
+      "level": "B2",
+      "topic": "cities",
+      "tags": [
+        "task1",
+        "task2"
+      ],
+      "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "vast",
+      "type": "adjective",
+      "meaning": "extremely large",
+      "spellings": [
+        "vast"
+      ],
+      "synonyms": [
+        {
+          "text": "huge"
+        },
+        {
+          "text": "enormous"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-cities-of-the-future-058",
+        "s:b2-cities-of-the-future-059"
+      ]
+    },
+    {
+      "id": "w:adequate:adjective",
+      "level": "B2",
+      "topic": "cities",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "adequate",
+      "type": "adjective",
+      "meaning": "enough, or good enough",
+      "spellings": [
+        "adequate"
+      ],
+      "synonyms": [
+        {
+          "text": "sufficient"
+        },
+        {
+          "text": "satisfactory"
+        }
+      ],
+      "family": [
+        "adequately",
+        "inadequate"
+      ],
+      "examples": [
+        "s:b2-cities-of-the-future-060",
+        "s:b2-cities-of-the-future-061"
+      ]
+    },
+    {
+      "id": "w:overpopulation:noun",
+      "level": "B2",
+      "topic": "cities",
+      "tags": [
+        "task2"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "overpopulation",
+      "type": "noun",
+      "meaning": "when too many people live in a place",
+      "spellings": [
+        "overpopulation"
+      ],
+      "synonyms": [
+        {
+          "text": "too many people"
+        }
+      ],
+      "family": [
+        "overpopulated"
+      ],
+      "examples": [
+        "s:b2-cities-of-the-future-062",
+        "s:b2-cities-of-the-future-063"
+      ]
+    },
+    {
+      "id": "w:in-the-pipeline:phrase",
+      "level": "B2",
+      "topic": "cities",
+      "tags": [
+        "speaking",
+        "idiom"
+      ],
+      "source": "IDIOMS FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "in the pipeline",
+      "type": "phrase",
+      "meaning": "being planned and going to happen soon",
+      "spellings": [
+        "in the pipeline"
+      ],
+      "synonyms": [
+        {
+          "text": "being planned"
+        },
+        {
+          "text": "on the way"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-cities-of-the-future-064",
+        "s:b2-cities-of-the-future-065"
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "id": "c:ease-congestion",
+      "level": "B2",
+      "topic": "cities",
+      "tags": [
+        "task1",
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "ease congestion",
+      "meaning": "to make traffic problems smaller",
+      "gap": "ease",
+      "accepted": [
+        "reduce",
+        "relieve",
+        "cut"
+      ],
+      "wrongPartners": [
+        "easy",
+        "shrink up",
+        "soft"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b2-cities-of-the-future-024",
+        "s:b2-cities-of-the-future-025"
+      ]
+    },
+    {
+      "id": "c:urban-development",
+      "level": "B2",
+      "topic": "cities",
+      "tags": [
+        "task1",
+        "task2"
+      ],
+      "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "urban development",
+      "meaning": "building and improving towns and cities",
+      "gap": "urban",
+      "accepted": [],
+      "wrongPartners": [
+        "citizen",
+        "crowded",
+        "street"
+      ],
+      "pattern": "adj+noun",
+      "examples": [
+        "s:b2-cities-of-the-future-026",
+        "s:b2-cities-of-the-future-027"
+      ]
+    },
+    {
+      "id": "c:sparsely-populated",
+      "level": "B2",
+      "topic": "cities",
+      "tags": [
+        "task1"
+      ],
+      "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "sparsely populated",
+      "meaning": "with few people living in a large area",
+      "gap": "sparsely",
+      "accepted": [
+        "thinly"
+      ],
+      "wrongPartners": [
+        "rarely",
+        "shortly",
+        "hardly any"
+      ],
+      "pattern": "adv+adj",
+      "examples": [
+        "s:b2-cities-of-the-future-038",
+        "s:b2-cities-of-the-future-039"
+      ]
+    },
+    {
+      "id": "c:grow-rapidly",
+      "level": "B2",
+      "topic": "cities",
+      "tags": [
+        "task1",
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "grow rapidly",
+      "meaning": "to become bigger very fast",
+      "gap": "rapidly",
+      "accepted": [
+        "quickly",
+        "fast"
+      ],
+      "wrongPartners": [
+        "strongly up",
+        "highly",
+        "shortly"
+      ],
+      "pattern": "verb+adv",
+      "examples": [
+        "s:b2-cities-of-the-future-040",
+        "s:b2-cities-of-the-future-041"
+      ]
+    },
+    {
+      "id": "c:the-demand-for",
+      "level": "B2",
+      "topic": "cities",
+      "tags": [
+        "task1",
+        "task2"
+      ],
+      "source": "Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "the demand for",
+      "meaning": "how much people want something",
+      "gap": "for",
+      "accepted": [],
+      "wrongPartners": [
+        "of",
+        "to",
+        "with"
+      ],
+      "pattern": "noun+prep",
+      "examples": [
+        "s:b2-cities-of-the-future-052",
+        "s:b2-cities-of-the-future-053"
+      ]
+    },
+    {
+      "id": "c:meet-the-needs-of",
+      "level": "B2",
+      "topic": "cities",
+      "tags": [
+        "task2"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "meet the needs of",
+      "meaning": "to give people what they need",
+      "gap": "meet",
+      "accepted": [
+        "satisfy",
+        "serve"
+      ],
+      "wrongPartners": [
+        "catch",
+        "reach to",
+        "make"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b2-cities-of-the-future-054",
+        "s:b2-cities-of-the-future-055"
+      ]
+    },
+    {
+      "id": "c:face-a-problem",
+      "level": "B2",
+      "topic": "cities",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "face a problem",
+      "meaning": "to have a problem that you must deal with",
+      "gap": "face",
+      "accepted": [
+        "have",
+        "encounter"
+      ],
+      "wrongPartners": [
+        "look",
+        "see",
+        "do"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b2-cities-of-the-future-066",
+        "s:b2-cities-of-the-future-067"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s:b2-cities-of-the-future-001",
+      "text": "This time tomorrow, I will be flying to Rome.",
+      "grammar": "g:future-continuous-and-future-perfect",
+      "uses": [
+        "g:future-continuous-and-future-perfect"
+      ],
+      "blanks": [
+        {
+          "item": "g:future-continuous-and-future-perfect",
+          "answer": "will be flying",
+          "accepted": [],
+          "cue": "(will / fly, -ing form)",
+          "wrong": [
+            "will be fly",
+            "will flying",
+            "will been flying"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-002",
+      "text": "By Friday, we will have finished the work.",
+      "grammar": "g:future-continuous-and-future-perfect",
+      "uses": [
+        "g:future-continuous-and-future-perfect"
+      ],
+      "blanks": [
+        {
+          "item": "g:future-continuous-and-future-perfect",
+          "answer": "will have finished",
+          "accepted": [],
+          "cue": "(will have / finish)",
+          "wrong": [
+            "will have finish",
+            "will has finished",
+            "will finished"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-003",
+      "text": "At eight tonight, she will be watching the game.",
+      "grammar": "g:future-continuous-and-future-perfect",
+      "uses": [
+        "g:future-continuous-and-future-perfect"
+      ],
+      "blanks": [
+        {
+          "item": "g:future-continuous-and-future-perfect",
+          "answer": "will be watching",
+          "accepted": [],
+          "cue": "(will / watch, -ing form)",
+          "wrong": [
+            "will be watch",
+            "will watching",
+            "will been watching"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-004",
+      "text": "Do not call at one. We will be eating lunch.",
+      "grammar": "g:future-continuous-and-future-perfect",
+      "uses": [
+        "g:future-continuous-and-future-perfect"
+      ],
+      "blanks": [
+        {
+          "item": "g:future-continuous-and-future-perfect",
+          "answer": "will be eating",
+          "accepted": [],
+          "cue": "(will / eat, -ing form)",
+          "wrong": [
+            "will be eat",
+            "will eating",
+            "will been eating"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-005",
+      "text": "By next June, I will have lived here for ten years.",
+      "grammar": "g:future-continuous-and-future-perfect",
+      "uses": [
+        "g:future-continuous-and-future-perfect"
+      ],
+      "blanks": [
+        {
+          "item": "g:future-continuous-and-future-perfect",
+          "answer": "will have lived",
+          "accepted": [],
+          "cue": "(will have / live)",
+          "wrong": [
+            "will have live",
+            "will has lived",
+            "will lived"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-006",
+      "text": "This time next week, they will be lying on the beach.",
+      "grammar": "g:future-continuous-and-future-perfect",
+      "uses": [
+        "g:future-continuous-and-future-perfect"
+      ],
+      "blanks": [
+        {
+          "item": "g:future-continuous-and-future-perfect",
+          "answer": "will be lying",
+          "accepted": [],
+          "cue": "(will / lie, -ing form)",
+          "wrong": [
+            "will be lie",
+            "will lying",
+            "will been lying"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-007",
+      "text": "She will have left by the time you arrive.",
+      "grammar": "g:future-continuous-and-future-perfect",
+      "uses": [
+        "g:future-continuous-and-future-perfect"
+      ],
+      "blanks": [
+        {
+          "item": "g:future-continuous-and-future-perfect",
+          "answer": "will have left",
+          "accepted": [],
+          "cue": "(will have / leave)",
+          "wrong": [
+            "will have leave",
+            "will has left",
+            "will left"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-008",
+      "text": "In ten years, he will be running his own shop.",
+      "grammar": "g:future-continuous-and-future-perfect",
+      "uses": [
+        "g:future-continuous-and-future-perfect"
+      ],
+      "blanks": [
+        {
+          "item": "g:future-continuous-and-future-perfect",
+          "answer": "will be running",
+          "accepted": [],
+          "cue": "(will / run, -ing form)",
+          "wrong": [
+            "will be run",
+            "will running",
+            "will been running"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-009",
+      "text": "By the end of the day, I will have written six letters.",
+      "grammar": "g:future-continuous-and-future-perfect",
+      "uses": [
+        "g:future-continuous-and-future-perfect"
+      ],
+      "blanks": [
+        {
+          "item": "g:future-continuous-and-future-perfect",
+          "answer": "will have written",
+          "accepted": [],
+          "cue": "(will have / write)",
+          "wrong": [
+            "will have write",
+            "will has written",
+            "will written"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-010",
+      "text": "At midnight, everyone will be sleeping.",
+      "grammar": "g:future-continuous-and-future-perfect",
+      "uses": [
+        "g:future-continuous-and-future-perfect"
+      ],
+      "blanks": [
+        {
+          "item": "g:future-continuous-and-future-perfect",
+          "answer": "will be sleeping",
+          "accepted": [],
+          "cue": "(will / sleep, -ing form)",
+          "wrong": [
+            "will be sleep",
+            "will sleeping",
+            "will been sleeping"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-011",
+      "text": "By 2040, they will have built a new school.",
+      "grammar": "g:future-continuous-and-future-perfect",
+      "uses": [
+        "g:future-continuous-and-future-perfect"
+      ],
+      "blanks": [
+        {
+          "item": "g:future-continuous-and-future-perfect",
+          "answer": "will have built",
+          "accepted": [],
+          "cue": "(will have / build)",
+          "wrong": [
+            "will have build",
+            "will has built",
+            "will built"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-012",
+      "text": "Tomorrow morning, I will be waiting outside your house.",
+      "grammar": "g:future-continuous-and-future-perfect",
+      "uses": [
+        "g:future-continuous-and-future-perfect"
+      ],
+      "blanks": [
+        {
+          "item": "g:future-continuous-and-future-perfect",
+          "answer": "will be waiting",
+          "accepted": [],
+          "cue": "(will / wait, -ing form)",
+          "wrong": [
+            "will be wait",
+            "will waiting",
+            "will been waiting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-013",
+      "text": "The shops will have closed by nine o’clock.",
+      "grammar": "g:future-continuous-and-future-perfect",
+      "uses": [
+        "g:future-continuous-and-future-perfect"
+      ],
+      "blanks": [
+        {
+          "item": "g:future-continuous-and-future-perfect",
+          "answer": "will have closed",
+          "accepted": [],
+          "cue": "(will have / close)",
+          "wrong": [
+            "will have close",
+            "will has closed",
+            "will closed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-014",
+      "text": "Urbanisation will have changed the country by 2050.",
+      "grammar": "g:future-continuous-and-future-perfect",
+      "uses": [
+        "g:future-continuous-and-future-perfect",
+        "w:urbanisation:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:urbanisation:noun",
+          "answer": "Urbanisation",
+          "accepted": [],
+          "cue": "(people moving to cities)",
+          "wrong": [
+            "Tourism",
+            "Farming",
+            "Pollution"
+          ]
+        },
+        {
+          "item": "g:future-continuous-and-future-perfect",
+          "answer": "will have changed",
+          "accepted": [],
+          "cue": "(will have / change)",
+          "wrong": [
+            "will have change",
+            "will has changed",
+            "will changed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-015",
+      "text": "Urbanisation is happening fast in Asia.",
+      "uses": [
+        "w:urbanisation:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:urbanisation:noun",
+          "answer": "Urbanisation",
+          "accepted": [],
+          "cue": "(people moving to cities)",
+          "wrong": [
+            "Tourism",
+            "Farming",
+            "Pollution"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-016",
+      "text": "By 2035, the city will have improved its infrastructure.",
+      "grammar": "g:future-continuous-and-future-perfect",
+      "uses": [
+        "g:future-continuous-and-future-perfect",
+        "w:improve:verb",
+        "w:infrastructure:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:infrastructure:noun",
+          "answer": "infrastructure",
+          "accepted": [],
+          "cue": "(roads, power and water systems)",
+          "wrong": [
+            "population",
+            "climate",
+            "tradition"
+          ]
+        },
+        {
+          "item": "g:future-continuous-and-future-perfect",
+          "answer": "will have improved",
+          "accepted": [],
+          "cue": "(will have / improve)",
+          "wrong": [
+            "will have improve",
+            "will has improved",
+            "will improved"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-017",
+      "text": "Good infrastructure helps business to grow.",
+      "uses": [
+        "w:infrastructure:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:infrastructure:noun",
+          "answer": "infrastructure",
+          "accepted": [],
+          "cue": "(roads, power and water systems)",
+          "wrong": [
+            "population",
+            "climate",
+            "tradition"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-018",
+      "text": "In 2040, drivers will still be complaining about congestion.",
+      "grammar": "g:future-continuous-and-future-perfect",
+      "uses": [
+        "g:future-continuous-and-future-perfect",
+        "w:congestion:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:congestion:noun",
+          "answer": "congestion",
+          "accepted": [],
+          "cue": "(roads that are too full)",
+          "wrong": [
+            "pollution",
+            "distance",
+            "safety"
+          ]
+        },
+        {
+          "item": "g:future-continuous-and-future-perfect",
+          "answer": "will still be complaining",
+          "accepted": [],
+          "cue": "(will still / complain, -ing form)",
+          "wrong": [
+            "will still be complain",
+            "will still complaining",
+            "will still been complaining"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-019",
+      "text": "A new train line will reduce congestion.",
+      "uses": [
+        "w:congestion:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:congestion:noun",
+          "answer": "congestion",
+          "accepted": [],
+          "cue": "(roads that are too full)",
+          "wrong": [
+            "pollution",
+            "distance",
+            "safety"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-020",
+      "text": "In the future, fewer people will be commuting to work.",
+      "grammar": "g:future-continuous-and-future-perfect",
+      "uses": [
+        "g:future-continuous-and-future-perfect",
+        "w:commute:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:commute:verb",
+          "answer": "commuting",
+          "accepted": [],
+          "cue": "(travel to work every day)",
+          "wrong": [
+            "retiring",
+            "moving house",
+            "shopping"
+          ]
+        },
+        {
+          "item": "g:future-continuous-and-future-perfect",
+          "answer": "will be commuting",
+          "accepted": [],
+          "cue": "(will / commute, -ing form)",
+          "wrong": [
+            "will be commute",
+            "will commuting",
+            "will been commuting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-021",
+      "text": "She commutes to London by train.",
+      "uses": [
+        "w:commute:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:commute:verb",
+          "answer": "commutes",
+          "accepted": [],
+          "cue": "(travel to work every day)",
+          "wrong": [
+            "retires",
+            "moves house",
+            "shops"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-022",
+      "text": "By 2045, electric vehicles will have replaced most petrol cars.",
+      "grammar": "g:future-continuous-and-future-perfect",
+      "uses": [
+        "g:future-continuous-and-future-perfect",
+        "w:replace:verb",
+        "w:vehicle:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:vehicle:noun",
+          "answer": "vehicles",
+          "accepted": [],
+          "cue": "(a car, bus or lorry)",
+          "wrong": [
+            "paths",
+            "engines",
+            "drivers"
+          ]
+        },
+        {
+          "item": "g:future-continuous-and-future-perfect",
+          "answer": "will have replaced",
+          "accepted": [],
+          "cue": "(will have / replace)",
+          "wrong": [
+            "will have replace",
+            "will has replaced",
+            "will replaced"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-023",
+      "text": "No vehicles are allowed in the old town.",
+      "uses": [
+        "w:allow:verb",
+        "w:vehicle:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:vehicle:noun",
+          "answer": "vehicles",
+          "accepted": [],
+          "cue": "(a car, bus or lorry)",
+          "wrong": [
+            "paths",
+            "engines",
+            "drivers"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-024",
+      "text": "The new bridge will ease congestion in the centre.",
+      "uses": [
+        "w:congestion:noun",
+        "c:ease-congestion"
+      ],
+      "blanks": [
+        {
+          "item": "c:ease-congestion",
+          "answer": "ease",
+          "accepted": [
+            "reduce",
+            "relieve",
+            "cut"
+          ],
+          "cue": "(make less bad)",
+          "wrong": [
+            "easy",
+            "shrink up",
+            "soft"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-025",
+      "text": "By next year, the tram will have eased congestion.",
+      "grammar": "g:future-continuous-and-future-perfect",
+      "uses": [
+        "g:future-continuous-and-future-perfect",
+        "w:congestion:noun",
+        "c:ease-congestion"
+      ],
+      "blanks": [
+        {
+          "item": "c:ease-congestion",
+          "answer": "eased",
+          "accepted": [
+            "reduced",
+            "relieved",
+            "cut"
+          ],
+          "cue": "(make less bad)",
+          "wrong": [
+            "easied",
+            "shrunk up",
+            "softed"
+          ]
+        },
+        {
+          "item": "g:future-continuous-and-future-perfect",
+          "answer": "will have eased",
+          "accepted": [],
+          "cue": "(will have / ease)",
+          "wrong": [
+            "will have ease",
+            "will has eased",
+            "will eased"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-026",
+      "text": "The report is about urban development in Africa.",
+      "uses": [
+        "w:urban:adjective",
+        "c:urban-development"
+      ],
+      "blanks": [
+        {
+          "item": "c:urban-development",
+          "answer": "urban",
+          "accepted": [],
+          "cue": "(of towns and cities)",
+          "wrong": [
+            "citizen",
+            "crowded",
+            "street"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-027",
+      "text": "In ten years, urban development will have reached the coast.",
+      "grammar": "g:future-continuous-and-future-perfect",
+      "uses": [
+        "g:future-continuous-and-future-perfect",
+        "w:urban:adjective",
+        "w:coast:noun",
+        "c:urban-development"
+      ],
+      "blanks": [
+        {
+          "item": "c:urban-development",
+          "answer": "urban",
+          "accepted": [],
+          "cue": "(of towns and cities)",
+          "wrong": [
+            "citizen",
+            "crowded",
+            "street"
+          ]
+        },
+        {
+          "item": "g:future-continuous-and-future-perfect",
+          "answer": "will have reached",
+          "accepted": [],
+          "cue": "(will have / reach)",
+          "wrong": [
+            "will have reach",
+            "will has reached",
+            "will reached"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-028",
+      "text": "Migration to the cities will have slowed by 2060.",
+      "grammar": "g:future-continuous-and-future-perfect",
+      "uses": [
+        "g:future-continuous-and-future-perfect",
+        "w:migration:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:migration:noun",
+          "answer": "Migration",
+          "accepted": [],
+          "cue": "(many people moving to another place)",
+          "wrong": [
+            "Population",
+            "Education",
+            "Tradition"
+          ]
+        },
+        {
+          "item": "g:future-continuous-and-future-perfect",
+          "answer": "will have slowed",
+          "accepted": [],
+          "cue": "(will have / slow)",
+          "wrong": [
+            "will have slow",
+            "will has slowed",
+            "will slowed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-029",
+      "text": "War is one cause of migration.",
+      "uses": [
+        "c:the-cause-of",
+        "w:migration:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:migration:noun",
+          "answer": "migration",
+          "accepted": [],
+          "cue": "(many people moving to another place)",
+          "wrong": [
+            "population",
+            "education",
+            "tradition"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-030",
+      "text": "By 2050, life expectancy will have risen to 85.",
+      "grammar": "g:future-continuous-and-future-perfect",
+      "uses": [
+        "g:future-continuous-and-future-perfect",
+        "w:life-expectancy:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:life-expectancy:noun",
+          "answer": "life expectancy",
+          "accepted": [],
+          "cue": "(how long people will probably live)",
+          "wrong": [
+            "birth rate",
+            "retirement age",
+            "generation"
+          ]
+        },
+        {
+          "item": "g:future-continuous-and-future-perfect",
+          "answer": "will have risen",
+          "accepted": [],
+          "cue": "(will have / rise)",
+          "wrong": [
+            "will have rise",
+            "will has risen",
+            "will risen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-031",
+      "text": "Life expectancy is lower in poor countries.",
+      "uses": [
+        "w:life-expectancy:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:life-expectancy:noun",
+          "answer": "Life expectancy",
+          "accepted": [],
+          "cue": "(how long people will probably live)",
+          "wrong": [
+            "Birth rate",
+            "Retirement age",
+            "Generation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-032",
+      "text": "Japan will be looking after an ageing population.",
+      "grammar": "g:future-continuous-and-future-perfect",
+      "uses": [
+        "g:future-continuous-and-future-perfect",
+        "w:population:noun",
+        "w:ageing:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:ageing:adjective",
+          "answer": "ageing",
+          "accepted": [],
+          "cue": "(getting older)",
+          "wrong": [
+            "growing",
+            "young",
+            "healthy"
+          ]
+        },
+        {
+          "item": "g:future-continuous-and-future-perfect",
+          "answer": "will be looking",
+          "accepted": [],
+          "cue": "(will / look, -ing form)",
+          "wrong": [
+            "will be look",
+            "will looking",
+            "will been looking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-033",
+      "text": "An ageing population needs more doctors.",
+      "uses": [
+        "w:population:noun",
+        "w:ageing:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:ageing:adjective",
+          "answer": "ageing",
+          "accepted": [],
+          "cue": "(getting older)",
+          "wrong": [
+            "growing",
+            "young",
+            "healthy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-034",
+      "text": "By 2030, the birth rate will have fallen again.",
+      "grammar": "g:future-continuous-and-future-perfect",
+      "uses": [
+        "g:future-continuous-and-future-perfect",
+        "w:birth-rate:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:birth-rate:noun",
+          "answer": "birth rate",
+          "accepted": [],
+          "cue": "(the number of babies born)",
+          "wrong": [
+            "life expectancy",
+            "average age",
+            "population"
+          ]
+        },
+        {
+          "item": "g:future-continuous-and-future-perfect",
+          "answer": "will have fallen",
+          "accepted": [],
+          "cue": "(will have / fall)",
+          "wrong": [
+            "will have fall",
+            "will has fallen",
+            "will fallen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-035",
+      "text": "The birth rate is lowest in the south.",
+      "uses": [
+        "w:birth-rate:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:birth-rate:noun",
+          "answer": "birth rate",
+          "accepted": [],
+          "cue": "(the number of babies born)",
+          "wrong": [
+            "life expectancy",
+            "average age",
+            "population"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-036",
+      "text": "Workers will be building homes because of rapid growth.",
+      "grammar": "g:future-continuous-and-future-perfect",
+      "uses": [
+        "g:future-continuous-and-future-perfect",
+        "w:rapid:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:rapid:adjective",
+          "answer": "rapid",
+          "accepted": [],
+          "cue": "(very fast)",
+          "wrong": [
+            "slow",
+            "slight",
+            "average"
+          ]
+        },
+        {
+          "item": "g:future-continuous-and-future-perfect",
+          "answer": "will be building",
+          "accepted": [],
+          "cue": "(will / build, -ing form)",
+          "wrong": [
+            "will be build",
+            "will building",
+            "will been building"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-037",
+      "text": "There was a rapid rise in the number of cars.",
+      "uses": [
+        "c:the-number-of",
+        "c:a-rise-in",
+        "w:rapid:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:rapid:adjective",
+          "answer": "rapid",
+          "accepted": [],
+          "cue": "(very fast)",
+          "wrong": [
+            "slow",
+            "slight",
+            "average"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-038",
+      "text": "The north of the country is sparsely populated.",
+      "uses": [
+        "c:sparsely-populated"
+      ],
+      "blanks": [
+        {
+          "item": "c:sparsely-populated",
+          "answer": "sparsely",
+          "accepted": [
+            "thinly"
+          ],
+          "cue": "(with only a few people)",
+          "wrong": [
+            "rarely",
+            "shortly",
+            "hardly any"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-039",
+      "text": "By 2070, these villages will have become sparsely populated.",
+      "grammar": "g:future-continuous-and-future-perfect",
+      "uses": [
+        "g:future-continuous-and-future-perfect",
+        "w:village:noun",
+        "c:sparsely-populated"
+      ],
+      "blanks": [
+        {
+          "item": "c:sparsely-populated",
+          "answer": "sparsely",
+          "accepted": [
+            "thinly"
+          ],
+          "cue": "(with only a few people)",
+          "wrong": [
+            "rarely",
+            "shortly",
+            "hardly any"
+          ]
+        },
+        {
+          "item": "g:future-continuous-and-future-perfect",
+          "answer": "will have become",
+          "accepted": [],
+          "cue": "((will have / become))",
+          "wrong": [
+            "will have became",
+            "will has become",
+            "will had become"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-040",
+      "text": "Cities in India are growing rapidly.",
+      "uses": [
+        "w:rapidly:adverb",
+        "c:grow-rapidly"
+      ],
+      "blanks": [
+        {
+          "item": "c:grow-rapidly",
+          "answer": "rapidly",
+          "accepted": [
+            "quickly",
+            "fast"
+          ],
+          "cue": "(very fast)",
+          "wrong": [
+            "strongly up",
+            "highly",
+            "shortly"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-041",
+      "text": "In 2040, the town will still be growing rapidly.",
+      "grammar": "g:future-continuous-and-future-perfect",
+      "uses": [
+        "g:future-continuous-and-future-perfect",
+        "w:rapidly:adverb",
+        "c:grow-rapidly"
+      ],
+      "blanks": [
+        {
+          "item": "c:grow-rapidly",
+          "answer": "rapidly",
+          "accepted": [
+            "quickly",
+            "fast"
+          ],
+          "cue": "(very fast)",
+          "wrong": [
+            "strongly up",
+            "highly",
+            "shortly"
+          ]
+        },
+        {
+          "item": "g:future-continuous-and-future-perfect",
+          "answer": "will still be growing",
+          "accepted": [],
+          "cue": "(will still / grow, -ing form)",
+          "wrong": [
+            "will still be grow",
+            "will still growing",
+            "will still been growing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-042",
+      "text": "By then, the city will have built homes to accommodate everyone.",
+      "grammar": "g:future-continuous-and-future-perfect",
+      "uses": [
+        "g:future-continuous-and-future-perfect",
+        "w:accommodate:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:accommodate:verb",
+          "answer": "accommodate",
+          "accepted": [],
+          "cue": "(have enough space for)",
+          "wrong": [
+            "commute",
+            "attract",
+            "remove"
+          ]
+        },
+        {
+          "item": "g:future-continuous-and-future-perfect",
+          "answer": "will have built",
+          "accepted": [],
+          "cue": "(will have / build)",
+          "wrong": [
+            "will have build",
+            "will has built",
+            "will built"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-043",
+      "text": "The new stadium can accommodate 50,000 people.",
+      "uses": [
+        "w:accommodate:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:accommodate:verb",
+          "answer": "accommodate",
+          "accepted": [],
+          "cue": "(have enough space for)",
+          "wrong": [
+            "commute",
+            "attract",
+            "remove"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-044",
+      "text": "By 2050, robots will have transformed our lives.",
+      "grammar": "g:future-continuous-and-future-perfect",
+      "uses": [
+        "g:future-continuous-and-future-perfect",
+        "w:robot:noun",
+        "w:transform:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:transform:verb",
+          "answer": "transformed",
+          "accepted": [],
+          "cue": "(change completely)",
+          "wrong": [
+            "preserved",
+            "accommodated",
+            "repeated"
+          ]
+        },
+        {
+          "item": "g:future-continuous-and-future-perfect",
+          "answer": "will have transformed",
+          "accepted": [],
+          "cue": "(will have / transform)",
+          "wrong": [
+            "will have transform",
+            "will has transformed",
+            "will transformed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-045",
+      "text": "The new park transformed the area.",
+      "uses": [
+        "w:area:noun",
+        "w:transform:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:transform:verb",
+          "answer": "transformed",
+          "accepted": [],
+          "cue": "(change completely)",
+          "wrong": [
+            "preserved",
+            "accommodated",
+            "repeated"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-046",
+      "text": "In 2050, every home will be generating its own power.",
+      "grammar": "g:future-continuous-and-future-perfect",
+      "uses": [
+        "g:future-continuous-and-future-perfect",
+        "w:generate:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:generate:verb",
+          "answer": "generating",
+          "accepted": [],
+          "cue": "(produce)",
+          "wrong": [
+            "wasting",
+            "replacing",
+            "containing"
+          ]
+        },
+        {
+          "item": "g:future-continuous-and-future-perfect",
+          "answer": "will be generating",
+          "accepted": [],
+          "cue": "(will / generate, -ing form)",
+          "wrong": [
+            "will be generate",
+            "will generating",
+            "will been generating"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-047",
+      "text": "The wind farm generates enough power for a small town.",
+      "uses": [
+        "w:generate:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:generate:verb",
+          "answer": "generates",
+          "accepted": [],
+          "cue": "(produce)",
+          "wrong": [
+            "wastes",
+            "replaces",
+            "contains"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-048",
+      "text": "By 2035, they will have solved the housing shortage.",
+      "grammar": "g:future-continuous-and-future-perfect",
+      "uses": [
+        "g:future-continuous-and-future-perfect",
+        "w:shortage:noun",
+        "w:housing:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:shortage:noun",
+          "answer": "shortage",
+          "accepted": [],
+          "cue": "(not enough of something)",
+          "wrong": [
+            "majority",
+            "amount",
+            "increase"
+          ]
+        },
+        {
+          "item": "g:future-continuous-and-future-perfect",
+          "answer": "will have solved",
+          "accepted": [],
+          "cue": "(will have / solve)",
+          "wrong": [
+            "will have solve",
+            "will has solved",
+            "will solved"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-049",
+      "text": "There is a shortage of nurses.",
+      "uses": [
+        "w:shortage:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:shortage:noun",
+          "answer": "shortage",
+          "accepted": [],
+          "cue": "(not enough of something)",
+          "wrong": [
+            "majority",
+            "amount",
+            "increase"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-050",
+      "text": "The city will be building more housing next year.",
+      "grammar": "g:future-continuous-and-future-perfect",
+      "uses": [
+        "g:future-continuous-and-future-perfect",
+        "w:housing:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:housing:noun",
+          "answer": "housing",
+          "accepted": [],
+          "cue": "(places for people to live)",
+          "wrong": [
+            "tourism",
+            "security",
+            "furniture"
+          ]
+        },
+        {
+          "item": "g:future-continuous-and-future-perfect",
+          "answer": "will be building",
+          "accepted": [],
+          "cue": "(will / build, -ing form)",
+          "wrong": [
+            "will be build",
+            "will building",
+            "will been building"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-051",
+      "text": "Housing is very expensive in this area.",
+      "uses": [
+        "w:area:noun",
+        "w:housing:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:housing:noun",
+          "answer": "Housing",
+          "accepted": [],
+          "cue": "(places for people to live)",
+          "wrong": [
+            "Tourism",
+            "Security",
+            "Furniture"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-052",
+      "text": "The demand for water is rising.",
+      "uses": [
+        "w:demand:noun",
+        "c:the-demand-for"
+      ],
+      "blanks": [
+        {
+          "item": "c:the-demand-for",
+          "answer": "for",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "of",
+            "to",
+            "with"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-053",
+      "text": "By 2040, the demand for energy will have doubled.",
+      "grammar": "g:future-continuous-and-future-perfect",
+      "uses": [
+        "g:future-continuous-and-future-perfect",
+        "w:demand:noun",
+        "w:double:verb",
+        "w:energy:noun",
+        "c:the-demand-for"
+      ],
+      "blanks": [
+        {
+          "item": "c:the-demand-for",
+          "answer": "for",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "of",
+            "to",
+            "with"
+          ]
+        },
+        {
+          "item": "g:future-continuous-and-future-perfect",
+          "answer": "will have doubled",
+          "accepted": [],
+          "cue": "(will have / double)",
+          "wrong": [
+            "will have double",
+            "will has doubled",
+            "will doubled"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-054",
+      "text": "The new hospital will meet the needs of older people.",
+      "uses": [
+        "c:meet-the-needs-of"
+      ],
+      "blanks": [
+        {
+          "item": "c:meet-the-needs-of",
+          "answer": "meet",
+          "accepted": [
+            "satisfy",
+            "serve"
+          ],
+          "cue": "(be enough for)",
+          "wrong": [
+            "catch",
+            "reach to",
+            "make"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-055",
+      "text": "By then, the town will have grown too big to meet the needs of everyone.",
+      "grammar": "g:future-continuous-and-future-perfect",
+      "uses": [
+        "g:future-continuous-and-future-perfect",
+        "c:meet-the-needs-of"
+      ],
+      "blanks": [
+        {
+          "item": "c:meet-the-needs-of",
+          "answer": "meet",
+          "accepted": [
+            "satisfy",
+            "serve"
+          ],
+          "cue": "(be enough for)",
+          "wrong": [
+            "catch",
+            "reach to",
+            "make"
+          ]
+        },
+        {
+          "item": "g:future-continuous-and-future-perfect",
+          "answer": "will have grown",
+          "accepted": [],
+          "cue": "(will have / grow)",
+          "wrong": [
+            "will have grow",
+            "will has grown",
+            "will grown"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-056",
+      "text": "Automation will have changed most jobs by 2050.",
+      "grammar": "g:future-continuous-and-future-perfect",
+      "uses": [
+        "g:future-continuous-and-future-perfect",
+        "w:automation:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:automation:noun",
+          "answer": "Automation",
+          "accepted": [],
+          "cue": "(machines doing the work of people)",
+          "wrong": [
+            "Migration",
+            "Urbanisation",
+            "Education"
+          ]
+        },
+        {
+          "item": "g:future-continuous-and-future-perfect",
+          "answer": "will have changed",
+          "accepted": [],
+          "cue": "(will have / change)",
+          "wrong": [
+            "will have change",
+            "will has changed",
+            "will changed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-057",
+      "text": "Automation makes the factory faster.",
+      "uses": [
+        "w:automation:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:automation:noun",
+          "answer": "Automation",
+          "accepted": [],
+          "cue": "(machines doing the work of people)",
+          "wrong": [
+            "Migration",
+            "Urbanisation",
+            "Education"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-058",
+      "text": "By 2045, they will have covered a vast area with solar panels.",
+      "grammar": "g:future-continuous-and-future-perfect",
+      "uses": [
+        "g:future-continuous-and-future-perfect",
+        "w:area:noun",
+        "w:solar:adjective",
+        "w:vast:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:vast:adjective",
+          "answer": "vast",
+          "accepted": [],
+          "cue": "(extremely large)",
+          "wrong": [
+            "narrow",
+            "short",
+            "average"
+          ]
+        },
+        {
+          "item": "g:future-continuous-and-future-perfect",
+          "answer": "will have covered",
+          "accepted": [],
+          "cue": "(will have / cover)",
+          "wrong": [
+            "will have cover",
+            "will has covered",
+            "will covered"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-059",
+      "text": "A vast number of people live near the coast.",
+      "uses": [
+        "w:coast:noun",
+        "c:the-number-of",
+        "w:vast:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:vast:adjective",
+          "answer": "vast",
+          "accepted": [],
+          "cue": "(extremely large)",
+          "wrong": [
+            "narrow",
+            "short",
+            "average"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-060",
+      "text": "In 2050, some people will still be living without adequate housing.",
+      "grammar": "g:future-continuous-and-future-perfect",
+      "uses": [
+        "g:future-continuous-and-future-perfect",
+        "w:housing:noun",
+        "w:adequate:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:adequate:adjective",
+          "answer": "adequate",
+          "accepted": [],
+          "cue": "(good enough)",
+          "wrong": [
+            "extra",
+            "poor",
+            "vast"
+          ]
+        },
+        {
+          "item": "g:future-continuous-and-future-perfect",
+          "answer": "will still be living",
+          "accepted": [],
+          "cue": "(will still / live, -ing form)",
+          "wrong": [
+            "will still be live",
+            "will still living",
+            "will still been living"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-061",
+      "text": "The old pipes are not adequate for a big city.",
+      "uses": [
+        "w:adequate:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:adequate:adjective",
+          "answer": "adequate",
+          "accepted": [],
+          "cue": "(good enough)",
+          "wrong": [
+            "extra",
+            "poor",
+            "vast"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-062",
+      "text": "In 30 years, we will still be talking about overpopulation.",
+      "grammar": "g:future-continuous-and-future-perfect",
+      "uses": [
+        "g:future-continuous-and-future-perfect",
+        "w:overpopulation:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:overpopulation:noun",
+          "answer": "overpopulation",
+          "accepted": [],
+          "cue": "(too many people in one place)",
+          "wrong": [
+            "birth rate",
+            "congestion",
+            "shortage"
+          ]
+        },
+        {
+          "item": "g:future-continuous-and-future-perfect",
+          "answer": "will still be talking",
+          "accepted": [],
+          "cue": "(will still / talk, -ing form)",
+          "wrong": [
+            "will still be talk",
+            "will still talking",
+            "will still been talking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-063",
+      "text": "Overpopulation can lead to a shortage of water.",
+      "uses": [
+        "c:lead-to",
+        "w:shortage:noun",
+        "w:overpopulation:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:overpopulation:noun",
+          "answer": "Overpopulation",
+          "accepted": [],
+          "cue": "(too many people in one place)",
+          "wrong": [
+            "Birth rate",
+            "Congestion",
+            "Shortage"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-064",
+      "text": "This time next year, they will be opening the station that is now in the pipeline.",
+      "grammar": "g:future-continuous-and-future-perfect",
+      "uses": [
+        "g:future-continuous-and-future-perfect",
+        "w:in-the-pipeline:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:in-the-pipeline:phrase",
+          "answer": "in the pipeline",
+          "accepted": [],
+          "cue": "(being planned)",
+          "wrong": [
+            "off the menu",
+            "out of date",
+            "over the moon"
+          ]
+        },
+        {
+          "item": "g:future-continuous-and-future-perfect",
+          "answer": "will be opening",
+          "accepted": [],
+          "cue": "(will / open, -ing form)",
+          "wrong": [
+            "will be open",
+            "will opening",
+            "will been opening"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-065",
+      "text": "Three new schools are in the pipeline.",
+      "uses": [
+        "w:in-the-pipeline:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:in-the-pipeline:phrase",
+          "answer": "in the pipeline",
+          "accepted": [],
+          "cue": "(being planned)",
+          "wrong": [
+            "off the menu",
+            "out of date",
+            "over the moon"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-066",
+      "text": "Many big cities face a problem with traffic.",
+      "uses": [
+        "w:traffic:noun",
+        "c:face-a-problem"
+      ],
+      "blanks": [
+        {
+          "item": "c:face-a-problem",
+          "answer": "face",
+          "accepted": [
+            "have",
+            "encounter"
+          ],
+          "cue": "(have to deal with)",
+          "wrong": [
+            "look",
+            "see",
+            "do"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cities-of-the-future-067",
+      "text": "In 2050, towns by the sea will be facing a problem with floods.",
+      "grammar": "g:future-continuous-and-future-perfect",
+      "uses": [
+        "g:future-continuous-and-future-perfect",
+        "w:flood:noun",
+        "c:face-a-problem"
+      ],
+      "blanks": [
+        {
+          "item": "c:face-a-problem",
+          "answer": "facing",
+          "accepted": [
+            "having",
+            "encountering"
+          ],
+          "cue": "(have to deal with)",
+          "wrong": [
+            "looking",
+            "seeing",
+            "doing"
+          ]
+        },
+        {
+          "item": "g:future-continuous-and-future-perfect",
+          "answer": "will be facing",
+          "accepted": [],
+          "cue": "(will / face, -ing form)",
+          "wrong": [
+            "will be face",
+            "will facing",
+            "will been facing"
+          ]
+        }
+      ]
+    }
+  ]
+}

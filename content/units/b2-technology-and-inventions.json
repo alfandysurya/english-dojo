@@ -1,0 +1,2733 @@
+{
+  "unit": {
+    "id": "b2-technology-and-inventions",
+    "title": "Technology and inventions",
+    "level": "B2",
+    "order": 8,
+    "topic": "technology",
+    "grammar": "g:non-defining-relative-clause",
+    "lessons": [
+      {
+        "id": "b2-technology-and-inventions-l1",
+        "newItems": [
+          "g:non-defining-relative-clause"
+        ],
+        "sentences": [
+          "s:b2-technology-and-inventions-001",
+          "s:b2-technology-and-inventions-002",
+          "s:b2-technology-and-inventions-003",
+          "s:b2-technology-and-inventions-004",
+          "s:b2-technology-and-inventions-005",
+          "s:b2-technology-and-inventions-006",
+          "s:b2-technology-and-inventions-007",
+          "s:b2-technology-and-inventions-008",
+          "s:b2-technology-and-inventions-009",
+          "s:b2-technology-and-inventions-010",
+          "s:b2-technology-and-inventions-011",
+          "s:b2-technology-and-inventions-012",
+          "s:b2-technology-and-inventions-013"
+        ]
+      },
+      {
+        "id": "b2-technology-and-inventions-l2",
+        "newItems": [
+          "w:innovation:noun",
+          "w:gadget:noun",
+          "w:breakthrough:noun",
+          "w:launch:verb",
+          "w:patent:noun",
+          "c:cutting-edge-technology",
+          "c:store-data"
+        ],
+        "sentences": [
+          "s:b2-technology-and-inventions-014",
+          "s:b2-technology-and-inventions-015",
+          "s:b2-technology-and-inventions-016",
+          "s:b2-technology-and-inventions-017",
+          "s:b2-technology-and-inventions-018",
+          "s:b2-technology-and-inventions-019",
+          "s:b2-technology-and-inventions-020",
+          "s:b2-technology-and-inventions-021",
+          "s:b2-technology-and-inventions-022",
+          "s:b2-technology-and-inventions-023",
+          "s:b2-technology-and-inventions-024",
+          "s:b2-technology-and-inventions-025",
+          "s:b2-technology-and-inventions-026",
+          "s:b2-technology-and-inventions-027"
+        ]
+      },
+      {
+        "id": "b2-technology-and-inventions-l3",
+        "newItems": [
+          "w:prototype:noun",
+          "w:digital:adjective",
+          "w:software:noun",
+          "w:efficient:adjective",
+          "w:function:noun",
+          "c:the-digital-age",
+          "c:launch-a-product"
+        ],
+        "sentences": [
+          "s:b2-technology-and-inventions-028",
+          "s:b2-technology-and-inventions-029",
+          "s:b2-technology-and-inventions-030",
+          "s:b2-technology-and-inventions-031",
+          "s:b2-technology-and-inventions-032",
+          "s:b2-technology-and-inventions-033",
+          "s:b2-technology-and-inventions-034",
+          "s:b2-technology-and-inventions-035",
+          "s:b2-technology-and-inventions-036",
+          "s:b2-technology-and-inventions-037",
+          "s:b2-technology-and-inventions-038",
+          "s:b2-technology-and-inventions-039",
+          "s:b2-technology-and-inventions-040",
+          "s:b2-technology-and-inventions-041"
+        ]
+      },
+      {
+        "id": "b2-technology-and-inventions-l4",
+        "newItems": [
+          "w:obsolete:adjective",
+          "w:compatible:adjective",
+          "w:upgrade:verb",
+          "w:virtual:adjective",
+          "w:hacker:noun",
+          "c:advances-in"
+        ],
+        "sentences": [
+          "s:b2-technology-and-inventions-042",
+          "s:b2-technology-and-inventions-043",
+          "s:b2-technology-and-inventions-044",
+          "s:b2-technology-and-inventions-045",
+          "s:b2-technology-and-inventions-046",
+          "s:b2-technology-and-inventions-047",
+          "s:b2-technology-and-inventions-048",
+          "s:b2-technology-and-inventions-049",
+          "s:b2-technology-and-inventions-050",
+          "s:b2-technology-and-inventions-051",
+          "s:b2-technology-and-inventions-052",
+          "s:b2-technology-and-inventions-053"
+        ]
+      },
+      {
+        "id": "b2-technology-and-inventions-l5",
+        "newItems": [
+          "w:sophisticated:adjective",
+          "w:revolutionise:verb",
+          "w:data:noun",
+          "w:manually:adverb",
+          "w:up-to-speed:phrase",
+          "c:make-progress"
+        ],
+        "sentences": [
+          "s:b2-technology-and-inventions-054",
+          "s:b2-technology-and-inventions-055",
+          "s:b2-technology-and-inventions-056",
+          "s:b2-technology-and-inventions-057",
+          "s:b2-technology-and-inventions-058",
+          "s:b2-technology-and-inventions-059",
+          "s:b2-technology-and-inventions-060",
+          "s:b2-technology-and-inventions-061",
+          "s:b2-technology-and-inventions-062",
+          "s:b2-technology-and-inventions-063",
+          "s:b2-technology-and-inventions-064",
+          "s:b2-technology-and-inventions-065"
+        ]
+      },
+      {
+        "id": "b2-technology-and-inventions-l6",
+        "newItems": [],
+        "sentences": [
+          "s:b2-technology-and-inventions-014",
+          "s:b2-technology-and-inventions-018",
+          "s:b2-technology-and-inventions-025",
+          "s:b2-technology-and-inventions-030",
+          "s:b2-technology-and-inventions-036",
+          "s:b2-technology-and-inventions-041",
+          "s:b2-technology-and-inventions-046",
+          "s:b2-technology-and-inventions-053",
+          "s:b2-technology-and-inventions-058",
+          "s:b2-politics-and-power-018",
+          "s:b2-education-choices-048",
+          "s:b2-public-health-055"
+        ]
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g:non-defining-relative-clause",
+      "level": "B2",
+      "topic": "technology",
+      "tags": [
+        "task1",
+        "task2",
+        "speaking"
+      ],
+      "source": "Grammar list in the PRD; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "grammar",
+      "title": "Non-defining relative clause",
+      "rule": "Use it to add extra information between commas. The sentence still makes sense without it.",
+      "form": "…, who / which / whose / where + clause, …",
+      "area": "relative clauses",
+      "mistake": {
+        "wrong": "My phone, that is new, takes good photos.",
+        "right": "My phone, which is new, takes good photos.",
+        "why": "After a comma, use “who” or “which”, never “that”."
+      },
+      "examples": [
+        "s:b2-technology-and-inventions-001",
+        "s:b2-technology-and-inventions-002",
+        "s:b2-technology-and-inventions-003"
+      ],
+      "practice": [
+        "s:b2-technology-and-inventions-004",
+        "s:b2-technology-and-inventions-005",
+        "s:b2-technology-and-inventions-006",
+        "s:b2-technology-and-inventions-007",
+        "s:b2-technology-and-inventions-008",
+        "s:b2-technology-and-inventions-009",
+        "s:b2-technology-and-inventions-010",
+        "s:b2-technology-and-inventions-011",
+        "s:b2-technology-and-inventions-012",
+        "s:b2-technology-and-inventions-013",
+        "s:b2-technology-and-inventions-014",
+        "s:b2-technology-and-inventions-016",
+        "s:b2-technology-and-inventions-018",
+        "s:b2-technology-and-inventions-020",
+        "s:b2-technology-and-inventions-022",
+        "s:b2-technology-and-inventions-025",
+        "s:b2-technology-and-inventions-027",
+        "s:b2-technology-and-inventions-028",
+        "s:b2-technology-and-inventions-030",
+        "s:b2-technology-and-inventions-032",
+        "s:b2-technology-and-inventions-034",
+        "s:b2-technology-and-inventions-036",
+        "s:b2-technology-and-inventions-039",
+        "s:b2-technology-and-inventions-041",
+        "s:b2-technology-and-inventions-042",
+        "s:b2-technology-and-inventions-044",
+        "s:b2-technology-and-inventions-046",
+        "s:b2-technology-and-inventions-048",
+        "s:b2-technology-and-inventions-050",
+        "s:b2-technology-and-inventions-053",
+        "s:b2-technology-and-inventions-054",
+        "s:b2-technology-and-inventions-056",
+        "s:b2-technology-and-inventions-058",
+        "s:b2-technology-and-inventions-060",
+        "s:b2-technology-and-inventions-062",
+        "s:b2-technology-and-inventions-065"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "id": "w:innovation:noun",
+      "level": "B2",
+      "topic": "technology",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Linking words for IELTS.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "innovation",
+      "type": "noun",
+      "meaning": "a new idea or way of doing something",
+      "spellings": [
+        "innovation"
+      ],
+      "synonyms": [
+        {
+          "text": "new idea"
+        },
+        {
+          "text": "invention"
+        }
+      ],
+      "family": [
+        "innovate",
+        "innovative"
+      ],
+      "examples": [
+        "s:b2-technology-and-inventions-014",
+        "s:b2-technology-and-inventions-015"
+      ]
+    },
+    {
+      "id": "w:gadget:noun",
+      "level": "B2",
+      "topic": "technology",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "gadget",
+      "type": "noun",
+      "meaning": "a small, useful machine",
+      "spellings": [
+        "gadget"
+      ],
+      "synonyms": [
+        {
+          "text": "device"
+        },
+        {
+          "text": "tool"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-technology-and-inventions-016",
+        "s:b2-technology-and-inventions-017"
+      ]
+    },
+    {
+      "id": "w:breakthrough:noun",
+      "level": "B2",
+      "topic": "technology",
+      "tags": [
+        "task2"
+      ],
+      "source": "Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "breakthrough",
+      "type": "noun",
+      "meaning": "an important discovery after a lot of work",
+      "spellings": [
+        "breakthrough"
+      ],
+      "synonyms": [
+        {
+          "text": "important discovery"
+        },
+        {
+          "text": "big step forward"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-technology-and-inventions-018",
+        "s:b2-technology-and-inventions-019"
+      ]
+    },
+    {
+      "id": "w:launch:verb",
+      "level": "B2",
+      "topic": "technology",
+      "tags": [
+        "task2"
+      ],
+      "source": "Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "launch",
+      "type": "verb",
+      "meaning": "to start selling or using something new",
+      "verb": {
+        "v1": "launch",
+        "v2": [
+          "launched"
+        ],
+        "v3": [
+          "launched"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "launch"
+      ],
+      "synonyms": [
+        {
+          "text": "introduce"
+        },
+        {
+          "text": "release"
+        }
+      ],
+      "family": [
+        "launch (noun)"
+      ],
+      "examples": [
+        "s:b2-technology-and-inventions-020",
+        "s:b2-technology-and-inventions-021"
+      ]
+    },
+    {
+      "id": "w:patent:noun",
+      "level": "B2",
+      "topic": "technology",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "patent",
+      "type": "noun",
+      "meaning": "the legal right to be the only one to make or sell an invention",
+      "spellings": [
+        "patent"
+      ],
+      "synonyms": [
+        {
+          "text": "legal right to an invention"
+        }
+      ],
+      "family": [
+        "patent (verb)"
+      ],
+      "examples": [
+        "s:b2-technology-and-inventions-022",
+        "s:b2-technology-and-inventions-023"
+      ]
+    },
+    {
+      "id": "w:prototype:noun",
+      "level": "B2",
+      "topic": "technology",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "prototype",
+      "type": "noun",
+      "meaning": "the first example of a new machine",
+      "spellings": [
+        "prototype"
+      ],
+      "synonyms": [
+        {
+          "text": "first model"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-technology-and-inventions-028",
+        "s:b2-technology-and-inventions-029"
+      ]
+    },
+    {
+      "id": "w:digital:adjective",
+      "level": "B2",
+      "topic": "technology",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "digital",
+      "type": "adjective",
+      "meaning": "using computers and electronic signals",
+      "spellings": [
+        "digital"
+      ],
+      "synonyms": [
+        {
+          "text": "computer-based"
+        },
+        {
+          "text": "electronic"
+        }
+      ],
+      "family": [
+        "digitally",
+        "digitise"
+      ],
+      "examples": [
+        "s:b2-technology-and-inventions-030",
+        "s:b2-technology-and-inventions-031"
+      ]
+    },
+    {
+      "id": "w:software:noun",
+      "level": "B2",
+      "topic": "technology",
+      "tags": [
+        "task2"
+      ],
+      "source": "Linking words for IELTS.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Advanced Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "software",
+      "type": "noun",
+      "meaning": "the programs that run on a computer",
+      "spellings": [
+        "software"
+      ],
+      "synonyms": [
+        {
+          "text": "programs"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-technology-and-inventions-032",
+        "s:b2-technology-and-inventions-033"
+      ]
+    },
+    {
+      "id": "w:efficient:adjective",
+      "level": "B2",
+      "topic": "technology",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "efficient",
+      "type": "adjective",
+      "meaning": "working well without wasting time or energy",
+      "spellings": [
+        "efficient"
+      ],
+      "synonyms": [
+        {
+          "text": "well organised"
+        },
+        {
+          "text": "effective"
+        }
+      ],
+      "family": [
+        "efficiently",
+        "efficiency"
+      ],
+      "examples": [
+        "s:b2-technology-and-inventions-034",
+        "s:b2-technology-and-inventions-035"
+      ]
+    },
+    {
+      "id": "w:function:noun",
+      "level": "B2",
+      "topic": "technology",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "function",
+      "type": "noun",
+      "meaning": "what something is made to do",
+      "spellings": [
+        "function"
+      ],
+      "synonyms": [
+        {
+          "text": "purpose"
+        },
+        {
+          "text": "role"
+        }
+      ],
+      "family": [
+        "function (verb)",
+        "functional"
+      ],
+      "examples": [
+        "s:b2-technology-and-inventions-036",
+        "s:b2-technology-and-inventions-037"
+      ]
+    },
+    {
+      "id": "w:obsolete:adjective",
+      "level": "B2",
+      "topic": "technology",
+      "tags": [
+        "task2"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "obsolete",
+      "type": "adjective",
+      "meaning": "no longer used because something newer exists",
+      "spellings": [
+        "obsolete"
+      ],
+      "synonyms": [
+        {
+          "text": "out of date"
+        },
+        {
+          "text": "outdated"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-technology-and-inventions-042",
+        "s:b2-technology-and-inventions-043"
+      ]
+    },
+    {
+      "id": "w:compatible:adjective",
+      "level": "B2",
+      "topic": "technology",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "compatible",
+      "type": "adjective",
+      "meaning": "able to work together with another machine or program",
+      "spellings": [
+        "compatible"
+      ],
+      "synonyms": [
+        {
+          "text": "able to work together"
+        }
+      ],
+      "family": [
+        "compatibility",
+        "incompatible"
+      ],
+      "examples": [
+        "s:b2-technology-and-inventions-044",
+        "s:b2-technology-and-inventions-045"
+      ]
+    },
+    {
+      "id": "w:upgrade:verb",
+      "level": "B2",
+      "topic": "technology",
+      "tags": [
+        "task2"
+      ],
+      "source": "Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "upgrade",
+      "type": "verb",
+      "meaning": "to change something for a newer or better version",
+      "verb": {
+        "v1": "upgrade",
+        "v2": [
+          "upgraded"
+        ],
+        "v3": [
+          "upgraded"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "upgrade"
+      ],
+      "synonyms": [
+        {
+          "text": "improve"
+        },
+        {
+          "text": "modernise"
+        }
+      ],
+      "family": [
+        "upgrade (noun)"
+      ],
+      "examples": [
+        "s:b2-technology-and-inventions-046",
+        "s:b2-technology-and-inventions-047"
+      ]
+    },
+    {
+      "id": "w:virtual:adjective",
+      "level": "B2",
+      "topic": "technology",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "virtual",
+      "type": "adjective",
+      "meaning": "made by computer, not real",
+      "spellings": [
+        "virtual"
+      ],
+      "synonyms": [
+        {
+          "text": "computer-made"
+        },
+        {
+          "text": "simulated"
+        }
+      ],
+      "family": [
+        "virtually"
+      ],
+      "examples": [
+        "s:b2-technology-and-inventions-048",
+        "s:b2-technology-and-inventions-049"
+      ]
+    },
+    {
+      "id": "w:hacker:noun",
+      "level": "B2",
+      "topic": "technology",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "hacker",
+      "type": "noun",
+      "meaning": "a person who gets into other people’s computers without permission",
+      "spellings": [
+        "hacker"
+      ],
+      "synonyms": [
+        {
+          "text": "computer criminal"
+        }
+      ],
+      "family": [
+        "hack",
+        "hacking"
+      ],
+      "examples": [
+        "s:b2-technology-and-inventions-050",
+        "s:b2-technology-and-inventions-051"
+      ]
+    },
+    {
+      "id": "w:sophisticated:adjective",
+      "level": "B2",
+      "topic": "technology",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "sophisticated",
+      "type": "adjective",
+      "meaning": "advanced and made with many clever parts",
+      "spellings": [
+        "sophisticated"
+      ],
+      "synonyms": [
+        {
+          "text": "advanced"
+        },
+        {
+          "text": "complex"
+        }
+      ],
+      "family": [
+        "sophistication"
+      ],
+      "examples": [
+        "s:b2-technology-and-inventions-054",
+        "s:b2-technology-and-inventions-055"
+      ]
+    },
+    {
+      "id": "w:revolutionise:verb",
+      "level": "B2",
+      "topic": "technology",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "revolutionise",
+      "type": "verb",
+      "meaning": "to change completely the way people do something",
+      "verb": {
+        "v1": "revolutionise",
+        "v2": [
+          "revolutionised"
+        ],
+        "v3": [
+          "revolutionised"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "revolutionise"
+      ],
+      "synonyms": [
+        {
+          "text": "transform"
+        },
+        {
+          "text": "change completely"
+        }
+      ],
+      "family": [
+        "revolution",
+        "revolutionary"
+      ],
+      "examples": [
+        "s:b2-technology-and-inventions-056",
+        "s:b2-technology-and-inventions-057"
+      ]
+    },
+    {
+      "id": "w:data:noun",
+      "level": "B2",
+      "topic": "technology",
+      "tags": [
+        "task1",
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "data",
+      "type": "noun",
+      "meaning": "facts and numbers that are collected",
+      "spellings": [
+        "data"
+      ],
+      "synonyms": [
+        {
+          "text": "information"
+        },
+        {
+          "text": "facts and figures"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-technology-and-inventions-058",
+        "s:b2-technology-and-inventions-059"
+      ]
+    },
+    {
+      "id": "w:manually:adverb",
+      "level": "B2",
+      "topic": "technology",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "manually",
+      "type": "adverb",
+      "meaning": "by hand, not by machine",
+      "spellings": [
+        "manually"
+      ],
+      "synonyms": [
+        {
+          "text": "by hand"
+        }
+      ],
+      "family": [
+        "manual"
+      ],
+      "examples": [
+        "s:b2-technology-and-inventions-060",
+        "s:b2-technology-and-inventions-061"
+      ]
+    },
+    {
+      "id": "w:up-to-speed:phrase",
+      "level": "B2",
+      "topic": "technology",
+      "tags": [
+        "speaking",
+        "idiom"
+      ],
+      "source": "IDIOMS FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "up to speed",
+      "type": "phrase",
+      "meaning": "having all the newest information",
+      "spellings": [
+        "up to speed"
+      ],
+      "synonyms": [
+        {
+          "text": "well informed"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-technology-and-inventions-062",
+        "s:b2-technology-and-inventions-063"
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "id": "c:cutting-edge-technology",
+      "level": "B2",
+      "topic": "technology",
+      "tags": [
+        "task2"
+      ],
+      "source": "Collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "cutting-edge technology",
+      "meaning": "the newest and best technology",
+      "gap": "cutting-edge",
+      "accepted": [
+        "state-of-the-art",
+        "advanced"
+      ],
+      "wrongPartners": [
+        "sharp-edge",
+        "youngest",
+        "latest time"
+      ],
+      "pattern": "adj+noun",
+      "examples": [
+        "s:b2-technology-and-inventions-024",
+        "s:b2-technology-and-inventions-025"
+      ]
+    },
+    {
+      "id": "c:store-data",
+      "level": "B2",
+      "topic": "technology",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "store data",
+      "meaning": "to keep information on a computer",
+      "gap": "store",
+      "accepted": [
+        "save",
+        "keep"
+      ],
+      "wrongPartners": [
+        "hide away",
+        "put in",
+        "close"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b2-technology-and-inventions-026",
+        "s:b2-technology-and-inventions-027"
+      ]
+    },
+    {
+      "id": "c:the-digital-age",
+      "level": "B2",
+      "topic": "technology",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "the digital age",
+      "meaning": "the present time, when computers are everywhere",
+      "gap": "digital",
+      "accepted": [
+        "information"
+      ],
+      "wrongPartners": [
+        "number",
+        "electric",
+        "computed"
+      ],
+      "pattern": "adj+noun",
+      "examples": [
+        "s:b2-technology-and-inventions-038",
+        "s:b2-technology-and-inventions-039"
+      ]
+    },
+    {
+      "id": "c:launch-a-product",
+      "level": "B2",
+      "topic": "technology",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "launch a product",
+      "meaning": "to start selling a new thing",
+      "gap": "launch",
+      "accepted": [
+        "introduce",
+        "release",
+        "bring out"
+      ],
+      "wrongPartners": [
+        "start up",
+        "throw",
+        "begin up"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b2-technology-and-inventions-040",
+        "s:b2-technology-and-inventions-041"
+      ]
+    },
+    {
+      "id": "c:advances-in",
+      "level": "B2",
+      "topic": "technology",
+      "tags": [
+        "task2"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "advances in",
+      "meaning": "progress in a subject",
+      "gap": "in",
+      "accepted": [],
+      "wrongPartners": [
+        "at",
+        "of",
+        "to"
+      ],
+      "pattern": "noun+prep",
+      "examples": [
+        "s:b2-technology-and-inventions-052",
+        "s:b2-technology-and-inventions-053"
+      ]
+    },
+    {
+      "id": "c:make-progress",
+      "level": "B2",
+      "topic": "technology",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "make progress",
+      "meaning": "to get better or move forward",
+      "gap": "make",
+      "accepted": [],
+      "wrongPartners": [
+        "do",
+        "have",
+        "go"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b2-technology-and-inventions-064",
+        "s:b2-technology-and-inventions-065"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s:b2-technology-and-inventions-001",
+      "text": "My brother, who lives in Rome, is a doctor.",
+      "grammar": "g:non-defining-relative-clause",
+      "uses": [
+        "g:non-defining-relative-clause"
+      ],
+      "blanks": [
+        {
+          "item": "g:non-defining-relative-clause",
+          "answer": "who",
+          "accepted": [],
+          "cue": "(relative word, for a person)",
+          "wrong": [
+            "that",
+            "which",
+            "whose"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-002",
+      "text": "This bag, which was a present, is very old.",
+      "grammar": "g:non-defining-relative-clause",
+      "uses": [
+        "g:non-defining-relative-clause"
+      ],
+      "blanks": [
+        {
+          "item": "g:non-defining-relative-clause",
+          "answer": "which",
+          "accepted": [],
+          "cue": "(relative word, for a thing)",
+          "wrong": [
+            "that",
+            "who",
+            "what"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-003",
+      "text": "Mrs Lee, whose son is in my class, is a nurse.",
+      "grammar": "g:non-defining-relative-clause",
+      "uses": [
+        "g:non-defining-relative-clause"
+      ],
+      "blanks": [
+        {
+          "item": "g:non-defining-relative-clause",
+          "answer": "whose",
+          "accepted": [],
+          "cue": "(relative word, for something that belongs to a person)",
+          "wrong": [
+            "who",
+            "which",
+            "that"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-004",
+      "text": "Our car, which is ten years old, still works well.",
+      "grammar": "g:non-defining-relative-clause",
+      "uses": [
+        "g:non-defining-relative-clause"
+      ],
+      "blanks": [
+        {
+          "item": "g:non-defining-relative-clause",
+          "answer": "which",
+          "accepted": [],
+          "cue": "(relative word, for a thing)",
+          "wrong": [
+            "that",
+            "who",
+            "what"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-005",
+      "text": "My teacher, who is from Spain, loves music.",
+      "grammar": "g:non-defining-relative-clause",
+      "uses": [
+        "g:non-defining-relative-clause"
+      ],
+      "blanks": [
+        {
+          "item": "g:non-defining-relative-clause",
+          "answer": "who",
+          "accepted": [],
+          "cue": "(relative word, for a person)",
+          "wrong": [
+            "that",
+            "which",
+            "whose"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-006",
+      "text": "We stayed in York, where we visited friends.",
+      "grammar": "g:non-defining-relative-clause",
+      "uses": [
+        "g:non-defining-relative-clause"
+      ],
+      "blanks": [
+        {
+          "item": "g:non-defining-relative-clause",
+          "answer": "where",
+          "accepted": [],
+          "cue": "(relative word, for a place)",
+          "wrong": [
+            "which",
+            "that",
+            "who"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-007",
+      "text": "Tom, whose car was stolen, called the police.",
+      "grammar": "g:non-defining-relative-clause",
+      "uses": [
+        "g:non-defining-relative-clause"
+      ],
+      "blanks": [
+        {
+          "item": "g:non-defining-relative-clause",
+          "answer": "whose",
+          "accepted": [],
+          "cue": "(relative word, for something that belongs to a person)",
+          "wrong": [
+            "who",
+            "which",
+            "that"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-008",
+      "text": "The soup, which was cold, tasted bad.",
+      "grammar": "g:non-defining-relative-clause",
+      "uses": [
+        "g:non-defining-relative-clause"
+      ],
+      "blanks": [
+        {
+          "item": "g:non-defining-relative-clause",
+          "answer": "which",
+          "accepted": [],
+          "cue": "(relative word, for a thing)",
+          "wrong": [
+            "that",
+            "who",
+            "what"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-009",
+      "text": "Anna, who I met at school, is now my wife.",
+      "grammar": "g:non-defining-relative-clause",
+      "uses": [
+        "g:non-defining-relative-clause"
+      ],
+      "blanks": [
+        {
+          "item": "g:non-defining-relative-clause",
+          "answer": "who",
+          "accepted": [
+            "whom"
+          ],
+          "cue": "(relative word, for a person)",
+          "wrong": [
+            "that",
+            "which",
+            "whose"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-010",
+      "text": "This hotel, which has 200 rooms, is by the sea.",
+      "grammar": "g:non-defining-relative-clause",
+      "uses": [
+        "g:non-defining-relative-clause"
+      ],
+      "blanks": [
+        {
+          "item": "g:non-defining-relative-clause",
+          "answer": "which",
+          "accepted": [],
+          "cue": "(relative word, for a thing)",
+          "wrong": [
+            "that",
+            "who",
+            "what"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-011",
+      "text": "She moved to Paris, where she found a job.",
+      "grammar": "g:non-defining-relative-clause",
+      "uses": [
+        "g:non-defining-relative-clause"
+      ],
+      "blanks": [
+        {
+          "item": "g:non-defining-relative-clause",
+          "answer": "where",
+          "accepted": [],
+          "cue": "(relative word, for a place)",
+          "wrong": [
+            "which",
+            "that",
+            "who"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-012",
+      "text": "My uncle, who never travels, hates planes.",
+      "grammar": "g:non-defining-relative-clause",
+      "uses": [
+        "g:non-defining-relative-clause"
+      ],
+      "blanks": [
+        {
+          "item": "g:non-defining-relative-clause",
+          "answer": "who",
+          "accepted": [],
+          "cue": "(relative word, for a person)",
+          "wrong": [
+            "that",
+            "which",
+            "whose"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-013",
+      "text": "The writer, whose books are famous, is only 20.",
+      "grammar": "g:non-defining-relative-clause",
+      "uses": [
+        "g:non-defining-relative-clause"
+      ],
+      "blanks": [
+        {
+          "item": "g:non-defining-relative-clause",
+          "answer": "whose",
+          "accepted": [],
+          "cue": "(relative word, for something that belongs to a person)",
+          "wrong": [
+            "who",
+            "which",
+            "that"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-014",
+      "text": "The innovation, which saves water, came from a student.",
+      "grammar": "g:non-defining-relative-clause",
+      "uses": [
+        "g:non-defining-relative-clause",
+        "w:innovation:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:innovation:noun",
+          "answer": "innovation",
+          "accepted": [],
+          "cue": "(a new idea or method)",
+          "wrong": [
+            "tradition",
+            "mistake",
+            "custom"
+          ]
+        },
+        {
+          "item": "g:non-defining-relative-clause",
+          "answer": "which",
+          "accepted": [],
+          "cue": "(relative word, for a thing)",
+          "wrong": [
+            "that",
+            "who",
+            "what"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-015",
+      "text": "The company is famous for its innovation.",
+      "uses": [
+        "w:innovation:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:innovation:noun",
+          "answer": "innovation",
+          "accepted": [],
+          "cue": "(a new idea or method)",
+          "wrong": [
+            "tradition",
+            "mistake",
+            "custom"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-016",
+      "text": "This gadget, which opens bottles, was a gift.",
+      "grammar": "g:non-defining-relative-clause",
+      "uses": [
+        "g:non-defining-relative-clause",
+        "w:gadget:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:gadget:noun",
+          "answer": "gadget",
+          "accepted": [],
+          "cue": "(a small, useful machine)",
+          "wrong": [
+            "vehicle",
+            "program",
+            "battery"
+          ]
+        },
+        {
+          "item": "g:non-defining-relative-clause",
+          "answer": "which",
+          "accepted": [],
+          "cue": "(relative word, for a thing)",
+          "wrong": [
+            "that",
+            "who",
+            "what"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-017",
+      "text": "My dad loves buying kitchen gadgets.",
+      "uses": [
+        "w:gadget:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:gadget:noun",
+          "answer": "gadgets",
+          "accepted": [],
+          "cue": "(a small, useful machine)",
+          "wrong": [
+            "vehicles",
+            "programs",
+            "batteries"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-018",
+      "text": "The breakthrough, which took ten years, will help sick children.",
+      "grammar": "g:non-defining-relative-clause",
+      "uses": [
+        "g:non-defining-relative-clause",
+        "w:breakthrough:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:breakthrough:noun",
+          "answer": "breakthrough",
+          "accepted": [],
+          "cue": "(an important discovery)",
+          "wrong": [
+            "failure",
+            "habit",
+            "problem"
+          ]
+        },
+        {
+          "item": "g:non-defining-relative-clause",
+          "answer": "which",
+          "accepted": [],
+          "cue": "(relative word, for a thing)",
+          "wrong": [
+            "that",
+            "who",
+            "what"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-019",
+      "text": "Scientists made a breakthrough in cancer research.",
+      "uses": [
+        "w:breakthrough:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:breakthrough:noun",
+          "answer": "breakthrough",
+          "accepted": [],
+          "cue": "(an important discovery)",
+          "wrong": [
+            "failure",
+            "habit",
+            "problem"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-020",
+      "text": "The company, whose first phone failed, has launched a new one.",
+      "grammar": "g:non-defining-relative-clause",
+      "uses": [
+        "g:non-defining-relative-clause",
+        "w:fail:verb",
+        "w:launch:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:launch:verb",
+          "answer": "launched",
+          "accepted": [],
+          "cue": "(start selling something new)",
+          "wrong": [
+            "cancelled",
+            "copied",
+            "repaired"
+          ]
+        },
+        {
+          "item": "g:non-defining-relative-clause",
+          "answer": "whose",
+          "accepted": [],
+          "cue": "(relative word, for something that belongs to a company)",
+          "wrong": [
+            "who",
+            "which",
+            "that"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-021",
+      "text": "They will launch the new game in March.",
+      "uses": [
+        "w:launch:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:launch:verb",
+          "answer": "launch",
+          "accepted": [],
+          "cue": "(start selling something new)",
+          "wrong": [
+            "cancel",
+            "copy",
+            "repair"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-022",
+      "text": "His patent, which he sold in 1990, made him rich.",
+      "grammar": "g:non-defining-relative-clause",
+      "uses": [
+        "g:non-defining-relative-clause",
+        "w:patent:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:patent:noun",
+          "answer": "patent",
+          "accepted": [],
+          "cue": "(a legal right to an invention)",
+          "wrong": [
+            "product",
+            "receipt",
+            "discount"
+          ]
+        },
+        {
+          "item": "g:non-defining-relative-clause",
+          "answer": "which",
+          "accepted": [],
+          "cue": "(relative word, for a thing)",
+          "wrong": [
+            "that",
+            "who",
+            "what"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-023",
+      "text": "She has a patent for a new kind of door.",
+      "uses": [
+        "w:patent:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:patent:noun",
+          "answer": "patent",
+          "accepted": [],
+          "cue": "(a legal right to an invention)",
+          "wrong": [
+            "product",
+            "receipt",
+            "discount"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-024",
+      "text": "The hospital uses cutting-edge technology.",
+      "uses": [
+        "w:technology:noun",
+        "c:cutting-edge-technology"
+      ],
+      "blanks": [
+        {
+          "item": "c:cutting-edge-technology",
+          "answer": "cutting-edge",
+          "accepted": [
+            "state-of-the-art",
+            "advanced"
+          ],
+          "cue": "(the newest and best)",
+          "wrong": [
+            "sharp-edge",
+            "youngest",
+            "latest time"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-025",
+      "text": "The lab, which opened last year, has cutting-edge technology.",
+      "grammar": "g:non-defining-relative-clause",
+      "uses": [
+        "g:non-defining-relative-clause",
+        "w:technology:noun",
+        "c:cutting-edge-technology"
+      ],
+      "blanks": [
+        {
+          "item": "c:cutting-edge-technology",
+          "answer": "cutting-edge",
+          "accepted": [
+            "state-of-the-art",
+            "advanced"
+          ],
+          "cue": "(the newest and best)",
+          "wrong": [
+            "sharp-edge",
+            "youngest",
+            "latest time"
+          ]
+        },
+        {
+          "item": "g:non-defining-relative-clause",
+          "answer": "which",
+          "accepted": [],
+          "cue": "(relative word, for a thing)",
+          "wrong": [
+            "that",
+            "who",
+            "what"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-026",
+      "text": "The phone can store data for many years.",
+      "uses": [
+        "w:store:verb",
+        "c:store-data"
+      ],
+      "blanks": [
+        {
+          "item": "c:store-data",
+          "answer": "store",
+          "accepted": [
+            "save",
+            "keep"
+          ],
+          "cue": "(put away for later use)",
+          "wrong": [
+            "hide away",
+            "put in",
+            "close"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-027",
+      "text": "The company, which stores data for banks, is in London.",
+      "grammar": "g:non-defining-relative-clause",
+      "uses": [
+        "g:non-defining-relative-clause",
+        "w:store:verb",
+        "c:store-data"
+      ],
+      "blanks": [
+        {
+          "item": "c:store-data",
+          "answer": "stores",
+          "accepted": [
+            "saves",
+            "keeps"
+          ],
+          "cue": "(put away for later use)",
+          "wrong": [
+            "hides away",
+            "puts in",
+            "closes"
+          ]
+        },
+        {
+          "item": "g:non-defining-relative-clause",
+          "answer": "which",
+          "accepted": [],
+          "cue": "(relative word, for a thing)",
+          "wrong": [
+            "that",
+            "who",
+            "what"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-028",
+      "text": "The prototype, which was made of wood, could not fly.",
+      "grammar": "g:non-defining-relative-clause",
+      "uses": [
+        "g:non-defining-relative-clause",
+        "w:prototype:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:prototype:noun",
+          "answer": "prototype",
+          "accepted": [],
+          "cue": "(the first model of a machine)",
+          "wrong": [
+            "copy",
+            "brand",
+            "receipt"
+          ]
+        },
+        {
+          "item": "g:non-defining-relative-clause",
+          "answer": "which",
+          "accepted": [],
+          "cue": "(relative word, for a thing)",
+          "wrong": [
+            "that",
+            "who",
+            "what"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-029",
+      "text": "They tested the prototype for six months.",
+      "uses": [
+        "w:prototype:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:prototype:noun",
+          "answer": "prototype",
+          "accepted": [],
+          "cue": "(the first model of a machine)",
+          "wrong": [
+            "copy",
+            "brand",
+            "receipt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-030",
+      "text": "My aunt, who is 80, loves her digital camera.",
+      "grammar": "g:non-defining-relative-clause",
+      "uses": [
+        "g:non-defining-relative-clause",
+        "w:digital:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:digital:adjective",
+          "answer": "digital",
+          "accepted": [],
+          "cue": "(using computers)",
+          "wrong": [
+            "paper",
+            "manual",
+            "natural"
+          ]
+        },
+        {
+          "item": "g:non-defining-relative-clause",
+          "answer": "who",
+          "accepted": [],
+          "cue": "(relative word, for a person)",
+          "wrong": [
+            "that",
+            "which",
+            "whose"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-031",
+      "text": "Many people read digital books now.",
+      "uses": [
+        "w:digital:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:digital:adjective",
+          "answer": "digital",
+          "accepted": [],
+          "cue": "(using computers)",
+          "wrong": [
+            "paper",
+            "manual",
+            "natural"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-032",
+      "text": "The software, which is free, helps people learn.",
+      "grammar": "g:non-defining-relative-clause",
+      "uses": [
+        "g:non-defining-relative-clause",
+        "w:software:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:software:noun",
+          "answer": "software",
+          "accepted": [],
+          "cue": "(computer programs)",
+          "wrong": [
+            "screen",
+            "keyboard",
+            "battery"
+          ]
+        },
+        {
+          "item": "g:non-defining-relative-clause",
+          "answer": "which",
+          "accepted": [],
+          "cue": "(relative word, for a thing)",
+          "wrong": [
+            "that",
+            "who",
+            "what"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-033",
+      "text": "You need new software to open this file.",
+      "uses": [
+        "w:software:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:software:noun",
+          "answer": "software",
+          "accepted": [],
+          "cue": "(computer programs)",
+          "wrong": [
+            "screen",
+            "keyboard",
+            "battery"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-034",
+      "text": "Our new heater, which is very efficient, uses little gas.",
+      "grammar": "g:non-defining-relative-clause",
+      "uses": [
+        "g:non-defining-relative-clause",
+        "w:efficient:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:efficient:adjective",
+          "answer": "efficient",
+          "accepted": [],
+          "cue": "(not wasting time or energy)",
+          "wrong": [
+            "slow",
+            "expensive",
+            "careless"
+          ]
+        },
+        {
+          "item": "g:non-defining-relative-clause",
+          "answer": "which",
+          "accepted": [],
+          "cue": "(relative word, for a thing)",
+          "wrong": [
+            "that",
+            "who",
+            "what"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-035",
+      "text": "Trains are an efficient way to travel.",
+      "uses": [
+        "w:efficient:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:efficient:adjective",
+          "answer": "efficient",
+          "accepted": [],
+          "cue": "(not wasting time or energy)",
+          "wrong": [
+            "slow",
+            "expensive",
+            "careless"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-036",
+      "text": "This button, whose function is not clear, is red.",
+      "grammar": "g:non-defining-relative-clause",
+      "uses": [
+        "g:non-defining-relative-clause",
+        "w:function:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:function:noun",
+          "answer": "function",
+          "accepted": [],
+          "cue": "(the purpose of something)",
+          "wrong": [
+            "price",
+            "shape",
+            "size"
+          ]
+        },
+        {
+          "item": "g:non-defining-relative-clause",
+          "answer": "whose",
+          "accepted": [],
+          "cue": "(relative word, for something that belongs to a thing)",
+          "wrong": [
+            "who",
+            "which",
+            "that"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-037",
+      "text": "The main function of the heart is to move blood.",
+      "uses": [
+        "w:function:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:function:noun",
+          "answer": "function",
+          "accepted": [],
+          "cue": "(the purpose of something)",
+          "wrong": [
+            "price",
+            "shape",
+            "size"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-038",
+      "text": "Children today are growing up in the digital age.",
+      "uses": [
+        "w:digital:adjective",
+        "c:the-digital-age"
+      ],
+      "blanks": [
+        {
+          "item": "c:the-digital-age",
+          "answer": "digital",
+          "accepted": [
+            "information"
+          ],
+          "cue": "(using computers)",
+          "wrong": [
+            "number",
+            "electric",
+            "computed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-039",
+      "text": "My father, who was born in 1940, does not like the digital age.",
+      "grammar": "g:non-defining-relative-clause",
+      "uses": [
+        "g:non-defining-relative-clause",
+        "w:digital:adjective",
+        "c:the-digital-age"
+      ],
+      "blanks": [
+        {
+          "item": "c:the-digital-age",
+          "answer": "digital",
+          "accepted": [
+            "information"
+          ],
+          "cue": "(using computers)",
+          "wrong": [
+            "number",
+            "electric",
+            "computed"
+          ]
+        },
+        {
+          "item": "g:non-defining-relative-clause",
+          "answer": "who",
+          "accepted": [],
+          "cue": "(relative word, for a person)",
+          "wrong": [
+            "that",
+            "which",
+            "whose"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-040",
+      "text": "They want to launch a product for older people.",
+      "uses": [
+        "w:product:noun",
+        "w:launch:verb",
+        "c:launch-a-product"
+      ],
+      "blanks": [
+        {
+          "item": "c:launch-a-product",
+          "answer": "launch",
+          "accepted": [
+            "introduce",
+            "release",
+            "bring out"
+          ],
+          "cue": "(start selling)",
+          "wrong": [
+            "start up",
+            "throw",
+            "begin up"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-041",
+      "text": "Mr Brown, who launched his first product at 18, is now rich.",
+      "grammar": "g:non-defining-relative-clause",
+      "uses": [
+        "g:non-defining-relative-clause",
+        "w:product:noun",
+        "w:launch:verb",
+        "c:launch-a-product"
+      ],
+      "blanks": [
+        {
+          "item": "c:launch-a-product",
+          "answer": "launched",
+          "accepted": [
+            "introduced",
+            "released",
+            "brought out"
+          ],
+          "cue": "(start selling)",
+          "wrong": [
+            "started up",
+            "threw",
+            "began up"
+          ]
+        },
+        {
+          "item": "g:non-defining-relative-clause",
+          "answer": "who",
+          "accepted": [],
+          "cue": "(relative word, for a person)",
+          "wrong": [
+            "that",
+            "which",
+            "whose"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-042",
+      "text": "The machine, which is now obsolete, was once expensive.",
+      "grammar": "g:non-defining-relative-clause",
+      "uses": [
+        "g:non-defining-relative-clause",
+        "w:obsolete:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:obsolete:adjective",
+          "answer": "obsolete",
+          "accepted": [],
+          "cue": "(no longer used)",
+          "wrong": [
+            "modern",
+            "popular",
+            "useful"
+          ]
+        },
+        {
+          "item": "g:non-defining-relative-clause",
+          "answer": "which",
+          "accepted": [],
+          "cue": "(relative word, for a thing)",
+          "wrong": [
+            "that",
+            "who",
+            "what"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-043",
+      "text": "New phones become obsolete very quickly.",
+      "uses": [
+        "w:obsolete:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:obsolete:adjective",
+          "answer": "obsolete",
+          "accepted": [],
+          "cue": "(no longer used)",
+          "wrong": [
+            "modern",
+            "popular",
+            "useful"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-044",
+      "text": "My printer, which is old, is not compatible with this computer.",
+      "grammar": "g:non-defining-relative-clause",
+      "uses": [
+        "g:non-defining-relative-clause",
+        "w:compatible:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:compatible:adjective",
+          "answer": "compatible",
+          "accepted": [],
+          "cue": "(able to work together)",
+          "wrong": [
+            "equal",
+            "similar",
+            "obsolete"
+          ]
+        },
+        {
+          "item": "g:non-defining-relative-clause",
+          "answer": "which",
+          "accepted": [],
+          "cue": "(relative word, for a thing)",
+          "wrong": [
+            "that",
+            "who",
+            "what"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-045",
+      "text": "Is this app compatible with your phone?",
+      "uses": [
+        "w:compatible:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:compatible:adjective",
+          "answer": "compatible",
+          "accepted": [],
+          "cue": "(able to work together)",
+          "wrong": [
+            "equal",
+            "similar",
+            "obsolete"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-046",
+      "text": "The school, which has no money, cannot upgrade its computers.",
+      "grammar": "g:non-defining-relative-clause",
+      "uses": [
+        "g:non-defining-relative-clause",
+        "w:upgrade:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:upgrade:verb",
+          "answer": "upgrade",
+          "accepted": [],
+          "cue": "(change to a better version)",
+          "wrong": [
+            "break",
+            "sell",
+            "copy"
+          ]
+        },
+        {
+          "item": "g:non-defining-relative-clause",
+          "answer": "which",
+          "accepted": [],
+          "cue": "(relative word, for a thing)",
+          "wrong": [
+            "that",
+            "who",
+            "what"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-047",
+      "text": "I upgraded my phone last week.",
+      "uses": [
+        "w:upgrade:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:upgrade:verb",
+          "answer": "upgraded",
+          "accepted": [],
+          "cue": "(change to a better version)",
+          "wrong": [
+            "broke",
+            "sold",
+            "copied"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-048",
+      "text": "The museum, which is closed, offers a virtual tour.",
+      "grammar": "g:non-defining-relative-clause",
+      "uses": [
+        "g:non-defining-relative-clause",
+        "w:virtual:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:virtual:adjective",
+          "answer": "virtual",
+          "accepted": [],
+          "cue": "(made by computer)",
+          "wrong": [
+            "actual",
+            "solid",
+            "natural"
+          ]
+        },
+        {
+          "item": "g:non-defining-relative-clause",
+          "answer": "which",
+          "accepted": [],
+          "cue": "(relative word, for a thing)",
+          "wrong": [
+            "that",
+            "who",
+            "what"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-049",
+      "text": "We had a virtual meeting with the team in Japan.",
+      "uses": [
+        "w:virtual:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:virtual:adjective",
+          "answer": "virtual",
+          "accepted": [],
+          "cue": "(made by computer)",
+          "wrong": [
+            "actual",
+            "solid",
+            "natural"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-050",
+      "text": "The hacker, who was only 15, got into the bank’s system.",
+      "grammar": "g:non-defining-relative-clause",
+      "uses": [
+        "g:non-defining-relative-clause",
+        "w:hacker:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:hacker:noun",
+          "answer": "hacker",
+          "accepted": [],
+          "cue": "(a person who breaks into computers)",
+          "wrong": [
+            "customer",
+            "engineer",
+            "designer"
+          ]
+        },
+        {
+          "item": "g:non-defining-relative-clause",
+          "answer": "who",
+          "accepted": [],
+          "cue": "(relative word, for a person)",
+          "wrong": [
+            "that",
+            "which",
+            "whose"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-051",
+      "text": "A hacker stole my password.",
+      "uses": [
+        "w:hacker:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:hacker:noun",
+          "answer": "hacker",
+          "accepted": [],
+          "cue": "(a person who breaks into computers)",
+          "wrong": [
+            "customer",
+            "engineer",
+            "designer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-052",
+      "text": "Advances in medicine help us to live longer.",
+      "uses": [
+        "c:advances-in"
+      ],
+      "blanks": [
+        {
+          "item": "c:advances-in",
+          "answer": "in",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "at",
+            "of",
+            "to"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-053",
+      "text": "Dr Gray, who writes about advances in science, is my neighbour.",
+      "grammar": "g:non-defining-relative-clause",
+      "uses": [
+        "g:non-defining-relative-clause",
+        "c:advances-in"
+      ],
+      "blanks": [
+        {
+          "item": "c:advances-in",
+          "answer": "in",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "at",
+            "of",
+            "to"
+          ]
+        },
+        {
+          "item": "g:non-defining-relative-clause",
+          "answer": "who",
+          "accepted": [],
+          "cue": "(relative word, for a person)",
+          "wrong": [
+            "that",
+            "which",
+            "whose"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-054",
+      "text": "The robot, which is very sophisticated, can cook dinner.",
+      "grammar": "g:non-defining-relative-clause",
+      "uses": [
+        "g:non-defining-relative-clause",
+        "w:robot:noun",
+        "w:sophisticated:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:sophisticated:adjective",
+          "answer": "sophisticated",
+          "accepted": [],
+          "cue": "(advanced and complex)",
+          "wrong": [
+            "simple",
+            "cheap",
+            "primitive"
+          ]
+        },
+        {
+          "item": "g:non-defining-relative-clause",
+          "answer": "which",
+          "accepted": [],
+          "cue": "(relative word, for a thing)",
+          "wrong": [
+            "that",
+            "who",
+            "what"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-055",
+      "text": "The plane has a sophisticated computer system.",
+      "uses": [
+        "w:sophisticated:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:sophisticated:adjective",
+          "answer": "sophisticated",
+          "accepted": [],
+          "cue": "(advanced and complex)",
+          "wrong": [
+            "simple",
+            "cheap",
+            "primitive"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-056",
+      "text": "The internet, which started small, has revolutionised our lives.",
+      "grammar": "g:non-defining-relative-clause",
+      "uses": [
+        "g:non-defining-relative-clause",
+        "w:revolutionise:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:revolutionise:verb",
+          "answer": "revolutionised",
+          "accepted": [],
+          "cue": "(change completely)",
+          "wrong": [
+            "repeated",
+            "protected",
+            "delayed"
+          ]
+        },
+        {
+          "item": "g:non-defining-relative-clause",
+          "answer": "which",
+          "accepted": [],
+          "cue": "(relative word, for a thing)",
+          "wrong": [
+            "that",
+            "who",
+            "what"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-057",
+      "text": "This drug could revolutionise medicine.",
+      "uses": [
+        "w:revolutionise:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:revolutionise:verb",
+          "answer": "revolutionise",
+          "accepted": [],
+          "cue": "(change completely)",
+          "wrong": [
+            "repeat",
+            "protect",
+            "delay"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-058",
+      "text": "The data, which we collected in May, shows a clear change.",
+      "grammar": "g:non-defining-relative-clause",
+      "uses": [
+        "g:non-defining-relative-clause",
+        "w:collect:verb",
+        "w:data:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:data:noun",
+          "answer": "data",
+          "accepted": [],
+          "cue": "(facts and numbers)",
+          "wrong": [
+            "opinions",
+            "machines",
+            "rules"
+          ]
+        },
+        {
+          "item": "g:non-defining-relative-clause",
+          "answer": "which",
+          "accepted": [],
+          "cue": "(relative word, for a thing)",
+          "wrong": [
+            "that",
+            "who",
+            "what"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-059",
+      "text": "The phone company keeps a lot of data about us.",
+      "uses": [
+        "w:data:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:data:noun",
+          "answer": "data",
+          "accepted": [],
+          "cue": "(facts and numbers)",
+          "wrong": [
+            "opinions",
+            "machines",
+            "rules"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-060",
+      "text": "My grandfather, who had no machines, did everything manually.",
+      "grammar": "g:non-defining-relative-clause",
+      "uses": [
+        "g:non-defining-relative-clause",
+        "w:manually:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:manually:adverb",
+          "answer": "manually",
+          "accepted": [],
+          "cue": "(by hand)",
+          "wrong": [
+            "automatically",
+            "quickly",
+            "online"
+          ]
+        },
+        {
+          "item": "g:non-defining-relative-clause",
+          "answer": "who",
+          "accepted": [],
+          "cue": "(relative word, for a person)",
+          "wrong": [
+            "that",
+            "which",
+            "whose"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-061",
+      "text": "You can open the door manually.",
+      "uses": [
+        "w:manually:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:manually:adverb",
+          "answer": "manually",
+          "accepted": [],
+          "cue": "(by hand)",
+          "wrong": [
+            "automatically",
+            "quickly",
+            "online"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-062",
+      "text": "Sam, who has been away, is not up to speed.",
+      "grammar": "g:non-defining-relative-clause",
+      "uses": [
+        "g:non-defining-relative-clause",
+        "w:up-to-speed:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:up-to-speed:phrase",
+          "answer": "up to speed",
+          "accepted": [],
+          "cue": "(well informed)",
+          "wrong": [
+            "out of order",
+            "under the weather",
+            "in a hurry"
+          ]
+        },
+        {
+          "item": "g:non-defining-relative-clause",
+          "answer": "who",
+          "accepted": [],
+          "cue": "(relative word, for a person)",
+          "wrong": [
+            "that",
+            "which",
+            "whose"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-063",
+      "text": "This course will bring you up to speed on the new software.",
+      "uses": [
+        "w:software:noun",
+        "w:up-to-speed:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:up-to-speed:phrase",
+          "answer": "up to speed",
+          "accepted": [],
+          "cue": "(well informed)",
+          "wrong": [
+            "out of order",
+            "under the weather",
+            "in a hurry"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-064",
+      "text": "The team is making progress with the new design.",
+      "uses": [
+        "w:design:verb",
+        "c:make-progress"
+      ],
+      "blanks": [
+        {
+          "item": "c:make-progress",
+          "answer": "making",
+          "accepted": [],
+          "cue": "(move forward)",
+          "wrong": [
+            "doing",
+            "having",
+            "going"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-technology-and-inventions-065",
+      "text": "Lucy, whose English was weak, has made a lot of progress.",
+      "grammar": "g:non-defining-relative-clause",
+      "uses": [
+        "g:non-defining-relative-clause",
+        "c:make-progress"
+      ],
+      "blanks": [
+        {
+          "item": "c:make-progress",
+          "answer": "made",
+          "accepted": [],
+          "cue": "(move forward)",
+          "wrong": [
+            "done",
+            "had",
+            "gone"
+          ]
+        },
+        {
+          "item": "g:non-defining-relative-clause",
+          "answer": "whose",
+          "accepted": [],
+          "cue": "(relative word, for something that belongs to a person)",
+          "wrong": [
+            "who",
+            "which",
+            "that"
+          ]
+        }
+      ]
+    }
+  ]
+}

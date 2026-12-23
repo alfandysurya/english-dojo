@@ -1,0 +1,2892 @@
+{
+  "unit": {
+    "id": "b2-history-and-heritage",
+    "title": "History and heritage",
+    "level": "B2",
+    "order": 3,
+    "topic": "history",
+    "grammar": "g:past-perfect",
+    "lessons": [
+      {
+        "id": "b2-history-and-heritage-l1",
+        "newItems": [
+          "g:past-perfect"
+        ],
+        "sentences": [
+          "s:b2-history-and-heritage-001",
+          "s:b2-history-and-heritage-002",
+          "s:b2-history-and-heritage-003",
+          "s:b2-history-and-heritage-004",
+          "s:b2-history-and-heritage-005",
+          "s:b2-history-and-heritage-006",
+          "s:b2-history-and-heritage-007",
+          "s:b2-history-and-heritage-008",
+          "s:b2-history-and-heritage-009",
+          "s:b2-history-and-heritage-010",
+          "s:b2-history-and-heritage-011",
+          "s:b2-history-and-heritage-012",
+          "s:b2-history-and-heritage-013"
+        ]
+      },
+      {
+        "id": "b2-history-and-heritage-l2",
+        "newItems": [
+          "w:ancient:adjective",
+          "w:civilisation:noun",
+          "w:establish:verb",
+          "w:abandon:verb",
+          "w:decade:noun",
+          "c:cultural-heritage",
+          "c:date-back-to"
+        ],
+        "sentences": [
+          "s:b2-history-and-heritage-014",
+          "s:b2-history-and-heritage-015",
+          "s:b2-history-and-heritage-016",
+          "s:b2-history-and-heritage-017",
+          "s:b2-history-and-heritage-018",
+          "s:b2-history-and-heritage-019",
+          "s:b2-history-and-heritage-020",
+          "s:b2-history-and-heritage-021",
+          "s:b2-history-and-heritage-022",
+          "s:b2-history-and-heritage-023",
+          "s:b2-history-and-heritage-024",
+          "s:b2-history-and-heritage-025",
+          "s:b2-history-and-heritage-026",
+          "s:b2-history-and-heritage-027"
+        ]
+      },
+      {
+        "id": "b2-history-and-heritage-l3",
+        "newItems": [
+          "w:restore:verb",
+          "w:preserve:verb",
+          "w:collapse:verb",
+          "w:generation:noun",
+          "w:valuable:adjective",
+          "c:play-a-crucial-role",
+          "c:deeply-rooted"
+        ],
+        "sentences": [
+          "s:b2-history-and-heritage-028",
+          "s:b2-history-and-heritage-029",
+          "s:b2-history-and-heritage-030",
+          "s:b2-history-and-heritage-031",
+          "s:b2-history-and-heritage-032",
+          "s:b2-history-and-heritage-033",
+          "s:b2-history-and-heritage-034",
+          "s:b2-history-and-heritage-035",
+          "s:b2-history-and-heritage-036",
+          "s:b2-history-and-heritage-037",
+          "s:b2-history-and-heritage-038",
+          "s:b2-history-and-heritage-039",
+          "s:b2-history-and-heritage-040",
+          "s:b2-history-and-heritage-041"
+        ]
+      },
+      {
+        "id": "b2-history-and-heritage-l4",
+        "newItems": [
+          "w:site:noun",
+          "w:symbol:noun",
+          "w:undergo:verb",
+          "w:eventually:adverb",
+          "w:previously:adverb",
+          "c:provide-an-insight-into",
+          "c:historical-event"
+        ],
+        "sentences": [
+          "s:b2-history-and-heritage-042",
+          "s:b2-history-and-heritage-043",
+          "s:b2-history-and-heritage-044",
+          "s:b2-history-and-heritage-045",
+          "s:b2-history-and-heritage-046",
+          "s:b2-history-and-heritage-047",
+          "s:b2-history-and-heritage-048",
+          "s:b2-history-and-heritage-049",
+          "s:b2-history-and-heritage-050",
+          "s:b2-history-and-heritage-051",
+          "s:b2-history-and-heritage-052",
+          "s:b2-history-and-heritage-053",
+          "s:b2-history-and-heritage-054",
+          "s:b2-history-and-heritage-055"
+        ]
+      },
+      {
+        "id": "b2-history-and-heritage-l5",
+        "newItems": [
+          "w:revolution:noun",
+          "w:demolish:verb",
+          "w:contemporary:adjective",
+          "w:tradition:noun",
+          "w:food-for-thought:phrase",
+          "c:raise-a-question"
+        ],
+        "sentences": [
+          "s:b2-history-and-heritage-056",
+          "s:b2-history-and-heritage-057",
+          "s:b2-history-and-heritage-058",
+          "s:b2-history-and-heritage-059",
+          "s:b2-history-and-heritage-060",
+          "s:b2-history-and-heritage-061",
+          "s:b2-history-and-heritage-062",
+          "s:b2-history-and-heritage-063",
+          "s:b2-history-and-heritage-064",
+          "s:b2-history-and-heritage-065",
+          "s:b2-history-and-heritage-066",
+          "s:b2-history-and-heritage-067"
+        ]
+      },
+      {
+        "id": "b2-history-and-heritage-l6",
+        "newItems": [],
+        "sentences": [
+          "s:b2-history-and-heritage-014",
+          "s:b2-history-and-heritage-018",
+          "s:b2-history-and-heritage-025",
+          "s:b2-history-and-heritage-030",
+          "s:b2-history-and-heritage-036",
+          "s:b2-history-and-heritage-042",
+          "s:b2-history-and-heritage-048",
+          "s:b2-history-and-heritage-055",
+          "s:b2-history-and-heritage-060",
+          "s:b2-protecting-nature-052",
+          "s:b2-cost-of-living-014",
+          "s:b1-news-and-media-065"
+        ]
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g:past-perfect",
+      "level": "B2",
+      "topic": "history",
+      "tags": [
+        "task1",
+        "task2",
+        "speaking"
+      ],
+      "source": "Grammar list in the PRD; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "grammar",
+      "title": "Past perfect",
+      "rule": "Use it for something that happened before another moment in the past.",
+      "form": "had + V3",
+      "area": "tenses",
+      "mistake": {
+        "wrong": "When we arrived, the film already started.",
+        "right": "When we arrived, the film had already started.",
+        "why": "The film started before we arrived, so the earlier action needs had + V3."
+      },
+      "examples": [
+        "s:b2-history-and-heritage-001",
+        "s:b2-history-and-heritage-002",
+        "s:b2-history-and-heritage-003"
+      ],
+      "practice": [
+        "s:b2-history-and-heritage-004",
+        "s:b2-history-and-heritage-005",
+        "s:b2-history-and-heritage-006",
+        "s:b2-history-and-heritage-007",
+        "s:b2-history-and-heritage-008",
+        "s:b2-history-and-heritage-009",
+        "s:b2-history-and-heritage-010",
+        "s:b2-history-and-heritage-011",
+        "s:b2-history-and-heritage-012",
+        "s:b2-history-and-heritage-013",
+        "s:b2-history-and-heritage-014",
+        "s:b2-history-and-heritage-016",
+        "s:b2-history-and-heritage-018",
+        "s:b2-history-and-heritage-020",
+        "s:b2-history-and-heritage-022",
+        "s:b2-history-and-heritage-025",
+        "s:b2-history-and-heritage-027",
+        "s:b2-history-and-heritage-028",
+        "s:b2-history-and-heritage-030",
+        "s:b2-history-and-heritage-032",
+        "s:b2-history-and-heritage-034",
+        "s:b2-history-and-heritage-036",
+        "s:b2-history-and-heritage-039",
+        "s:b2-history-and-heritage-041",
+        "s:b2-history-and-heritage-042",
+        "s:b2-history-and-heritage-044",
+        "s:b2-history-and-heritage-046",
+        "s:b2-history-and-heritage-048",
+        "s:b2-history-and-heritage-050",
+        "s:b2-history-and-heritage-053",
+        "s:b2-history-and-heritage-055",
+        "s:b2-history-and-heritage-056",
+        "s:b2-history-and-heritage-058",
+        "s:b2-history-and-heritage-060",
+        "s:b2-history-and-heritage-062",
+        "s:b2-history-and-heritage-064",
+        "s:b2-history-and-heritage-067"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "id": "w:ancient:adjective",
+      "level": "B2",
+      "topic": "history",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "ancient",
+      "type": "adjective",
+      "meaning": "from a time thousands of years ago",
+      "spellings": [
+        "ancient"
+      ],
+      "synonyms": [
+        {
+          "text": "very old"
+        },
+        {
+          "text": "prehistoric",
+          "note": "before written history"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-history-and-heritage-014",
+        "s:b2-history-and-heritage-015"
+      ]
+    },
+    {
+      "id": "w:civilisation:noun",
+      "level": "B2",
+      "topic": "history",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "civilisation",
+      "type": "noun",
+      "meaning": "a large, organised society with its own culture",
+      "spellings": [
+        "civilisation"
+      ],
+      "synonyms": [
+        {
+          "text": "society"
+        },
+        {
+          "text": "culture"
+        }
+      ],
+      "family": [
+        "civilise",
+        "civilised"
+      ],
+      "examples": [
+        "s:b2-history-and-heritage-016",
+        "s:b2-history-and-heritage-017"
+      ]
+    },
+    {
+      "id": "w:establish:verb",
+      "level": "B2",
+      "topic": "history",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "establish",
+      "type": "verb",
+      "meaning": "to start something that will last, such as a school or company",
+      "verb": {
+        "v1": "establish",
+        "v2": [
+          "established"
+        ],
+        "v3": [
+          "established"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "establish"
+      ],
+      "synonyms": [
+        {
+          "text": "found"
+        },
+        {
+          "text": "set up"
+        }
+      ],
+      "family": [
+        "establishment"
+      ],
+      "examples": [
+        "s:b2-history-and-heritage-018",
+        "s:b2-history-and-heritage-019"
+      ]
+    },
+    {
+      "id": "w:abandon:verb",
+      "level": "B2",
+      "topic": "history",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "abandon",
+      "type": "verb",
+      "meaning": "to leave a place or thing and not come back",
+      "verb": {
+        "v1": "abandon",
+        "v2": [
+          "abandoned"
+        ],
+        "v3": [
+          "abandoned"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "abandon"
+      ],
+      "synonyms": [
+        {
+          "text": "leave"
+        },
+        {
+          "text": "desert"
+        }
+      ],
+      "family": [
+        "abandoned"
+      ],
+      "examples": [
+        "s:b2-history-and-heritage-020",
+        "s:b2-history-and-heritage-021"
+      ]
+    },
+    {
+      "id": "w:decade:noun",
+      "level": "B2",
+      "topic": "history",
+      "tags": [
+        "task1",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "decade",
+      "type": "noun",
+      "meaning": "a period of ten years",
+      "spellings": [
+        "decade"
+      ],
+      "synonyms": [
+        {
+          "text": "ten years"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-history-and-heritage-022",
+        "s:b2-history-and-heritage-023"
+      ]
+    },
+    {
+      "id": "w:restore:verb",
+      "level": "B2",
+      "topic": "history",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "restore",
+      "type": "verb",
+      "meaning": "to repair something old so that it looks as it did before",
+      "verb": {
+        "v1": "restore",
+        "v2": [
+          "restored"
+        ],
+        "v3": [
+          "restored"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "restore"
+      ],
+      "synonyms": [
+        {
+          "text": "repair"
+        },
+        {
+          "text": "renovate"
+        }
+      ],
+      "family": [
+        "restoration"
+      ],
+      "examples": [
+        "s:b2-history-and-heritage-028",
+        "s:b2-history-and-heritage-029"
+      ]
+    },
+    {
+      "id": "w:preserve:verb",
+      "level": "B2",
+      "topic": "history",
+      "tags": [
+        "task2"
+      ],
+      "source": "Collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "preserve",
+      "type": "verb",
+      "meaning": "to keep something in good condition",
+      "verb": {
+        "v1": "preserve",
+        "v2": [
+          "preserved"
+        ],
+        "v3": [
+          "preserved"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "preserve"
+      ],
+      "synonyms": [
+        {
+          "text": "protect"
+        },
+        {
+          "text": "maintain"
+        }
+      ],
+      "family": [
+        "preservation"
+      ],
+      "examples": [
+        "s:b2-history-and-heritage-030",
+        "s:b2-history-and-heritage-031"
+      ]
+    },
+    {
+      "id": "w:collapse:verb",
+      "level": "B2",
+      "topic": "history",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "collapse",
+      "type": "verb",
+      "meaning": "to fall down suddenly",
+      "verb": {
+        "v1": "collapse",
+        "v2": [
+          "collapsed"
+        ],
+        "v3": [
+          "collapsed"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "collapse"
+      ],
+      "synonyms": [
+        {
+          "text": "fall down"
+        },
+        {
+          "text": "give way"
+        }
+      ],
+      "family": [
+        "collapse (noun)"
+      ],
+      "examples": [
+        "s:b2-history-and-heritage-032",
+        "s:b2-history-and-heritage-033"
+      ]
+    },
+    {
+      "id": "w:generation:noun",
+      "level": "B2",
+      "topic": "history",
+      "tags": [
+        "task2",
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, Linking words for IELTS.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "generation",
+      "type": "noun",
+      "meaning": "all the people in a society who are about the same age",
+      "spellings": [
+        "generation"
+      ],
+      "synonyms": [
+        {
+          "text": "age group"
+        }
+      ],
+      "family": [
+        "generational"
+      ],
+      "examples": [
+        "s:b2-history-and-heritage-034",
+        "s:b2-history-and-heritage-035"
+      ]
+    },
+    {
+      "id": "w:valuable:adjective",
+      "level": "B2",
+      "topic": "history",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "valuable",
+      "type": "adjective",
+      "meaning": "worth a lot of money, or very useful",
+      "spellings": [
+        "valuable"
+      ],
+      "synonyms": [
+        {
+          "text": "precious"
+        },
+        {
+          "text": "worth a lot"
+        }
+      ],
+      "family": [
+        "value",
+        "invaluable"
+      ],
+      "examples": [
+        "s:b2-history-and-heritage-036",
+        "s:b2-history-and-heritage-037"
+      ]
+    },
+    {
+      "id": "w:site:noun",
+      "level": "B2",
+      "topic": "history",
+      "tags": [
+        "task1",
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "site",
+      "type": "noun",
+      "meaning": "a place where something important happened or where something is built",
+      "spellings": [
+        "site"
+      ],
+      "synonyms": [
+        {
+          "text": "place"
+        },
+        {
+          "text": "location"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-history-and-heritage-042",
+        "s:b2-history-and-heritage-043"
+      ]
+    },
+    {
+      "id": "w:symbol:noun",
+      "level": "B2",
+      "topic": "history",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "symbol",
+      "type": "noun",
+      "meaning": "a picture or object that has a special meaning",
+      "spellings": [
+        "symbol"
+      ],
+      "synonyms": [
+        {
+          "text": "sign"
+        },
+        {
+          "text": "emblem",
+          "note": "for a group or country"
+        }
+      ],
+      "family": [
+        "symbolic",
+        "symbolise"
+      ],
+      "examples": [
+        "s:b2-history-and-heritage-044",
+        "s:b2-history-and-heritage-045"
+      ]
+    },
+    {
+      "id": "w:undergo:verb",
+      "level": "B2",
+      "topic": "history",
+      "tags": [
+        "task1",
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "undergo",
+      "type": "verb",
+      "meaning": "to have something important or difficult happen to you",
+      "verb": {
+        "v1": "undergo",
+        "v2": [
+          "underwent"
+        ],
+        "v3": [
+          "undergone"
+        ],
+        "regular": false
+      },
+      "spellings": [
+        "undergo"
+      ],
+      "synonyms": [
+        {
+          "text": "experience"
+        },
+        {
+          "text": "go through"
+        }
+      ],
+      "family": [
+        "undergoing"
+      ],
+      "examples": [
+        "s:b2-history-and-heritage-046",
+        "s:b2-history-and-heritage-047"
+      ]
+    },
+    {
+      "id": "w:eventually:adverb",
+      "level": "B2",
+      "topic": "history",
+      "tags": [
+        "task2",
+        "linking",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Linking words for IELTS.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "eventually",
+      "type": "adverb",
+      "meaning": "after a long time",
+      "spellings": [
+        "eventually"
+      ],
+      "synonyms": [
+        {
+          "text": "in the end"
+        },
+        {
+          "text": "finally"
+        }
+      ],
+      "family": [
+        "eventual"
+      ],
+      "examples": [
+        "s:b2-history-and-heritage-048",
+        "s:b2-history-and-heritage-049"
+      ]
+    },
+    {
+      "id": "w:previously:adverb",
+      "level": "B2",
+      "topic": "history",
+      "tags": [
+        "task1",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "previously",
+      "type": "adverb",
+      "meaning": "before now, or before that time",
+      "spellings": [
+        "previously"
+      ],
+      "synonyms": [
+        {
+          "text": "before"
+        },
+        {
+          "text": "earlier"
+        }
+      ],
+      "family": [
+        "previous"
+      ],
+      "examples": [
+        "s:b2-history-and-heritage-050",
+        "s:b2-history-and-heritage-051"
+      ]
+    },
+    {
+      "id": "w:revolution:noun",
+      "level": "B2",
+      "topic": "history",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Linking words for IELTS.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "revolution",
+      "type": "noun",
+      "meaning": "a time when people change their government by force, or a very big change",
+      "spellings": [
+        "revolution"
+      ],
+      "synonyms": [
+        {
+          "text": "uprising"
+        },
+        {
+          "text": "big change"
+        }
+      ],
+      "family": [
+        "revolutionary",
+        "revolutionise"
+      ],
+      "examples": [
+        "s:b2-history-and-heritage-056",
+        "s:b2-history-and-heritage-057"
+      ]
+    },
+    {
+      "id": "w:demolish:verb",
+      "level": "B2",
+      "topic": "history",
+      "tags": [
+        "task1"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "demolish",
+      "type": "verb",
+      "meaning": "to destroy a building completely",
+      "verb": {
+        "v1": "demolish",
+        "v2": [
+          "demolished"
+        ],
+        "v3": [
+          "demolished"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "demolish"
+      ],
+      "synonyms": [
+        {
+          "text": "knock down"
+        },
+        {
+          "text": "pull down"
+        }
+      ],
+      "family": [
+        "demolition"
+      ],
+      "examples": [
+        "s:b2-history-and-heritage-058",
+        "s:b2-history-and-heritage-059"
+      ]
+    },
+    {
+      "id": "w:contemporary:adjective",
+      "level": "B2",
+      "topic": "history",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "contemporary",
+      "type": "adjective",
+      "meaning": "belonging to the present time",
+      "spellings": [
+        "contemporary"
+      ],
+      "synonyms": [
+        {
+          "text": "modern"
+        },
+        {
+          "text": "present-day"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-history-and-heritage-060",
+        "s:b2-history-and-heritage-061"
+      ]
+    },
+    {
+      "id": "w:tradition:noun",
+      "level": "B2",
+      "topic": "history",
+      "tags": [
+        "task2",
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "tradition",
+      "type": "noun",
+      "meaning": "something a group of people has done for a long time",
+      "spellings": [
+        "tradition"
+      ],
+      "synonyms": [
+        {
+          "text": "custom"
+        }
+      ],
+      "family": [
+        "traditional"
+      ],
+      "examples": [
+        "s:b2-history-and-heritage-062",
+        "s:b2-history-and-heritage-063"
+      ]
+    },
+    {
+      "id": "w:food-for-thought:phrase",
+      "level": "B2",
+      "topic": "history",
+      "tags": [
+        "speaking",
+        "idiom"
+      ],
+      "source": "IDIOMS FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "food for thought",
+      "type": "phrase",
+      "meaning": "something that is worth thinking about seriously",
+      "spellings": [
+        "food for thought"
+      ],
+      "synonyms": [
+        {
+          "text": "something to think about"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-history-and-heritage-064",
+        "s:b2-history-and-heritage-065"
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "id": "c:cultural-heritage",
+      "level": "B2",
+      "topic": "history",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "cultural heritage",
+      "meaning": "the buildings, art and traditions that a society keeps from the past",
+      "gap": "cultural",
+      "accepted": [],
+      "wrongPartners": [
+        "social",
+        "ancient",
+        "native"
+      ],
+      "pattern": "adj+noun",
+      "examples": [
+        "s:b2-history-and-heritage-024",
+        "s:b2-history-and-heritage-025"
+      ]
+    },
+    {
+      "id": "c:date-back-to",
+      "level": "B2",
+      "topic": "history",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "date back to",
+      "meaning": "to have existed since a time in the past",
+      "gap": "to",
+      "accepted": [],
+      "wrongPartners": [
+        "for",
+        "at",
+        "on"
+      ],
+      "pattern": "verb+prep",
+      "examples": [
+        "s:b2-history-and-heritage-026",
+        "s:b2-history-and-heritage-027"
+      ]
+    },
+    {
+      "id": "c:play-a-crucial-role",
+      "level": "B2",
+      "topic": "history",
+      "tags": [
+        "task2"
+      ],
+      "source": "Collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "play a crucial role",
+      "meaning": "to be extremely important in something",
+      "gap": "crucial",
+      "accepted": [
+        "vital",
+        "key",
+        "major",
+        "central"
+      ],
+      "wrongPartners": [
+        "minor",
+        "huge number",
+        "hard"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b2-history-and-heritage-038",
+        "s:b2-history-and-heritage-039"
+      ]
+    },
+    {
+      "id": "c:deeply-rooted",
+      "level": "B2",
+      "topic": "history",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "deeply rooted",
+      "meaning": "having existed for a long time and hard to change",
+      "gap": "deeply",
+      "accepted": [
+        "firmly",
+        "strongly"
+      ],
+      "wrongPartners": [
+        "highly",
+        "hardly",
+        "sharply"
+      ],
+      "pattern": "adv+adj",
+      "examples": [
+        "s:b2-history-and-heritage-040",
+        "s:b2-history-and-heritage-041"
+      ]
+    },
+    {
+      "id": "c:provide-an-insight-into",
+      "level": "B2",
+      "topic": "history",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "provide an insight into",
+      "meaning": "to help people understand something",
+      "gap": "provide",
+      "accepted": [
+        "give",
+        "offer"
+      ],
+      "wrongPartners": [
+        "make",
+        "do",
+        "put"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b2-history-and-heritage-052",
+        "s:b2-history-and-heritage-053"
+      ]
+    },
+    {
+      "id": "c:historical-event",
+      "level": "B2",
+      "topic": "history",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "historical event",
+      "meaning": "something important that happened in the past",
+      "gap": "historical",
+      "accepted": [
+        "historic"
+      ],
+      "wrongPartners": [
+        "old",
+        "passed",
+        "elder"
+      ],
+      "pattern": "adj+noun",
+      "examples": [
+        "s:b2-history-and-heritage-054",
+        "s:b2-history-and-heritage-055"
+      ]
+    },
+    {
+      "id": "c:raise-a-question",
+      "level": "B2",
+      "topic": "history",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "raise a question",
+      "meaning": "to make people think about something they are not sure of",
+      "gap": "raise",
+      "accepted": [
+        "pose",
+        "ask"
+      ],
+      "wrongPartners": [
+        "rise",
+        "put on",
+        "do"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b2-history-and-heritage-066",
+        "s:b2-history-and-heritage-067"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s:b2-history-and-heritage-001",
+      "text": "When I got home, they had eaten dinner.",
+      "grammar": "g:past-perfect",
+      "uses": [
+        "g:past-perfect"
+      ],
+      "blanks": [
+        {
+          "item": "g:past-perfect",
+          "answer": "had eaten",
+          "accepted": [],
+          "cue": "(eat, past perfect)",
+          "wrong": [
+            "has eaten",
+            "had eat",
+            "had eating"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-002",
+      "text": "She was sad because she had lost her ring.",
+      "grammar": "g:past-perfect",
+      "uses": [
+        "g:past-perfect"
+      ],
+      "blanks": [
+        {
+          "item": "g:past-perfect",
+          "answer": "had lost",
+          "accepted": [],
+          "cue": "(lose, past perfect)",
+          "wrong": [
+            "has lost",
+            "had lose",
+            "had losing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-003",
+      "text": "He had never seen snow before that day.",
+      "grammar": "g:past-perfect",
+      "uses": [
+        "g:past-perfect"
+      ],
+      "blanks": [
+        {
+          "item": "g:past-perfect",
+          "answer": "had never seen",
+          "accepted": [],
+          "cue": "(never / see, past perfect)",
+          "wrong": [
+            "has never seen",
+            "had never see",
+            "had never seeing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-004",
+      "text": "The train had left when we got there.",
+      "grammar": "g:past-perfect",
+      "uses": [
+        "g:past-perfect"
+      ],
+      "blanks": [
+        {
+          "item": "g:past-perfect",
+          "answer": "had left",
+          "accepted": [],
+          "cue": "(leave, past perfect)",
+          "wrong": [
+            "has left",
+            "had leave",
+            "had leaving"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-005",
+      "text": "I was tired because I had not slept.",
+      "grammar": "g:past-perfect",
+      "uses": [
+        "g:past-perfect"
+      ],
+      "blanks": [
+        {
+          "item": "g:past-perfect",
+          "answer": "had not slept",
+          "accepted": [],
+          "cue": "(not / sleep, past perfect)",
+          "wrong": [
+            "has not slept",
+            "had not sleep",
+            "had not sleeping"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-006",
+      "text": "They had known each other for years before they got married.",
+      "grammar": "g:past-perfect",
+      "uses": [
+        "g:past-perfect"
+      ],
+      "blanks": [
+        {
+          "item": "g:past-perfect",
+          "answer": "had known",
+          "accepted": [],
+          "cue": "(know, past perfect)",
+          "wrong": [
+            "has known",
+            "had know",
+            "had knowing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-007",
+      "text": "We went out after the rain had stopped.",
+      "grammar": "g:past-perfect",
+      "uses": [
+        "g:past-perfect"
+      ],
+      "blanks": [
+        {
+          "item": "g:past-perfect",
+          "answer": "had stopped",
+          "accepted": [],
+          "cue": "(stop, past perfect)",
+          "wrong": [
+            "has stopped",
+            "had stop",
+            "had stopping"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-008",
+      "text": "He failed because he had not studied.",
+      "grammar": "g:past-perfect",
+      "uses": [
+        "g:past-perfect",
+        "w:fail:verb"
+      ],
+      "blanks": [
+        {
+          "item": "g:past-perfect",
+          "answer": "had not studied",
+          "accepted": [],
+          "cue": "(not / study, past perfect)",
+          "wrong": [
+            "has not studied",
+            "had not study",
+            "had not studying"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-009",
+      "text": "By six o’clock, she had finished her work.",
+      "grammar": "g:past-perfect",
+      "uses": [
+        "g:past-perfect"
+      ],
+      "blanks": [
+        {
+          "item": "g:past-perfect",
+          "answer": "had finished",
+          "accepted": [],
+          "cue": "(finish, past perfect)",
+          "wrong": [
+            "has finished",
+            "had finish",
+            "had finishing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-010",
+      "text": "I knew the story because I had read the book.",
+      "grammar": "g:past-perfect",
+      "uses": [
+        "g:past-perfect"
+      ],
+      "blanks": [
+        {
+          "item": "g:past-perfect",
+          "answer": "had read",
+          "accepted": [],
+          "cue": "((read, past perfect))",
+          "wrong": [
+            "has read",
+            "had reading",
+            "had reads"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-011",
+      "text": "The shop was closed because the owner had gone on holiday.",
+      "grammar": "g:past-perfect",
+      "uses": [
+        "g:past-perfect"
+      ],
+      "blanks": [
+        {
+          "item": "g:past-perfect",
+          "answer": "had gone",
+          "accepted": [],
+          "cue": "(go, past perfect)",
+          "wrong": [
+            "has gone",
+            "had go",
+            "had going"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-012",
+      "text": "When she arrived, her brother had already cooked lunch.",
+      "grammar": "g:past-perfect",
+      "uses": [
+        "g:past-perfect"
+      ],
+      "blanks": [
+        {
+          "item": "g:past-perfect",
+          "answer": "had already cooked",
+          "accepted": [],
+          "cue": "(already / cook, past perfect)",
+          "wrong": [
+            "has already cooked",
+            "had already cook",
+            "had already cooking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-013",
+      "text": "They bought the house after they had saved enough money.",
+      "grammar": "g:past-perfect",
+      "uses": [
+        "g:past-perfect",
+        "c:save-money"
+      ],
+      "blanks": [
+        {
+          "item": "g:past-perfect",
+          "answer": "had saved",
+          "accepted": [],
+          "cue": "(save, past perfect)",
+          "wrong": [
+            "has saved",
+            "had save",
+            "had saving"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-014",
+      "text": "Workers found a wall that people had built in ancient times.",
+      "grammar": "g:past-perfect",
+      "uses": [
+        "g:past-perfect",
+        "w:ancient:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:ancient:adjective",
+          "answer": "ancient",
+          "accepted": [],
+          "cue": "(thousands of years old)",
+          "wrong": [
+            "recent",
+            "cheap",
+            "careful"
+          ]
+        },
+        {
+          "item": "g:past-perfect",
+          "answer": "had built",
+          "accepted": [],
+          "cue": "(build, past perfect)",
+          "wrong": [
+            "has built",
+            "had build",
+            "had building"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-015",
+      "text": "The ancient city is now under the sea.",
+      "uses": [
+        "w:ancient:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:ancient:adjective",
+          "answer": "ancient",
+          "accepted": [],
+          "cue": "(thousands of years old)",
+          "wrong": [
+            "recent",
+            "cheap",
+            "careful"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-016",
+      "text": "The civilisation had disappeared before the ships arrived.",
+      "grammar": "g:past-perfect",
+      "uses": [
+        "g:past-perfect",
+        "w:disappear:verb",
+        "w:civilisation:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:civilisation:noun",
+          "answer": "civilisation",
+          "accepted": [],
+          "cue": "(a large, organised society)",
+          "wrong": [
+            "suburb",
+            "festival",
+            "landmark"
+          ]
+        },
+        {
+          "item": "g:past-perfect",
+          "answer": "had disappeared",
+          "accepted": [],
+          "cue": "(disappear, past perfect)",
+          "wrong": [
+            "has disappeared",
+            "had disappear",
+            "had disappearing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-017",
+      "text": "Egypt was home to a great civilisation.",
+      "uses": [
+        "w:civilisation:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:civilisation:noun",
+          "answer": "civilisation",
+          "accepted": [],
+          "cue": "(a large, organised society)",
+          "wrong": [
+            "suburb",
+            "festival",
+            "landmark"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-018",
+      "text": "People had established a school there by 1200.",
+      "grammar": "g:past-perfect",
+      "uses": [
+        "g:past-perfect",
+        "w:establish:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:establish:verb",
+          "answer": "established",
+          "accepted": [],
+          "cue": "(start something that lasts)",
+          "wrong": [
+            "visited",
+            "destroyed",
+            "forgotten"
+          ]
+        },
+        {
+          "item": "g:past-perfect",
+          "answer": "had established",
+          "accepted": [],
+          "cue": "(establish, past perfect)",
+          "wrong": [
+            "has established",
+            "had establish",
+            "had establishing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-019",
+      "text": "The university was established in 1450.",
+      "uses": [
+        "w:establish:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:establish:verb",
+          "answer": "established",
+          "accepted": [],
+          "cue": "(start something that lasts)",
+          "wrong": [
+            "visited",
+            "destroyed",
+            "forgotten"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-020",
+      "text": "Everyone had abandoned the village before the war ended.",
+      "grammar": "g:past-perfect",
+      "uses": [
+        "g:past-perfect",
+        "w:village:noun",
+        "w:abandon:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:abandon:verb",
+          "answer": "abandoned",
+          "accepted": [],
+          "cue": "(leave and not come back)",
+          "wrong": [
+            "entered",
+            "repaired",
+            "visited"
+          ]
+        },
+        {
+          "item": "g:past-perfect",
+          "answer": "had abandoned",
+          "accepted": [],
+          "cue": "(abandon, past perfect)",
+          "wrong": [
+            "has abandoned",
+            "had abandon",
+            "had abandoning"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-021",
+      "text": "They abandoned their car in the snow.",
+      "uses": [
+        "w:abandon:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:abandon:verb",
+          "answer": "abandoned",
+          "accepted": [],
+          "cue": "(leave and not come back)",
+          "wrong": [
+            "entered",
+            "repaired",
+            "visited"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-022",
+      "text": "The factory had closed a decade before I was born.",
+      "grammar": "g:past-perfect",
+      "uses": [
+        "g:past-perfect",
+        "w:decade:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:decade:noun",
+          "answer": "decade",
+          "accepted": [],
+          "cue": "(ten years)",
+          "wrong": [
+            "century",
+            "month",
+            "season"
+          ]
+        },
+        {
+          "item": "g:past-perfect",
+          "answer": "had closed",
+          "accepted": [],
+          "cue": "(close, past perfect)",
+          "wrong": [
+            "has closed",
+            "had close",
+            "had closing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-023",
+      "text": "Prices have changed a lot in the last decade.",
+      "uses": [
+        "w:decade:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:decade:noun",
+          "answer": "decade",
+          "accepted": [],
+          "cue": "(ten years)",
+          "wrong": [
+            "century",
+            "month",
+            "season"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-024",
+      "text": "Old songs are part of our cultural heritage.",
+      "uses": [
+        "c:cultural-heritage"
+      ],
+      "blanks": [
+        {
+          "item": "c:cultural-heritage",
+          "answer": "cultural",
+          "accepted": [],
+          "cue": "(of a society’s way of life)",
+          "wrong": [
+            "social",
+            "ancient",
+            "native"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-025",
+      "text": "By 1990, the town had lost much of its cultural heritage.",
+      "grammar": "g:past-perfect",
+      "uses": [
+        "g:past-perfect",
+        "c:cultural-heritage"
+      ],
+      "blanks": [
+        {
+          "item": "c:cultural-heritage",
+          "answer": "cultural",
+          "accepted": [],
+          "cue": "(of a society’s way of life)",
+          "wrong": [
+            "social",
+            "ancient",
+            "native"
+          ]
+        },
+        {
+          "item": "g:past-perfect",
+          "answer": "had lost",
+          "accepted": [],
+          "cue": "(lose, past perfect)",
+          "wrong": [
+            "has lost",
+            "had lose",
+            "had losing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-026",
+      "text": "The bridge dates back to Roman times.",
+      "uses": [
+        "c:date-back-to"
+      ],
+      "blanks": [
+        {
+          "item": "c:date-back-to",
+          "answer": "to",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "for",
+            "at",
+            "on"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-027",
+      "text": "They had not known that the wall dated back to 1300.",
+      "grammar": "g:past-perfect",
+      "uses": [
+        "g:past-perfect",
+        "c:date-back-to"
+      ],
+      "blanks": [
+        {
+          "item": "c:date-back-to",
+          "answer": "to",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "for",
+            "at",
+            "on"
+          ]
+        },
+        {
+          "item": "g:past-perfect",
+          "answer": "had not known",
+          "accepted": [],
+          "cue": "(not / know, past perfect)",
+          "wrong": [
+            "has not known",
+            "had not know",
+            "had not knowing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-028",
+      "text": "By May, they had restored the old theatre.",
+      "grammar": "g:past-perfect",
+      "uses": [
+        "g:past-perfect",
+        "w:restore:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:restore:verb",
+          "answer": "restored",
+          "accepted": [],
+          "cue": "(repair something old)",
+          "wrong": [
+            "damaged",
+            "sold",
+            "measured"
+          ]
+        },
+        {
+          "item": "g:past-perfect",
+          "answer": "had restored",
+          "accepted": [],
+          "cue": "(restore, past perfect)",
+          "wrong": [
+            "has restored",
+            "had restore",
+            "had restoring"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-029",
+      "text": "Experts are restoring the painting.",
+      "uses": [
+        "w:restore:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:restore:verb",
+          "answer": "restoring",
+          "accepted": [],
+          "cue": "(repair something old)",
+          "wrong": [
+            "damaging",
+            "selling",
+            "measuring"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-030",
+      "text": "The ice had preserved the body for 5,000 years.",
+      "grammar": "g:past-perfect",
+      "uses": [
+        "g:past-perfect",
+        "w:preserve:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:preserve:verb",
+          "answer": "preserved",
+          "accepted": [],
+          "cue": "(keep in good condition)",
+          "wrong": [
+            "wasted",
+            "replaced",
+            "ignored"
+          ]
+        },
+        {
+          "item": "g:past-perfect",
+          "answer": "had preserved",
+          "accepted": [],
+          "cue": "(preserve, past perfect)",
+          "wrong": [
+            "has preserved",
+            "had preserve",
+            "had preserving"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-031",
+      "text": "We must preserve our old buildings.",
+      "uses": [
+        "w:preserve:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:preserve:verb",
+          "answer": "preserve",
+          "accepted": [],
+          "cue": "(keep in good condition)",
+          "wrong": [
+            "waste",
+            "replace",
+            "ignore"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-032",
+      "text": "The roof had collapsed before anyone could help.",
+      "grammar": "g:past-perfect",
+      "uses": [
+        "g:past-perfect",
+        "w:collapse:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:collapse:verb",
+          "answer": "collapsed",
+          "accepted": [],
+          "cue": "(fall down suddenly)",
+          "wrong": [
+            "expanded",
+            "survived",
+            "improved"
+          ]
+        },
+        {
+          "item": "g:past-perfect",
+          "answer": "had collapsed",
+          "accepted": [],
+          "cue": "(collapse, past perfect)",
+          "wrong": [
+            "has collapsed",
+            "had collapse",
+            "had collapsing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-033",
+      "text": "The bridge collapsed in the storm.",
+      "uses": [
+        "w:storm:noun",
+        "w:collapse:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:collapse:verb",
+          "answer": "collapsed",
+          "accepted": [],
+          "cue": "(fall down suddenly)",
+          "wrong": [
+            "expanded",
+            "survived",
+            "improved"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-034",
+      "text": "The older generation had lived through two wars.",
+      "grammar": "g:past-perfect",
+      "uses": [
+        "g:past-perfect",
+        "w:generation:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:generation:noun",
+          "answer": "generation",
+          "accepted": [],
+          "cue": "(people of about the same age)",
+          "wrong": [
+            "decade",
+            "workplace",
+            "victim"
+          ]
+        },
+        {
+          "item": "g:past-perfect",
+          "answer": "had lived",
+          "accepted": [],
+          "cue": "(live, past perfect)",
+          "wrong": [
+            "has lived",
+            "had live",
+            "had living"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-035",
+      "text": "Each generation has its own music.",
+      "uses": [
+        "w:generation:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:generation:noun",
+          "answer": "generation",
+          "accepted": [],
+          "cue": "(people of about the same age)",
+          "wrong": [
+            "decade",
+            "workplace",
+            "victim"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-036",
+      "text": "Someone had stolen the most valuable coin.",
+      "grammar": "g:past-perfect",
+      "uses": [
+        "g:past-perfect",
+        "w:valuable:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:valuable:adjective",
+          "answer": "valuable",
+          "accepted": [],
+          "cue": "(worth a lot)",
+          "wrong": [
+            "useless",
+            "common",
+            "cheap"
+          ]
+        },
+        {
+          "item": "g:past-perfect",
+          "answer": "had stolen",
+          "accepted": [],
+          "cue": "(steal, past perfect)",
+          "wrong": [
+            "has stolen",
+            "had steal",
+            "had stealing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-037",
+      "text": "This is a valuable piece of old glass.",
+      "uses": [
+        "w:valuable:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:valuable:adjective",
+          "answer": "valuable",
+          "accepted": [],
+          "cue": "(worth a lot)",
+          "wrong": [
+            "useless",
+            "common",
+            "cheap"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-038",
+      "text": "The river played a crucial role in the city’s history.",
+      "uses": [
+        "c:play-a-role",
+        "w:crucial:adjective",
+        "c:play-a-crucial-role"
+      ],
+      "blanks": [
+        {
+          "item": "c:play-a-crucial-role",
+          "answer": "crucial",
+          "accepted": [
+            "vital",
+            "key",
+            "major",
+            "central"
+          ],
+          "cue": "(extremely important)",
+          "wrong": [
+            "minor",
+            "huge number",
+            "hard"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-039",
+      "text": "The king did not know that his son had played a crucial role in the war.",
+      "grammar": "g:past-perfect",
+      "uses": [
+        "g:past-perfect",
+        "c:play-a-role",
+        "w:crucial:adjective",
+        "c:play-a-crucial-role"
+      ],
+      "blanks": [
+        {
+          "item": "c:play-a-crucial-role",
+          "answer": "crucial",
+          "accepted": [
+            "vital",
+            "key",
+            "major",
+            "central"
+          ],
+          "cue": "(extremely important)",
+          "wrong": [
+            "minor",
+            "huge number",
+            "hard"
+          ]
+        },
+        {
+          "item": "g:past-perfect",
+          "answer": "had played",
+          "accepted": [],
+          "cue": "(play, past perfect)",
+          "wrong": [
+            "has played",
+            "had play",
+            "had playing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-040",
+      "text": "The habit is deeply rooted in village life.",
+      "uses": [
+        "w:village:noun",
+        "w:habit:noun",
+        "c:deeply-rooted"
+      ],
+      "blanks": [
+        {
+          "item": "c:deeply-rooted",
+          "answer": "deeply",
+          "accepted": [
+            "firmly",
+            "strongly"
+          ],
+          "cue": "(to a great depth)",
+          "wrong": [
+            "highly",
+            "hardly",
+            "sharply"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-041",
+      "text": "By 1900, the custom had become deeply rooted.",
+      "grammar": "g:past-perfect",
+      "uses": [
+        "g:past-perfect",
+        "c:deeply-rooted"
+      ],
+      "blanks": [
+        {
+          "item": "c:deeply-rooted",
+          "answer": "deeply",
+          "accepted": [
+            "firmly",
+            "strongly"
+          ],
+          "cue": "(to a great depth)",
+          "wrong": [
+            "highly",
+            "hardly",
+            "sharply"
+          ]
+        },
+        {
+          "item": "g:past-perfect",
+          "answer": "had become",
+          "accepted": [],
+          "cue": "((become, past perfect))",
+          "wrong": [
+            "has become",
+            "had became",
+            "had becoming"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-042",
+      "text": "They built the hotel on a site where a church had stood.",
+      "grammar": "g:past-perfect",
+      "uses": [
+        "g:past-perfect",
+        "w:site:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:site:noun",
+          "answer": "site",
+          "accepted": [],
+          "cue": "(a place where something happened)",
+          "wrong": [
+            "decade",
+            "event",
+            "view"
+          ]
+        },
+        {
+          "item": "g:past-perfect",
+          "answer": "had stood",
+          "accepted": [],
+          "cue": "(stand, past perfect)",
+          "wrong": [
+            "has stood",
+            "had stand",
+            "had standing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-043",
+      "text": "Thousands of people visit the site every year.",
+      "uses": [
+        "w:site:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:site:noun",
+          "answer": "site",
+          "accepted": [],
+          "cue": "(a place where something happened)",
+          "wrong": [
+            "decade",
+            "event",
+            "view"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-044",
+      "text": "The tower had become a symbol of the city by 1920.",
+      "grammar": "g:past-perfect",
+      "uses": [
+        "g:past-perfect",
+        "w:symbol:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:symbol:noun",
+          "answer": "symbol",
+          "accepted": [],
+          "cue": "(it has a special meaning)",
+          "wrong": [
+            "price",
+            "noise",
+            "tool"
+          ]
+        },
+        {
+          "item": "g:past-perfect",
+          "answer": "had become",
+          "accepted": [],
+          "cue": "((become, past perfect))",
+          "wrong": [
+            "has become",
+            "had became",
+            "had becoming"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-045",
+      "text": "A white bird is a symbol of peace.",
+      "uses": [
+        "w:symbol:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:symbol:noun",
+          "answer": "symbol",
+          "accepted": [],
+          "cue": "(it has a special meaning)",
+          "wrong": [
+            "price",
+            "noise",
+            "tool"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-046",
+      "text": "The castle had undergone many changes by then.",
+      "grammar": "g:past-perfect",
+      "uses": [
+        "g:past-perfect",
+        "w:undergo:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:undergo:verb",
+          "answer": "undergone",
+          "accepted": [],
+          "cue": "(experience a change or something difficult)",
+          "wrong": [
+            "avoided",
+            "delayed",
+            "refused"
+          ]
+        },
+        {
+          "item": "g:past-perfect",
+          "answer": "had undergone",
+          "accepted": [],
+          "cue": "(undergo, past perfect)",
+          "wrong": [
+            "has undergone",
+            "had undergo",
+            "had undergoing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-047",
+      "text": "The old station underwent a complete change last year.",
+      "uses": [
+        "w:undergo:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:undergo:verb",
+          "answer": "underwent",
+          "accepted": [],
+          "cue": "(experience a change or something difficult)",
+          "wrong": [
+            "avoided",
+            "delayed",
+            "refused"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-048",
+      "text": "The team had searched for days and eventually found the ship.",
+      "grammar": "g:past-perfect",
+      "uses": [
+        "g:past-perfect",
+        "w:eventually:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:eventually:adverb",
+          "answer": "eventually",
+          "accepted": [],
+          "cue": "(after a long time)",
+          "wrong": [
+            "immediately",
+            "rarely",
+            "firstly"
+          ]
+        },
+        {
+          "item": "g:past-perfect",
+          "answer": "had searched",
+          "accepted": [],
+          "cue": "(search, past perfect)",
+          "wrong": [
+            "has searched",
+            "had search",
+            "had searching"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-049",
+      "text": "Eventually, the war ended.",
+      "uses": [
+        "w:eventually:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:eventually:adverb",
+          "answer": "Eventually",
+          "accepted": [],
+          "cue": "(after a long time)",
+          "wrong": [
+            "Immediately",
+            "Rarely",
+            "Firstly"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-050",
+      "text": "She had previously worked at the museum.",
+      "grammar": "g:past-perfect",
+      "uses": [
+        "g:past-perfect",
+        "w:previously:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:previously:adverb",
+          "answer": "previously",
+          "accepted": [],
+          "cue": "(before that time)",
+          "wrong": [
+            "afterwards",
+            "soon",
+            "finally"
+          ]
+        },
+        {
+          "item": "g:past-perfect",
+          "answer": "had previously worked",
+          "accepted": [],
+          "cue": "(previously / work, past perfect)",
+          "wrong": [
+            "has previously worked",
+            "had previously work",
+            "had previously working"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-051",
+      "text": "The hall was previously a school.",
+      "uses": [
+        "w:previously:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:previously:adverb",
+          "answer": "previously",
+          "accepted": [],
+          "cue": "(before that time)",
+          "wrong": [
+            "afterwards",
+            "soon",
+            "finally"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-052",
+      "text": "The letters provide an insight into life in 1800.",
+      "uses": [
+        "c:provide-an-insight-into"
+      ],
+      "blanks": [
+        {
+          "item": "c:provide-an-insight-into",
+          "answer": "provide",
+          "accepted": [
+            "give",
+            "offer"
+          ],
+          "cue": "(help people get)",
+          "wrong": [
+            "make",
+            "do",
+            "put"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-053",
+      "text": "The diary had provided an insight into her childhood.",
+      "grammar": "g:past-perfect",
+      "uses": [
+        "g:past-perfect",
+        "w:childhood:noun",
+        "c:provide-an-insight-into"
+      ],
+      "blanks": [
+        {
+          "item": "c:provide-an-insight-into",
+          "answer": "provided",
+          "accepted": [
+            "given",
+            "offered"
+          ],
+          "cue": "(help people get)",
+          "wrong": [
+            "made",
+            "done",
+            "put"
+          ]
+        },
+        {
+          "item": "g:past-perfect",
+          "answer": "had provided",
+          "accepted": [],
+          "cue": "(provide, past perfect)",
+          "wrong": [
+            "has provided",
+            "had provide",
+            "had providing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-054",
+      "text": "The film is based on a historical event.",
+      "uses": [
+        "c:historical-event"
+      ],
+      "blanks": [
+        {
+          "item": "c:historical-event",
+          "answer": "historical",
+          "accepted": [
+            "historic"
+          ],
+          "cue": "(from the past)",
+          "wrong": [
+            "old",
+            "passed",
+            "elder"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-055",
+      "text": "She had written a book about the historical event.",
+      "grammar": "g:past-perfect",
+      "uses": [
+        "g:past-perfect",
+        "c:historical-event"
+      ],
+      "blanks": [
+        {
+          "item": "c:historical-event",
+          "answer": "historical",
+          "accepted": [
+            "historic"
+          ],
+          "cue": "(from the past)",
+          "wrong": [
+            "old",
+            "passed",
+            "elder"
+          ]
+        },
+        {
+          "item": "g:past-perfect",
+          "answer": "had written",
+          "accepted": [],
+          "cue": "(write, past perfect)",
+          "wrong": [
+            "has written",
+            "had write",
+            "had writing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-056",
+      "text": "The king had left the country before the revolution.",
+      "grammar": "g:past-perfect",
+      "uses": [
+        "g:past-perfect",
+        "w:revolution:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:revolution:noun",
+          "answer": "revolution",
+          "accepted": [],
+          "cue": "(a very big change in a country)",
+          "wrong": [
+            "celebration",
+            "holiday",
+            "vote"
+          ]
+        },
+        {
+          "item": "g:past-perfect",
+          "answer": "had left",
+          "accepted": [],
+          "cue": "(leave, past perfect)",
+          "wrong": [
+            "has left",
+            "had leave",
+            "had leaving"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-057",
+      "text": "The revolution started in the capital.",
+      "uses": [
+        "w:revolution:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:revolution:noun",
+          "answer": "revolution",
+          "accepted": [],
+          "cue": "(a very big change in a country)",
+          "wrong": [
+            "celebration",
+            "holiday",
+            "vote"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-058",
+      "text": "When I went back, they had demolished my old school.",
+      "grammar": "g:past-perfect",
+      "uses": [
+        "g:past-perfect",
+        "w:demolish:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:demolish:verb",
+          "answer": "demolished",
+          "accepted": [],
+          "cue": "(destroy a building)",
+          "wrong": [
+            "designed",
+            "visited",
+            "painted"
+          ]
+        },
+        {
+          "item": "g:past-perfect",
+          "answer": "had demolished",
+          "accepted": [],
+          "cue": "(demolish, past perfect)",
+          "wrong": [
+            "has demolished",
+            "had demolish",
+            "had demolishing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-059",
+      "text": "The city will demolish the old stadium.",
+      "uses": [
+        "w:demolish:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:demolish:verb",
+          "answer": "demolish",
+          "accepted": [],
+          "cue": "(destroy a building)",
+          "wrong": [
+            "design",
+            "visit",
+            "paint"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-060",
+      "text": "The museum had bought several works of contemporary art.",
+      "grammar": "g:past-perfect",
+      "uses": [
+        "g:past-perfect",
+        "w:several:adjective",
+        "w:contemporary:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:contemporary:adjective",
+          "answer": "contemporary",
+          "accepted": [],
+          "cue": "(of the present time)",
+          "wrong": [
+            "ancient",
+            "traditional",
+            "future"
+          ]
+        },
+        {
+          "item": "g:past-perfect",
+          "answer": "had bought",
+          "accepted": [],
+          "cue": "(buy, past perfect)",
+          "wrong": [
+            "has bought",
+            "had buy",
+            "had buying"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-061",
+      "text": "I like contemporary music more than classical music.",
+      "uses": [
+        "w:classical:adjective",
+        "w:contemporary:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:contemporary:adjective",
+          "answer": "contemporary",
+          "accepted": [],
+          "cue": "(of the present time)",
+          "wrong": [
+            "ancient",
+            "traditional",
+            "future"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-062",
+      "text": "By then, the tradition had died out.",
+      "grammar": "g:past-perfect",
+      "uses": [
+        "g:past-perfect",
+        "w:tradition:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:tradition:noun",
+          "answer": "tradition",
+          "accepted": [],
+          "cue": "(something a group has done for a long time)",
+          "wrong": [
+            "invention",
+            "law",
+            "trend"
+          ]
+        },
+        {
+          "item": "g:past-perfect",
+          "answer": "had died",
+          "accepted": [],
+          "cue": "(die, past perfect)",
+          "wrong": [
+            "has died",
+            "had die",
+            "had dying"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-063",
+      "text": "It is a family tradition to eat fish on Fridays.",
+      "uses": [
+        "w:tradition:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:tradition:noun",
+          "answer": "tradition",
+          "accepted": [],
+          "cue": "(something a group has done for a long time)",
+          "wrong": [
+            "invention",
+            "law",
+            "trend"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-064",
+      "text": "The talk about the war had given us food for thought.",
+      "grammar": "g:past-perfect",
+      "uses": [
+        "g:past-perfect",
+        "w:food-for-thought:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:food-for-thought:phrase",
+          "answer": "food for thought",
+          "accepted": [],
+          "cue": "(something to think about)",
+          "wrong": [
+            "a piece of cake",
+            "a waste of time",
+            "a change of plan"
+          ]
+        },
+        {
+          "item": "g:past-perfect",
+          "answer": "had given",
+          "accepted": [],
+          "cue": "(give, past perfect)",
+          "wrong": [
+            "has given",
+            "had give",
+            "had giving"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-065",
+      "text": "Her book about the old kings is food for thought.",
+      "uses": [
+        "w:food-for-thought:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:food-for-thought:phrase",
+          "answer": "food for thought",
+          "accepted": [],
+          "cue": "(something to think about)",
+          "wrong": [
+            "a piece of cake",
+            "a waste of time",
+            "a change of plan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-066",
+      "text": "The discovery raises a question about the age of the city.",
+      "uses": [
+        "c:raise-a-question"
+      ],
+      "blanks": [
+        {
+          "item": "c:raise-a-question",
+          "answer": "raises",
+          "accepted": [
+            "poses",
+            "asks"
+          ],
+          "cue": "(make people think about)",
+          "wrong": [
+            "rises",
+            "puts on",
+            "does"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-history-and-heritage-067",
+      "text": "His book had raised a question that nobody could answer.",
+      "grammar": "g:past-perfect",
+      "uses": [
+        "g:past-perfect",
+        "c:raise-a-question"
+      ],
+      "blanks": [
+        {
+          "item": "c:raise-a-question",
+          "answer": "raised",
+          "accepted": [
+            "posed",
+            "asked"
+          ],
+          "cue": "(make people think about)",
+          "wrong": [
+            "risen",
+            "put on",
+            "done"
+          ]
+        },
+        {
+          "item": "g:past-perfect",
+          "answer": "had raised",
+          "accepted": [],
+          "cue": "(raise, past perfect)",
+          "wrong": [
+            "has raised",
+            "had raise",
+            "had raising"
+          ]
+        }
+      ]
+    }
+  ]
+}

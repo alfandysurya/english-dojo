@@ -1,0 +1,2823 @@
+{
+  "unit": {
+    "id": "b1-weather-and-the-future",
+    "title": "Weather and the future",
+    "level": "B1",
+    "order": 13,
+    "topic": "science",
+    "grammar": "g:possibility",
+    "lessons": [
+      {
+        "id": "b1-weather-and-the-future-l1",
+        "newItems": [
+          "g:possibility"
+        ],
+        "sentences": [
+          "s:b1-weather-and-the-future-001",
+          "s:b1-weather-and-the-future-002",
+          "s:b1-weather-and-the-future-003",
+          "s:b1-weather-and-the-future-004",
+          "s:b1-weather-and-the-future-005",
+          "s:b1-weather-and-the-future-006",
+          "s:b1-weather-and-the-future-007",
+          "s:b1-weather-and-the-future-008",
+          "s:b1-weather-and-the-future-009",
+          "s:b1-weather-and-the-future-010",
+          "s:b1-weather-and-the-future-011",
+          "s:b1-weather-and-the-future-012",
+          "s:b1-weather-and-the-future-013"
+        ]
+      },
+      {
+        "id": "b1-weather-and-the-future-l2",
+        "newItems": [
+          "w:forecast:noun",
+          "w:predict:verb",
+          "w:temperature:noun",
+          "w:storm:noun",
+          "w:flood:noun",
+          "c:heavy-rain",
+          "c:cause-damage"
+        ],
+        "sentences": [
+          "s:b1-weather-and-the-future-014",
+          "s:b1-weather-and-the-future-015",
+          "s:b1-weather-and-the-future-016",
+          "s:b1-weather-and-the-future-017",
+          "s:b1-weather-and-the-future-018",
+          "s:b1-weather-and-the-future-019",
+          "s:b1-weather-and-the-future-020",
+          "s:b1-weather-and-the-future-021",
+          "s:b1-weather-and-the-future-022",
+          "s:b1-weather-and-the-future-023",
+          "s:b1-weather-and-the-future-024",
+          "s:b1-weather-and-the-future-025",
+          "s:b1-weather-and-the-future-026",
+          "s:b1-weather-and-the-future-027"
+        ]
+      },
+      {
+        "id": "b1-weather-and-the-future-l3",
+        "newItems": [
+          "w:drought:noun",
+          "w:climate:noun",
+          "w:energy:noun",
+          "w:disappear:verb",
+          "w:perhaps:adverb",
+          "c:change-rapidly",
+          "c:the-cause-of"
+        ],
+        "sentences": [
+          "s:b1-weather-and-the-future-028",
+          "s:b1-weather-and-the-future-029",
+          "s:b1-weather-and-the-future-030",
+          "s:b1-weather-and-the-future-031",
+          "s:b1-weather-and-the-future-032",
+          "s:b1-weather-and-the-future-033",
+          "s:b1-weather-and-the-future-034",
+          "s:b1-weather-and-the-future-035",
+          "s:b1-weather-and-the-future-036",
+          "s:b1-weather-and-the-future-037",
+          "s:b1-weather-and-the-future-038",
+          "s:b1-weather-and-the-future-039",
+          "s:b1-weather-and-the-future-040",
+          "s:b1-weather-and-the-future-041"
+        ]
+      },
+      {
+        "id": "b1-weather-and-the-future-l4",
+        "newItems": [
+          "w:technology:noun",
+          "w:device:noun",
+          "w:develop:verb",
+          "w:invention:noun",
+          "w:solar:adjective",
+          "c:make-a-prediction",
+          "c:highly-likely"
+        ],
+        "sentences": [
+          "s:b1-weather-and-the-future-042",
+          "s:b1-weather-and-the-future-043",
+          "s:b1-weather-and-the-future-044",
+          "s:b1-weather-and-the-future-045",
+          "s:b1-weather-and-the-future-046",
+          "s:b1-weather-and-the-future-047",
+          "s:b1-weather-and-the-future-048",
+          "s:b1-weather-and-the-future-049",
+          "s:b1-weather-and-the-future-050",
+          "s:b1-weather-and-the-future-051",
+          "s:b1-weather-and-the-future-052",
+          "s:b1-weather-and-the-future-053",
+          "s:b1-weather-and-the-future-054",
+          "s:b1-weather-and-the-future-055"
+        ]
+      },
+      {
+        "id": "b1-weather-and-the-future-l5",
+        "newItems": [
+          "w:robot:noun",
+          "w:artificial:adjective",
+          "w:disaster:noun",
+          "w:survive:verb",
+          "w:up-in-the-air:phrase",
+          "c:adapt-to"
+        ],
+        "sentences": [
+          "s:b1-weather-and-the-future-056",
+          "s:b1-weather-and-the-future-057",
+          "s:b1-weather-and-the-future-058",
+          "s:b1-weather-and-the-future-059",
+          "s:b1-weather-and-the-future-060",
+          "s:b1-weather-and-the-future-061",
+          "s:b1-weather-and-the-future-062",
+          "s:b1-weather-and-the-future-063",
+          "s:b1-weather-and-the-future-064",
+          "s:b1-weather-and-the-future-065",
+          "s:b1-weather-and-the-future-066",
+          "s:b1-weather-and-the-future-067"
+        ]
+      },
+      {
+        "id": "b1-weather-and-the-future-l6",
+        "newItems": [],
+        "sentences": [
+          "s:b1-weather-and-the-future-014",
+          "s:b1-weather-and-the-future-018",
+          "s:b1-weather-and-the-future-025",
+          "s:b1-weather-and-the-future-030",
+          "s:b1-weather-and-the-future-036",
+          "s:b1-weather-and-the-future-042",
+          "s:b1-weather-and-the-future-048",
+          "s:b1-weather-and-the-future-055",
+          "s:b1-weather-and-the-future-060",
+          "s:b1-rules-and-society-030",
+          "s:b1-comparing-numbers-044",
+          "s:b1-shopping-and-spending-058"
+        ]
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g:possibility",
+      "level": "B1",
+      "topic": "science",
+      "tags": [
+        "task1",
+        "task2",
+        "speaking"
+      ],
+      "source": "Grammar list in the PRD; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "grammar",
+      "title": "Possibility",
+      "rule": "Use may, might and could when you are not sure that something is true or will happen.",
+      "form": "may/might/could + V1",
+      "area": "modals",
+      "mistake": {
+        "wrong": "It might to rain later.",
+        "right": "It might rain later.",
+        "why": "After “may”, “might” and “could”, use V1 without “to”."
+      },
+      "examples": [
+        "s:b1-weather-and-the-future-001",
+        "s:b1-weather-and-the-future-002",
+        "s:b1-weather-and-the-future-003"
+      ],
+      "practice": [
+        "s:b1-weather-and-the-future-004",
+        "s:b1-weather-and-the-future-005",
+        "s:b1-weather-and-the-future-006",
+        "s:b1-weather-and-the-future-007",
+        "s:b1-weather-and-the-future-008",
+        "s:b1-weather-and-the-future-009",
+        "s:b1-weather-and-the-future-010",
+        "s:b1-weather-and-the-future-011",
+        "s:b1-weather-and-the-future-012",
+        "s:b1-weather-and-the-future-013",
+        "s:b1-weather-and-the-future-014",
+        "s:b1-weather-and-the-future-016",
+        "s:b1-weather-and-the-future-018",
+        "s:b1-weather-and-the-future-020",
+        "s:b1-weather-and-the-future-022",
+        "s:b1-weather-and-the-future-025",
+        "s:b1-weather-and-the-future-027",
+        "s:b1-weather-and-the-future-028",
+        "s:b1-weather-and-the-future-030",
+        "s:b1-weather-and-the-future-032",
+        "s:b1-weather-and-the-future-034",
+        "s:b1-weather-and-the-future-036",
+        "s:b1-weather-and-the-future-039",
+        "s:b1-weather-and-the-future-041",
+        "s:b1-weather-and-the-future-042",
+        "s:b1-weather-and-the-future-044",
+        "s:b1-weather-and-the-future-046",
+        "s:b1-weather-and-the-future-048",
+        "s:b1-weather-and-the-future-050",
+        "s:b1-weather-and-the-future-053",
+        "s:b1-weather-and-the-future-055",
+        "s:b1-weather-and-the-future-056",
+        "s:b1-weather-and-the-future-058",
+        "s:b1-weather-and-the-future-060",
+        "s:b1-weather-and-the-future-062",
+        "s:b1-weather-and-the-future-064",
+        "s:b1-weather-and-the-future-067"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "id": "w:forecast:noun",
+      "level": "B1",
+      "topic": "science",
+      "tags": [
+        "task1",
+        "task2"
+      ],
+      "source": "Collocation.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "forecast",
+      "type": "noun",
+      "meaning": "a description of what will probably happen, often about the weather",
+      "spellings": [
+        "forecast"
+      ],
+      "synonyms": [
+        {
+          "text": "prediction"
+        },
+        {
+          "text": "outlook"
+        }
+      ],
+      "family": [
+        "forecast (verb)"
+      ],
+      "examples": [
+        "s:b1-weather-and-the-future-014",
+        "s:b1-weather-and-the-future-015"
+      ]
+    },
+    {
+      "id": "w:predict:verb",
+      "level": "B1",
+      "topic": "science",
+      "tags": [
+        "task1",
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "predict",
+      "type": "verb",
+      "meaning": "to say what will happen in the future",
+      "verb": {
+        "v1": "predict",
+        "v2": [
+          "predicted"
+        ],
+        "v3": [
+          "predicted"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "predict"
+      ],
+      "synonyms": [
+        {
+          "text": "forecast"
+        },
+        {
+          "text": "foresee"
+        }
+      ],
+      "family": [
+        "prediction",
+        "predictable"
+      ],
+      "examples": [
+        "s:b1-weather-and-the-future-016",
+        "s:b1-weather-and-the-future-017"
+      ]
+    },
+    {
+      "id": "w:temperature:noun",
+      "level": "B1",
+      "topic": "science",
+      "tags": [
+        "task1",
+        "speaking"
+      ],
+      "source": "Collocation.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "temperature",
+      "type": "noun",
+      "meaning": "how hot or cold something is",
+      "spellings": [
+        "temperature"
+      ],
+      "synonyms": [
+        {
+          "text": "heat",
+          "note": "when it is high"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-weather-and-the-future-018",
+        "s:b1-weather-and-the-future-019"
+      ]
+    },
+    {
+      "id": "w:storm:noun",
+      "level": "B1",
+      "topic": "science",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "storm",
+      "type": "noun",
+      "meaning": "very bad weather with strong wind and rain",
+      "spellings": [
+        "storm"
+      ],
+      "synonyms": [
+        {
+          "text": "bad weather"
+        },
+        {
+          "text": "tempest",
+          "note": "literary"
+        }
+      ],
+      "family": [
+        "stormy"
+      ],
+      "examples": [
+        "s:b1-weather-and-the-future-020",
+        "s:b1-weather-and-the-future-021"
+      ]
+    },
+    {
+      "id": "w:flood:noun",
+      "level": "B1",
+      "topic": "science",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "flood",
+      "type": "noun",
+      "meaning": "a lot of water that covers land that is usually dry",
+      "spellings": [
+        "flood"
+      ],
+      "synonyms": [
+        {
+          "text": "overflow"
+        }
+      ],
+      "family": [
+        "flood (verb)",
+        "flooding"
+      ],
+      "examples": [
+        "s:b1-weather-and-the-future-022",
+        "s:b1-weather-and-the-future-023"
+      ]
+    },
+    {
+      "id": "w:drought:noun",
+      "level": "B1",
+      "topic": "science",
+      "tags": [
+        "task2"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "drought",
+      "type": "noun",
+      "meaning": "a long time with no rain",
+      "spellings": [
+        "drought"
+      ],
+      "synonyms": [
+        {
+          "text": "dry period"
+        }
+      ],
+      "family": [
+        "dry"
+      ],
+      "examples": [
+        "s:b1-weather-and-the-future-028",
+        "s:b1-weather-and-the-future-029"
+      ]
+    },
+    {
+      "id": "w:climate:noun",
+      "level": "B1",
+      "topic": "science",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "climate",
+      "type": "noun",
+      "meaning": "the usual weather in a place",
+      "spellings": [
+        "climate"
+      ],
+      "synonyms": [
+        {
+          "text": "usual weather"
+        }
+      ],
+      "family": [
+        "climatic"
+      ],
+      "examples": [
+        "s:b1-weather-and-the-future-030",
+        "s:b1-weather-and-the-future-031"
+      ]
+    },
+    {
+      "id": "w:energy:noun",
+      "level": "B1",
+      "topic": "science",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, Linking words for IELTS.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "energy",
+      "type": "noun",
+      "meaning": "power from things such as oil, sun or wind that makes machines work",
+      "spellings": [
+        "energy"
+      ],
+      "synonyms": [
+        {
+          "text": "power"
+        }
+      ],
+      "family": [
+        "energetic"
+      ],
+      "examples": [
+        "s:b1-weather-and-the-future-032",
+        "s:b1-weather-and-the-future-033"
+      ]
+    },
+    {
+      "id": "w:disappear:verb",
+      "level": "B1",
+      "topic": "science",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "disappear",
+      "type": "verb",
+      "meaning": "to go away so that nobody can see or find it",
+      "verb": {
+        "v1": "disappear",
+        "v2": [
+          "disappeared"
+        ],
+        "v3": [
+          "disappeared"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "disappear"
+      ],
+      "synonyms": [
+        {
+          "text": "vanish"
+        },
+        {
+          "text": "go away"
+        }
+      ],
+      "family": [
+        "disappearance"
+      ],
+      "examples": [
+        "s:b1-weather-and-the-future-034",
+        "s:b1-weather-and-the-future-035"
+      ]
+    },
+    {
+      "id": "w:perhaps:adverb",
+      "level": "B1",
+      "topic": "science",
+      "tags": [
+        "task2",
+        "linking"
+      ],
+      "source": "Linking words for IELTS.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "perhaps",
+      "type": "adverb",
+      "meaning": "used when you are not sure",
+      "spellings": [
+        "perhaps"
+      ],
+      "synonyms": [
+        {
+          "text": "maybe"
+        },
+        {
+          "text": "possibly"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-weather-and-the-future-036",
+        "s:b1-weather-and-the-future-037"
+      ]
+    },
+    {
+      "id": "w:technology:noun",
+      "level": "B1",
+      "topic": "science",
+      "tags": [
+        "task2",
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, Linking words for IELTS.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "technology",
+      "type": "noun",
+      "meaning": "new machines and ways of doing things that come from science",
+      "spellings": [
+        "technology"
+      ],
+      "synonyms": [
+        {
+          "text": "machines and computers"
+        }
+      ],
+      "family": [
+        "technological",
+        "technical"
+      ],
+      "examples": [
+        "s:b1-weather-and-the-future-042",
+        "s:b1-weather-and-the-future-043"
+      ]
+    },
+    {
+      "id": "w:device:noun",
+      "level": "B1",
+      "topic": "science",
+      "tags": [
+        "task2",
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Linking words for IELTS.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "device",
+      "type": "noun",
+      "meaning": "a small machine or tool that does a special job",
+      "spellings": [
+        "device"
+      ],
+      "synonyms": [
+        {
+          "text": "gadget",
+          "note": "less formal"
+        },
+        {
+          "text": "machine"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-weather-and-the-future-044",
+        "s:b1-weather-and-the-future-045"
+      ]
+    },
+    {
+      "id": "w:develop:verb",
+      "level": "B1",
+      "topic": "science",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Linking words for IELTS.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "develop",
+      "type": "verb",
+      "meaning": "to grow or change into something better or bigger",
+      "verb": {
+        "v1": "develop",
+        "v2": [
+          "developed"
+        ],
+        "v3": [
+          "developed"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "develop"
+      ],
+      "synonyms": [
+        {
+          "text": "grow"
+        },
+        {
+          "text": "create"
+        }
+      ],
+      "family": [
+        "development",
+        "developer"
+      ],
+      "examples": [
+        "s:b1-weather-and-the-future-046",
+        "s:b1-weather-and-the-future-047"
+      ]
+    },
+    {
+      "id": "w:invention:noun",
+      "level": "B1",
+      "topic": "science",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "invention",
+      "type": "noun",
+      "meaning": "something new that someone has made for the first time",
+      "spellings": [
+        "invention"
+      ],
+      "synonyms": [
+        {
+          "text": "creation"
+        },
+        {
+          "text": "new idea"
+        }
+      ],
+      "family": [
+        "invent",
+        "inventor"
+      ],
+      "examples": [
+        "s:b1-weather-and-the-future-048",
+        "s:b1-weather-and-the-future-049"
+      ]
+    },
+    {
+      "id": "w:solar:adjective",
+      "level": "B1",
+      "topic": "science",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "solar",
+      "type": "adjective",
+      "meaning": "using the power of the sun",
+      "spellings": [
+        "solar"
+      ],
+      "synonyms": [
+        {
+          "text": "sun-powered"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-weather-and-the-future-050",
+        "s:b1-weather-and-the-future-051"
+      ]
+    },
+    {
+      "id": "w:robot:noun",
+      "level": "B1",
+      "topic": "science",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "robot",
+      "type": "noun",
+      "meaning": "a machine that can do work like a person",
+      "spellings": [
+        "robot"
+      ],
+      "synonyms": [
+        {
+          "text": "machine"
+        }
+      ],
+      "family": [
+        "robotics"
+      ],
+      "examples": [
+        "s:b1-weather-and-the-future-056",
+        "s:b1-weather-and-the-future-057"
+      ]
+    },
+    {
+      "id": "w:artificial:adjective",
+      "level": "B1",
+      "topic": "science",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "artificial",
+      "type": "adjective",
+      "meaning": "made by people, not natural",
+      "spellings": [
+        "artificial"
+      ],
+      "synonyms": [
+        {
+          "text": "man-made"
+        },
+        {
+          "text": "synthetic"
+        }
+      ],
+      "family": [
+        "artificially"
+      ],
+      "examples": [
+        "s:b1-weather-and-the-future-058",
+        "s:b1-weather-and-the-future-059"
+      ]
+    },
+    {
+      "id": "w:disaster:noun",
+      "level": "B1",
+      "topic": "science",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "disaster",
+      "type": "noun",
+      "meaning": "something very bad that kills or hurts many people",
+      "spellings": [
+        "disaster"
+      ],
+      "synonyms": [
+        {
+          "text": "catastrophe"
+        },
+        {
+          "text": "tragedy"
+        }
+      ],
+      "family": [
+        "disastrous"
+      ],
+      "examples": [
+        "s:b1-weather-and-the-future-060",
+        "s:b1-weather-and-the-future-061"
+      ]
+    },
+    {
+      "id": "w:survive:verb",
+      "level": "B1",
+      "topic": "science",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "survive",
+      "type": "verb",
+      "meaning": "to stay alive after something dangerous",
+      "verb": {
+        "v1": "survive",
+        "v2": [
+          "survived"
+        ],
+        "v3": [
+          "survived"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "survive"
+      ],
+      "synonyms": [
+        {
+          "text": "stay alive"
+        },
+        {
+          "text": "live through"
+        }
+      ],
+      "family": [
+        "survival",
+        "survivor"
+      ],
+      "examples": [
+        "s:b1-weather-and-the-future-062",
+        "s:b1-weather-and-the-future-063"
+      ]
+    },
+    {
+      "id": "w:up-in-the-air:phrase",
+      "level": "B1",
+      "topic": "science",
+      "tags": [
+        "speaking",
+        "idiom"
+      ],
+      "source": "IDIOMS FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "up in the air",
+      "type": "phrase",
+      "meaning": "not decided yet",
+      "spellings": [
+        "up in the air"
+      ],
+      "synonyms": [
+        {
+          "text": "not decided"
+        },
+        {
+          "text": "uncertain"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-weather-and-the-future-064",
+        "s:b1-weather-and-the-future-065"
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "id": "c:heavy-rain",
+      "level": "B1",
+      "topic": "science",
+      "tags": [
+        "task1",
+        "speaking"
+      ],
+      "source": "Linking words for IELTS.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "heavy rain",
+      "meaning": "a lot of rain",
+      "gap": "heavy",
+      "accepted": [],
+      "wrongPartners": [
+        "strong",
+        "big",
+        "hard"
+      ],
+      "pattern": "adj+noun",
+      "examples": [
+        "s:b1-weather-and-the-future-024",
+        "s:b1-weather-and-the-future-025"
+      ]
+    },
+    {
+      "id": "c:cause-damage",
+      "level": "B1",
+      "topic": "science",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "cause damage",
+      "meaning": "to hurt or break something",
+      "gap": "cause",
+      "accepted": [
+        "do"
+      ],
+      "wrongPartners": [
+        "make",
+        "give",
+        "put"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b1-weather-and-the-future-026",
+        "s:b1-weather-and-the-future-027"
+      ]
+    },
+    {
+      "id": "c:change-rapidly",
+      "level": "B1",
+      "topic": "science",
+      "tags": [
+        "task1",
+        "task2"
+      ],
+      "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "change rapidly",
+      "meaning": "to become different very fast",
+      "gap": "rapidly",
+      "accepted": [
+        "quickly",
+        "fast"
+      ],
+      "wrongPartners": [
+        "hardly",
+        "highly",
+        "strongly"
+      ],
+      "pattern": "verb+adv",
+      "examples": [
+        "s:b1-weather-and-the-future-038",
+        "s:b1-weather-and-the-future-039"
+      ]
+    },
+    {
+      "id": "c:the-cause-of",
+      "level": "B1",
+      "topic": "science",
+      "tags": [
+        "task2"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "the cause of",
+      "meaning": "the thing that makes something happen",
+      "gap": "of",
+      "accepted": [],
+      "wrongPartners": [
+        "to",
+        "for",
+        "from"
+      ],
+      "pattern": "noun+prep",
+      "examples": [
+        "s:b1-weather-and-the-future-040",
+        "s:b1-weather-and-the-future-041"
+      ]
+    },
+    {
+      "id": "c:make-a-prediction",
+      "level": "B1",
+      "topic": "science",
+      "tags": [
+        "task1",
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "make a prediction",
+      "meaning": "to say what you think will happen",
+      "gap": "make",
+      "accepted": [],
+      "wrongPartners": [
+        "do",
+        "say",
+        "put"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b1-weather-and-the-future-052",
+        "s:b1-weather-and-the-future-053"
+      ]
+    },
+    {
+      "id": "c:highly-likely",
+      "level": "B1",
+      "topic": "science",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "highly likely",
+      "meaning": "almost sure to happen",
+      "gap": "highly",
+      "accepted": [
+        "very",
+        "extremely",
+        "quite"
+      ],
+      "wrongPartners": [
+        "strongly",
+        "heavily",
+        "much"
+      ],
+      "pattern": "adv+adj",
+      "examples": [
+        "s:b1-weather-and-the-future-054",
+        "s:b1-weather-and-the-future-055"
+      ]
+    },
+    {
+      "id": "c:adapt-to",
+      "level": "B1",
+      "topic": "science",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "adapt to",
+      "meaning": "to change because the situation is new",
+      "gap": "to",
+      "accepted": [],
+      "wrongPartners": [
+        "for",
+        "at",
+        "from"
+      ],
+      "pattern": "verb+prep",
+      "examples": [
+        "s:b1-weather-and-the-future-066",
+        "s:b1-weather-and-the-future-067"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s:b1-weather-and-the-future-001",
+      "text": "It might rain later.",
+      "grammar": "g:possibility",
+      "uses": [
+        "g:possibility"
+      ],
+      "blanks": [
+        {
+          "item": "g:possibility",
+          "answer": "might rain",
+          "accepted": [],
+          "cue": "(might / rain)",
+          "wrong": [
+            "might raining",
+            "might rains",
+            "might to rain"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-002",
+      "text": "She may be at home now.",
+      "grammar": "g:possibility",
+      "uses": [
+        "g:possibility"
+      ],
+      "blanks": [
+        {
+          "item": "g:possibility",
+          "answer": "may be",
+          "accepted": [],
+          "cue": "((may / be))",
+          "wrong": [
+            "may being",
+            "may is",
+            "may to be"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-003",
+      "text": "We could go by train.",
+      "grammar": "g:possibility",
+      "uses": [
+        "g:possibility"
+      ],
+      "blanks": [
+        {
+          "item": "g:possibility",
+          "answer": "could go",
+          "accepted": [],
+          "cue": "(could / go)",
+          "wrong": [
+            "could going",
+            "could goes",
+            "could to go"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-004",
+      "text": "I might stay at home tonight.",
+      "grammar": "g:possibility",
+      "uses": [
+        "g:possibility"
+      ],
+      "blanks": [
+        {
+          "item": "g:possibility",
+          "answer": "might stay",
+          "accepted": [],
+          "cue": "(might / stay)",
+          "wrong": [
+            "might staying",
+            "might stays",
+            "might to stay"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-005",
+      "text": "He may not know the answer.",
+      "grammar": "g:possibility",
+      "uses": [
+        "g:possibility"
+      ],
+      "blanks": [
+        {
+          "item": "g:possibility",
+          "answer": "may not know",
+          "accepted": [],
+          "cue": "(may not / know)",
+          "wrong": [
+            "may not knowing",
+            "may not knows",
+            "may not to know"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-006",
+      "text": "They could arrive at any time.",
+      "grammar": "g:possibility",
+      "uses": [
+        "g:possibility"
+      ],
+      "blanks": [
+        {
+          "item": "g:possibility",
+          "answer": "could arrive",
+          "accepted": [],
+          "cue": "(could / arrive)",
+          "wrong": [
+            "could arriving",
+            "could arrives",
+            "could to arrive"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-007",
+      "text": "You might need a coat.",
+      "grammar": "g:possibility",
+      "uses": [
+        "g:possibility"
+      ],
+      "blanks": [
+        {
+          "item": "g:possibility",
+          "answer": "might need",
+          "accepted": [],
+          "cue": "(might / need)",
+          "wrong": [
+            "might needing",
+            "might needs",
+            "might to need"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-008",
+      "text": "The shop may close early today.",
+      "grammar": "g:possibility",
+      "uses": [
+        "g:possibility"
+      ],
+      "blanks": [
+        {
+          "item": "g:possibility",
+          "answer": "may close",
+          "accepted": [],
+          "cue": "(may / close)",
+          "wrong": [
+            "may closing",
+            "may closes",
+            "may to close"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-009",
+      "text": "She might not come to the party.",
+      "grammar": "g:possibility",
+      "uses": [
+        "g:possibility"
+      ],
+      "blanks": [
+        {
+          "item": "g:possibility",
+          "answer": "might not come",
+          "accepted": [],
+          "cue": "(might not / come)",
+          "wrong": [
+            "might not coming",
+            "might not comes",
+            "might not to come"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-010",
+      "text": "This could take a long time.",
+      "grammar": "g:possibility",
+      "uses": [
+        "g:possibility"
+      ],
+      "blanks": [
+        {
+          "item": "g:possibility",
+          "answer": "could take",
+          "accepted": [],
+          "cue": "(could / take)",
+          "wrong": [
+            "could taking",
+            "could takes",
+            "could to take"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-011",
+      "text": "We may visit my aunt on Sunday.",
+      "grammar": "g:possibility",
+      "uses": [
+        "g:possibility"
+      ],
+      "blanks": [
+        {
+          "item": "g:possibility",
+          "answer": "may visit",
+          "accepted": [],
+          "cue": "(may / visit)",
+          "wrong": [
+            "may visiting",
+            "may visits",
+            "may to visit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-012",
+      "text": "The keys might be in your bag.",
+      "grammar": "g:possibility",
+      "uses": [
+        "g:possibility"
+      ],
+      "blanks": [
+        {
+          "item": "g:possibility",
+          "answer": "might be",
+          "accepted": [],
+          "cue": "((might / be))",
+          "wrong": [
+            "might being",
+            "might is",
+            "might to be"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-013",
+      "text": "I could help you with that.",
+      "grammar": "g:possibility",
+      "uses": [
+        "g:possibility"
+      ],
+      "blanks": [
+        {
+          "item": "g:possibility",
+          "answer": "could help",
+          "accepted": [],
+          "cue": "(could / help)",
+          "wrong": [
+            "could helping",
+            "could helps",
+            "could to help"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-014",
+      "text": "The forecast may change tomorrow.",
+      "grammar": "g:possibility",
+      "uses": [
+        "g:possibility",
+        "w:forecast:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:forecast:noun",
+          "answer": "forecast",
+          "accepted": [],
+          "cue": "(what will probably happen)",
+          "wrong": [
+            "history",
+            "letter",
+            "map"
+          ]
+        },
+        {
+          "item": "g:possibility",
+          "answer": "may change",
+          "accepted": [],
+          "cue": "(may / change)",
+          "wrong": [
+            "may changing",
+            "may changes",
+            "may to change"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-015",
+      "text": "The weather forecast says it will be sunny.",
+      "uses": [
+        "w:forecast:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:forecast:noun",
+          "answer": "forecast",
+          "accepted": [],
+          "cue": "(what will probably happen)",
+          "wrong": [
+            "history",
+            "letter",
+            "map"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-016",
+      "text": "Nobody could predict this storm.",
+      "grammar": "g:possibility",
+      "uses": [
+        "g:possibility",
+        "w:predict:verb",
+        "w:storm:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:predict:verb",
+          "answer": "predict",
+          "accepted": [],
+          "cue": "(say what will happen)",
+          "wrong": [
+            "forget",
+            "remember",
+            "repeat"
+          ]
+        },
+        {
+          "item": "g:possibility",
+          "answer": "could predict",
+          "accepted": [],
+          "cue": "(could / predict)",
+          "wrong": [
+            "could predicting",
+            "could predicts",
+            "could to predict"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-017",
+      "text": "She predicted that our team would win.",
+      "uses": [
+        "w:predict:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:predict:verb",
+          "answer": "predicted",
+          "accepted": [],
+          "cue": "(say what will happen)",
+          "wrong": [
+            "forgot",
+            "remembered",
+            "repeated"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-018",
+      "text": "The temperature might fall below zero tonight.",
+      "grammar": "g:possibility",
+      "uses": [
+        "g:possibility",
+        "w:temperature:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:temperature:noun",
+          "answer": "temperature",
+          "accepted": [],
+          "cue": "(how hot or cold it is)",
+          "wrong": [
+            "weight",
+            "wind",
+            "speed"
+          ]
+        },
+        {
+          "item": "g:possibility",
+          "answer": "might fall",
+          "accepted": [],
+          "cue": "(might / fall)",
+          "wrong": [
+            "might falling",
+            "might falls",
+            "might to fall"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-019",
+      "text": "The temperature in the room is 20 degrees.",
+      "uses": [
+        "w:temperature:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:temperature:noun",
+          "answer": "temperature",
+          "accepted": [],
+          "cue": "(how hot or cold it is)",
+          "wrong": [
+            "weight",
+            "wind",
+            "speed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-020",
+      "text": "The storm could damage the roof.",
+      "grammar": "g:possibility",
+      "uses": [
+        "g:possibility",
+        "w:storm:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:storm:noun",
+          "answer": "storm",
+          "accepted": [],
+          "cue": "(strong wind and rain)",
+          "wrong": [
+            "sunshine",
+            "season",
+            "cloud"
+          ]
+        },
+        {
+          "item": "g:possibility",
+          "answer": "could damage",
+          "accepted": [],
+          "cue": "(could / damage)",
+          "wrong": [
+            "could damaging",
+            "could damages",
+            "could to damage"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-021",
+      "text": "The storm lasted all night.",
+      "uses": [
+        "w:storm:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:storm:noun",
+          "answer": "storm",
+          "accepted": [],
+          "cue": "(strong wind and rain)",
+          "wrong": [
+            "sunshine",
+            "season",
+            "cloud"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-022",
+      "text": "Heavy rain may cause a flood.",
+      "grammar": "g:possibility",
+      "uses": [
+        "g:possibility",
+        "w:flood:noun",
+        "c:heavy-rain"
+      ],
+      "blanks": [
+        {
+          "item": "w:flood:noun",
+          "answer": "flood",
+          "accepted": [],
+          "cue": "(water covering dry land)",
+          "wrong": [
+            "fire",
+            "desert",
+            "wind"
+          ]
+        },
+        {
+          "item": "g:possibility",
+          "answer": "may cause",
+          "accepted": [],
+          "cue": "(may / cause)",
+          "wrong": [
+            "may causing",
+            "may causes",
+            "may to cause"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-023",
+      "text": "The flood destroyed many homes.",
+      "uses": [
+        "w:flood:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:flood:noun",
+          "answer": "flood",
+          "accepted": [],
+          "cue": "(water covering dry land)",
+          "wrong": [
+            "fire",
+            "desert",
+            "wind"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-024",
+      "text": "Heavy rain is expected this evening.",
+      "uses": [
+        "c:heavy-rain"
+      ],
+      "blanks": [
+        {
+          "item": "c:heavy-rain",
+          "answer": "Heavy",
+          "accepted": [],
+          "cue": "(a lot of)",
+          "wrong": [
+            "Strong",
+            "Big",
+            "Hard"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-025",
+      "text": "Heavy rain might stop the game.",
+      "grammar": "g:possibility",
+      "uses": [
+        "g:possibility",
+        "c:heavy-rain"
+      ],
+      "blanks": [
+        {
+          "item": "c:heavy-rain",
+          "answer": "Heavy",
+          "accepted": [],
+          "cue": "(a lot of)",
+          "wrong": [
+            "Strong",
+            "Big",
+            "Hard"
+          ]
+        },
+        {
+          "item": "g:possibility",
+          "answer": "might stop",
+          "accepted": [],
+          "cue": "(might / stop)",
+          "wrong": [
+            "might stopping",
+            "might stops",
+            "might to stop"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-026",
+      "text": "The wind caused damage in many streets.",
+      "uses": [
+        "c:cause-damage"
+      ],
+      "blanks": [
+        {
+          "item": "c:cause-damage",
+          "answer": "caused",
+          "accepted": [
+            "did"
+          ],
+          "cue": "(make happen)",
+          "wrong": [
+            "made",
+            "gave",
+            "put"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-027",
+      "text": "A small fire could cause serious damage.",
+      "grammar": "g:possibility",
+      "uses": [
+        "g:possibility",
+        "c:cause-damage"
+      ],
+      "blanks": [
+        {
+          "item": "c:cause-damage",
+          "answer": "cause",
+          "accepted": [
+            "do"
+          ],
+          "cue": "(make happen)",
+          "wrong": [
+            "make",
+            "give",
+            "put"
+          ]
+        },
+        {
+          "item": "g:possibility",
+          "answer": "could cause",
+          "accepted": [],
+          "cue": "(could / cause)",
+          "wrong": [
+            "could causing",
+            "could causes",
+            "could to cause"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-028",
+      "text": "The drought might last until autumn.",
+      "grammar": "g:possibility",
+      "uses": [
+        "g:possibility",
+        "w:drought:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:drought:noun",
+          "answer": "drought",
+          "accepted": [],
+          "cue": "(a long time with no rain)",
+          "wrong": [
+            "flood",
+            "storm",
+            "winter"
+          ]
+        },
+        {
+          "item": "g:possibility",
+          "answer": "might last",
+          "accepted": [],
+          "cue": "(might / last)",
+          "wrong": [
+            "might lasting",
+            "might lasts",
+            "might to last"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-029",
+      "text": "Many animals died in the drought.",
+      "uses": [
+        "w:drought:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:drought:noun",
+          "answer": "drought",
+          "accepted": [],
+          "cue": "(a long time with no rain)",
+          "wrong": [
+            "flood",
+            "storm",
+            "winter"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-030",
+      "text": "The climate here may become warmer.",
+      "grammar": "g:possibility",
+      "uses": [
+        "g:possibility",
+        "w:climate:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:climate:noun",
+          "answer": "climate",
+          "accepted": [],
+          "cue": "(the usual weather in a place)",
+          "wrong": [
+            "minute",
+            "country",
+            "storm"
+          ]
+        },
+        {
+          "item": "g:possibility",
+          "answer": "may become",
+          "accepted": [],
+          "cue": "(may / become)",
+          "wrong": [
+            "may becoming",
+            "may becomes",
+            "may to become"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-031",
+      "text": "Spain has a warm climate.",
+      "uses": [
+        "w:climate:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:climate:noun",
+          "answer": "climate",
+          "accepted": [],
+          "cue": "(the usual weather in a place)",
+          "wrong": [
+            "minute",
+            "country",
+            "storm"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-032",
+      "text": "We could use more energy from the sun.",
+      "grammar": "g:possibility",
+      "uses": [
+        "g:possibility",
+        "w:energy:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:energy:noun",
+          "answer": "energy",
+          "accepted": [],
+          "cue": "(power for machines and homes)",
+          "wrong": [
+            "material",
+            "weather",
+            "safety"
+          ]
+        },
+        {
+          "item": "g:possibility",
+          "answer": "could use",
+          "accepted": [],
+          "cue": "(could / use)",
+          "wrong": [
+            "could using",
+            "could uses",
+            "could to use"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-033",
+      "text": "This old fridge uses too much energy.",
+      "uses": [
+        "w:energy:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:energy:noun",
+          "answer": "energy",
+          "accepted": [],
+          "cue": "(power for machines and homes)",
+          "wrong": [
+            "material",
+            "weather",
+            "safety"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-034",
+      "text": "Some islands might disappear under the sea.",
+      "grammar": "g:possibility",
+      "uses": [
+        "g:possibility",
+        "w:disappear:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:disappear:verb",
+          "answer": "disappear",
+          "accepted": [],
+          "cue": "(go away for ever)",
+          "wrong": [
+            "arrive",
+            "grow",
+            "wait"
+          ]
+        },
+        {
+          "item": "g:possibility",
+          "answer": "might disappear",
+          "accepted": [],
+          "cue": "(might / disappear)",
+          "wrong": [
+            "might disappearing",
+            "might disappears",
+            "might to disappear"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-035",
+      "text": "The snow disappeared in two days.",
+      "uses": [
+        "w:disappear:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:disappear:verb",
+          "answer": "disappeared",
+          "accepted": [],
+          "cue": "(go away for ever)",
+          "wrong": [
+            "arrived",
+            "grew",
+            "waited"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-036",
+      "text": "Perhaps she may change her plans.",
+      "grammar": "g:possibility",
+      "uses": [
+        "g:possibility",
+        "w:perhaps:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:perhaps:adverb",
+          "answer": "Perhaps",
+          "accepted": [],
+          "cue": "(when you are not sure)",
+          "wrong": [
+            "Certainly",
+            "Always",
+            "Never"
+          ]
+        },
+        {
+          "item": "g:possibility",
+          "answer": "may change",
+          "accepted": [],
+          "cue": "(may / change)",
+          "wrong": [
+            "may changing",
+            "may changes",
+            "may to change"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-037",
+      "text": "Perhaps we will see snow this year.",
+      "uses": [
+        "w:perhaps:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:perhaps:adverb",
+          "answer": "Perhaps",
+          "accepted": [],
+          "cue": "(when you are not sure)",
+          "wrong": [
+            "Certainly",
+            "Always",
+            "Never"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-038",
+      "text": "The weather in the mountains changes rapidly.",
+      "uses": [
+        "w:rapidly:adverb",
+        "c:change-rapidly"
+      ],
+      "blanks": [
+        {
+          "item": "c:change-rapidly",
+          "answer": "rapidly",
+          "accepted": [
+            "quickly",
+            "fast"
+          ],
+          "cue": "(very fast)",
+          "wrong": [
+            "hardly",
+            "highly",
+            "strongly"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-039",
+      "text": "Technology might change even more rapidly in the future.",
+      "grammar": "g:possibility",
+      "uses": [
+        "g:possibility",
+        "w:rapidly:adverb",
+        "c:change-rapidly"
+      ],
+      "blanks": [
+        {
+          "item": "c:change-rapidly",
+          "answer": "rapidly",
+          "accepted": [
+            "quickly",
+            "fast"
+          ],
+          "cue": "(very fast)",
+          "wrong": [
+            "hardly",
+            "highly",
+            "strongly"
+          ]
+        },
+        {
+          "item": "g:possibility",
+          "answer": "might change",
+          "accepted": [],
+          "cue": "(might / change)",
+          "wrong": [
+            "might changing",
+            "might changes",
+            "might to change"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-040",
+      "text": "What was the cause of the fire?",
+      "uses": [
+        "c:the-cause-of"
+      ],
+      "blanks": [
+        {
+          "item": "c:the-cause-of",
+          "answer": "of",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "to",
+            "for",
+            "from"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-041",
+      "text": "Dry weather may be the cause of the problem.",
+      "grammar": "g:possibility",
+      "uses": [
+        "g:possibility",
+        "c:the-cause-of"
+      ],
+      "blanks": [
+        {
+          "item": "c:the-cause-of",
+          "answer": "of",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "to",
+            "for",
+            "from"
+          ]
+        },
+        {
+          "item": "g:possibility",
+          "answer": "may be",
+          "accepted": [],
+          "cue": "((may / be))",
+          "wrong": [
+            "may being",
+            "may is",
+            "may to be"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-042",
+      "text": "New technology could save lives.",
+      "grammar": "g:possibility",
+      "uses": [
+        "g:possibility",
+        "w:technology:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:technology:noun",
+          "answer": "technology",
+          "accepted": [],
+          "cue": "(new machines from science)",
+          "wrong": [
+            "nature",
+            "weather",
+            "history"
+          ]
+        },
+        {
+          "item": "g:possibility",
+          "answer": "could save",
+          "accepted": [],
+          "cue": "(could / save)",
+          "wrong": [
+            "could saving",
+            "could saves",
+            "could to save"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-043",
+      "text": "My grandmother does not like modern technology.",
+      "uses": [
+        "w:technology:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:technology:noun",
+          "answer": "technology",
+          "accepted": [],
+          "cue": "(new machines from science)",
+          "wrong": [
+            "nature",
+            "weather",
+            "history"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-044",
+      "text": "This device might help people who cannot hear.",
+      "grammar": "g:possibility",
+      "uses": [
+        "g:possibility",
+        "w:device:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:device:noun",
+          "answer": "device",
+          "accepted": [],
+          "cue": "(a small machine)",
+          "wrong": [
+            "person",
+            "battery",
+            "button"
+          ]
+        },
+        {
+          "item": "g:possibility",
+          "answer": "might help",
+          "accepted": [],
+          "cue": "(might / help)",
+          "wrong": [
+            "might helping",
+            "might helps",
+            "might to help"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-045",
+      "text": "A phone is a very useful device.",
+      "uses": [
+        "w:device:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:device:noun",
+          "answer": "device",
+          "accepted": [],
+          "cue": "(a small machine)",
+          "wrong": [
+            "person",
+            "battery",
+            "button"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-046",
+      "text": "Scientists may develop a new battery soon.",
+      "grammar": "g:possibility",
+      "uses": [
+        "g:possibility",
+        "w:develop:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:develop:verb",
+          "answer": "develop",
+          "accepted": [],
+          "cue": "(grow or make better)",
+          "wrong": [
+            "end",
+            "close",
+            "lose"
+          ]
+        },
+        {
+          "item": "g:possibility",
+          "answer": "may develop",
+          "accepted": [],
+          "cue": "(may / develop)",
+          "wrong": [
+            "may developing",
+            "may develops",
+            "may to develop"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-047",
+      "text": "The company is developing an electric plane.",
+      "uses": [
+        "w:develop:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:develop:verb",
+          "answer": "developing",
+          "accepted": [],
+          "cue": "(grow or make better)",
+          "wrong": [
+            "ending",
+            "closing",
+            "losing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-048",
+      "text": "This invention could change our lives.",
+      "grammar": "g:possibility",
+      "uses": [
+        "g:possibility",
+        "w:invention:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:invention:noun",
+          "answer": "invention",
+          "accepted": [],
+          "cue": "(something made for the first time)",
+          "wrong": [
+            "history",
+            "mistake",
+            "repair"
+          ]
+        },
+        {
+          "item": "g:possibility",
+          "answer": "could change",
+          "accepted": [],
+          "cue": "(could / change)",
+          "wrong": [
+            "could changing",
+            "could changes",
+            "could to change"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-049",
+      "text": "The wheel is a very old invention.",
+      "uses": [
+        "w:invention:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:invention:noun",
+          "answer": "invention",
+          "accepted": [],
+          "cue": "(something made for the first time)",
+          "wrong": [
+            "history",
+            "mistake",
+            "repair"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-050",
+      "text": "Solar energy may become cheaper.",
+      "grammar": "g:possibility",
+      "uses": [
+        "g:possibility",
+        "w:energy:noun",
+        "w:solar:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:solar:adjective",
+          "answer": "Solar",
+          "accepted": [],
+          "cue": "(using the sun)",
+          "wrong": [
+            "Electric",
+            "Rainy",
+            "Heavy"
+          ]
+        },
+        {
+          "item": "g:possibility",
+          "answer": "may become",
+          "accepted": [],
+          "cue": "(may / become)",
+          "wrong": [
+            "may becoming",
+            "may becomes",
+            "may to become"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-051",
+      "text": "There are solar panels on our roof.",
+      "uses": [
+        "w:solar:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:solar:adjective",
+          "answer": "solar",
+          "accepted": [],
+          "cue": "(using the sun)",
+          "wrong": [
+            "electric",
+            "rainy",
+            "heavy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-052",
+      "text": "It is hard to make a prediction about the weather.",
+      "uses": [
+        "c:make-a-prediction"
+      ],
+      "blanks": [
+        {
+          "item": "c:make-a-prediction",
+          "answer": "make",
+          "accepted": [],
+          "cue": "(say what will happen)",
+          "wrong": [
+            "do",
+            "say",
+            "put"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-053",
+      "text": "We could make a prediction from these numbers.",
+      "grammar": "g:possibility",
+      "uses": [
+        "g:possibility",
+        "c:make-a-prediction"
+      ],
+      "blanks": [
+        {
+          "item": "c:make-a-prediction",
+          "answer": "make",
+          "accepted": [],
+          "cue": "(say what will happen)",
+          "wrong": [
+            "do",
+            "say",
+            "put"
+          ]
+        },
+        {
+          "item": "g:possibility",
+          "answer": "could make",
+          "accepted": [],
+          "cue": "(could / make)",
+          "wrong": [
+            "could making",
+            "could makes",
+            "could to make"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-054",
+      "text": "It is highly likely that prices will rise.",
+      "uses": [
+        "c:highly-likely"
+      ],
+      "blanks": [
+        {
+          "item": "c:highly-likely",
+          "answer": "highly",
+          "accepted": [
+            "very",
+            "extremely",
+            "quite"
+          ],
+          "cue": "(to a high degree)",
+          "wrong": [
+            "strongly",
+            "heavily",
+            "much"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-055",
+      "text": "It may be cloudy, but rain is not highly likely.",
+      "grammar": "g:possibility",
+      "uses": [
+        "g:possibility",
+        "c:highly-likely"
+      ],
+      "blanks": [
+        {
+          "item": "c:highly-likely",
+          "answer": "highly",
+          "accepted": [
+            "very",
+            "extremely",
+            "quite"
+          ],
+          "cue": "(to a high degree)",
+          "wrong": [
+            "strongly",
+            "heavily",
+            "much"
+          ]
+        },
+        {
+          "item": "g:possibility",
+          "answer": "may be",
+          "accepted": [],
+          "cue": "((may / be))",
+          "wrong": [
+            "may being",
+            "may is",
+            "may to be"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-056",
+      "text": "A robot might do your job in 2050.",
+      "grammar": "g:possibility",
+      "uses": [
+        "g:possibility",
+        "w:robot:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:robot:noun",
+          "answer": "robot",
+          "accepted": [],
+          "cue": "(a machine that works like a person)",
+          "wrong": [
+            "worker",
+            "car",
+            "animal"
+          ]
+        },
+        {
+          "item": "g:possibility",
+          "answer": "might do",
+          "accepted": [],
+          "cue": "(might / do)",
+          "wrong": [
+            "might doing",
+            "might does",
+            "might to do"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-057",
+      "text": "The factory uses robots to paint cars.",
+      "uses": [
+        "w:robot:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:robot:noun",
+          "answer": "robots",
+          "accepted": [],
+          "cue": "(a machine that works like a person)",
+          "wrong": [
+            "workers",
+            "cars",
+            "animals"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-058",
+      "text": "This plant could be artificial.",
+      "grammar": "g:possibility",
+      "uses": [
+        "g:possibility",
+        "w:artificial:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:artificial:adjective",
+          "answer": "artificial",
+          "accepted": [],
+          "cue": "(not natural)",
+          "wrong": [
+            "fresh",
+            "wild",
+            "honest"
+          ]
+        },
+        {
+          "item": "g:possibility",
+          "answer": "could be",
+          "accepted": [],
+          "cue": "((could / be))",
+          "wrong": [
+            "could being",
+            "could is",
+            "could to be"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-059",
+      "text": "The drink contains artificial sugar.",
+      "uses": [
+        "w:contain:verb",
+        "w:artificial:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:artificial:adjective",
+          "answer": "artificial",
+          "accepted": [],
+          "cue": "(not natural)",
+          "wrong": [
+            "fresh",
+            "wild",
+            "honest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-060",
+      "text": "A big storm could become a disaster.",
+      "grammar": "g:possibility",
+      "uses": [
+        "g:possibility",
+        "w:storm:noun",
+        "w:disaster:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:disaster:noun",
+          "answer": "disaster",
+          "accepted": [],
+          "cue": "(something very bad that hurts many people)",
+          "wrong": [
+            "success",
+            "holiday",
+            "invention"
+          ]
+        },
+        {
+          "item": "g:possibility",
+          "answer": "could become",
+          "accepted": [],
+          "cue": "(could / become)",
+          "wrong": [
+            "could becoming",
+            "could becomes",
+            "could to become"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-061",
+      "text": "The flood was the worst disaster in ten years.",
+      "uses": [
+        "w:flood:noun",
+        "w:disaster:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:disaster:noun",
+          "answer": "disaster",
+          "accepted": [],
+          "cue": "(something very bad that hurts many people)",
+          "wrong": [
+            "success",
+            "holiday",
+            "invention"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-062",
+      "text": "Some animals may not survive the winter.",
+      "grammar": "g:possibility",
+      "uses": [
+        "g:possibility",
+        "w:survive:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:survive:verb",
+          "answer": "survive",
+          "accepted": [],
+          "cue": "(stay alive)",
+          "wrong": [
+            "die",
+            "travel",
+            "sleep"
+          ]
+        },
+        {
+          "item": "g:possibility",
+          "answer": "may not survive",
+          "accepted": [],
+          "cue": "(may not / survive)",
+          "wrong": [
+            "may not surviving",
+            "may not survives",
+            "may not to survive"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-063",
+      "text": "Only two people survived the accident.",
+      "uses": [
+        "w:survive:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:survive:verb",
+          "answer": "survived",
+          "accepted": [],
+          "cue": "(stay alive)",
+          "wrong": [
+            "died",
+            "travelled",
+            "slept"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-064",
+      "text": "We might move to Spain, but it is all up in the air.",
+      "grammar": "g:possibility",
+      "uses": [
+        "g:possibility",
+        "w:up-in-the-air:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:up-in-the-air:phrase",
+          "answer": "up in the air",
+          "accepted": [],
+          "cue": "(not decided yet)",
+          "wrong": [
+            "full of energy",
+            "out of date",
+            "on time"
+          ]
+        },
+        {
+          "item": "g:possibility",
+          "answer": "might move",
+          "accepted": [],
+          "cue": "(might / move)",
+          "wrong": [
+            "might moving",
+            "might moves",
+            "might to move"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-065",
+      "text": "Our holiday plans are still up in the air.",
+      "uses": [
+        "w:up-in-the-air:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:up-in-the-air:phrase",
+          "answer": "up in the air",
+          "accepted": [],
+          "cue": "(not decided yet)",
+          "wrong": [
+            "full of energy",
+            "out of date",
+            "on time"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-066",
+      "text": "He soon adapted to life in the city.",
+      "uses": [
+        "c:adapt-to"
+      ],
+      "blanks": [
+        {
+          "item": "c:adapt-to",
+          "answer": "to",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "for",
+            "at",
+            "from"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-weather-and-the-future-067",
+      "text": "Animals may adapt to warmer weather.",
+      "grammar": "g:possibility",
+      "uses": [
+        "g:possibility",
+        "c:adapt-to"
+      ],
+      "blanks": [
+        {
+          "item": "c:adapt-to",
+          "answer": "to",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "for",
+            "at",
+            "from"
+          ]
+        },
+        {
+          "item": "g:possibility",
+          "answer": "may adapt",
+          "accepted": [],
+          "cue": "(may / adapt)",
+          "wrong": [
+            "may adapting",
+            "may adapts",
+            "may to adapt"
+          ]
+        }
+      ]
+    }
+  ]
+}

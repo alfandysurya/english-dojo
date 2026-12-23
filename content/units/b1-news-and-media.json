@@ -1,0 +1,2770 @@
+{
+  "unit": {
+    "id": "b1-news-and-media",
+    "title": "News and media",
+    "level": "B1",
+    "order": 15,
+    "topic": "media",
+    "grammar": "g:reported-speech",
+    "lessons": [
+      {
+        "id": "b1-news-and-media-l1",
+        "newItems": [
+          "g:reported-speech"
+        ],
+        "sentences": [
+          "s:b1-news-and-media-001",
+          "s:b1-news-and-media-002",
+          "s:b1-news-and-media-003",
+          "s:b1-news-and-media-004",
+          "s:b1-news-and-media-005",
+          "s:b1-news-and-media-006",
+          "s:b1-news-and-media-007",
+          "s:b1-news-and-media-008",
+          "s:b1-news-and-media-009",
+          "s:b1-news-and-media-010",
+          "s:b1-news-and-media-011",
+          "s:b1-news-and-media-012",
+          "s:b1-news-and-media-013"
+        ]
+      },
+      {
+        "id": "b1-news-and-media-l2",
+        "newItems": [
+          "w:headline:noun",
+          "w:article:noun",
+          "w:journalist:noun",
+          "w:publish:verb",
+          "w:mention:verb",
+          "c:social-media",
+          "c:according-to"
+        ],
+        "sentences": [
+          "s:b1-news-and-media-014",
+          "s:b1-news-and-media-015",
+          "s:b1-news-and-media-016",
+          "s:b1-news-and-media-017",
+          "s:b1-news-and-media-018",
+          "s:b1-news-and-media-019",
+          "s:b1-news-and-media-020",
+          "s:b1-news-and-media-021",
+          "s:b1-news-and-media-022",
+          "s:b1-news-and-media-023",
+          "s:b1-news-and-media-024",
+          "s:b1-news-and-media-025",
+          "s:b1-news-and-media-026",
+          "s:b1-news-and-media-027"
+        ]
+      },
+      {
+        "id": "b1-news-and-media-l3",
+        "newItems": [
+          "w:announce:verb",
+          "w:inform:verb",
+          "w:opinion:noun",
+          "w:influence:noun",
+          "w:source:noun",
+          "c:spread-rapidly",
+          "c:raise-awareness"
+        ],
+        "sentences": [
+          "s:b1-news-and-media-028",
+          "s:b1-news-and-media-029",
+          "s:b1-news-and-media-030",
+          "s:b1-news-and-media-031",
+          "s:b1-news-and-media-032",
+          "s:b1-news-and-media-033",
+          "s:b1-news-and-media-034",
+          "s:b1-news-and-media-035",
+          "s:b1-news-and-media-036",
+          "s:b1-news-and-media-037",
+          "s:b1-news-and-media-038",
+          "s:b1-news-and-media-039",
+          "s:b1-news-and-media-040",
+          "s:b1-news-and-media-041"
+        ]
+      },
+      {
+        "id": "b1-news-and-media-l4",
+        "newItems": [
+          "w:confirm:verb",
+          "w:deny:verb",
+          "w:fake:adjective",
+          "w:privacy:noun",
+          "w:however:adverb",
+          "c:information-about"
+        ],
+        "sentences": [
+          "s:b1-news-and-media-042",
+          "s:b1-news-and-media-043",
+          "s:b1-news-and-media-044",
+          "s:b1-news-and-media-045",
+          "s:b1-news-and-media-046",
+          "s:b1-news-and-media-047",
+          "s:b1-news-and-media-048",
+          "s:b1-news-and-media-049",
+          "s:b1-news-and-media-050",
+          "s:b1-news-and-media-051",
+          "s:b1-news-and-media-052",
+          "s:b1-news-and-media-053"
+        ]
+      },
+      {
+        "id": "b1-news-and-media-l5",
+        "newItems": [
+          "w:therefore:adverb",
+          "w:viewer:noun",
+          "w:update:noun",
+          "w:accurate:adjective",
+          "w:keep-me-posted:phrase",
+          "c:express-an-opinion"
+        ],
+        "sentences": [
+          "s:b1-news-and-media-054",
+          "s:b1-news-and-media-055",
+          "s:b1-news-and-media-056",
+          "s:b1-news-and-media-057",
+          "s:b1-news-and-media-058",
+          "s:b1-news-and-media-059",
+          "s:b1-news-and-media-060",
+          "s:b1-news-and-media-061",
+          "s:b1-news-and-media-062",
+          "s:b1-news-and-media-063",
+          "s:b1-news-and-media-064",
+          "s:b1-news-and-media-065"
+        ]
+      },
+      {
+        "id": "b1-news-and-media-l6",
+        "newItems": [],
+        "sentences": [
+          "s:b1-news-and-media-014",
+          "s:b1-news-and-media-018",
+          "s:b1-news-and-media-025",
+          "s:b1-news-and-media-030",
+          "s:b1-news-and-media-036",
+          "s:b1-news-and-media-041",
+          "s:b1-news-and-media-046",
+          "s:b1-news-and-media-053",
+          "s:b1-news-and-media-058",
+          "s:b1-free-time-and-the-arts-054",
+          "s:b1-weather-and-the-future-067",
+          "s:b1-rules-and-society-027"
+        ]
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g:reported-speech",
+      "level": "B1",
+      "topic": "media",
+      "tags": [
+        "task1",
+        "task2",
+        "speaking"
+      ],
+      "source": "Grammar list in the PRD; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "grammar",
+      "title": "Reported speech",
+      "rule": "When you report what someone said, move the verb one step back in time.",
+      "form": "said (that) + V2; said + had + V3; said + would + V1",
+      "area": "verb patterns",
+      "mistake": {
+        "wrong": "She said me that she was busy.",
+        "right": "She told me that she was busy.",
+        "why": "Use “told” with a person, and “said” without one."
+      },
+      "examples": [
+        "s:b1-news-and-media-001",
+        "s:b1-news-and-media-002",
+        "s:b1-news-and-media-003"
+      ],
+      "practice": [
+        "s:b1-news-and-media-004",
+        "s:b1-news-and-media-005",
+        "s:b1-news-and-media-006",
+        "s:b1-news-and-media-007",
+        "s:b1-news-and-media-008",
+        "s:b1-news-and-media-009",
+        "s:b1-news-and-media-010",
+        "s:b1-news-and-media-011",
+        "s:b1-news-and-media-012",
+        "s:b1-news-and-media-013",
+        "s:b1-news-and-media-014",
+        "s:b1-news-and-media-016",
+        "s:b1-news-and-media-018",
+        "s:b1-news-and-media-020",
+        "s:b1-news-and-media-022",
+        "s:b1-news-and-media-025",
+        "s:b1-news-and-media-027",
+        "s:b1-news-and-media-028",
+        "s:b1-news-and-media-030",
+        "s:b1-news-and-media-032",
+        "s:b1-news-and-media-034",
+        "s:b1-news-and-media-036",
+        "s:b1-news-and-media-039",
+        "s:b1-news-and-media-041",
+        "s:b1-news-and-media-042",
+        "s:b1-news-and-media-044",
+        "s:b1-news-and-media-046",
+        "s:b1-news-and-media-048",
+        "s:b1-news-and-media-050",
+        "s:b1-news-and-media-053",
+        "s:b1-news-and-media-054",
+        "s:b1-news-and-media-056",
+        "s:b1-news-and-media-058",
+        "s:b1-news-and-media-060",
+        "s:b1-news-and-media-062",
+        "s:b1-news-and-media-065"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "id": "w:headline:noun",
+      "level": "B1",
+      "topic": "media",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "headline",
+      "type": "noun",
+      "meaning": "the title of a news story in large letters",
+      "spellings": [
+        "headline"
+      ],
+      "synonyms": [
+        {
+          "text": "title"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-news-and-media-014",
+        "s:b1-news-and-media-015"
+      ]
+    },
+    {
+      "id": "w:article:noun",
+      "level": "B1",
+      "topic": "media",
+      "tags": [
+        "task2",
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "article",
+      "type": "noun",
+      "meaning": "a piece of writing in a newspaper or magazine",
+      "spellings": [
+        "article"
+      ],
+      "synonyms": [
+        {
+          "text": "report"
+        },
+        {
+          "text": "story"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-news-and-media-016",
+        "s:b1-news-and-media-017"
+      ]
+    },
+    {
+      "id": "w:journalist:noun",
+      "level": "B1",
+      "topic": "media",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "journalist",
+      "type": "noun",
+      "meaning": "a person who writes news stories",
+      "spellings": [
+        "journalist"
+      ],
+      "synonyms": [
+        {
+          "text": "reporter"
+        }
+      ],
+      "family": [
+        "journalism",
+        "journal"
+      ],
+      "examples": [
+        "s:b1-news-and-media-018",
+        "s:b1-news-and-media-019"
+      ]
+    },
+    {
+      "id": "w:publish:verb",
+      "level": "B1",
+      "topic": "media",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "publish",
+      "type": "verb",
+      "meaning": "to print a book or put a text online for people to read",
+      "verb": {
+        "v1": "publish",
+        "v2": [
+          "published"
+        ],
+        "v3": [
+          "published"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "publish"
+      ],
+      "synonyms": [
+        {
+          "text": "print"
+        },
+        {
+          "text": "bring out"
+        }
+      ],
+      "family": [
+        "publication",
+        "publisher"
+      ],
+      "examples": [
+        "s:b1-news-and-media-020",
+        "s:b1-news-and-media-021"
+      ]
+    },
+    {
+      "id": "w:mention:verb",
+      "level": "B1",
+      "topic": "media",
+      "tags": [
+        "task2",
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Linking words for IELTS.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "mention",
+      "type": "verb",
+      "meaning": "to say or write a little about something",
+      "verb": {
+        "v1": "mention",
+        "v2": [
+          "mentioned"
+        ],
+        "v3": [
+          "mentioned"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "mention"
+      ],
+      "synonyms": [
+        {
+          "text": "refer to"
+        },
+        {
+          "text": "talk about"
+        }
+      ],
+      "family": [
+        "mention (noun)"
+      ],
+      "examples": [
+        "s:b1-news-and-media-022",
+        "s:b1-news-and-media-023"
+      ]
+    },
+    {
+      "id": "w:announce:verb",
+      "level": "B1",
+      "topic": "media",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "announce",
+      "type": "verb",
+      "meaning": "to tell people something important in public",
+      "verb": {
+        "v1": "announce",
+        "v2": [
+          "announced"
+        ],
+        "v3": [
+          "announced"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "announce"
+      ],
+      "synonyms": [
+        {
+          "text": "declare"
+        },
+        {
+          "text": "make public"
+        }
+      ],
+      "family": [
+        "announcement"
+      ],
+      "examples": [
+        "s:b1-news-and-media-028",
+        "s:b1-news-and-media-029"
+      ]
+    },
+    {
+      "id": "w:inform:verb",
+      "level": "B1",
+      "topic": "media",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Linking words for IELTS.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "inform",
+      "type": "verb",
+      "meaning": "to tell someone about something in a formal way",
+      "verb": {
+        "v1": "inform",
+        "v2": [
+          "informed"
+        ],
+        "v3": [
+          "informed"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "inform"
+      ],
+      "synonyms": [
+        {
+          "text": "tell"
+        },
+        {
+          "text": "notify"
+        }
+      ],
+      "family": [
+        "information",
+        "informative"
+      ],
+      "examples": [
+        "s:b1-news-and-media-030",
+        "s:b1-news-and-media-031"
+      ]
+    },
+    {
+      "id": "w:opinion:noun",
+      "level": "B1",
+      "topic": "media",
+      "tags": [
+        "task2",
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, Linking words for IELTS.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "opinion",
+      "type": "noun",
+      "meaning": "what you think about something",
+      "spellings": [
+        "opinion"
+      ],
+      "synonyms": [
+        {
+          "text": "view"
+        },
+        {
+          "text": "point of view"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-news-and-media-032",
+        "s:b1-news-and-media-033"
+      ]
+    },
+    {
+      "id": "w:influence:noun",
+      "level": "B1",
+      "topic": "media",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "influence",
+      "type": "noun",
+      "meaning": "the power to change how people think or act",
+      "spellings": [
+        "influence"
+      ],
+      "synonyms": [
+        {
+          "text": "effect"
+        },
+        {
+          "text": "power"
+        }
+      ],
+      "family": [
+        "influence (verb)",
+        "influential"
+      ],
+      "examples": [
+        "s:b1-news-and-media-034",
+        "s:b1-news-and-media-035"
+      ]
+    },
+    {
+      "id": "w:source:noun",
+      "level": "B1",
+      "topic": "media",
+      "tags": [
+        "task1",
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "source",
+      "type": "noun",
+      "meaning": "the person, book or place that information comes from",
+      "spellings": [
+        "source"
+      ],
+      "synonyms": [
+        {
+          "text": "origin"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-news-and-media-036",
+        "s:b1-news-and-media-037"
+      ]
+    },
+    {
+      "id": "w:confirm:verb",
+      "level": "B1",
+      "topic": "media",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "confirm",
+      "type": "verb",
+      "meaning": "to say that something is true",
+      "verb": {
+        "v1": "confirm",
+        "v2": [
+          "confirmed"
+        ],
+        "v3": [
+          "confirmed"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "confirm"
+      ],
+      "synonyms": [
+        {
+          "text": "prove",
+          "note": "show with facts"
+        },
+        {
+          "text": "verify"
+        }
+      ],
+      "family": [
+        "confirmation"
+      ],
+      "examples": [
+        "s:b1-news-and-media-042",
+        "s:b1-news-and-media-043"
+      ]
+    },
+    {
+      "id": "w:deny:verb",
+      "level": "B1",
+      "topic": "media",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "deny",
+      "type": "verb",
+      "meaning": "to say that something is not true",
+      "verb": {
+        "v1": "deny",
+        "v2": [
+          "denied"
+        ],
+        "v3": [
+          "denied"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "deny"
+      ],
+      "synonyms": [
+        {
+          "text": "reject"
+        },
+        {
+          "text": "say no to"
+        }
+      ],
+      "family": [
+        "denial"
+      ],
+      "examples": [
+        "s:b1-news-and-media-044",
+        "s:b1-news-and-media-045"
+      ]
+    },
+    {
+      "id": "w:fake:adjective",
+      "level": "B1",
+      "topic": "media",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "fake",
+      "type": "adjective",
+      "meaning": "not real, but made to look real",
+      "spellings": [
+        "fake"
+      ],
+      "synonyms": [
+        {
+          "text": "false"
+        },
+        {
+          "text": "not real"
+        }
+      ],
+      "family": [
+        "fake (noun)"
+      ],
+      "examples": [
+        "s:b1-news-and-media-046",
+        "s:b1-news-and-media-047"
+      ]
+    },
+    {
+      "id": "w:privacy:noun",
+      "level": "B1",
+      "topic": "media",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "privacy",
+      "type": "noun",
+      "meaning": "being able to keep your life or information secret",
+      "spellings": [
+        "privacy"
+      ],
+      "synonyms": [
+        {
+          "text": "private life"
+        }
+      ],
+      "family": [
+        "private",
+        "privately"
+      ],
+      "examples": [
+        "s:b1-news-and-media-048",
+        "s:b1-news-and-media-049"
+      ]
+    },
+    {
+      "id": "w:however:adverb",
+      "level": "B1",
+      "topic": "media",
+      "tags": [
+        "linking",
+        "task1",
+        "task2"
+      ],
+      "source": "Linking words for IELTS.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "however",
+      "type": "adverb",
+      "meaning": "used to add a fact that is different or surprising",
+      "spellings": [
+        "however"
+      ],
+      "synonyms": [
+        {
+          "text": "but"
+        },
+        {
+          "text": "nevertheless"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-news-and-media-050",
+        "s:b1-news-and-media-051"
+      ]
+    },
+    {
+      "id": "w:therefore:adverb",
+      "level": "B1",
+      "topic": "media",
+      "tags": [
+        "linking",
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Linking words for IELTS.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "therefore",
+      "type": "adverb",
+      "meaning": "for this reason",
+      "spellings": [
+        "therefore"
+      ],
+      "synonyms": [
+        {
+          "text": "so"
+        },
+        {
+          "text": "for this reason"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-news-and-media-054",
+        "s:b1-news-and-media-055"
+      ]
+    },
+    {
+      "id": "w:viewer:noun",
+      "level": "B1",
+      "topic": "media",
+      "tags": [
+        "task2"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "viewer",
+      "type": "noun",
+      "meaning": "a person who watches TV or videos",
+      "spellings": [
+        "viewer"
+      ],
+      "synonyms": [
+        {
+          "text": "member of the audience"
+        }
+      ],
+      "family": [
+        "view"
+      ],
+      "examples": [
+        "s:b1-news-and-media-056",
+        "s:b1-news-and-media-057"
+      ]
+    },
+    {
+      "id": "w:update:noun",
+      "level": "B1",
+      "topic": "media",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "update",
+      "type": "noun",
+      "meaning": "new information about something",
+      "spellings": [
+        "update"
+      ],
+      "synonyms": [
+        {
+          "text": "latest news"
+        }
+      ],
+      "family": [
+        "update (verb)"
+      ],
+      "examples": [
+        "s:b1-news-and-media-058",
+        "s:b1-news-and-media-059"
+      ]
+    },
+    {
+      "id": "w:accurate:adjective",
+      "level": "B1",
+      "topic": "media",
+      "tags": [
+        "task1",
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "accurate",
+      "type": "adjective",
+      "meaning": "correct in every detail",
+      "spellings": [
+        "accurate"
+      ],
+      "synonyms": [
+        {
+          "text": "correct"
+        },
+        {
+          "text": "exact"
+        }
+      ],
+      "family": [
+        "accuracy",
+        "accurately",
+        "inaccurate"
+      ],
+      "examples": [
+        "s:b1-news-and-media-060",
+        "s:b1-news-and-media-061"
+      ]
+    },
+    {
+      "id": "w:keep-me-posted:phrase",
+      "level": "B1",
+      "topic": "media",
+      "tags": [
+        "speaking",
+        "idiom"
+      ],
+      "source": "IDIOMS FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "keep me posted",
+      "type": "phrase",
+      "meaning": "to keep giving someone the latest news (you can change “me” to another person)",
+      "spellings": [
+        "keep me posted"
+      ],
+      "synonyms": [
+        {
+          "text": "keep me informed"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-news-and-media-062",
+        "s:b1-news-and-media-063"
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "id": "c:social-media",
+      "level": "B1",
+      "topic": "media",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "social media",
+      "meaning": "websites and apps where people share things",
+      "gap": "social",
+      "accepted": [],
+      "wrongPartners": [
+        "public",
+        "friendly",
+        "people"
+      ],
+      "pattern": "adj+noun",
+      "examples": [
+        "s:b1-news-and-media-024",
+        "s:b1-news-and-media-025"
+      ]
+    },
+    {
+      "id": "c:according-to",
+      "level": "B1",
+      "topic": "media",
+      "tags": [
+        "task1",
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "according to",
+      "meaning": "as said or shown by someone",
+      "gap": "to",
+      "accepted": [],
+      "wrongPartners": [
+        "for",
+        "with",
+        "of"
+      ],
+      "pattern": "verb+prep",
+      "examples": [
+        "s:b1-news-and-media-026",
+        "s:b1-news-and-media-027"
+      ]
+    },
+    {
+      "id": "c:spread-rapidly",
+      "level": "B1",
+      "topic": "media",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "spread rapidly",
+      "meaning": "to reach many people or places very fast",
+      "gap": "rapidly",
+      "accepted": [
+        "quickly",
+        "fast"
+      ],
+      "wrongPartners": [
+        "strongly",
+        "highly",
+        "shortly"
+      ],
+      "pattern": "verb+adv",
+      "examples": [
+        "s:b1-news-and-media-038",
+        "s:b1-news-and-media-039"
+      ]
+    },
+    {
+      "id": "c:raise-awareness",
+      "level": "B1",
+      "topic": "media",
+      "tags": [
+        "task2"
+      ],
+      "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "raise awareness",
+      "meaning": "to help more people know about a problem",
+      "gap": "raise",
+      "accepted": [
+        "increase"
+      ],
+      "wrongPartners": [
+        "rise",
+        "lift",
+        "grow up"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b1-news-and-media-040",
+        "s:b1-news-and-media-041"
+      ]
+    },
+    {
+      "id": "c:information-about",
+      "level": "B1",
+      "topic": "media",
+      "tags": [
+        "task2",
+        "speaking",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "information about",
+      "meaning": "facts that you hear or read on a subject",
+      "gap": "about",
+      "accepted": [
+        "on"
+      ],
+      "wrongPartners": [
+        "for",
+        "to",
+        "from"
+      ],
+      "pattern": "noun+prep",
+      "examples": [
+        "s:b1-news-and-media-052",
+        "s:b1-news-and-media-053"
+      ]
+    },
+    {
+      "id": "c:express-an-opinion",
+      "level": "B1",
+      "topic": "media",
+      "tags": [
+        "task2"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "express an opinion",
+      "meaning": "to say what you think",
+      "gap": "express",
+      "accepted": [
+        "give",
+        "state",
+        "voice"
+      ],
+      "wrongPartners": [
+        "tell",
+        "speak",
+        "talk"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b1-news-and-media-064",
+        "s:b1-news-and-media-065"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s:b1-news-and-media-001",
+      "text": "He said that he was tired.",
+      "grammar": "g:reported-speech",
+      "uses": [
+        "g:reported-speech"
+      ],
+      "blanks": [
+        {
+          "item": "g:reported-speech",
+          "answer": "was",
+          "accepted": [],
+          "cue": "(be, one step back in time)",
+          "wrong": [
+            "being",
+            "been",
+            "be"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-002",
+      "text": "She told me that she had lost her keys.",
+      "grammar": "g:reported-speech",
+      "uses": [
+        "g:reported-speech"
+      ],
+      "blanks": [
+        {
+          "item": "g:reported-speech",
+          "answer": "had lost",
+          "accepted": [],
+          "cue": "(had / lose)",
+          "wrong": [
+            "had lose",
+            "had losing",
+            "having lost"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-003",
+      "text": "They said they would call us later.",
+      "grammar": "g:reported-speech",
+      "uses": [
+        "g:reported-speech"
+      ],
+      "blanks": [
+        {
+          "item": "g:reported-speech",
+          "answer": "would call",
+          "accepted": [],
+          "cue": "(would / call)",
+          "wrong": [
+            "would calling",
+            "would to call",
+            "would called"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-004",
+      "text": "Anna said that she liked the film.",
+      "grammar": "g:reported-speech",
+      "uses": [
+        "g:reported-speech"
+      ],
+      "blanks": [
+        {
+          "item": "g:reported-speech",
+          "answer": "liked",
+          "accepted": [],
+          "cue": "(like, one step back in time)",
+          "wrong": [
+            "liking",
+            "was like",
+            "did liked"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-005",
+      "text": "He told us that he had finished his work.",
+      "grammar": "g:reported-speech",
+      "uses": [
+        "g:reported-speech"
+      ],
+      "blanks": [
+        {
+          "item": "g:reported-speech",
+          "answer": "had finished",
+          "accepted": [],
+          "cue": "(had / finish)",
+          "wrong": [
+            "had finish",
+            "had finishing",
+            "having finished"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-006",
+      "text": "She said she would come on Friday.",
+      "grammar": "g:reported-speech",
+      "uses": [
+        "g:reported-speech"
+      ],
+      "blanks": [
+        {
+          "item": "g:reported-speech",
+          "answer": "would come",
+          "accepted": [],
+          "cue": "(would / come)",
+          "wrong": [
+            "would coming",
+            "would to come",
+            "would came"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-007",
+      "text": "My mother told me to be quiet.",
+      "grammar": "g:reported-speech",
+      "uses": [
+        "g:reported-speech"
+      ],
+      "blanks": [
+        {
+          "item": "g:reported-speech",
+          "answer": "told",
+          "accepted": [],
+          "cue": "(tell)",
+          "wrong": [
+            "said",
+            "say",
+            "telling"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-008",
+      "text": "He said that he could not swim.",
+      "grammar": "g:reported-speech",
+      "uses": [
+        "g:reported-speech"
+      ],
+      "blanks": [
+        {
+          "item": "g:reported-speech",
+          "answer": "could not swim",
+          "accepted": [],
+          "cue": "(cannot / swim, one step back in time)",
+          "wrong": [
+            "could not swam",
+            "could not to swim",
+            "could not swimming"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-009",
+      "text": "They said that they were hungry.",
+      "grammar": "g:reported-speech",
+      "uses": [
+        "g:reported-speech"
+      ],
+      "blanks": [
+        {
+          "item": "g:reported-speech",
+          "answer": "were",
+          "accepted": [],
+          "cue": "(be, one step back in time)",
+          "wrong": [
+            "being",
+            "been",
+            "be"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-010",
+      "text": "I told him that I had seen the photos.",
+      "grammar": "g:reported-speech",
+      "uses": [
+        "g:reported-speech"
+      ],
+      "blanks": [
+        {
+          "item": "g:reported-speech",
+          "answer": "had seen",
+          "accepted": [],
+          "cue": "(had / see)",
+          "wrong": [
+            "had see",
+            "had seeing",
+            "having seen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-011",
+      "text": "She asked me where I lived.",
+      "grammar": "g:reported-speech",
+      "uses": [
+        "g:reported-speech"
+      ],
+      "blanks": [
+        {
+          "item": "g:reported-speech",
+          "answer": "lived",
+          "accepted": [],
+          "cue": "(live, one step back in time)",
+          "wrong": [
+            "living",
+            "was live",
+            "did lived"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-012",
+      "text": "He asked if I wanted some tea.",
+      "grammar": "g:reported-speech",
+      "uses": [
+        "g:reported-speech"
+      ],
+      "blanks": [
+        {
+          "item": "g:reported-speech",
+          "answer": "wanted",
+          "accepted": [],
+          "cue": "(want, one step back in time)",
+          "wrong": [
+            "wanting",
+            "was want",
+            "did wanted"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-013",
+      "text": "The boy said that he had broken the window.",
+      "grammar": "g:reported-speech",
+      "uses": [
+        "g:reported-speech"
+      ],
+      "blanks": [
+        {
+          "item": "g:reported-speech",
+          "answer": "had broken",
+          "accepted": [],
+          "cue": "(had / break)",
+          "wrong": [
+            "had break",
+            "had breaking",
+            "having broken"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-014",
+      "text": "The headline said that the bank had closed.",
+      "grammar": "g:reported-speech",
+      "uses": [
+        "g:reported-speech",
+        "w:headline:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:headline:noun",
+          "answer": "headline",
+          "accepted": [],
+          "cue": "(the title of a news story)",
+          "wrong": [
+            "reader",
+            "photo",
+            "page number"
+          ]
+        },
+        {
+          "item": "g:reported-speech",
+          "answer": "had closed",
+          "accepted": [],
+          "cue": "(had / close)",
+          "wrong": [
+            "had close",
+            "had closing",
+            "having closed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-015",
+      "text": "I only read the headlines this morning.",
+      "uses": [
+        "w:headline:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:headline:noun",
+          "answer": "headlines",
+          "accepted": [],
+          "cue": "(the title of a news story)",
+          "wrong": [
+            "readers",
+            "photoes",
+            "pages number"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-016",
+      "text": "The article said that the food was safe.",
+      "grammar": "g:reported-speech",
+      "uses": [
+        "g:reported-speech",
+        "w:article:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:article:noun",
+          "answer": "article",
+          "accepted": [],
+          "cue": "(a piece of writing in a newspaper)",
+          "wrong": [
+            "novel",
+            "letter",
+            "headline"
+          ]
+        },
+        {
+          "item": "g:reported-speech",
+          "answer": "was",
+          "accepted": [],
+          "cue": "(be, one step back in time)",
+          "wrong": [
+            "being",
+            "been",
+            "be"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-017",
+      "text": "I read an interesting article about bears.",
+      "uses": [
+        "w:article:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:article:noun",
+          "answer": "article",
+          "accepted": [],
+          "cue": "(a piece of writing in a newspaper)",
+          "wrong": [
+            "novel",
+            "letter",
+            "headline"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-018",
+      "text": "The journalist said she had spoken to the president.",
+      "grammar": "g:reported-speech",
+      "uses": [
+        "g:reported-speech",
+        "w:journalist:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:journalist:noun",
+          "answer": "journalist",
+          "accepted": [],
+          "cue": "(a person who writes news stories)",
+          "wrong": [
+            "reader",
+            "actor",
+            "scientist"
+          ]
+        },
+        {
+          "item": "g:reported-speech",
+          "answer": "had spoken",
+          "accepted": [],
+          "cue": "(had / speak)",
+          "wrong": [
+            "had speak",
+            "had speaking",
+            "having spoken"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-019",
+      "text": "He is a journalist for a big newspaper.",
+      "uses": [
+        "w:journalist:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:journalist:noun",
+          "answer": "journalist",
+          "accepted": [],
+          "cue": "(a person who writes news stories)",
+          "wrong": [
+            "reader",
+            "actor",
+            "scientist"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-020",
+      "text": "They said they would publish the story on Monday.",
+      "grammar": "g:reported-speech",
+      "uses": [
+        "g:reported-speech",
+        "w:publish:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:publish:verb",
+          "answer": "publish",
+          "accepted": [],
+          "cue": "(print for people to read)",
+          "wrong": [
+            "hide",
+            "read",
+            "buy"
+          ]
+        },
+        {
+          "item": "g:reported-speech",
+          "answer": "would publish",
+          "accepted": [],
+          "cue": "(would / publish)",
+          "wrong": [
+            "would publishing",
+            "would to publish",
+            "would published"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-021",
+      "text": "She published her first book at 20.",
+      "uses": [
+        "w:publish:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:publish:verb",
+          "answer": "published",
+          "accepted": [],
+          "cue": "(print for people to read)",
+          "wrong": [
+            "hid",
+            "read",
+            "bought"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-022",
+      "text": "He mentioned that he knew the actor.",
+      "grammar": "g:reported-speech",
+      "uses": [
+        "g:reported-speech",
+        "w:mention:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:mention:verb",
+          "answer": "mentioned",
+          "accepted": [],
+          "cue": "(say a little about something)",
+          "wrong": [
+            "hid",
+            "forgot",
+            "heard"
+          ]
+        },
+        {
+          "item": "g:reported-speech",
+          "answer": "knew",
+          "accepted": [],
+          "cue": "(know, one step back in time)",
+          "wrong": [
+            "knowing",
+            "was know",
+            "did knew"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-023",
+      "text": "She did not mention the problem.",
+      "uses": [
+        "w:mention:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:mention:verb",
+          "answer": "mention",
+          "accepted": [],
+          "cue": "(say a little about something)",
+          "wrong": [
+            "hide",
+            "forget",
+            "hear"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-024",
+      "text": "Many teenagers get their news from social media.",
+      "uses": [
+        "c:social-media"
+      ],
+      "blanks": [
+        {
+          "item": "c:social-media",
+          "answer": "social",
+          "accepted": [],
+          "cue": "(for sharing with people)",
+          "wrong": [
+            "public",
+            "friendly",
+            "people"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-025",
+      "text": "She said she had left all social media.",
+      "grammar": "g:reported-speech",
+      "uses": [
+        "g:reported-speech",
+        "c:social-media"
+      ],
+      "blanks": [
+        {
+          "item": "c:social-media",
+          "answer": "social",
+          "accepted": [],
+          "cue": "(for sharing with people)",
+          "wrong": [
+            "public",
+            "friendly",
+            "people"
+          ]
+        },
+        {
+          "item": "g:reported-speech",
+          "answer": "had left",
+          "accepted": [],
+          "cue": "(had / leave)",
+          "wrong": [
+            "had leave",
+            "had leaving",
+            "having left"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-026",
+      "text": "According to this map, we are near the river.",
+      "uses": [
+        "c:according-to"
+      ],
+      "blanks": [
+        {
+          "item": "c:according-to",
+          "answer": "to",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "for",
+            "with",
+            "of"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-027",
+      "text": "According to Tom, she said she would be late.",
+      "grammar": "g:reported-speech",
+      "uses": [
+        "g:reported-speech",
+        "c:according-to"
+      ],
+      "blanks": [
+        {
+          "item": "c:according-to",
+          "answer": "to",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "for",
+            "with",
+            "of"
+          ]
+        },
+        {
+          "item": "g:reported-speech",
+          "answer": "would be",
+          "accepted": [],
+          "cue": "((would / be))",
+          "wrong": [
+            "would being",
+            "would to be",
+            "would been"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-028",
+      "text": "The company announced that it had sold the building.",
+      "grammar": "g:reported-speech",
+      "uses": [
+        "g:reported-speech",
+        "w:announce:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:announce:verb",
+          "answer": "announced",
+          "accepted": [],
+          "cue": "(tell people in public)",
+          "wrong": [
+            "hid",
+            "asked",
+            "guessed"
+          ]
+        },
+        {
+          "item": "g:reported-speech",
+          "answer": "had sold",
+          "accepted": [],
+          "cue": "(had / sell)",
+          "wrong": [
+            "had sell",
+            "had selling",
+            "having sold"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-029",
+      "text": "They announced the winner on the radio.",
+      "uses": [
+        "w:announce:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:announce:verb",
+          "answer": "announced",
+          "accepted": [],
+          "cue": "(tell people in public)",
+          "wrong": [
+            "hid",
+            "asked",
+            "guessed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-030",
+      "text": "They informed us that the flight was late.",
+      "grammar": "g:reported-speech",
+      "uses": [
+        "g:reported-speech",
+        "w:inform:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:inform:verb",
+          "answer": "informed",
+          "accepted": [],
+          "cue": "(tell in a formal way)",
+          "wrong": [
+            "asked",
+            "answered",
+            "forgot"
+          ]
+        },
+        {
+          "item": "g:reported-speech",
+          "answer": "was",
+          "accepted": [],
+          "cue": "(be, one step back in time)",
+          "wrong": [
+            "being",
+            "been",
+            "be"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-031",
+      "text": "Please inform the school if your child is ill.",
+      "uses": [
+        "w:inform:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:inform:verb",
+          "answer": "inform",
+          "accepted": [],
+          "cue": "(tell in a formal way)",
+          "wrong": [
+            "ask",
+            "answer",
+            "forget"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-032",
+      "text": "She said that my opinion was important.",
+      "grammar": "g:reported-speech",
+      "uses": [
+        "g:reported-speech",
+        "w:opinion:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:opinion:noun",
+          "answer": "opinion",
+          "accepted": [],
+          "cue": "(what you think about something)",
+          "wrong": [
+            "fact",
+            "secret",
+            "question"
+          ]
+        },
+        {
+          "item": "g:reported-speech",
+          "answer": "was",
+          "accepted": [],
+          "cue": "(be, one step back in time)",
+          "wrong": [
+            "being",
+            "been",
+            "be"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-033",
+      "text": "In my opinion, the film was too long.",
+      "uses": [
+        "w:opinion:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:opinion:noun",
+          "answer": "opinion",
+          "accepted": [],
+          "cue": "(what you think about something)",
+          "wrong": [
+            "fact",
+            "secret",
+            "question"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-034",
+      "text": "He said that TV had a bad influence on children.",
+      "grammar": "g:reported-speech",
+      "uses": [
+        "g:reported-speech",
+        "w:influence:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:influence:noun",
+          "answer": "influence",
+          "accepted": [],
+          "cue": "(the power to change people)",
+          "wrong": [
+            "information",
+            "secret",
+            "distance"
+          ]
+        },
+        {
+          "item": "g:reported-speech",
+          "answer": "had",
+          "accepted": [],
+          "cue": "(have, one step back in time)",
+          "wrong": [
+            "having",
+            "haves",
+            "has having"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-035",
+      "text": "Her aunt had a big influence on her.",
+      "uses": [
+        "w:influence:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:influence:noun",
+          "answer": "influence",
+          "accepted": [],
+          "cue": "(the power to change people)",
+          "wrong": [
+            "information",
+            "secret",
+            "distance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-036",
+      "text": "The writer said that his source was a doctor.",
+      "grammar": "g:reported-speech",
+      "uses": [
+        "g:reported-speech",
+        "w:source:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:source:noun",
+          "answer": "source",
+          "accepted": [],
+          "cue": "(where information comes from)",
+          "wrong": [
+            "end",
+            "reader",
+            "lie"
+          ]
+        },
+        {
+          "item": "g:reported-speech",
+          "answer": "was",
+          "accepted": [],
+          "cue": "(be, one step back in time)",
+          "wrong": [
+            "being",
+            "been",
+            "be"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-037",
+      "text": "Always check the source of a story.",
+      "uses": [
+        "w:source:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:source:noun",
+          "answer": "source",
+          "accepted": [],
+          "cue": "(where information comes from)",
+          "wrong": [
+            "end",
+            "reader",
+            "lie"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-038",
+      "text": "False news spreads rapidly online.",
+      "uses": [
+        "w:rapidly:adverb",
+        "c:spread-rapidly"
+      ],
+      "blanks": [
+        {
+          "item": "c:spread-rapidly",
+          "answer": "rapidly",
+          "accepted": [
+            "quickly",
+            "fast"
+          ],
+          "cue": "(very fast)",
+          "wrong": [
+            "strongly",
+            "highly",
+            "shortly"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-039",
+      "text": "She said that the story had spread rapidly.",
+      "grammar": "g:reported-speech",
+      "uses": [
+        "g:reported-speech",
+        "w:rapidly:adverb",
+        "c:spread-rapidly"
+      ],
+      "blanks": [
+        {
+          "item": "c:spread-rapidly",
+          "answer": "rapidly",
+          "accepted": [
+            "quickly",
+            "fast"
+          ],
+          "cue": "(very fast)",
+          "wrong": [
+            "strongly",
+            "highly",
+            "shortly"
+          ]
+        },
+        {
+          "item": "g:reported-speech",
+          "answer": "had spread",
+          "accepted": [],
+          "cue": "((had / spread))",
+          "wrong": [
+            "had spreading",
+            "had spreaded",
+            "have spreading"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-040",
+      "text": "The film raised awareness of the problem.",
+      "uses": [
+        "c:raise-awareness"
+      ],
+      "blanks": [
+        {
+          "item": "c:raise-awareness",
+          "answer": "raised",
+          "accepted": [
+            "increased"
+          ],
+          "cue": "(make bigger)",
+          "wrong": [
+            "rose",
+            "lifted",
+            "grew up"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-041",
+      "text": "He said that the group wanted to raise awareness of poor schools.",
+      "grammar": "g:reported-speech",
+      "uses": [
+        "g:reported-speech",
+        "c:raise-awareness"
+      ],
+      "blanks": [
+        {
+          "item": "c:raise-awareness",
+          "answer": "raise",
+          "accepted": [
+            "increase"
+          ],
+          "cue": "(make bigger)",
+          "wrong": [
+            "rise",
+            "lift",
+            "grow up"
+          ]
+        },
+        {
+          "item": "g:reported-speech",
+          "answer": "wanted",
+          "accepted": [],
+          "cue": "(want, one step back in time)",
+          "wrong": [
+            "wanting",
+            "was want",
+            "did wanted"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-042",
+      "text": "The police confirmed that they had found the boy.",
+      "grammar": "g:reported-speech",
+      "uses": [
+        "g:reported-speech",
+        "w:confirm:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:confirm:verb",
+          "answer": "confirmed",
+          "accepted": [],
+          "cue": "(say that something is true)",
+          "wrong": [
+            "guessed",
+            "asked",
+            "forgot"
+          ]
+        },
+        {
+          "item": "g:reported-speech",
+          "answer": "had found",
+          "accepted": [],
+          "cue": "(had / find)",
+          "wrong": [
+            "had find",
+            "had finding",
+            "having found"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-043",
+      "text": "Please confirm your address.",
+      "uses": [
+        "w:confirm:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:confirm:verb",
+          "answer": "confirm",
+          "accepted": [],
+          "cue": "(say that something is true)",
+          "wrong": [
+            "guess",
+            "ask",
+            "forget"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-044",
+      "text": "He denied that he had taken the money.",
+      "grammar": "g:reported-speech",
+      "uses": [
+        "g:reported-speech",
+        "w:deny:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:deny:verb",
+          "answer": "denied",
+          "accepted": [],
+          "cue": "(say that something is not true)",
+          "wrong": [
+            "agreed",
+            "confirmed",
+            "explained"
+          ]
+        },
+        {
+          "item": "g:reported-speech",
+          "answer": "had taken",
+          "accepted": [],
+          "cue": "(had / take)",
+          "wrong": [
+            "had take",
+            "had taking",
+            "having taken"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-045",
+      "text": "She denied the story.",
+      "uses": [
+        "w:deny:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:deny:verb",
+          "answer": "denied",
+          "accepted": [],
+          "cue": "(say that something is not true)",
+          "wrong": [
+            "agreed",
+            "confirmed",
+            "explained"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-046",
+      "text": "She told us that the photo was fake.",
+      "grammar": "g:reported-speech",
+      "uses": [
+        "g:reported-speech",
+        "w:fake:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:fake:adjective",
+          "answer": "fake",
+          "accepted": [],
+          "cue": "(not real)",
+          "wrong": [
+            "true",
+            "honest",
+            "useful"
+          ]
+        },
+        {
+          "item": "g:reported-speech",
+          "answer": "was",
+          "accepted": [],
+          "cue": "(be, one step back in time)",
+          "wrong": [
+            "being",
+            "been",
+            "be"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-047",
+      "text": "Be careful of fake news online.",
+      "uses": [
+        "w:fake:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:fake:adjective",
+          "answer": "fake",
+          "accepted": [],
+          "cue": "(not real)",
+          "wrong": [
+            "true",
+            "honest",
+            "useful"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-048",
+      "text": "The singer said that she needed more privacy.",
+      "grammar": "g:reported-speech",
+      "uses": [
+        "g:reported-speech",
+        "w:privacy:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:privacy:noun",
+          "answer": "privacy",
+          "accepted": [],
+          "cue": "(keeping your life secret)",
+          "wrong": [
+            "advertising",
+            "safety",
+            "fame"
+          ]
+        },
+        {
+          "item": "g:reported-speech",
+          "answer": "needed",
+          "accepted": [],
+          "cue": "(need, one step back in time)",
+          "wrong": [
+            "needing",
+            "was need",
+            "did needed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-049",
+      "text": "Close the door if you want some privacy.",
+      "uses": [
+        "w:privacy:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:privacy:noun",
+          "answer": "privacy",
+          "accepted": [],
+          "cue": "(keeping your life secret)",
+          "wrong": [
+            "advertising",
+            "safety",
+            "fame"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-050",
+      "text": "He said he would help. However, he did not come.",
+      "grammar": "g:reported-speech",
+      "uses": [
+        "g:reported-speech",
+        "w:however:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:however:adverb",
+          "answer": "However",
+          "accepted": [],
+          "cue": "(to add a different fact)",
+          "wrong": [
+            "Also",
+            "So",
+            "Firstly"
+          ]
+        },
+        {
+          "item": "g:reported-speech",
+          "answer": "would help",
+          "accepted": [],
+          "cue": "(would / help)",
+          "wrong": [
+            "would helping",
+            "would to help",
+            "would helped"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-051",
+      "text": "The film is long. However, it is never boring.",
+      "uses": [
+        "w:however:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:however:adverb",
+          "answer": "However",
+          "accepted": [],
+          "cue": "(to add a different fact)",
+          "wrong": [
+            "Also",
+            "So",
+            "Firstly"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-052",
+      "text": "I need more information about the course.",
+      "uses": [
+        "c:information-about"
+      ],
+      "blanks": [
+        {
+          "item": "c:information-about",
+          "answer": "about",
+          "accepted": [
+            "on"
+          ],
+          "cue": "(preposition)",
+          "wrong": [
+            "for",
+            "to",
+            "from"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-053",
+      "text": "He said he had no information about the accident.",
+      "grammar": "g:reported-speech",
+      "uses": [
+        "g:reported-speech",
+        "c:information-about"
+      ],
+      "blanks": [
+        {
+          "item": "c:information-about",
+          "answer": "about",
+          "accepted": [
+            "on"
+          ],
+          "cue": "(preposition)",
+          "wrong": [
+            "for",
+            "to",
+            "from"
+          ]
+        },
+        {
+          "item": "g:reported-speech",
+          "answer": "had",
+          "accepted": [],
+          "cue": "(have, one step back in time)",
+          "wrong": [
+            "having",
+            "haves",
+            "has having"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-054",
+      "text": "He said he was ill. Therefore, he stayed at home.",
+      "grammar": "g:reported-speech",
+      "uses": [
+        "g:reported-speech",
+        "w:therefore:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:therefore:adverb",
+          "answer": "Therefore",
+          "accepted": [],
+          "cue": "(for this reason)",
+          "wrong": [
+            "But",
+            "Also",
+            "However"
+          ]
+        },
+        {
+          "item": "g:reported-speech",
+          "answer": "was",
+          "accepted": [],
+          "cue": "(be, one step back in time)",
+          "wrong": [
+            "being",
+            "been",
+            "be"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-055",
+      "text": "The road was closed. Therefore, we took the train.",
+      "uses": [
+        "w:therefore:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:therefore:adverb",
+          "answer": "Therefore",
+          "accepted": [],
+          "cue": "(for this reason)",
+          "wrong": [
+            "But",
+            "Also",
+            "However"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-056",
+      "text": "A viewer said that the show was too loud.",
+      "grammar": "g:reported-speech",
+      "uses": [
+        "g:reported-speech",
+        "w:viewer:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:viewer:noun",
+          "answer": "viewer",
+          "accepted": [],
+          "cue": "(a person who watches TV)",
+          "wrong": [
+            "writer",
+            "singer",
+            "seller"
+          ]
+        },
+        {
+          "item": "g:reported-speech",
+          "answer": "was",
+          "accepted": [],
+          "cue": "(be, one step back in time)",
+          "wrong": [
+            "being",
+            "been",
+            "be"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-057",
+      "text": "The programme has two million viewers.",
+      "uses": [
+        "w:viewer:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:viewer:noun",
+          "answer": "viewers",
+          "accepted": [],
+          "cue": "(a person who watches TV)",
+          "wrong": [
+            "writers",
+            "singers",
+            "sellers"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-058",
+      "text": "She told me she would send an update.",
+      "grammar": "g:reported-speech",
+      "uses": [
+        "g:reported-speech",
+        "w:update:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:update:noun",
+          "answer": "update",
+          "accepted": [],
+          "cue": "(new information)",
+          "wrong": [
+            "mistake",
+            "history",
+            "opinion"
+          ]
+        },
+        {
+          "item": "g:reported-speech",
+          "answer": "would send",
+          "accepted": [],
+          "cue": "(would / send)",
+          "wrong": [
+            "would sending",
+            "would to send",
+            "would sent"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-059",
+      "text": "There is an update on the storm every hour.",
+      "uses": [
+        "w:storm:noun",
+        "w:update:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:update:noun",
+          "answer": "update",
+          "accepted": [],
+          "cue": "(new information)",
+          "wrong": [
+            "mistake",
+            "history",
+            "opinion"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-060",
+      "text": "He told us that the numbers were accurate.",
+      "grammar": "g:reported-speech",
+      "uses": [
+        "g:reported-speech",
+        "w:accurate:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:accurate:adjective",
+          "answer": "accurate",
+          "accepted": [],
+          "cue": "(correct in every detail)",
+          "wrong": [
+            "wrong",
+            "secret",
+            "fake"
+          ]
+        },
+        {
+          "item": "g:reported-speech",
+          "answer": "were",
+          "accepted": [],
+          "cue": "(be, one step back in time)",
+          "wrong": [
+            "being",
+            "been",
+            "be"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-061",
+      "text": "We need accurate information.",
+      "uses": [
+        "w:accurate:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:accurate:adjective",
+          "answer": "accurate",
+          "accepted": [],
+          "cue": "(correct in every detail)",
+          "wrong": [
+            "wrong",
+            "secret",
+            "fake"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-062",
+      "text": "I said that I was worried, so please keep me posted.",
+      "grammar": "g:reported-speech",
+      "uses": [
+        "g:reported-speech",
+        "w:keep-me-posted:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:keep-me-posted:phrase",
+          "answer": "keep me posted",
+          "accepted": [],
+          "cue": "(give me the latest news)",
+          "wrong": [
+            "give me a lift",
+            "do me a favour",
+            "leave me alone"
+          ]
+        },
+        {
+          "item": "g:reported-speech",
+          "answer": "was",
+          "accepted": [],
+          "cue": "(be, one step back in time)",
+          "wrong": [
+            "being",
+            "been",
+            "be"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-063",
+      "text": "Please keep me posted about your new job.",
+      "uses": [
+        "w:keep-me-posted:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:keep-me-posted:phrase",
+          "answer": "keep me posted",
+          "accepted": [],
+          "cue": "(give me the latest news)",
+          "wrong": [
+            "give me a lift",
+            "do me a favour",
+            "leave me alone"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-064",
+      "text": "Everyone can express an opinion at the meeting.",
+      "uses": [
+        "w:opinion:noun",
+        "c:express-an-opinion"
+      ],
+      "blanks": [
+        {
+          "item": "c:express-an-opinion",
+          "answer": "express",
+          "accepted": [
+            "give",
+            "state",
+            "voice"
+          ],
+          "cue": "(say)",
+          "wrong": [
+            "tell",
+            "speak",
+            "talk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-news-and-media-065",
+      "text": "She said that she wanted to express an opinion.",
+      "grammar": "g:reported-speech",
+      "uses": [
+        "g:reported-speech",
+        "w:opinion:noun",
+        "c:express-an-opinion"
+      ],
+      "blanks": [
+        {
+          "item": "c:express-an-opinion",
+          "answer": "express",
+          "accepted": [
+            "give",
+            "state",
+            "voice"
+          ],
+          "cue": "(say)",
+          "wrong": [
+            "tell",
+            "speak",
+            "talk"
+          ]
+        },
+        {
+          "item": "g:reported-speech",
+          "answer": "wanted",
+          "accepted": [],
+          "cue": "(want, one step back in time)",
+          "wrong": [
+            "wanting",
+            "was want",
+            "did wanted"
+          ]
+        }
+      ]
+    }
+  ]
+}

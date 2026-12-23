@@ -1,0 +1,2788 @@
+{
+  "unit": {
+    "id": "b1-changing-cities",
+    "title": "Changing cities",
+    "level": "B1",
+    "order": 3,
+    "topic": "cities",
+    "grammar": "g:used-to",
+    "lessons": [
+      {
+        "id": "b1-changing-cities-l1",
+        "newItems": [
+          "g:used-to"
+        ],
+        "sentences": [
+          "s:b1-changing-cities-001",
+          "s:b1-changing-cities-002",
+          "s:b1-changing-cities-003",
+          "s:b1-changing-cities-004",
+          "s:b1-changing-cities-005",
+          "s:b1-changing-cities-006",
+          "s:b1-changing-cities-007",
+          "s:b1-changing-cities-008",
+          "s:b1-changing-cities-009",
+          "s:b1-changing-cities-010",
+          "s:b1-changing-cities-011",
+          "s:b1-changing-cities-012",
+          "s:b1-changing-cities-013"
+        ]
+      },
+      {
+        "id": "b1-changing-cities-l2",
+        "newItems": [
+          "w:population:noun",
+          "w:crowded:adjective",
+          "w:traffic:noun",
+          "w:pollution:noun",
+          "w:suburb:noun",
+          "c:heavy-traffic",
+          "c:get-around"
+        ],
+        "sentences": [
+          "s:b1-changing-cities-014",
+          "s:b1-changing-cities-015",
+          "s:b1-changing-cities-016",
+          "s:b1-changing-cities-017",
+          "s:b1-changing-cities-018",
+          "s:b1-changing-cities-019",
+          "s:b1-changing-cities-020",
+          "s:b1-changing-cities-021",
+          "s:b1-changing-cities-022",
+          "s:b1-changing-cities-023",
+          "s:b1-changing-cities-024",
+          "s:b1-changing-cities-025",
+          "s:b1-changing-cities-026",
+          "s:b1-changing-cities-027"
+        ]
+      },
+      {
+        "id": "b1-changing-cities-l3",
+        "newItems": [
+          "w:public-transport:noun",
+          "w:pedestrian:noun",
+          "w:landmark:noun",
+          "w:neighbourhood:noun",
+          "w:attraction:noun",
+          "c:rush-hour",
+          "c:extremely-crowded"
+        ],
+        "sentences": [
+          "s:b1-changing-cities-028",
+          "s:b1-changing-cities-029",
+          "s:b1-changing-cities-030",
+          "s:b1-changing-cities-031",
+          "s:b1-changing-cities-032",
+          "s:b1-changing-cities-033",
+          "s:b1-changing-cities-034",
+          "s:b1-changing-cities-035",
+          "s:b1-changing-cities-036",
+          "s:b1-changing-cities-037",
+          "s:b1-changing-cities-038",
+          "s:b1-changing-cities-039",
+          "s:b1-changing-cities-040",
+          "s:b1-changing-cities-041"
+        ]
+      },
+      {
+        "id": "b1-changing-cities-l4",
+        "newItems": [
+          "w:lively:adjective",
+          "w:area:noun",
+          "w:resident:noun",
+          "w:facility:noun",
+          "w:convenient:adjective",
+          "c:attract-visitors",
+          "c:change-dramatically"
+        ],
+        "sentences": [
+          "s:b1-changing-cities-042",
+          "s:b1-changing-cities-043",
+          "s:b1-changing-cities-044",
+          "s:b1-changing-cities-045",
+          "s:b1-changing-cities-046",
+          "s:b1-changing-cities-047",
+          "s:b1-changing-cities-048",
+          "s:b1-changing-cities-049",
+          "s:b1-changing-cities-050",
+          "s:b1-changing-cities-051",
+          "s:b1-changing-cities-052",
+          "s:b1-changing-cities-053",
+          "s:b1-changing-cities-054",
+          "s:b1-changing-cities-055"
+        ]
+      },
+      {
+        "id": "b1-changing-cities-l5",
+        "newItems": [
+          "w:village:noun",
+          "w:rural:adjective",
+          "w:urban:adjective",
+          "w:historic:adjective",
+          "w:off-the-beaten-track:phrase",
+          "c:access-to"
+        ],
+        "sentences": [
+          "s:b1-changing-cities-056",
+          "s:b1-changing-cities-057",
+          "s:b1-changing-cities-058",
+          "s:b1-changing-cities-059",
+          "s:b1-changing-cities-060",
+          "s:b1-changing-cities-061",
+          "s:b1-changing-cities-062",
+          "s:b1-changing-cities-063",
+          "s:b1-changing-cities-064",
+          "s:b1-changing-cities-065",
+          "s:b1-changing-cities-066",
+          "s:b1-changing-cities-067"
+        ]
+      },
+      {
+        "id": "b1-changing-cities-l6",
+        "newItems": [],
+        "sentences": [
+          "s:b1-changing-cities-014",
+          "s:b1-changing-cities-018",
+          "s:b1-changing-cities-024",
+          "s:b1-changing-cities-030",
+          "s:b1-changing-cities-036",
+          "s:b1-changing-cities-042",
+          "s:b1-changing-cities-048",
+          "s:b1-changing-cities-055",
+          "s:b1-changing-cities-060",
+          "s:b1-childhood-memories-034",
+          "s:b1-friends-and-family-048",
+          "s:b1-childhood-memories-067"
+        ]
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g:used-to",
+      "level": "B1",
+      "topic": "cities",
+      "tags": [
+        "task1",
+        "task2",
+        "speaking"
+      ],
+      "source": "Grammar list in the PRD; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "grammar",
+      "title": "Used to",
+      "rule": "Use it for something that was true or happened often in the past but is not true now.",
+      "form": "used to + V1; did not use to + V1",
+      "area": "tenses",
+      "mistake": {
+        "wrong": "I use to live in a village.",
+        "right": "I used to live in a village.",
+        "why": "For a past habit or state, the form is always “used to” with -d, then V1."
+      },
+      "examples": [
+        "s:b1-changing-cities-001",
+        "s:b1-changing-cities-002",
+        "s:b1-changing-cities-003"
+      ],
+      "practice": [
+        "s:b1-changing-cities-004",
+        "s:b1-changing-cities-005",
+        "s:b1-changing-cities-006",
+        "s:b1-changing-cities-007",
+        "s:b1-changing-cities-008",
+        "s:b1-changing-cities-009",
+        "s:b1-changing-cities-010",
+        "s:b1-changing-cities-011",
+        "s:b1-changing-cities-012",
+        "s:b1-changing-cities-013",
+        "s:b1-changing-cities-014",
+        "s:b1-changing-cities-016",
+        "s:b1-changing-cities-018",
+        "s:b1-changing-cities-020",
+        "s:b1-changing-cities-022",
+        "s:b1-changing-cities-024",
+        "s:b1-changing-cities-027",
+        "s:b1-changing-cities-028",
+        "s:b1-changing-cities-030",
+        "s:b1-changing-cities-032",
+        "s:b1-changing-cities-034",
+        "s:b1-changing-cities-036",
+        "s:b1-changing-cities-039",
+        "s:b1-changing-cities-041",
+        "s:b1-changing-cities-042",
+        "s:b1-changing-cities-044",
+        "s:b1-changing-cities-046",
+        "s:b1-changing-cities-048",
+        "s:b1-changing-cities-050",
+        "s:b1-changing-cities-053",
+        "s:b1-changing-cities-055",
+        "s:b1-changing-cities-056",
+        "s:b1-changing-cities-058",
+        "s:b1-changing-cities-060",
+        "s:b1-changing-cities-062",
+        "s:b1-changing-cities-064",
+        "s:b1-changing-cities-067"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "id": "w:population:noun",
+      "level": "B1",
+      "topic": "cities",
+      "tags": [
+        "task1",
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Linking words for IELTS.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "population",
+      "type": "noun",
+      "meaning": "the number of people who live in a place",
+      "spellings": [
+        "population"
+      ],
+      "synonyms": [
+        {
+          "text": "number of people"
+        }
+      ],
+      "family": [
+        "populated",
+        "overpopulation"
+      ],
+      "examples": [
+        "s:b1-changing-cities-014",
+        "s:b1-changing-cities-015"
+      ]
+    },
+    {
+      "id": "w:crowded:adjective",
+      "level": "B1",
+      "topic": "cities",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "crowded",
+      "type": "adjective",
+      "meaning": "full of people",
+      "spellings": [
+        "crowded"
+      ],
+      "synonyms": [
+        {
+          "text": "busy"
+        },
+        {
+          "text": "packed",
+          "note": "very full"
+        }
+      ],
+      "family": [
+        "crowd",
+        "overcrowded"
+      ],
+      "examples": [
+        "s:b1-changing-cities-016",
+        "s:b1-changing-cities-017"
+      ]
+    },
+    {
+      "id": "w:traffic:noun",
+      "level": "B1",
+      "topic": "cities",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "traffic",
+      "type": "noun",
+      "meaning": "all the cars, buses and bikes on the road",
+      "spellings": [
+        "traffic"
+      ],
+      "synonyms": [
+        {
+          "text": "vehicles on the road"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-changing-cities-018",
+        "s:b1-changing-cities-019"
+      ]
+    },
+    {
+      "id": "w:pollution:noun",
+      "level": "B1",
+      "topic": "cities",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Academic collocation.pdf, Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "pollution",
+      "type": "noun",
+      "meaning": "dirty air, water or land, often caused by cars and factories",
+      "spellings": [
+        "pollution"
+      ],
+      "synonyms": [
+        {
+          "text": "contamination",
+          "note": "more formal"
+        }
+      ],
+      "family": [
+        "pollute",
+        "polluted"
+      ],
+      "examples": [
+        "s:b1-changing-cities-020",
+        "s:b1-changing-cities-021"
+      ]
+    },
+    {
+      "id": "w:suburb:noun",
+      "level": "B1",
+      "topic": "cities",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "suburb",
+      "type": "noun",
+      "meaning": "an area of homes outside the centre of a city",
+      "spellings": [
+        "suburb"
+      ],
+      "synonyms": [
+        {
+          "text": "outskirts",
+          "note": "the edge of a town"
+        }
+      ],
+      "family": [
+        "suburban"
+      ],
+      "examples": [
+        "s:b1-changing-cities-022",
+        "s:b1-changing-cities-023"
+      ]
+    },
+    {
+      "id": "w:public-transport:noun",
+      "level": "B1",
+      "topic": "cities",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Academic collocation.pdf, Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "public transport",
+      "type": "noun",
+      "meaning": "buses, trains and trams that everyone can use",
+      "spellings": [
+        "public transport"
+      ],
+      "synonyms": [
+        {
+          "text": "mass transit",
+          "note": "American"
+        }
+      ],
+      "family": [
+        "transport"
+      ],
+      "examples": [
+        "s:b1-changing-cities-028",
+        "s:b1-changing-cities-029"
+      ]
+    },
+    {
+      "id": "w:pedestrian:noun",
+      "level": "B1",
+      "topic": "cities",
+      "tags": [
+        "task1",
+        "task2"
+      ],
+      "source": "Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "pedestrian",
+      "type": "noun",
+      "meaning": "a person who is walking in the street",
+      "spellings": [
+        "pedestrian"
+      ],
+      "synonyms": [
+        {
+          "text": "walker",
+          "note": "often someone who walks for fun"
+        }
+      ],
+      "family": [
+        "pedestrian (adjective)"
+      ],
+      "examples": [
+        "s:b1-changing-cities-030",
+        "s:b1-changing-cities-031"
+      ]
+    },
+    {
+      "id": "w:landmark:noun",
+      "level": "B1",
+      "topic": "cities",
+      "tags": [
+        "task1",
+        "speaking"
+      ],
+      "source": "Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "landmark",
+      "type": "noun",
+      "meaning": "a building or place that is easy to see and know",
+      "spellings": [
+        "landmark"
+      ],
+      "synonyms": [
+        {
+          "text": "famous building"
+        },
+        {
+          "text": "monument"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-changing-cities-032",
+        "s:b1-changing-cities-033"
+      ]
+    },
+    {
+      "id": "w:neighbourhood:noun",
+      "level": "B1",
+      "topic": "cities",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "neighbourhood",
+      "type": "noun",
+      "meaning": "the area around your home",
+      "spellings": [
+        "neighbourhood",
+        "neighborhood"
+      ],
+      "synonyms": [
+        {
+          "text": "local area"
+        },
+        {
+          "text": "district"
+        }
+      ],
+      "family": [
+        "neighbour",
+        "neighbouring"
+      ],
+      "examples": [
+        "s:b1-changing-cities-034",
+        "s:b1-changing-cities-035"
+      ]
+    },
+    {
+      "id": "w:attraction:noun",
+      "level": "B1",
+      "topic": "cities",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "attraction",
+      "type": "noun",
+      "meaning": "a place or thing that people like to visit",
+      "spellings": [
+        "attraction"
+      ],
+      "synonyms": [
+        {
+          "text": "sight"
+        }
+      ],
+      "family": [
+        "attract",
+        "attractive"
+      ],
+      "examples": [
+        "s:b1-changing-cities-036",
+        "s:b1-changing-cities-037"
+      ]
+    },
+    {
+      "id": "w:lively:adjective",
+      "level": "B1",
+      "topic": "cities",
+      "tags": [
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "lively",
+      "type": "adjective",
+      "meaning": "full of energy, people and things to do",
+      "spellings": [
+        "lively"
+      ],
+      "synonyms": [
+        {
+          "text": "full of life"
+        },
+        {
+          "text": "energetic"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-changing-cities-042",
+        "s:b1-changing-cities-043"
+      ]
+    },
+    {
+      "id": "w:area:noun",
+      "level": "B1",
+      "topic": "cities",
+      "tags": [
+        "task1",
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "area",
+      "type": "noun",
+      "meaning": "a part of a town, country or the world",
+      "spellings": [
+        "area"
+      ],
+      "synonyms": [
+        {
+          "text": "region"
+        },
+        {
+          "text": "district"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-changing-cities-044",
+        "s:b1-changing-cities-045"
+      ]
+    },
+    {
+      "id": "w:resident:noun",
+      "level": "B1",
+      "topic": "cities",
+      "tags": [
+        "task2"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "resident",
+      "type": "noun",
+      "meaning": "a person who lives in a place",
+      "spellings": [
+        "resident"
+      ],
+      "synonyms": [
+        {
+          "text": "inhabitant"
+        }
+      ],
+      "family": [
+        "reside",
+        "residential"
+      ],
+      "examples": [
+        "s:b1-changing-cities-046",
+        "s:b1-changing-cities-047"
+      ]
+    },
+    {
+      "id": "w:facility:noun",
+      "level": "B1",
+      "topic": "cities",
+      "tags": [
+        "task2"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "facility",
+      "type": "noun",
+      "meaning": "a building or service that people can use for something",
+      "spellings": [
+        "facility"
+      ],
+      "synonyms": [
+        {
+          "text": "amenity"
+        }
+      ],
+      "family": [
+        "facilitate"
+      ],
+      "examples": [
+        "s:b1-changing-cities-048",
+        "s:b1-changing-cities-049"
+      ]
+    },
+    {
+      "id": "w:convenient:adjective",
+      "level": "B1",
+      "topic": "cities",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "convenient",
+      "type": "adjective",
+      "meaning": "easy to use or get to",
+      "spellings": [
+        "convenient"
+      ],
+      "synonyms": [
+        {
+          "text": "handy",
+          "note": "less formal"
+        }
+      ],
+      "family": [
+        "convenience",
+        "inconvenient",
+        "conveniently"
+      ],
+      "examples": [
+        "s:b1-changing-cities-050",
+        "s:b1-changing-cities-051"
+      ]
+    },
+    {
+      "id": "w:village:noun",
+      "level": "B1",
+      "topic": "cities",
+      "tags": [
+        "task1",
+        "speaking"
+      ],
+      "source": "Academic collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "village",
+      "type": "noun",
+      "meaning": "a place with houses that is smaller than a town",
+      "spellings": [
+        "village"
+      ],
+      "synonyms": [
+        {
+          "text": "small town",
+          "note": "larger than a village"
+        }
+      ],
+      "family": [
+        "villager"
+      ],
+      "examples": [
+        "s:b1-changing-cities-056",
+        "s:b1-changing-cities-057"
+      ]
+    },
+    {
+      "id": "w:rural:adjective",
+      "level": "B1",
+      "topic": "cities",
+      "tags": [
+        "task1",
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "rural",
+      "type": "adjective",
+      "meaning": "in or about the countryside",
+      "spellings": [
+        "rural"
+      ],
+      "synonyms": [
+        {
+          "text": "country"
+        }
+      ],
+      "family": [
+        "rurally"
+      ],
+      "examples": [
+        "s:b1-changing-cities-058",
+        "s:b1-changing-cities-059"
+      ]
+    },
+    {
+      "id": "w:urban:adjective",
+      "level": "B1",
+      "topic": "cities",
+      "tags": [
+        "task1",
+        "task2"
+      ],
+      "source": "Academic collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "urban",
+      "type": "adjective",
+      "meaning": "in or about towns and cities",
+      "spellings": [
+        "urban"
+      ],
+      "synonyms": [
+        {
+          "text": "city"
+        }
+      ],
+      "family": [
+        "urbanisation"
+      ],
+      "examples": [
+        "s:b1-changing-cities-060",
+        "s:b1-changing-cities-061"
+      ]
+    },
+    {
+      "id": "w:historic:adjective",
+      "level": "B1",
+      "topic": "cities",
+      "tags": [
+        "speaking"
+      ],
+      "source": "Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "historic",
+      "type": "adjective",
+      "meaning": "old and important in history",
+      "spellings": [
+        "historic"
+      ],
+      "synonyms": [
+        {
+          "text": "old",
+          "note": "not always important"
+        }
+      ],
+      "family": [
+        "history",
+        "historical"
+      ],
+      "examples": [
+        "s:b1-changing-cities-062",
+        "s:b1-changing-cities-063"
+      ]
+    },
+    {
+      "id": "w:off-the-beaten-track:phrase",
+      "level": "B1",
+      "topic": "cities",
+      "tags": [
+        "speaking",
+        "idiom"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "word",
+      "headword": "off the beaten track",
+      "type": "phrase",
+      "meaning": "far from the places where most people go",
+      "spellings": [
+        "off the beaten track"
+      ],
+      "synonyms": [
+        {
+          "text": "remote"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b1-changing-cities-064",
+        "s:b1-changing-cities-065"
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "id": "c:heavy-traffic",
+      "level": "B1",
+      "topic": "cities",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "heavy traffic",
+      "meaning": "a lot of cars on the road",
+      "gap": "heavy",
+      "accepted": [],
+      "wrongPartners": [
+        "big",
+        "strong",
+        "large"
+      ],
+      "pattern": "adj+noun",
+      "examples": [
+        "s:b1-changing-cities-024",
+        "s:b1-changing-cities-025"
+      ]
+    },
+    {
+      "id": "c:get-around",
+      "level": "B1",
+      "topic": "cities",
+      "tags": [
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "get around",
+      "meaning": "to travel from place to place",
+      "gap": "around",
+      "accepted": [
+        "about"
+      ],
+      "wrongPartners": [
+        "over",
+        "across",
+        "along"
+      ],
+      "pattern": "verb+prep",
+      "examples": [
+        "s:b1-changing-cities-026",
+        "s:b1-changing-cities-027"
+      ]
+    },
+    {
+      "id": "c:rush-hour",
+      "level": "B1",
+      "topic": "cities",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "rush hour",
+      "meaning": "the time when roads and trains are full",
+      "gap": "rush",
+      "accepted": [],
+      "wrongPartners": [
+        "quick",
+        "run",
+        "fast"
+      ],
+      "pattern": "adj+noun",
+      "examples": [
+        "s:b1-changing-cities-038",
+        "s:b1-changing-cities-039"
+      ]
+    },
+    {
+      "id": "c:extremely-crowded",
+      "level": "B1",
+      "topic": "cities",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "extremely crowded",
+      "meaning": "very full of people",
+      "gap": "extremely",
+      "accepted": [
+        "very",
+        "really",
+        "incredibly"
+      ],
+      "wrongPartners": [
+        "strongly",
+        "widely",
+        "completely"
+      ],
+      "pattern": "adv+adj",
+      "examples": [
+        "s:b1-changing-cities-040",
+        "s:b1-changing-cities-041"
+      ]
+    },
+    {
+      "id": "c:attract-visitors",
+      "level": "B1",
+      "topic": "cities",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "attract visitors",
+      "meaning": "to make people want to come to a place",
+      "gap": "attract",
+      "accepted": [
+        "bring in",
+        "draw"
+      ],
+      "wrongPartners": [
+        "ask",
+        "take",
+        "call"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b1-changing-cities-052",
+        "s:b1-changing-cities-053"
+      ]
+    },
+    {
+      "id": "c:change-dramatically",
+      "level": "B1",
+      "topic": "cities",
+      "tags": [
+        "task1",
+        "task2"
+      ],
+      "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "change dramatically",
+      "meaning": "to become very different",
+      "gap": "dramatically",
+      "accepted": [
+        "greatly",
+        "completely",
+        "significantly",
+        "a lot"
+      ],
+      "wrongPartners": [
+        "strongly",
+        "hardly",
+        "highly"
+      ],
+      "pattern": "verb+adv",
+      "examples": [
+        "s:b1-changing-cities-054",
+        "s:b1-changing-cities-055"
+      ]
+    },
+    {
+      "id": "c:access-to",
+      "level": "B1",
+      "topic": "cities",
+      "tags": [
+        "task2"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": true,
+      "kind": "collocation",
+      "phrase": "access to",
+      "meaning": "the chance or right to use or reach something",
+      "gap": "to",
+      "accepted": [],
+      "wrongPartners": [
+        "for",
+        "at",
+        "of"
+      ],
+      "pattern": "noun+prep",
+      "examples": [
+        "s:b1-changing-cities-066",
+        "s:b1-changing-cities-067"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s:b1-changing-cities-001",
+      "text": "I used to live by the sea.",
+      "grammar": "g:used-to",
+      "uses": [
+        "g:used-to"
+      ],
+      "blanks": [
+        {
+          "item": "g:used-to",
+          "answer": "used to live",
+          "accepted": [],
+          "cue": "(used to / live)",
+          "wrong": [
+            "use to live",
+            "used to living",
+            "was used to live"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-002",
+      "text": "We used to walk to school every day.",
+      "grammar": "g:used-to",
+      "uses": [
+        "g:used-to"
+      ],
+      "blanks": [
+        {
+          "item": "g:used-to",
+          "answer": "used to walk",
+          "accepted": [],
+          "cue": "(used to / walk)",
+          "wrong": [
+            "use to walk",
+            "used to walking",
+            "was used to walk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-003",
+      "text": "She did not use to like coffee.",
+      "grammar": "g:used-to",
+      "uses": [
+        "g:used-to"
+      ],
+      "blanks": [
+        {
+          "item": "g:used-to",
+          "answer": "did not use to like",
+          "accepted": [],
+          "cue": "(did not / use to / like)",
+          "wrong": [
+            "did not used to liking",
+            "did not use to liking",
+            "does not used to like"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-004",
+      "text": "He used to have long hair.",
+      "grammar": "g:used-to",
+      "uses": [
+        "g:used-to"
+      ],
+      "blanks": [
+        {
+          "item": "g:used-to",
+          "answer": "used to have",
+          "accepted": [],
+          "cue": "(used to / have)",
+          "wrong": [
+            "use to have",
+            "used to having",
+            "was used to have"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-005",
+      "text": "They used to work in a shop.",
+      "grammar": "g:used-to",
+      "uses": [
+        "g:used-to"
+      ],
+      "blanks": [
+        {
+          "item": "g:used-to",
+          "answer": "used to work",
+          "accepted": [],
+          "cue": "(used to / work)",
+          "wrong": [
+            "use to work",
+            "used to working",
+            "was used to work"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-006",
+      "text": "My father used to smoke.",
+      "grammar": "g:used-to",
+      "uses": [
+        "g:used-to"
+      ],
+      "blanks": [
+        {
+          "item": "g:used-to",
+          "answer": "used to smoke",
+          "accepted": [],
+          "cue": "(used to / smoke)",
+          "wrong": [
+            "use to smoke",
+            "used to smoking",
+            "was used to smoke"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-007",
+      "text": "There used to be a cinema here.",
+      "grammar": "g:used-to",
+      "uses": [
+        "g:used-to"
+      ],
+      "blanks": [
+        {
+          "item": "g:used-to",
+          "answer": "used to be",
+          "accepted": [],
+          "cue": "(used to / be)",
+          "wrong": [
+            "use to be",
+            "used to being",
+            "was used to be"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-008",
+      "text": "I used to play the piano.",
+      "grammar": "g:used-to",
+      "uses": [
+        "g:used-to"
+      ],
+      "blanks": [
+        {
+          "item": "g:used-to",
+          "answer": "used to play",
+          "accepted": [],
+          "cue": "(used to / play)",
+          "wrong": [
+            "use to play",
+            "used to playing",
+            "was used to play"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-009",
+      "text": "We used to visit them every summer.",
+      "grammar": "g:used-to",
+      "uses": [
+        "g:used-to"
+      ],
+      "blanks": [
+        {
+          "item": "g:used-to",
+          "answer": "used to visit",
+          "accepted": [],
+          "cue": "(used to / visit)",
+          "wrong": [
+            "use to visit",
+            "used to visiting",
+            "was used to visit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-010",
+      "text": "She used to be very shy.",
+      "grammar": "g:used-to",
+      "uses": [
+        "g:used-to"
+      ],
+      "blanks": [
+        {
+          "item": "g:used-to",
+          "answer": "used to be",
+          "accepted": [],
+          "cue": "(used to / be)",
+          "wrong": [
+            "use to be",
+            "used to being",
+            "was used to be"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-011",
+      "text": "He did not use to eat fish.",
+      "grammar": "g:used-to",
+      "uses": [
+        "g:used-to"
+      ],
+      "blanks": [
+        {
+          "item": "g:used-to",
+          "answer": "did not use to eat",
+          "accepted": [],
+          "cue": "(did not / use to / eat)",
+          "wrong": [
+            "did not used to eating",
+            "did not use to eating",
+            "does not used to eat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-012",
+      "text": "You used to drink a lot of milk.",
+      "grammar": "g:used-to",
+      "uses": [
+        "g:used-to"
+      ],
+      "blanks": [
+        {
+          "item": "g:used-to",
+          "answer": "used to drink",
+          "accepted": [],
+          "cue": "(used to / drink)",
+          "wrong": [
+            "use to drink",
+            "used to drinking",
+            "was used to drink"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-013",
+      "text": "The shop used to open at ten.",
+      "grammar": "g:used-to",
+      "uses": [
+        "g:used-to"
+      ],
+      "blanks": [
+        {
+          "item": "g:used-to",
+          "answer": "used to open",
+          "accepted": [],
+          "cue": "(used to / open)",
+          "wrong": [
+            "use to open",
+            "used to opening",
+            "was used to open"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-014",
+      "text": "The population of this town used to be small.",
+      "grammar": "g:used-to",
+      "uses": [
+        "g:used-to",
+        "w:population:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:population:noun",
+          "answer": "population",
+          "accepted": [],
+          "cue": "(the number of people in a place)",
+          "wrong": [
+            "weather",
+            "address",
+            "language"
+          ]
+        },
+        {
+          "item": "g:used-to",
+          "answer": "used to be",
+          "accepted": [],
+          "cue": "(used to / be)",
+          "wrong": [
+            "use to be",
+            "used to being",
+            "was used to be"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-015",
+      "text": "The population of the city is two million.",
+      "uses": [
+        "w:population:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:population:noun",
+          "answer": "population",
+          "accepted": [],
+          "cue": "(the number of people in a place)",
+          "wrong": [
+            "weather",
+            "address",
+            "language"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-016",
+      "text": "This beach did not use to be so crowded.",
+      "grammar": "g:used-to",
+      "uses": [
+        "g:used-to",
+        "w:crowded:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:crowded:adjective",
+          "answer": "crowded",
+          "accepted": [],
+          "cue": "(full of people)",
+          "wrong": [
+            "quiet",
+            "empty",
+            "modern"
+          ]
+        },
+        {
+          "item": "g:used-to",
+          "answer": "did not use to be",
+          "accepted": [],
+          "cue": "(did not / use to / be)",
+          "wrong": [
+            "did not used to being",
+            "did not use to being",
+            "does not used to be"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-017",
+      "text": "The trains are crowded in the morning.",
+      "uses": [
+        "w:crowded:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:crowded:adjective",
+          "answer": "crowded",
+          "accepted": [],
+          "cue": "(full of people)",
+          "wrong": [
+            "quiet",
+            "empty",
+            "modern"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-018",
+      "text": "There used to be less traffic on this road.",
+      "grammar": "g:used-to",
+      "uses": [
+        "g:used-to",
+        "w:traffic:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:traffic:noun",
+          "answer": "traffic",
+          "accepted": [],
+          "cue": "(cars and buses on the road)",
+          "wrong": [
+            "noise",
+            "weather",
+            "luggage"
+          ]
+        },
+        {
+          "item": "g:used-to",
+          "answer": "used to be",
+          "accepted": [],
+          "cue": "(used to / be)",
+          "wrong": [
+            "use to be",
+            "used to being",
+            "was used to be"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-019",
+      "text": "We were late because of the traffic.",
+      "uses": [
+        "w:traffic:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:traffic:noun",
+          "answer": "traffic",
+          "accepted": [],
+          "cue": "(cars and buses on the road)",
+          "wrong": [
+            "noise",
+            "weather",
+            "luggage"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-020",
+      "text": "Air pollution used to be worse in London.",
+      "grammar": "g:used-to",
+      "uses": [
+        "g:used-to",
+        "w:pollution:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:pollution:noun",
+          "answer": "pollution",
+          "accepted": [],
+          "cue": "(dirty air or water)",
+          "wrong": [
+            "sunshine",
+            "tourism",
+            "music"
+          ]
+        },
+        {
+          "item": "g:used-to",
+          "answer": "used to be",
+          "accepted": [],
+          "cue": "(used to / be)",
+          "wrong": [
+            "use to be",
+            "used to being",
+            "was used to be"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-021",
+      "text": "Pollution from cars is bad for children.",
+      "uses": [
+        "w:pollution:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:pollution:noun",
+          "answer": "Pollution",
+          "accepted": [],
+          "cue": "(dirty air or water)",
+          "wrong": [
+            "Sunshine",
+            "Tourism",
+            "Music"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-022",
+      "text": "We used to live in a quiet suburb.",
+      "grammar": "g:used-to",
+      "uses": [
+        "g:used-to",
+        "w:suburb:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:suburb:noun",
+          "answer": "suburb",
+          "accepted": [],
+          "cue": "(area outside the city centre)",
+          "wrong": [
+            "island",
+            "mountain",
+            "office"
+          ]
+        },
+        {
+          "item": "g:used-to",
+          "answer": "used to live",
+          "accepted": [],
+          "cue": "(used to / live)",
+          "wrong": [
+            "use to live",
+            "used to living",
+            "was used to live"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-023",
+      "text": "Many families move to the suburbs.",
+      "uses": [
+        "w:suburb:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:suburb:noun",
+          "answer": "suburbs",
+          "accepted": [],
+          "cue": "(area outside the city centre)",
+          "wrong": [
+            "islands",
+            "mountains",
+            "offices"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-024",
+      "text": "There used to be heavy traffic outside the school.",
+      "grammar": "g:used-to",
+      "uses": [
+        "g:used-to",
+        "w:traffic:noun",
+        "c:heavy-traffic"
+      ],
+      "blanks": [
+        {
+          "item": "c:heavy-traffic",
+          "answer": "heavy",
+          "accepted": [],
+          "cue": "(a lot of)",
+          "wrong": [
+            "big",
+            "strong",
+            "large"
+          ]
+        },
+        {
+          "item": "g:used-to",
+          "answer": "used to be",
+          "accepted": [],
+          "cue": "(used to / be)",
+          "wrong": [
+            "use to be",
+            "used to being",
+            "was used to be"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-025",
+      "text": "We sat in heavy traffic for an hour.",
+      "uses": [
+        "w:traffic:noun",
+        "c:heavy-traffic"
+      ],
+      "blanks": [
+        {
+          "item": "c:heavy-traffic",
+          "answer": "heavy",
+          "accepted": [],
+          "cue": "(a lot of)",
+          "wrong": [
+            "big",
+            "strong",
+            "large"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-026",
+      "text": "It is easy to get around by bus.",
+      "uses": [
+        "c:get-around"
+      ],
+      "blanks": [
+        {
+          "item": "c:get-around",
+          "answer": "around",
+          "accepted": [
+            "about"
+          ],
+          "cue": "(from place to place)",
+          "wrong": [
+            "over",
+            "across",
+            "along"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-027",
+      "text": "People used to get around by horse.",
+      "grammar": "g:used-to",
+      "uses": [
+        "g:used-to",
+        "c:get-around"
+      ],
+      "blanks": [
+        {
+          "item": "c:get-around",
+          "answer": "around",
+          "accepted": [
+            "about"
+          ],
+          "cue": "(from place to place)",
+          "wrong": [
+            "over",
+            "across",
+            "along"
+          ]
+        },
+        {
+          "item": "g:used-to",
+          "answer": "used to get",
+          "accepted": [],
+          "cue": "(used to / get)",
+          "wrong": [
+            "use to get",
+            "used to getting",
+            "was used to get"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-028",
+      "text": "We did not use to have any public transport here.",
+      "grammar": "g:used-to",
+      "uses": [
+        "g:used-to",
+        "w:public-transport:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:public-transport:noun",
+          "answer": "public transport",
+          "accepted": [],
+          "cue": "(buses and trains for everyone)",
+          "wrong": [
+            "traffic",
+            "pollution",
+            "parking"
+          ]
+        },
+        {
+          "item": "g:used-to",
+          "answer": "did not use to have",
+          "accepted": [],
+          "cue": "(did not / use to / have)",
+          "wrong": [
+            "did not used to having",
+            "did not use to having",
+            "does not used to have"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-029",
+      "text": "Public transport is cheaper than driving.",
+      "uses": [
+        "w:public-transport:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:public-transport:noun",
+          "answer": "Public transport",
+          "accepted": [],
+          "cue": "(buses and trains for everyone)",
+          "wrong": [
+            "Traffic",
+            "Pollution",
+            "Parking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-030",
+      "text": "This street used to be dangerous for pedestrians.",
+      "grammar": "g:used-to",
+      "uses": [
+        "g:used-to",
+        "w:pedestrian:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:pedestrian:noun",
+          "answer": "pedestrians",
+          "accepted": [],
+          "cue": "(a person walking)",
+          "wrong": [
+            "drivers",
+            "tourists",
+            "farmers"
+          ]
+        },
+        {
+          "item": "g:used-to",
+          "answer": "used to be",
+          "accepted": [],
+          "cue": "(used to / be)",
+          "wrong": [
+            "use to be",
+            "used to being",
+            "was used to be"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-031",
+      "text": "A pedestrian was crossing the road.",
+      "uses": [
+        "w:pedestrian:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:pedestrian:noun",
+          "answer": "pedestrian",
+          "accepted": [],
+          "cue": "(a person walking)",
+          "wrong": [
+            "driver",
+            "tourist",
+            "farmer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-032",
+      "text": "The old tower used to be the only landmark here.",
+      "grammar": "g:used-to",
+      "uses": [
+        "g:used-to",
+        "w:landmark:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:landmark:noun",
+          "answer": "landmark",
+          "accepted": [],
+          "cue": "(a famous building or place)",
+          "wrong": [
+            "shop",
+            "garden",
+            "village"
+          ]
+        },
+        {
+          "item": "g:used-to",
+          "answer": "used to be",
+          "accepted": [],
+          "cue": "(used to / be)",
+          "wrong": [
+            "use to be",
+            "used to being",
+            "was used to be"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-033",
+      "text": "The bridge is a famous landmark.",
+      "uses": [
+        "w:landmark:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:landmark:noun",
+          "answer": "landmark",
+          "accepted": [],
+          "cue": "(a famous building or place)",
+          "wrong": [
+            "shop",
+            "garden",
+            "village"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-034",
+      "text": "Our neighbourhood used to feel very safe.",
+      "grammar": "g:used-to",
+      "uses": [
+        "g:used-to",
+        "w:neighbourhood:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:neighbourhood:noun",
+          "answer": "neighbourhood",
+          "accepted": [],
+          "cue": "(the area around your home)",
+          "wrong": [
+            "kitchen",
+            "office",
+            "country"
+          ]
+        },
+        {
+          "item": "g:used-to",
+          "answer": "used to feel",
+          "accepted": [],
+          "cue": "(used to / feel)",
+          "wrong": [
+            "use to feel",
+            "used to feeling",
+            "was used to feel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-035",
+      "text": "There is a nice park in my neighbourhood.",
+      "uses": [
+        "w:neighbourhood:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:neighbourhood:noun",
+          "answer": "neighbourhood",
+          "accepted": [],
+          "cue": "(the area around your home)",
+          "wrong": [
+            "kitchen",
+            "office",
+            "country"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-036",
+      "text": "The old market used to be the main attraction.",
+      "grammar": "g:used-to",
+      "uses": [
+        "g:used-to",
+        "w:attraction:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:attraction:noun",
+          "answer": "attraction",
+          "accepted": [],
+          "cue": "(a place people like to visit)",
+          "wrong": [
+            "mistake",
+            "hospital",
+            "office"
+          ]
+        },
+        {
+          "item": "g:used-to",
+          "answer": "used to be",
+          "accepted": [],
+          "cue": "(used to / be)",
+          "wrong": [
+            "use to be",
+            "used to being",
+            "was used to be"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-037",
+      "text": "The museum is a good attraction.",
+      "uses": [
+        "w:attraction:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:attraction:noun",
+          "answer": "attraction",
+          "accepted": [],
+          "cue": "(a place people like to visit)",
+          "wrong": [
+            "mistake",
+            "hospital",
+            "office"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-038",
+      "text": "The road is full of cars at rush hour.",
+      "uses": [
+        "c:rush-hour"
+      ],
+      "blanks": [
+        {
+          "item": "c:rush-hour",
+          "answer": "rush",
+          "accepted": [],
+          "cue": "(the busy time)",
+          "wrong": [
+            "quick",
+            "run",
+            "fast"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-039",
+      "text": "I used to travel home at rush hour.",
+      "grammar": "g:used-to",
+      "uses": [
+        "g:used-to",
+        "c:rush-hour"
+      ],
+      "blanks": [
+        {
+          "item": "c:rush-hour",
+          "answer": "rush",
+          "accepted": [],
+          "cue": "(the busy time)",
+          "wrong": [
+            "quick",
+            "run",
+            "fast"
+          ]
+        },
+        {
+          "item": "g:used-to",
+          "answer": "used to travel",
+          "accepted": [],
+          "cue": "(used to / travel)",
+          "wrong": [
+            "use to travel",
+            "used to travelling",
+            "was used to travel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-040",
+      "text": "The bus is extremely crowded on Mondays.",
+      "uses": [
+        "w:crowded:adjective",
+        "c:extremely-crowded"
+      ],
+      "blanks": [
+        {
+          "item": "c:extremely-crowded",
+          "answer": "extremely",
+          "accepted": [
+            "very",
+            "really",
+            "incredibly"
+          ],
+          "cue": "(to the highest degree)",
+          "wrong": [
+            "strongly",
+            "widely",
+            "completely"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-041",
+      "text": "The market used to be extremely crowded.",
+      "grammar": "g:used-to",
+      "uses": [
+        "g:used-to",
+        "w:crowded:adjective",
+        "c:extremely-crowded"
+      ],
+      "blanks": [
+        {
+          "item": "c:extremely-crowded",
+          "answer": "extremely",
+          "accepted": [
+            "very",
+            "really",
+            "incredibly"
+          ],
+          "cue": "(to the highest degree)",
+          "wrong": [
+            "strongly",
+            "widely",
+            "completely"
+          ]
+        },
+        {
+          "item": "g:used-to",
+          "answer": "used to be",
+          "accepted": [],
+          "cue": "(used to / be)",
+          "wrong": [
+            "use to be",
+            "used to being",
+            "was used to be"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-042",
+      "text": "This street used to be really lively.",
+      "grammar": "g:used-to",
+      "uses": [
+        "g:used-to",
+        "w:lively:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:lively:adjective",
+          "answer": "lively",
+          "accepted": [],
+          "cue": "(full of life)",
+          "wrong": [
+            "empty",
+            "boring",
+            "sad"
+          ]
+        },
+        {
+          "item": "g:used-to",
+          "answer": "used to be",
+          "accepted": [],
+          "cue": "(used to / be)",
+          "wrong": [
+            "use to be",
+            "used to being",
+            "was used to be"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-043",
+      "text": "It is a lively city with a lot of music.",
+      "uses": [
+        "w:lively:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:lively:adjective",
+          "answer": "lively",
+          "accepted": [],
+          "cue": "(full of life)",
+          "wrong": [
+            "empty",
+            "boring",
+            "sad"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-044",
+      "text": "This area used to be a forest.",
+      "grammar": "g:used-to",
+      "uses": [
+        "g:used-to",
+        "w:area:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:area:noun",
+          "answer": "area",
+          "accepted": [],
+          "cue": "(part of a place)",
+          "wrong": [
+            "corner",
+            "wall",
+            "window"
+          ]
+        },
+        {
+          "item": "g:used-to",
+          "answer": "used to be",
+          "accepted": [],
+          "cue": "(used to / be)",
+          "wrong": [
+            "use to be",
+            "used to being",
+            "was used to be"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-045",
+      "text": "It is the most expensive area of the city.",
+      "uses": [
+        "w:area:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:area:noun",
+          "answer": "area",
+          "accepted": [],
+          "cue": "(part of a place)",
+          "wrong": [
+            "corner",
+            "wall",
+            "window"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-046",
+      "text": "Residents used to know each other well.",
+      "grammar": "g:used-to",
+      "uses": [
+        "g:used-to",
+        "w:resident:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:resident:noun",
+          "answer": "Residents",
+          "accepted": [],
+          "cue": "(a person who lives there)",
+          "wrong": [
+            "Visitors",
+            "Drivers",
+            "Guests"
+          ]
+        },
+        {
+          "item": "g:used-to",
+          "answer": "used to know",
+          "accepted": [],
+          "cue": "(used to / know)",
+          "wrong": [
+            "use to know",
+            "used to knowing",
+            "was used to know"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-047",
+      "text": "Many residents want a new park.",
+      "uses": [
+        "w:resident:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:resident:noun",
+          "answer": "residents",
+          "accepted": [],
+          "cue": "(a person who lives there)",
+          "wrong": [
+            "visitors",
+            "drivers",
+            "guests"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-048",
+      "text": "The town did not use to have good sports facilities.",
+      "grammar": "g:used-to",
+      "uses": [
+        "g:used-to",
+        "w:facility:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:facility:noun",
+          "answer": "facilities",
+          "accepted": [],
+          "cue": "(a building or service to use)",
+          "wrong": [
+            "problems",
+            "accidents",
+            "festivals"
+          ]
+        },
+        {
+          "item": "g:used-to",
+          "answer": "did not use to have",
+          "accepted": [],
+          "cue": "(did not / use to / have)",
+          "wrong": [
+            "did not used to having",
+            "did not use to having",
+            "does not used to have"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-049",
+      "text": "The school has a new swimming facility.",
+      "uses": [
+        "w:facility:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:facility:noun",
+          "answer": "facility",
+          "accepted": [],
+          "cue": "(a building or service to use)",
+          "wrong": [
+            "problem",
+            "accident",
+            "festival"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-050",
+      "text": "The old station used to be more convenient.",
+      "grammar": "g:used-to",
+      "uses": [
+        "g:used-to",
+        "w:convenient:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:convenient:adjective",
+          "answer": "convenient",
+          "accepted": [],
+          "cue": "(easy to use or get to)",
+          "wrong": [
+            "dangerous",
+            "dirty",
+            "crowded"
+          ]
+        },
+        {
+          "item": "g:used-to",
+          "answer": "used to be",
+          "accepted": [],
+          "cue": "(used to / be)",
+          "wrong": [
+            "use to be",
+            "used to being",
+            "was used to be"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-051",
+      "text": "Living near work is very convenient.",
+      "uses": [
+        "w:convenient:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:convenient:adjective",
+          "answer": "convenient",
+          "accepted": [],
+          "cue": "(easy to use or get to)",
+          "wrong": [
+            "dangerous",
+            "dirty",
+            "crowded"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-052",
+      "text": "The castle attracts visitors from all over the world.",
+      "uses": [
+        "c:attract-visitors"
+      ],
+      "blanks": [
+        {
+          "item": "c:attract-visitors",
+          "answer": "attracts",
+          "accepted": [
+            "brings in",
+            "draws"
+          ],
+          "cue": "(make them come)",
+          "wrong": [
+            "asks",
+            "takes",
+            "calls"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-053",
+      "text": "The lake used to attract more visitors.",
+      "grammar": "g:used-to",
+      "uses": [
+        "g:used-to",
+        "c:attract-visitors"
+      ],
+      "blanks": [
+        {
+          "item": "c:attract-visitors",
+          "answer": "attract",
+          "accepted": [
+            "bring in",
+            "draw"
+          ],
+          "cue": "(make them come)",
+          "wrong": [
+            "ask",
+            "take",
+            "call"
+          ]
+        },
+        {
+          "item": "g:used-to",
+          "answer": "used to attract",
+          "accepted": [],
+          "cue": "(used to / attract)",
+          "wrong": [
+            "use to attract",
+            "used to attracting",
+            "was used to attract"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-054",
+      "text": "The town changed dramatically after the war.",
+      "uses": [
+        "c:change-dramatically"
+      ],
+      "blanks": [
+        {
+          "item": "c:change-dramatically",
+          "answer": "dramatically",
+          "accepted": [
+            "greatly",
+            "completely",
+            "significantly",
+            "a lot"
+          ],
+          "cue": "(in a very big way)",
+          "wrong": [
+            "strongly",
+            "hardly",
+            "highly"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-055",
+      "text": "The weather here did not use to change so dramatically.",
+      "grammar": "g:used-to",
+      "uses": [
+        "g:used-to",
+        "c:change-dramatically"
+      ],
+      "blanks": [
+        {
+          "item": "c:change-dramatically",
+          "answer": "dramatically",
+          "accepted": [
+            "greatly",
+            "completely",
+            "significantly",
+            "a lot"
+          ],
+          "cue": "(in a very big way)",
+          "wrong": [
+            "strongly",
+            "hardly",
+            "highly"
+          ]
+        },
+        {
+          "item": "g:used-to",
+          "answer": "did not use to change",
+          "accepted": [],
+          "cue": "(did not / use to / change)",
+          "wrong": [
+            "did not used to changing",
+            "did not use to changing",
+            "does not used to change"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-056",
+      "text": "My village used to have two schools.",
+      "grammar": "g:used-to",
+      "uses": [
+        "g:used-to",
+        "w:village:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:village:noun",
+          "answer": "village",
+          "accepted": [],
+          "cue": "(smaller than a town)",
+          "wrong": [
+            "suburb",
+            "capital",
+            "station"
+          ]
+        },
+        {
+          "item": "g:used-to",
+          "answer": "used to have",
+          "accepted": [],
+          "cue": "(used to / have)",
+          "wrong": [
+            "use to have",
+            "used to having",
+            "was used to have"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-057",
+      "text": "She grew up in a mountain village.",
+      "uses": [
+        "w:village:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:village:noun",
+          "answer": "village",
+          "accepted": [],
+          "cue": "(smaller than a town)",
+          "wrong": [
+            "suburb",
+            "capital",
+            "station"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-058",
+      "text": "More people used to live in rural areas.",
+      "grammar": "g:used-to",
+      "uses": [
+        "g:used-to",
+        "w:area:noun",
+        "w:rural:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:rural:adjective",
+          "answer": "rural",
+          "accepted": [],
+          "cue": "(in the countryside)",
+          "wrong": [
+            "modern",
+            "crowded",
+            "foreign"
+          ]
+        },
+        {
+          "item": "g:used-to",
+          "answer": "used to live",
+          "accepted": [],
+          "cue": "(used to / live)",
+          "wrong": [
+            "use to live",
+            "used to living",
+            "was used to live"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-059",
+      "text": "Life is quiet in rural areas.",
+      "uses": [
+        "w:area:noun",
+        "w:rural:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:rural:adjective",
+          "answer": "rural",
+          "accepted": [],
+          "cue": "(in the countryside)",
+          "wrong": [
+            "modern",
+            "crowded",
+            "foreign"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-060",
+      "text": "There used to be fewer trees in urban areas.",
+      "grammar": "g:used-to",
+      "uses": [
+        "g:used-to",
+        "w:area:noun",
+        "w:urban:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:urban:adjective",
+          "answer": "urban",
+          "accepted": [],
+          "cue": "(in towns and cities)",
+          "wrong": [
+            "rural",
+            "natural",
+            "wild"
+          ]
+        },
+        {
+          "item": "g:used-to",
+          "answer": "used to be",
+          "accepted": [],
+          "cue": "(used to / be)",
+          "wrong": [
+            "use to be",
+            "used to being",
+            "was used to be"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-061",
+      "text": "Urban life can be stressful.",
+      "uses": [
+        "w:urban:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:urban:adjective",
+          "answer": "Urban",
+          "accepted": [],
+          "cue": "(in towns and cities)",
+          "wrong": [
+            "Rural",
+            "Natural",
+            "Wild"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-062",
+      "text": "This historic building used to be a school.",
+      "grammar": "g:used-to",
+      "uses": [
+        "g:used-to",
+        "w:historic:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:historic:adjective",
+          "answer": "historic",
+          "accepted": [],
+          "cue": "(old and important)",
+          "wrong": [
+            "modern",
+            "cheap",
+            "similar"
+          ]
+        },
+        {
+          "item": "g:used-to",
+          "answer": "used to be",
+          "accepted": [],
+          "cue": "(used to / be)",
+          "wrong": [
+            "use to be",
+            "used to being",
+            "was used to be"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-063",
+      "text": "We visited a historic town near the sea.",
+      "uses": [
+        "w:historic:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:historic:adjective",
+          "answer": "historic",
+          "accepted": [],
+          "cue": "(old and important)",
+          "wrong": [
+            "modern",
+            "cheap",
+            "similar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-064",
+      "text": "This beach used to be off the beaten track.",
+      "grammar": "g:used-to",
+      "uses": [
+        "g:used-to",
+        "w:off-the-beaten-track:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:off-the-beaten-track:phrase",
+          "answer": "off the beaten track",
+          "accepted": [],
+          "cue": "(far from where most people go)",
+          "wrong": [
+            "in the city centre",
+            "at rush hour",
+            "on the main road"
+          ]
+        },
+        {
+          "item": "g:used-to",
+          "answer": "used to be",
+          "accepted": [],
+          "cue": "(used to / be)",
+          "wrong": [
+            "use to be",
+            "used to being",
+            "was used to be"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-065",
+      "text": "We stayed in a village off the beaten track.",
+      "uses": [
+        "w:village:noun",
+        "w:off-the-beaten-track:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:off-the-beaten-track:phrase",
+          "answer": "off the beaten track",
+          "accepted": [],
+          "cue": "(far from where most people go)",
+          "wrong": [
+            "in the city centre",
+            "at rush hour",
+            "on the main road"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-066",
+      "text": "Many villages have no access to a doctor.",
+      "uses": [
+        "w:village:noun",
+        "c:access-to"
+      ],
+      "blanks": [
+        {
+          "item": "c:access-to",
+          "answer": "to",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "for",
+            "at",
+            "of"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b1-changing-cities-067",
+      "text": "Access to the roof used to be free.",
+      "grammar": "g:used-to",
+      "uses": [
+        "g:used-to",
+        "c:access-to"
+      ],
+      "blanks": [
+        {
+          "item": "c:access-to",
+          "answer": "to",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "for",
+            "at",
+            "of"
+          ]
+        },
+        {
+          "item": "g:used-to",
+          "answer": "used to be",
+          "accepted": [],
+          "cue": "(used to / be)",
+          "wrong": [
+            "use to be",
+            "used to being",
+            "was used to be"
+          ]
+        }
+      ]
+    }
+  ]
+}
