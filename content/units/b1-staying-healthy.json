@@ -168,7 +168,7 @@
         "speaking"
       ],
       "source": "Grammar list in the PRD; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "grammar",
       "title": "Zero and first conditional",
       "rule": "Use if + present for a real condition. Use the present for what is always true, and will for one possible future result.",
@@ -235,7 +235,7 @@
         "speaking"
       ],
       "source": "Academic collocation.pdf, Collocation.pdf, Linking words for IELTS.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "exercise",
       "type": "verb",
@@ -278,7 +278,7 @@
         "speaking"
       ],
       "source": "Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "diet",
       "type": "noun",
@@ -308,7 +308,7 @@
         "academic"
       ],
       "source": "Academic wordlist.pdf, Collocation.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "disease",
       "type": "noun",
@@ -339,7 +339,7 @@
         "academic"
       ],
       "source": "Academic wordlist.pdf, Linking words for IELTS.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "prevent",
       "type": "verb",
@@ -383,7 +383,7 @@
         "task2"
       ],
       "source": "Academic collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "symptom",
       "type": "noun",
@@ -411,7 +411,7 @@
         "academic"
       ],
       "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, Linking words for IELTS.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "treatment",
       "type": "noun",
@@ -444,7 +444,7 @@
         "academic"
       ],
       "source": "Academic wordlist.pdf, Writing Task 1 Advanced Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "recover",
       "type": "verb",
@@ -488,7 +488,7 @@
         "academic"
       ],
       "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "mental",
       "type": "adjective",
@@ -520,7 +520,7 @@
         "academic"
       ],
       "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, Linking words for IELTS.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "stress",
       "type": "noun",
@@ -554,7 +554,7 @@
         "speaking"
       ],
       "source": "VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "habit",
       "type": "noun",
@@ -585,7 +585,7 @@
         "speaking"
       ],
       "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "nutritious",
       "type": "adjective",
@@ -619,7 +619,7 @@
         "academic"
       ],
       "source": "Academic collocation.pdf, Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "portion",
       "type": "noun",
@@ -650,7 +650,7 @@
         "academic"
       ],
       "source": "Academic wordlist.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "avoid",
       "type": "verb",
@@ -694,7 +694,7 @@
         "task2"
       ],
       "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "weight",
       "type": "noun",
@@ -725,7 +725,7 @@
         "academic"
       ],
       "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "physical",
       "type": "adjective",
@@ -755,7 +755,7 @@
         "academic"
       ],
       "source": "Academic wordlist.pdf, Collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "harmful",
       "type": "adjective",
@@ -790,7 +790,7 @@
         "academic"
       ],
       "source": "Academic wordlist.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "injury",
       "type": "noun",
@@ -821,7 +821,7 @@
         "task2"
       ],
       "source": "Collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "vaccine",
       "type": "noun",
@@ -852,7 +852,7 @@
         "task2"
       ],
       "source": "Academic collocation.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "immediately",
       "type": "adverb",
@@ -885,7 +885,7 @@
         "idiom"
       ],
       "source": "IDIOMS FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "on the right track",
       "type": "phrase",
@@ -915,7 +915,7 @@
         "speaking"
       ],
       "source": "Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "balanced diet",
       "meaning": "a healthy mix of different foods",
@@ -943,7 +943,7 @@
         "task2"
       ],
       "source": "Collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "reduce the risk of",
       "meaning": "to make something bad less likely",
@@ -972,7 +972,7 @@
         "speaking"
       ],
       "source": "Academic collocation.pdf, Collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "mental health",
       "meaning": "how well your mind is",
@@ -997,7 +997,7 @@
         "task2"
       ],
       "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "suffer from",
       "meaning": "to have an illness or problem",
@@ -1022,7 +1022,7 @@
         "task2"
       ],
       "source": "Academic collocation.pdf, Collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "physical activity",
       "meaning": "moving your body, for example sport or walking",
@@ -1048,7 +1048,7 @@
         "speaking"
       ],
       "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "gain weight",
       "meaning": "to become heavier",
@@ -1075,7 +1075,7 @@
         "task2"
       ],
       "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "a cure for",
       "meaning": "something that makes an illness go away",

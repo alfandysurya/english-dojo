@@ -168,7 +168,7 @@
         "speaking"
       ],
       "source": "Grammar list in the PRD; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "grammar",
       "title": "Past continuous",
       "rule": "Use it for something that was in the middle of happening at a time in the past.",
@@ -234,7 +234,7 @@
         "speaking"
       ],
       "source": "Academic collocation.pdf, Linking words for IELTS.pdf, VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "memory",
       "type": "noun",
@@ -265,7 +265,7 @@
         "speaking"
       ],
       "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "remind",
       "type": "verb",
@@ -304,7 +304,7 @@
         "speaking"
       ],
       "source": "Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "imagine",
       "type": "verb",
@@ -344,7 +344,7 @@
         "speaking"
       ],
       "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "spoil",
       "type": "verb",
@@ -386,7 +386,7 @@
         "academic"
       ],
       "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "behaviour",
       "type": "noun",
@@ -418,7 +418,7 @@
         "speaking"
       ],
       "source": "VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "strict",
       "type": "adjective",
@@ -449,7 +449,7 @@
         "speaking"
       ],
       "source": "Academic collocation.pdf, Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "creative",
       "type": "adjective",
@@ -485,7 +485,7 @@
         "academic"
       ],
       "source": "Academic collocation.pdf, Academic wordlist.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "encourage",
       "type": "verb",
@@ -528,7 +528,7 @@
         "speaking"
       ],
       "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "patient",
       "type": "adjective",
@@ -561,7 +561,7 @@
         "academic"
       ],
       "source": "Academic wordlist.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "suddenly",
       "type": "adverb",
@@ -595,7 +595,7 @@
         "academic"
       ],
       "source": "Academic collocation.pdf, Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "attitude",
       "type": "noun",
@@ -625,7 +625,7 @@
         "speaking"
       ],
       "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "curious",
       "type": "adjective",
@@ -659,7 +659,7 @@
         "speaking"
       ],
       "source": "Academic collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "independent",
       "type": "adjective",
@@ -690,7 +690,7 @@
         "task2"
       ],
       "source": "Academic collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "discipline",
       "type": "noun",
@@ -720,7 +720,7 @@
         "speaking"
       ],
       "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "disappointed",
       "type": "adjective",
@@ -753,7 +753,7 @@
         "academic"
       ],
       "source": "Academic collocation.pdf, Academic wordlist.pdf, Linking words for IELTS.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "experience",
       "type": "noun",
@@ -785,7 +785,7 @@
         "academic"
       ],
       "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "realise",
       "type": "verb",
@@ -829,7 +829,7 @@
         "speaking"
       ],
       "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "grateful",
       "type": "adjective",
@@ -859,7 +859,7 @@
         "speaking"
       ],
       "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "upset",
       "type": "adjective",
@@ -890,7 +890,7 @@
         "idiom"
       ],
       "source": "IDIOMS FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "ring a bell",
       "type": "phrase",
@@ -919,7 +919,7 @@
         "task2"
       ],
       "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "early childhood",
       "meaning": "the first years of a child’s life",
@@ -946,7 +946,7 @@
         "speaking"
       ],
       "source": "VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "spend time",
       "meaning": "to use time doing something",
@@ -971,7 +971,7 @@
         "task2"
       ],
       "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "play a role",
       "meaning": "to be one of the things that matter or cause something",
@@ -998,7 +998,7 @@
         "speaking"
       ],
       "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "quality time",
       "meaning": "time when you give all your attention to someone",
@@ -1023,7 +1023,7 @@
         "speaking"
       ],
       "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "remember clearly",
       "meaning": "to have a very good picture of something in your mind",
@@ -1052,7 +1052,7 @@
         "task2"
       ],
       "source": "Academic collocation.pdf, Collocation.pdf, Linking words for IELTS.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "lead to",
       "meaning": "to cause something to happen later",
@@ -1077,7 +1077,7 @@
         "speaking"
       ],
       "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "far too young",
       "meaning": "not old enough for something at all",

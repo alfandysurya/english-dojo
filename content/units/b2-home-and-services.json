@@ -165,7 +165,7 @@
         "speaking"
       ],
       "source": "Grammar list in the PRD; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "grammar",
       "title": "Have something done",
       "rule": "Use it when another person does a job for you.",
@@ -231,7 +231,7 @@
         "speaking"
       ],
       "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "renovate",
       "type": "verb",
@@ -274,7 +274,7 @@
         "speaking"
       ],
       "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "landlord",
       "type": "noun",
@@ -304,7 +304,7 @@
         "speaking"
       ],
       "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "tenant",
       "type": "noun",
@@ -334,7 +334,7 @@
         "speaking"
       ],
       "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "leak",
       "type": "noun",
@@ -367,7 +367,7 @@
         "speaking"
       ],
       "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "plumber",
       "type": "noun",
@@ -397,7 +397,7 @@
         "speaking"
       ],
       "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "install",
       "type": "verb",
@@ -439,7 +439,7 @@
         "task2"
       ],
       "source": "VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "appliance",
       "type": "noun",
@@ -469,7 +469,7 @@
         "task2"
       ],
       "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "faulty",
       "type": "adjective",
@@ -501,7 +501,7 @@
         "speaking"
       ],
       "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "spacious",
       "type": "adjective",
@@ -533,7 +533,7 @@
         "speaking"
       ],
       "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "decorate",
       "type": "verb",
@@ -578,7 +578,7 @@
         "task2"
       ],
       "source": "Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "maintenance",
       "type": "noun",
@@ -611,7 +611,7 @@
         "academic"
       ],
       "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "property",
       "type": "noun",
@@ -641,7 +641,7 @@
         "speaking"
       ],
       "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "furnished",
       "type": "adjective",
@@ -672,7 +672,7 @@
         "task2"
       ],
       "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "insulate",
       "type": "verb",
@@ -711,7 +711,7 @@
         "speaking"
       ],
       "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "electrician",
       "type": "noun",
@@ -742,7 +742,7 @@
         "speaking"
       ],
       "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "cramped",
       "type": "adjective",
@@ -772,7 +772,7 @@
         "speaking"
       ],
       "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "deposit",
       "type": "noun",
@@ -802,7 +802,7 @@
         "task2"
       ],
       "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "neglect",
       "type": "verb",
@@ -845,7 +845,7 @@
         "task2"
       ],
       "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "utility",
       "type": "noun",
@@ -873,7 +873,7 @@
         "idiom"
       ],
       "source": "IDIOMS FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "lend a hand",
       "type": "phrase",
@@ -905,7 +905,7 @@
         "speaking"
       ],
       "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "pay the rent",
       "meaning": "to give money to live in a home",
@@ -930,7 +930,7 @@
         "speaking"
       ],
       "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "detached house",
       "meaning": "a house that is not joined to another house",
@@ -955,7 +955,7 @@
         "task2"
       ],
       "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "running water",
       "meaning": "water that comes through pipes into a building",
@@ -980,7 +980,7 @@
         "task2"
       ],
       "source": "VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "damage to",
       "meaning": "harm done to something",
@@ -1006,7 +1006,7 @@
         "speaking"
       ],
       "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "carry out repairs",
       "meaning": "to repair something",
@@ -1034,7 +1034,7 @@
         "speaking"
       ],
       "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "clean thoroughly",
       "meaning": "to clean every part very well",

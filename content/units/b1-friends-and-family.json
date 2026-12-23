@@ -168,7 +168,7 @@
         "speaking"
       ],
       "source": "Grammar list in the PRD; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "grammar",
       "title": "Present perfect",
       "rule": "Use it for something that started in the past and is still true, or for a past action with no exact time.",
@@ -234,7 +234,7 @@
         "speaking"
       ],
       "source": "Academic collocation.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "relative",
       "type": "noun",
@@ -266,7 +266,7 @@
         "academic"
       ],
       "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "relationship",
       "type": "noun",
@@ -297,7 +297,7 @@
         "academic"
       ],
       "source": "Academic collocation.pdf, Academic wordlist.pdf, VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "trust",
       "type": "verb",
@@ -342,7 +342,7 @@
         "academic"
       ],
       "source": "Academic collocation.pdf, Academic wordlist.pdf, Linking words for IELTS.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "support",
       "type": "verb",
@@ -387,7 +387,7 @@
         "speaking"
       ],
       "source": "Collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "recently",
       "type": "adverb",
@@ -419,7 +419,7 @@
         "speaking"
       ],
       "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "childhood",
       "type": "noun",
@@ -449,7 +449,7 @@
         "academic"
       ],
       "source": "Academic collocation.pdf, Academic wordlist.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "contact",
       "type": "verb",
@@ -490,7 +490,7 @@
         "academic"
       ],
       "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "share",
       "type": "verb",
@@ -531,7 +531,7 @@
         "academic"
       ],
       "source": "Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "honest",
       "type": "adjective",
@@ -563,7 +563,7 @@
         "task2"
       ],
       "source": "Academic collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "reliable",
       "type": "adjective",
@@ -597,7 +597,7 @@
         "speaking"
       ],
       "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "generous",
       "type": "adjective",
@@ -628,7 +628,7 @@
         "speaking"
       ],
       "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "considerate",
       "type": "adjective",
@@ -662,7 +662,7 @@
         "academic"
       ],
       "source": "Academic wordlist.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "confident",
       "type": "adjective",
@@ -697,7 +697,7 @@
         "academic"
       ],
       "source": "Academic wordlist.pdf, Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "respect",
       "type": "verb",
@@ -741,7 +741,7 @@
         "speaking"
       ],
       "source": "Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "rarely",
       "type": "adverb",
@@ -773,7 +773,7 @@
         "speaking"
       ],
       "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "personality",
       "type": "noun",
@@ -802,7 +802,7 @@
         "speaking"
       ],
       "source": "Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "celebrate",
       "type": "verb",
@@ -842,7 +842,7 @@
         "speaking"
       ],
       "source": "Academic collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "lifelong",
       "type": "adjective",
@@ -872,7 +872,7 @@
         "speaking"
       ],
       "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "moody",
       "type": "adjective",
@@ -903,7 +903,7 @@
         "idiom"
       ],
       "source": "IDIOMS FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "hit it off",
       "type": "phrase",
@@ -932,7 +932,7 @@
         "speaking"
       ],
       "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "close relationship",
       "meaning": "a strong feeling between people who know each other well",
@@ -960,7 +960,7 @@
         "speaking"
       ],
       "source": "Academic collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "maintain contact",
       "meaning": "to keep writing or talking to someone",
@@ -988,7 +988,7 @@
         "speaking"
       ],
       "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "lose touch",
       "meaning": "to stop writing or talking to someone you knew",
@@ -1015,7 +1015,7 @@
         "task2"
       ],
       "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "rely heavily",
       "meaning": "to need someone or something very much",
@@ -1046,7 +1046,7 @@
         "speaking"
       ],
       "source": "Collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "mutual respect",
       "meaning": "when two people think well of each other",
@@ -1074,7 +1074,7 @@
         "speaking"
       ],
       "source": "VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "make an effort",
       "meaning": "to try hard to do something",
@@ -1101,7 +1101,7 @@
         "academic"
       ],
       "source": "Academic wordlist.pdf, VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "depend on",
       "meaning": "to need someone or something",

@@ -168,7 +168,7 @@
         "speaking"
       ],
       "source": "Grammar list in the PRD; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "grammar",
       "title": "Possibility",
       "rule": "Use may, might and could when you are not sure that something is true or will happen.",
@@ -235,7 +235,7 @@
         "task2"
       ],
       "source": "Collocation.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "forecast",
       "type": "noun",
@@ -269,7 +269,7 @@
         "academic"
       ],
       "source": "Academic collocation.pdf, Academic wordlist.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "predict",
       "type": "verb",
@@ -313,7 +313,7 @@
         "speaking"
       ],
       "source": "Collocation.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "temperature",
       "type": "noun",
@@ -342,7 +342,7 @@
         "speaking"
       ],
       "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "storm",
       "type": "noun",
@@ -375,7 +375,7 @@
         "task2"
       ],
       "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "flood",
       "type": "noun",
@@ -405,7 +405,7 @@
         "task2"
       ],
       "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "drought",
       "type": "noun",
@@ -434,7 +434,7 @@
         "task2"
       ],
       "source": "Academic collocation.pdf, Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "climate",
       "type": "noun",
@@ -464,7 +464,7 @@
         "academic"
       ],
       "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, Linking words for IELTS.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "energy",
       "type": "noun",
@@ -493,7 +493,7 @@
         "task2"
       ],
       "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "disappear",
       "type": "verb",
@@ -536,7 +536,7 @@
         "linking"
       ],
       "source": "Linking words for IELTS.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "perhaps",
       "type": "adverb",
@@ -568,7 +568,7 @@
         "academic"
       ],
       "source": "Academic collocation.pdf, Academic wordlist.pdf, Collocation.pdf, Linking words for IELTS.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "technology",
       "type": "noun",
@@ -600,7 +600,7 @@
         "academic"
       ],
       "source": "Academic wordlist.pdf, Linking words for IELTS.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "device",
       "type": "noun",
@@ -632,7 +632,7 @@
         "academic"
       ],
       "source": "Academic collocation.pdf, Academic wordlist.pdf, Linking words for IELTS.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "develop",
       "type": "verb",
@@ -676,7 +676,7 @@
         "speaking"
       ],
       "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "invention",
       "type": "noun",
@@ -709,7 +709,7 @@
         "task2"
       ],
       "source": "Academic collocation.pdf, Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "solar",
       "type": "adjective",
@@ -737,7 +737,7 @@
         "speaking"
       ],
       "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "robot",
       "type": "noun",
@@ -766,7 +766,7 @@
         "task2"
       ],
       "source": "Academic collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "artificial",
       "type": "adjective",
@@ -798,7 +798,7 @@
         "task2"
       ],
       "source": "Academic collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "disaster",
       "type": "noun",
@@ -831,7 +831,7 @@
         "academic"
       ],
       "source": "Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "survive",
       "type": "verb",
@@ -875,7 +875,7 @@
         "idiom"
       ],
       "source": "IDIOMS FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "up in the air",
       "type": "phrase",
@@ -908,7 +908,7 @@
         "speaking"
       ],
       "source": "Linking words for IELTS.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "heavy rain",
       "meaning": "a lot of rain",
@@ -933,7 +933,7 @@
         "task2"
       ],
       "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "cause damage",
       "meaning": "to hurt or break something",
@@ -961,7 +961,7 @@
         "task2"
       ],
       "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "change rapidly",
       "meaning": "to become different very fast",
@@ -989,7 +989,7 @@
         "task2"
       ],
       "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "the cause of",
       "meaning": "the thing that makes something happen",
@@ -1015,7 +1015,7 @@
         "task2"
       ],
       "source": "Academic collocation.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "make a prediction",
       "meaning": "to say what you think will happen",
@@ -1041,7 +1041,7 @@
         "academic"
       ],
       "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "highly likely",
       "meaning": "almost sure to happen",
@@ -1070,7 +1070,7 @@
         "task2"
       ],
       "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "adapt to",
       "meaning": "to change because the situation is new",

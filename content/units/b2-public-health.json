@@ -168,7 +168,7 @@
         "speaking"
       ],
       "source": "Grammar list in the PRD; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "grammar",
       "title": "Third conditional",
       "rule": "Use it to imagine a different past. It did not happen that way.",
@@ -234,7 +234,7 @@
         "task2"
       ],
       "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "outbreak",
       "type": "noun",
@@ -264,7 +264,7 @@
         "task2"
       ],
       "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "infection",
       "type": "noun",
@@ -295,7 +295,7 @@
         "task2"
       ],
       "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "contagious",
       "type": "adjective",
@@ -329,7 +329,7 @@
         "academic"
       ],
       "source": "Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "detect",
       "type": "verb",
@@ -373,7 +373,7 @@
         "task2"
       ],
       "source": "Collocation.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "severe",
       "type": "adjective",
@@ -406,7 +406,7 @@
         "task2"
       ],
       "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "epidemic",
       "type": "noun",
@@ -435,7 +435,7 @@
         "task2"
       ],
       "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "immunity",
       "type": "noun",
@@ -469,7 +469,7 @@
         "academic"
       ],
       "source": "Academic collocation.pdf, Academic wordlist.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "transmit",
       "type": "verb",
@@ -511,7 +511,7 @@
         "task2"
       ],
       "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "quarantine",
       "type": "noun",
@@ -541,7 +541,7 @@
         "academic"
       ],
       "source": "Academic collocation.pdf, Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "isolate",
       "type": "verb",
@@ -585,7 +585,7 @@
         "speaking"
       ],
       "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "diagnose",
       "type": "verb",
@@ -624,7 +624,7 @@
         "task2"
       ],
       "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "chronic",
       "type": "adjective",
@@ -657,7 +657,7 @@
         "task2"
       ],
       "source": "Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "obesity",
       "type": "noun",
@@ -687,7 +687,7 @@
         "academic"
       ],
       "source": "Academic wordlist.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "monitor",
       "type": "verb",
@@ -729,7 +729,7 @@
         "task2"
       ],
       "source": "Linking words for IELTS.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "precaution",
       "type": "noun",
@@ -761,7 +761,7 @@
         "task2"
       ],
       "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "antibiotic",
       "type": "noun",
@@ -788,7 +788,7 @@
         "task2"
       ],
       "source": "Collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "healthcare",
       "type": "noun",
@@ -816,7 +816,7 @@
         "academic"
       ],
       "source": "Academic collocation.pdf, Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "respond",
       "type": "verb",
@@ -860,7 +860,7 @@
         "task2"
       ],
       "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "fatal",
       "type": "adjective",
@@ -891,7 +891,7 @@
         "idiom"
       ],
       "source": "IDIOMS FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "light at the end of the tunnel",
       "type": "phrase",
@@ -920,7 +920,7 @@
         "task2"
       ],
       "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "mild symptoms",
       "meaning": "signs of illness that are not serious",
@@ -948,7 +948,7 @@
         "task2"
       ],
       "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "slow the spread of",
       "meaning": "to make something reach other people less quickly",
@@ -977,7 +977,7 @@
         "task2"
       ],
       "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "provide access to",
       "meaning": "to make it possible for people to get or use something",
@@ -1005,7 +1005,7 @@
         "task2"
       ],
       "source": "Academic collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "highly effective",
       "meaning": "working very well",
@@ -1033,7 +1033,7 @@
         "task2"
       ],
       "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "chronic disease",
       "meaning": "an illness that lasts for a long time",
@@ -1060,7 +1060,7 @@
         "task2"
       ],
       "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "recover from",
       "meaning": "to get well again after an illness",
@@ -1085,7 +1085,7 @@
         "task2"
       ],
       "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "receive treatment",
       "meaning": "to be given medical care",

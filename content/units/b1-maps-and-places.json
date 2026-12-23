@@ -168,7 +168,7 @@
         "speaking"
       ],
       "source": "Grammar list in the PRD; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "grammar",
       "title": "Articles",
       "rule": "Use a or an the first time you talk about one thing, the when we know which one, and no article for things in general.",
@@ -236,7 +236,7 @@
         "academic"
       ],
       "source": "Academic collocation.pdf, Academic wordlist.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "location",
       "type": "noun",
@@ -271,7 +271,7 @@
         "academic"
       ],
       "source": "Academic wordlist.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "route",
       "type": "noun",
@@ -301,7 +301,7 @@
         "task1"
       ],
       "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "path",
       "type": "noun",
@@ -331,7 +331,7 @@
         "task1"
       ],
       "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "entrance",
       "type": "noun",
@@ -361,7 +361,7 @@
         "speaking"
       ],
       "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "nearby",
       "type": "adverb",
@@ -391,7 +391,7 @@
         "speaking"
       ],
       "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "coast",
       "type": "noun",
@@ -423,7 +423,7 @@
         "task1"
       ],
       "source": "Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "surround",
       "type": "verb",
@@ -468,7 +468,7 @@
         "task2"
       ],
       "source": "Academic collocation.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "expand",
       "type": "verb",
@@ -511,7 +511,7 @@
         "task2"
       ],
       "source": "Academic collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "construct",
       "type": "verb",
@@ -554,7 +554,7 @@
         "task2"
       ],
       "source": "Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "residential",
       "type": "adjective",
@@ -586,7 +586,7 @@
         "academic"
       ],
       "source": "Academic collocation.pdf, Academic wordlist.pdf, Linking words for IELTS.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "industrial",
       "type": "adjective",
@@ -616,7 +616,7 @@
         "task1"
       ],
       "source": "Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "port",
       "type": "noun",
@@ -643,7 +643,7 @@
         "task1"
       ],
       "source": "Academic collocation.pdf, Collocation.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "boundary",
       "type": "noun",
@@ -674,7 +674,7 @@
         "task1"
       ],
       "source": "Writing Task 1 Advanced Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "situated",
       "type": "adjective",
@@ -706,7 +706,7 @@
         "task1"
       ],
       "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "southern",
       "type": "adjective",
@@ -736,7 +736,7 @@
         "speaking"
       ],
       "source": "Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "monument",
       "type": "noun",
@@ -768,7 +768,7 @@
         "task1"
       ],
       "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "roundabout",
       "type": "noun",
@@ -797,7 +797,7 @@
         "task2"
       ],
       "source": "Academic collocation.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "commercial",
       "type": "adjective",
@@ -827,7 +827,7 @@
         "task1"
       ],
       "source": "Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "zone",
       "type": "noun",
@@ -858,7 +858,7 @@
         "idiom"
       ],
       "source": "IDIOMS FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "go round in circles",
       "type": "phrase",
@@ -887,7 +887,7 @@
         "task1"
       ],
       "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "located in",
       "meaning": "to be in a place",
@@ -912,7 +912,7 @@
         "task1"
       ],
       "source": "Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "main road",
       "meaning": "a big and important road",
@@ -937,7 +937,7 @@
         "task1"
       ],
       "source": "Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "residential area",
       "meaning": "a part of a town where people live",
@@ -964,7 +964,7 @@
         "task1"
       ],
       "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "completely different",
       "meaning": "not the same in any way",
@@ -993,7 +993,7 @@
         "task1"
       ],
       "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "opposite side",
       "meaning": "the other side of something",
@@ -1021,7 +1021,7 @@
         "speaking"
       ],
       "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "cross the street",
       "meaning": "to walk from one side of the street to the other",
@@ -1046,7 +1046,7 @@
         "task1"
       ],
       "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "distance between",
       "meaning": "how far one place is from another",

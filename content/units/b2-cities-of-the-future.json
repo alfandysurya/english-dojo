@@ -168,7 +168,7 @@
         "speaking"
       ],
       "source": "Grammar list in the PRD; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "grammar",
       "title": "Future continuous and future perfect",
       "rule": "Use will be + V-ing for something in progress at a future time, and will have + V3 for something finished before a future time.",
@@ -235,7 +235,7 @@
         "task2"
       ],
       "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "urbanisation",
       "type": "noun",
@@ -267,7 +267,7 @@
         "academic"
       ],
       "source": "Academic wordlist.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "infrastructure",
       "type": "noun",
@@ -295,7 +295,7 @@
         "task2"
       ],
       "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "congestion",
       "type": "noun",
@@ -329,7 +329,7 @@
         "speaking"
       ],
       "source": "VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "commute",
       "type": "verb",
@@ -371,7 +371,7 @@
         "academic"
       ],
       "source": "Academic wordlist.pdf, Collocation.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "vehicle",
       "type": "noun",
@@ -399,7 +399,7 @@
         "task2"
       ],
       "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "migration",
       "type": "noun",
@@ -430,7 +430,7 @@
         "task2"
       ],
       "source": "Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "life expectancy",
       "type": "noun",
@@ -458,7 +458,7 @@
         "task2"
       ],
       "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "ageing",
       "type": "adjective",
@@ -489,7 +489,7 @@
         "task1"
       ],
       "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "birth rate",
       "type": "noun",
@@ -516,7 +516,7 @@
         "task1"
       ],
       "source": "Academic collocation.pdf, Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "rapid",
       "type": "adjective",
@@ -549,7 +549,7 @@
         "task2"
       ],
       "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "accommodate",
       "type": "verb",
@@ -592,7 +592,7 @@
         "academic"
       ],
       "source": "Academic collocation.pdf, Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "transform",
       "type": "verb",
@@ -632,7 +632,7 @@
         "academic"
       ],
       "source": "Academic wordlist.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Vocabulary.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "generate",
       "type": "verb",
@@ -675,7 +675,7 @@
         "task2"
       ],
       "source": "Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "shortage",
       "type": "noun",
@@ -704,7 +704,7 @@
         "task2"
       ],
       "source": "Collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "housing",
       "type": "noun",
@@ -733,7 +733,7 @@
         "task2"
       ],
       "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "automation",
       "type": "noun",
@@ -764,7 +764,7 @@
         "task2"
       ],
       "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "vast",
       "type": "adjective",
@@ -795,7 +795,7 @@
         "academic"
       ],
       "source": "Academic wordlist.pdf, VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "adequate",
       "type": "adjective",
@@ -828,7 +828,7 @@
         "task2"
       ],
       "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "overpopulation",
       "type": "noun",
@@ -858,7 +858,7 @@
         "idiom"
       ],
       "source": "IDIOMS FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "in the pipeline",
       "type": "phrase",
@@ -891,7 +891,7 @@
         "task2"
       ],
       "source": "Added by Claude, not in the PDFs; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "ease congestion",
       "meaning": "to make traffic problems smaller",
@@ -921,7 +921,7 @@
         "task2"
       ],
       "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "urban development",
       "meaning": "building and improving towns and cities",
@@ -946,7 +946,7 @@
         "task1"
       ],
       "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "sparsely populated",
       "meaning": "with few people living in a large area",
@@ -974,7 +974,7 @@
         "task2"
       ],
       "source": "Academic collocation.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "grow rapidly",
       "meaning": "to become bigger very fast",
@@ -1003,7 +1003,7 @@
         "task2"
       ],
       "source": "Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "the demand for",
       "meaning": "how much people want something",
@@ -1028,7 +1028,7 @@
         "task2"
       ],
       "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "meet the needs of",
       "meaning": "to give people what they need",
@@ -1056,7 +1056,7 @@
         "task2"
       ],
       "source": "Academic collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "face a problem",
       "meaning": "to have a problem that you must deal with",

@@ -7,7 +7,7 @@
 - On phones the tab bar floats, and shrinks to its icons while scrolling down.
 - Light and dark mode, a bar that can sit at the side or the top, and layouts for phone, tablet and computer.
 - Works offline and can be added to the Home Screen.
-- The first two units are approved: Cost of living and Protecting nature.
+- All 30 units are approved: 15 for B1 and 15 for B2, with 600 words, 200 collocations and 30 grammar points.
 - The rules for mastery, reviews, typed answers, lessons, placement, games and streaks.
-- Lesson checks and build, for units that ship only when approved.
+- Lesson checks and build,; a unit ships only when it is approved.
 - Progress saved on the device, with backup and restore.

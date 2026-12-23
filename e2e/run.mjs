@@ -96,10 +96,10 @@ try {
   step = 'first use';
   const { context, page } = await open({ width: 390, height: 844 }, { hasTouch: true, isMobile: true });
   await page.goto(URL_);
-  await page.getByRole('link', { name: 'Open lesson' }).waitFor();
+  await page.getByText('Already know some of this?').waitFor();
   await shot(page, '01-home-first');
   await page.goto(`${URL_}review`); await page.getByText('Nothing to review yet').waitFor();
-  await page.goto(`${URL_}lesson/b2-cost-of-living-l2`); await page.getByText('This lesson is not open yet').waitFor();
+  await page.goto(`${URL_}lesson/b1-friends-and-family-l2`); await page.getByText('This lesson is not open yet').waitFor();
 
   step = 'leaving a lesson asks first';
   await page.goto(`${URL_}learn`); await shot(page, '02-learn-first', true);
@@ -113,11 +113,11 @@ try {
   await button(page, 'Leave').click(); await page.getByRole('heading', { name: 'Learn' }).waitFor();
 
   step = 'a lesson by keyboard, with one miss';
-  const asked = await lesson(page, 'b2-cost-of-living-l1', { keyboard: true, misses: [1], prefix: '05-lesson' });
+  const asked = await lesson(page, 'b1-friends-and-family-l1', { keyboard: true, misses: [1], prefix: '05-lesson' });
   assert.equal(asked, 13, 'the missed question comes back once');
   assert.match(await text(page), /11 of 12 right/); assert.match(await text(page), /\+10 XP/);
   await shot(page, '06-lesson-done');
-  step = 'a second lesson'; await lesson(page, 'b2-cost-of-living-l2', { prefix: '07-lesson' });
+  step = 'a second lesson'; await lesson(page, 'b1-friends-and-family-l2', { prefix: '07-lesson' });
   assert.match(await text(page), /All right first time/); assert.match(await text(page), /Daily goal reached/);
   await shot(page, '08-lesson-done');
 
@@ -156,8 +156,8 @@ try {
   step = 'every question type';
   for (let d = 0; d < 16; d++) {
     await nextDay(page, d < 6 ? 1 : 4); await page.goto(`${URL_}review`); await page.getByRole('heading', { name: 'Review', exact: true }).waitFor();
-    if (d === 1) await lesson(page, 'b2-cost-of-living-l3');
-    if (d === 3) await lesson(page, 'b2-cost-of-living-l4');
+    if (d === 1) await lesson(page, 'b1-friends-and-family-l3');
+    if (d === 3) await lesson(page, 'b1-friends-and-family-l4');
     await page.goto(`${URL_}review/session`); await page.locator('.ed-question, .ui-empty').first().waitFor();
     while (await page.locator('.ed-question').count()) {
       const task = clean(await page.locator('.ed-question h1').innerText());
@@ -172,7 +172,7 @@ try {
   }
 
   step = 'item cards';
-  for (const [id, n] of [['w:decline:verb', 'word'], ['c:fall-sharply', 'collocation'], ['g:present-perfect-continuous', 'grammar']]) {
+  for (const [id, n] of [['w:trust:verb', 'word'], ['c:lose-touch', 'collocation'], ['g:present-perfect', 'grammar']]) {
     await page.goto(`${URL_}item/${encodeURIComponent(id)}`); await page.getByText('Your progress').waitFor(); await shot(page, `18-item-${n}`, true);
   }
   await page.locator('.ed-skill').first().click(); await page.getByText('Next check').waitFor(); await page.getByText('Why these levels?').click(); await shot(page, '19-item-open', true);
@@ -225,12 +225,12 @@ try {
   await page.evaluate(() => scrollBy(0, -30)); assert.equal((await bar()).width, big.width, 'the bar did not grow back');
   step = 'dark mode';
   await page.emulateMedia({ colorScheme: 'dark' });
-  for (const [to, n] of [['', 'home'], ['learn', 'learn'], ['review', 'review'], ['settings', 'settings'], ['item/w%3Adecline%3Averb', 'item'], ['games/match', 'match'], ['games/flashcards', 'flash']]) { await page.goto(URL_ + to); await shot(page, `30-dark-${n}`, true); }
+  for (const [to, n] of [['', 'home'], ['learn', 'learn'], ['review', 'review'], ['settings', 'settings'], ['item/w%3Atrust%3Averb', 'item'], ['games/match', 'match'], ['games/flashcards', 'flash']]) { await page.goto(URL_ + to); await shot(page, `30-dark-${n}`, true); }
 
   step = 'nothing wider than the screen';
   for (const width of [320, 390, 820, 1280]) {
     await page.setViewportSize({ width, height: 844 });
-    for (const to of ['', 'learn', 'review', 'settings', 'item/w%3Adecline%3Averb', 'item/g%3Apresent-perfect-continuous', 'games/match', 'games/flashcards', 'placement']) {
+    for (const to of ['', 'learn', 'review', 'settings', 'item/w%3Atrust%3Averb', 'item/g%3Apresent-perfect', 'games/match', 'games/flashcards', 'placement']) {
       await page.goto(URL_ + to); await page.locator('h1, .ed-flash, .ed-clock').first().waitFor();
       const over = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth);
       assert(over <= 0, `${to || 'home'} is ${over}px too wide at ${width}`);
@@ -242,19 +242,19 @@ try {
   const two = await open({ width: 1280, height: 900 });
   await two.page.goto(`${URL_}placement`); await two.page.getByText('Find your starting point').waitFor(); await shot(two.page, '40-placement');
   await button(two.page, 'Start the check').click(); await two.page.locator('.ed-question').waitFor(); await shot(two.page, '41-placement-question');
-  await play(two.page); await two.page.getByText('4 of 4, passed').waitFor(); await shot(two.page, '42-placement-done');
+  await play(two.page); assert.equal(await two.page.getByText('4 of 4, passed').count(), 6); await shot(two.page, '42-placement-done');
   await two.page.goto(URL_); await two.page.getByText('Every lesson is done').waitFor(); await two.context.close();
 
   step = 'a computer, side bar and top bar';
   await page.setViewportSize({ width: 1280, height: 900 });
-  for (const [to, n] of [['', 'home'], ['learn', 'learn'], ['review', 'review'], ['settings', 'settings'], ['item/w%3Adecline%3Averb', 'item'], ['review/session', 'session']]) { await page.goto(URL_ + to); await shot(page, `50-pc-${n}`); }
+  for (const [to, n] of [['', 'home'], ['learn', 'learn'], ['review', 'review'], ['settings', 'settings'], ['item/w%3Atrust%3Averb', 'item'], ['review/session', 'session']]) { await page.goto(URL_ + to); await shot(page, `50-pc-${n}`); }
   await page.goto(URL_); await button(page, 'Move bar to the top').click(); await page.locator('[data-nav=top]').waitFor(); await shot(page, '51-pc-top');
 
   step = 'offline';
   await page.evaluate(() => navigator.serviceWorker.ready); await page.reload();
   await page.waitForFunction(() => !!navigator.serviceWorker.controller);
   context.offlineNow = true; await context.setOffline(true);
-  const again = await lesson(page, 'b2-cost-of-living-l5'); assert(again >= 12);
+  const again = await lesson(page, 'b1-friends-and-family-l5'); assert(again >= 12);
   await page.getByText('Daily goal').first().waitFor();
   await nextDay(page); await page.goto(`${URL_}review/session`); await page.locator('.ed-question').waitFor(); await play(page); await page.getByText('Review done').waitFor();
   const caches_ = await page.evaluate(async () => [await caches.keys(), Object.keys(localStorage)]);
