@@ -167,7 +167,7 @@
         "speaking"
       ],
       "source": "B2 grammar list in the PRD; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "grammar",
       "title": "Passive with modals",
       "rule": "Use it to say what must, should or can happen to something, when who does it is not important.",
@@ -231,7 +231,7 @@
         "task2"
       ],
       "source": "Writing Task 2 Vocabulary.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "emission",
       "type": "noun",
@@ -262,7 +262,7 @@
         "task2"
       ],
       "source": "Writing Task 2 Vocabulary.pdf, VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "fossil fuel",
       "type": "noun",
@@ -289,7 +289,7 @@
         "task2"
       ],
       "source": "Collocation.pdf, Writing Task 2 Vocabulary.pdf, VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "habitat",
       "type": "noun",
@@ -321,7 +321,7 @@
         "academic"
       ],
       "source": "Academic wordlist.pdf, Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "restrict",
       "type": "verb",
@@ -366,7 +366,7 @@
         "speaking"
       ],
       "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "toxic",
       "type": "adjective",
@@ -400,7 +400,7 @@
         "task2"
       ],
       "source": "VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "contaminate",
       "type": "verb",
@@ -444,7 +444,7 @@
         "task2"
       ],
       "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "pesticide",
       "type": "noun",
@@ -473,7 +473,7 @@
         "task2"
       ],
       "source": "VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "crop",
       "type": "noun",
@@ -501,7 +501,7 @@
         "task2"
       ],
       "source": "Writing Task 2 Vocabulary.pdf, VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "ecosystem",
       "type": "noun",
@@ -529,7 +529,7 @@
         "speaking"
       ],
       "source": "VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf, Collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "sustainable",
       "type": "adjective",
@@ -565,7 +565,7 @@
         "speaking"
       ],
       "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "tackle",
       "type": "verb",
@@ -606,7 +606,7 @@
         "academic"
       ],
       "source": "Academic wordlist.pdf, Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "impose",
       "type": "verb",
@@ -646,7 +646,7 @@
         "task2"
       ],
       "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "conservation",
       "type": "noun",
@@ -680,7 +680,7 @@
         "academic"
       ],
       "source": "Academic wordlist.pdf, Collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "crucial",
       "type": "adjective",
@@ -714,7 +714,7 @@
         "academic"
       ],
       "source": "Linking words for IELTS.pdf, Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "furthermore",
       "type": "adverb",
@@ -748,7 +748,7 @@
         "academic"
       ],
       "source": "Academic wordlist.pdf, Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "implement",
       "type": "verb",
@@ -791,7 +791,7 @@
         "academic"
       ],
       "source": "Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "eliminate",
       "type": "verb",
@@ -836,7 +836,7 @@
         "academic"
       ],
       "source": "Academic wordlist.pdf, Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "widespread",
       "type": "adjective",
@@ -867,7 +867,7 @@
         "academic"
       ],
       "source": "Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "inevitable",
       "type": "adjective",
@@ -901,7 +901,7 @@
         "idiom"
       ],
       "source": "IDIOMS FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "the tip of the iceberg",
       "type": "phrase",
@@ -932,7 +932,7 @@
         "task2"
       ],
       "source": "Collocation.pdf, Academic collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "renewable energy",
       "meaning": "energy from things that do not run out, such as the sun and wind",
@@ -962,7 +962,7 @@
         "academic"
       ],
       "source": "Academic collocation.pdf, Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "contribute to",
       "meaning": "to be one of the things that cause or help something",
@@ -990,7 +990,7 @@
         "academic"
       ],
       "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "pose a threat to",
       "meaning": "to be a possible danger to someone or something",
@@ -1021,7 +1021,7 @@
         "academic"
       ],
       "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "severely affect",
       "meaning": "to have a very bad effect on something",
@@ -1053,7 +1053,7 @@
         "academic"
       ],
       "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "address an issue",
       "meaning": "to start dealing with a problem",
@@ -1084,7 +1084,7 @@
         "task2"
       ],
       "source": "Collocation.pdf, Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "highly controversial",
       "meaning": "causing a lot of disagreement",
@@ -1119,7 +1119,7 @@
         "academic"
       ],
       "source": "Writing Task 1 Advanced Vocabulary.pdf, Writing Task 2 Vocabulary.pdf, Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "an impact on",
       "meaning": "an effect on someone or something",

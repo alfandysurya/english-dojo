@@ -9,17 +9,17 @@ const run = (change: (units: Raw[]) => void = () => {}, more: Partial<Parameters
   change(f.map((x) => x.json));
   return buildContent({ files: f, publishedIds: [], knownWords: null, drafts: true, ...more });
 };
-const approve = (u: Raw) => [...u.grammar, ...u.words, ...u.collocations].forEach((i: Raw) => { i.approved = true; });
+const mark = (u: Raw, approved: boolean) => [...u.grammar, ...u.words, ...u.collocations].forEach((i: Raw) => { i.approved = approved; });
 
 describe('lesson checks', () => {
-  it('the draft units pass, and are named', () => {
+  it('the trial units pass, and are named', () => {
     const r = run();
     expect(r.errors).toEqual([]);
     expect(r.levels[0].units.map((u) => u.title)).toEqual(['Cost of living', 'Protecting nature']);
   });
   it('leaves out what is not approved', () => {
-    expect(run(undefined, { drafts: false })).toMatchObject({ levels: [], heldBack: ['b2-cost-of-living', 'b2-protecting-nature'], approvedIds: [] });
-    const r = run((u) => approve(u[1]), { drafts: false });
+    expect(run((u) => u.forEach((x) => mark(x, false)), { drafts: false })).toMatchObject({ levels: [], heldBack: ['b2-cost-of-living', 'b2-protecting-nature'], approvedIds: [] });
+    const r = run((u) => { mark(u[0], false); mark(u[1], true); }, { drafts: false });
     expect(r.levels[0].units.map((u) => u.id)).toEqual(['b2-protecting-nature']);
     const have = new Set(r.levels[0].sentences.map((s) => s.id));
     expect(r.levels[0].units[0].lessons.flatMap((l) => l.sentences).every((s) => have.has(s))).toBe(true);

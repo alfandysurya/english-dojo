@@ -1,9 +1,9 @@
 // The two trial units, built the way the app builds them, so the rules are tested on real lessons.
-import { readFileSync, readdirSync } from 'node:fs';
+import { readFileSync } from 'node:fs';
 import { buildContent } from '../../scripts/content/lib';
 import { indexContent } from '../domain/content';
 
-export const files = () => readdirSync('content/units').filter((f) => f.endsWith('.json'))
+export const files = () => ['b2-cost-of-living.json', 'b2-protecting-nature.json']
   .map((name) => ({ name, json: JSON.parse(readFileSync(`content/units/${name}`, 'utf8')) }));
 export const built = () => buildContent({ files: files(), publishedIds: [], knownWords: null, drafts: true });
 export const content = indexContent(built().levels);

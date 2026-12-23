@@ -167,7 +167,7 @@
         "speaking"
       ],
       "source": "B2 grammar list in the PRD; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "grammar",
       "title": "Present perfect continuous",
       "rule": "Use it for an action that started in the past and is still going on, or has only just stopped.",
@@ -231,7 +231,7 @@
         "task2"
       ],
       "source": "Writing Task 2 Vocabulary.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "inflation",
       "type": "noun",
@@ -261,7 +261,7 @@
         "task2"
       ],
       "source": "Writing Task 2 Vocabulary.pdf, VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "household",
       "type": "noun",
@@ -296,7 +296,7 @@
         "academic"
       ],
       "source": "Academic wordlist.pdf, Academic collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "income",
       "type": "noun",
@@ -323,7 +323,7 @@
         "task1"
       ],
       "source": "Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "gradually",
       "type": "adverb",
@@ -356,7 +356,7 @@
         "task2"
       ],
       "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "mortgage",
       "type": "noun",
@@ -384,7 +384,7 @@
         "academic"
       ],
       "source": "Writing Task 1 Vocabulary.pdf, Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "decline",
       "type": "verb",
@@ -432,7 +432,7 @@
         "academic"
       ],
       "source": "Writing Task 1 Vocabulary.pdf, Writing Task 1 Advanced Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "fluctuate",
       "type": "verb",
@@ -474,7 +474,7 @@
         "task1"
       ],
       "source": "Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "steadily",
       "type": "adverb",
@@ -506,7 +506,7 @@
         "academic"
       ],
       "source": "Academic wordlist.pdf, Collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "consumer",
       "type": "noun",
@@ -541,7 +541,7 @@
         "academic"
       ],
       "source": "Academic wordlist.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "considerable",
       "type": "adjective",
@@ -574,7 +574,7 @@
         "academic"
       ],
       "source": "Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "exceed",
       "type": "verb",
@@ -619,7 +619,7 @@
         "academic"
       ],
       "source": "Academic wordlist.pdf, Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "adjust",
       "type": "verb",
@@ -665,7 +665,7 @@
         "academic"
       ],
       "source": "Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "purchase",
       "type": "verb",
@@ -707,7 +707,7 @@
         "academic"
       ],
       "source": "Academic wordlist.pdf, Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "sufficient",
       "type": "adjective",
@@ -742,7 +742,7 @@
         "task2"
       ],
       "source": "Linking words for IELTS.pdf, Writing Task 1 Advanced Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "consequently",
       "type": "adverb",
@@ -779,7 +779,7 @@
         "academic"
       ],
       "source": "Writing Task 1 Vocabulary.pdf, Writing Task 1 Advanced Vocabulary.pdf, Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "substantial",
       "type": "adjective",
@@ -811,7 +811,7 @@
         "task1"
       ],
       "source": "Writing Task 1 Vocabulary.pdf, Writing Task 1 Advanced Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "soar",
       "type": "verb",
@@ -855,7 +855,7 @@
         "academic"
       ],
       "source": "Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "subsidy",
       "type": "noun",
@@ -892,7 +892,7 @@
         "linking"
       ],
       "source": "Linking words for IELTS.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "meanwhile",
       "type": "adverb",
@@ -923,7 +923,7 @@
         "idiom"
       ],
       "source": "IDIOMS FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "word",
       "headword": "make ends meet",
       "type": "phrase",
@@ -952,7 +952,7 @@
         "task2"
       ],
       "source": "Collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "affordable housing",
       "meaning": "homes that people on ordinary incomes can pay for",
@@ -980,7 +980,7 @@
         "task1"
       ],
       "source": "Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "a rise in",
       "meaning": "an increase in the amount or number of something",
@@ -1005,7 +1005,7 @@
         "task1"
       ],
       "source": "Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "fall sharply",
       "meaning": "to go down suddenly and by a lot",
@@ -1038,7 +1038,7 @@
         "academic"
       ],
       "source": "Academic wordlist.pdf, Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "rely on",
       "meaning": "to need someone or something, or to trust them to help",
@@ -1066,7 +1066,7 @@
         "academic"
       ],
       "source": "Academic collocation.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "relatively low",
       "meaning": "low when you compare it with other things",
@@ -1099,7 +1099,7 @@
         "task2"
       ],
       "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "take out a mortgage",
       "meaning": "to borrow money from a bank to buy a home",
@@ -1130,7 +1130,7 @@
         "speaking"
       ],
       "source": "Collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
-      "approved": false,
+      "approved": true,
       "kind": "collocation",
       "phrase": "financial stability",
       "meaning": "having regular money, with no big money problems",
