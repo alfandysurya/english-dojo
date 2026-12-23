@@ -214,6 +214,15 @@ try {
   assert.equal(await schedule(), before, 'the restore changed something');
   await page.goto(URL_); await page.getByText('days to your exam').waitFor(); await shot(page, '27-home', true);
   await page.goto(`${URL_}learn`); await shot(page, '28-learn', true);
+  step = 'the floating bar shrinks while scrolling';
+  await page.goto(`${URL_}settings`); await page.getByRole('heading', { name: 'Settings' }).waitFor();
+  const bar = async () => { await new Promise((r) => setTimeout(r, 450)); return page.locator('.ui-nav').boundingBox(); };
+  await page.evaluate(() => scrollTo(0, 0)); const big = await bar(); await shot(page, '29-bar-full');
+  await page.evaluate(() => scrollBy(0, 150)); await page.evaluate(() => scrollBy(0, 60));
+  const small = await bar(); await shot(page, '29-bar-small');
+  assert(big.x >= 12 && big.y + big.height <= 844 - 12, 'the bar does not float');
+  assert(small.width < big.width - 60 && small.height <= big.height - 10 && small.height >= 44, `the bar did not shrink: ${JSON.stringify([big, small])}`);
+  await page.evaluate(() => scrollBy(0, -30)); assert.equal((await bar()).width, big.width, 'the bar did not grow back');
   step = 'dark mode';
   await page.emulateMedia({ colorScheme: 'dark' });
   for (const [to, n] of [['', 'home'], ['learn', 'learn'], ['review', 'review'], ['settings', 'settings'], ['item/w%3Adecline%3Averb', 'item'], ['games/match', 'match'], ['games/flashcards', 'flash']]) { await page.goto(URL_ + to); await shot(page, `30-dark-${n}`, true); }

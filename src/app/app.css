@@ -181,3 +181,15 @@
 .ui-stages > span[style*='width: 0%'] { display: none; }
 @media (max-width: 719px) { .ui-page-head { flex-wrap: nowrap; align-items: flex-start; } .ui-page-actions { flex: none; } }
 @media (min-width: 720px) { .ed-session { min-height: min(100dvh, 760px); } }
+
+/* Phone: the tab bar floats above the page, and shrinks to its icons while scrolling down. */
+.ed-shell { display: contents; }
+@media (max-width: 719px) {
+  .ed-shell .ui-nav { inset: auto 12px max(12px, env(safe-area-inset-bottom)); max-width: 448px; margin: 0 auto; padding: 5px; border-radius: 26px; transition: inset var(--time-3) var(--ease-out), border-radius var(--time-3) var(--ease-out); }
+  .ed-shell .ui-link { height: 56px; border-radius: 21px; transition: height var(--time-3) var(--ease-out), gap var(--time-3) var(--ease-out), color var(--time-2); }
+  .ed-shell .ui-link > span { max-height: 16px; transition: max-height var(--time-3) var(--ease-out), opacity var(--time-2); }
+  .ed-shell .ui-links > .ui-ind { border-radius: 21px; background: color-mix(in srgb, var(--text) 8%, transparent); }
+  .ed-shell[data-compact] .ui-nav { inset-inline: 56px; border-radius: 99px; }
+  .ed-shell[data-compact] .ui-link { height: 44px; gap: 0; }
+  .ed-shell[data-compact] .ui-link > span { max-height: 0; opacity: 0; }
+}
