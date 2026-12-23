@@ -1,6 +1,6 @@
 node_modules
 dist
-dist-preview
+dist-*
 *.local
 *.log
 .DS_Store

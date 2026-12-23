@@ -13,7 +13,7 @@ const MAX_ANSWER_MS = 60_000;
 
 export interface Given { cardId: string; right: boolean; typed: string; sentence?: string; ms: number }
 /** What a review answer did, kept by the screen so a rating or "My answer was right" can follow it. */
-export interface Reviewed { before: Card; after: Card; answerId: string; right: boolean; otherBefore?: Card }
+export interface Reviewed { before: Card; after: Card; answerId: string; right: boolean; otherBefore?: Card; /** The card after a rating, when there was one. */ rated?: Card }
 export interface LessonResult { lessonId: string; newItems: string[]; answers: Given[]; /** Share right at the first try. */ accuracy: number }
 type Counts = Partial<Pick<ActivityRow, 'lessonXp' | 'gameXp' | 'reviewsRight' | 'reviewsDone' | 'newItems' | 'studyMs'>>;
 
@@ -115,7 +115,7 @@ export function createStore(db: DojoDb) {
       await saveReview(after, true, now);
       await db.answers.update(r.answerId, { right: true, disputed: true, delta: after.points - r.before.points, updatedAt: now });
       await count(now, { reviewsRight: 1 });
-      return { ...r, after, right: true };
+      return { ...r, after, right: true, rated: undefined };
     }),
 
     /** A finished lesson. Its new items start at Learning, due tomorrow. */

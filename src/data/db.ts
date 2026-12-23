@@ -1,5 +1,5 @@
 // Progress on this device. Its name starts with english-dojo because Nihongo Dojo shares the same web address.
-import Dexie, { type EntityTable, type Table } from 'dexie';
+import Dexie, { type DexieOptions, type EntityTable, type Table } from 'dexie';
 import type { ActivityRow, AnswerRow, Card, FreezeRow, LessonRow, SettingsRow, SyncedTable } from '../domain/model';
 
 /** One row per device. It never leaves the device. */
@@ -14,8 +14,8 @@ export class DojoDb extends Dexie {
   settings!: EntityTable<SettingsRow, 'id'>;
   local!: EntityTable<LocalRow, 'id'>;
 
-  constructor(name = 'english-dojo') {
-    super(name);
+  constructor(name = 'english-dojo', options?: DexieOptions) {
+    super(name, options);
     // Changing this layout needs a new version number with an upgrade step. Never edit a version that shipped.
     this.version(1).stores({
       cards: 'id, itemId, due',
