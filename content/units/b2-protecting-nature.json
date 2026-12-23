@@ -1,0 +1,2883 @@
+{
+  "unit": {
+    "id": "b2-protecting-nature",
+    "level": "B2",
+    "order": 2,
+    "topic": "environment",
+    "grammar": "g:passive-with-modals",
+    "lessons": [
+      {
+        "id": "b2-protecting-nature-l1",
+        "newItems": [
+          "g:passive-with-modals"
+        ],
+        "sentences": [
+          "s:b2-protecting-nature-001",
+          "s:b2-protecting-nature-002",
+          "s:b2-protecting-nature-003",
+          "s:b2-protecting-nature-004",
+          "s:b2-protecting-nature-005",
+          "s:b2-protecting-nature-006",
+          "s:b2-protecting-nature-007",
+          "s:b2-protecting-nature-008",
+          "s:b2-protecting-nature-009",
+          "s:b2-protecting-nature-010",
+          "s:b2-protecting-nature-011",
+          "s:b2-protecting-nature-012",
+          "s:b2-protecting-nature-013"
+        ]
+      },
+      {
+        "id": "b2-protecting-nature-l2",
+        "newItems": [
+          "w:emission:noun",
+          "w:fossil-fuel:noun",
+          "w:habitat:noun",
+          "w:restrict:verb",
+          "w:toxic:adjective",
+          "c:renewable-energy",
+          "c:contribute-to"
+        ],
+        "sentences": [
+          "s:b2-protecting-nature-014",
+          "s:b2-protecting-nature-015",
+          "s:b2-protecting-nature-016",
+          "s:b2-protecting-nature-017",
+          "s:b2-protecting-nature-018",
+          "s:b2-protecting-nature-019",
+          "s:b2-protecting-nature-020",
+          "s:b2-protecting-nature-021",
+          "s:b2-protecting-nature-022",
+          "s:b2-protecting-nature-023",
+          "s:b2-protecting-nature-024",
+          "s:b2-protecting-nature-025",
+          "s:b2-protecting-nature-026",
+          "s:b2-protecting-nature-027"
+        ]
+      },
+      {
+        "id": "b2-protecting-nature-l3",
+        "newItems": [
+          "w:contaminate:verb",
+          "w:pesticide:noun",
+          "w:crop:noun",
+          "w:ecosystem:noun",
+          "w:sustainable:adjective",
+          "c:pose-a-threat-to",
+          "c:severely-affect"
+        ],
+        "sentences": [
+          "s:b2-protecting-nature-028",
+          "s:b2-protecting-nature-029",
+          "s:b2-protecting-nature-030",
+          "s:b2-protecting-nature-031",
+          "s:b2-protecting-nature-032",
+          "s:b2-protecting-nature-033",
+          "s:b2-protecting-nature-034",
+          "s:b2-protecting-nature-035",
+          "s:b2-protecting-nature-036",
+          "s:b2-protecting-nature-037",
+          "s:b2-protecting-nature-038",
+          "s:b2-protecting-nature-039",
+          "s:b2-protecting-nature-040",
+          "s:b2-protecting-nature-041"
+        ]
+      },
+      {
+        "id": "b2-protecting-nature-l4",
+        "newItems": [
+          "w:tackle:verb",
+          "w:impose:verb",
+          "w:conservation:noun",
+          "w:crucial:adjective",
+          "w:furthermore:adverb",
+          "c:address-an-issue",
+          "c:highly-controversial"
+        ],
+        "sentences": [
+          "s:b2-protecting-nature-042",
+          "s:b2-protecting-nature-043",
+          "s:b2-protecting-nature-044",
+          "s:b2-protecting-nature-045",
+          "s:b2-protecting-nature-046",
+          "s:b2-protecting-nature-047",
+          "s:b2-protecting-nature-048",
+          "s:b2-protecting-nature-049",
+          "s:b2-protecting-nature-050",
+          "s:b2-protecting-nature-051",
+          "s:b2-protecting-nature-052",
+          "s:b2-protecting-nature-053",
+          "s:b2-protecting-nature-054",
+          "s:b2-protecting-nature-055"
+        ]
+      },
+      {
+        "id": "b2-protecting-nature-l5",
+        "newItems": [
+          "w:implement:verb",
+          "w:eliminate:verb",
+          "w:widespread:adjective",
+          "w:inevitable:adjective",
+          "w:the-tip-of-the-iceberg:phrase",
+          "c:an-impact-on"
+        ],
+        "sentences": [
+          "s:b2-protecting-nature-056",
+          "s:b2-protecting-nature-057",
+          "s:b2-protecting-nature-058",
+          "s:b2-protecting-nature-059",
+          "s:b2-protecting-nature-060",
+          "s:b2-protecting-nature-061",
+          "s:b2-protecting-nature-062",
+          "s:b2-protecting-nature-063",
+          "s:b2-protecting-nature-064",
+          "s:b2-protecting-nature-065",
+          "s:b2-protecting-nature-066",
+          "s:b2-protecting-nature-067"
+        ]
+      },
+      {
+        "id": "b2-protecting-nature-l6",
+        "newItems": [],
+        "sentences": [
+          "s:b2-protecting-nature-014",
+          "s:b2-protecting-nature-020",
+          "s:b2-protecting-nature-028",
+          "s:b2-protecting-nature-034",
+          "s:b2-protecting-nature-044",
+          "s:b2-protecting-nature-050",
+          "s:b2-protecting-nature-056",
+          "s:b2-protecting-nature-062",
+          "s:b2-cost-of-living-016",
+          "s:b2-cost-of-living-030",
+          "s:b2-cost-of-living-042",
+          "s:b2-cost-of-living-058"
+        ]
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g:passive-with-modals",
+      "level": "B2",
+      "topic": "environment",
+      "tags": [
+        "task1",
+        "task2",
+        "speaking"
+      ],
+      "source": "B2 grammar list in the PRD; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "grammar",
+      "title": "Passive with modals",
+      "rule": "Use it to say what must, should or can happen to something, when who does it is not important.",
+      "form": "must/should/can/could/may + be + V3",
+      "area": "passive",
+      "mistake": {
+        "wrong": "The river must protected.",
+        "right": "The river must be protected.",
+        "why": "After a modal verb, the passive needs “be” before V3."
+      },
+      "examples": [
+        "s:b2-protecting-nature-001",
+        "s:b2-protecting-nature-002",
+        "s:b2-protecting-nature-003"
+      ],
+      "practice": [
+        "s:b2-protecting-nature-004",
+        "s:b2-protecting-nature-005",
+        "s:b2-protecting-nature-006",
+        "s:b2-protecting-nature-007",
+        "s:b2-protecting-nature-008",
+        "s:b2-protecting-nature-009",
+        "s:b2-protecting-nature-010",
+        "s:b2-protecting-nature-011",
+        "s:b2-protecting-nature-012",
+        "s:b2-protecting-nature-013",
+        "s:b2-protecting-nature-014",
+        "s:b2-protecting-nature-016",
+        "s:b2-protecting-nature-018",
+        "s:b2-protecting-nature-020",
+        "s:b2-protecting-nature-022",
+        "s:b2-protecting-nature-024",
+        "s:b2-protecting-nature-028",
+        "s:b2-protecting-nature-030",
+        "s:b2-protecting-nature-032",
+        "s:b2-protecting-nature-034",
+        "s:b2-protecting-nature-036",
+        "s:b2-protecting-nature-042",
+        "s:b2-protecting-nature-044",
+        "s:b2-protecting-nature-046",
+        "s:b2-protecting-nature-048",
+        "s:b2-protecting-nature-050",
+        "s:b2-protecting-nature-052",
+        "s:b2-protecting-nature-055",
+        "s:b2-protecting-nature-056",
+        "s:b2-protecting-nature-058",
+        "s:b2-protecting-nature-060",
+        "s:b2-protecting-nature-062",
+        "s:b2-protecting-nature-064",
+        "s:b2-protecting-nature-067"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "id": "w:emission:noun",
+      "level": "B2",
+      "topic": "environment",
+      "tags": [
+        "task1",
+        "task2"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf, VOCABULARY LIST FOR SPEAKING.pdf, Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "emission",
+      "type": "noun",
+      "meaning": "gas or smoke that is sent out into the air, for example by cars",
+      "spellings": [
+        "emission"
+      ],
+      "synonyms": [
+        {
+          "text": "fumes",
+          "note": "gas or smoke that smells strong and can hurt you"
+        }
+      ],
+      "family": [
+        "emit"
+      ],
+      "examples": [
+        "s:b2-protecting-nature-014",
+        "s:b2-protecting-nature-015"
+      ]
+    },
+    {
+      "id": "w:fossil-fuel:noun",
+      "level": "B2",
+      "topic": "environment",
+      "tags": [
+        "task1",
+        "task2"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf, VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "fossil fuel",
+      "type": "noun",
+      "meaning": "coal, oil or gas, which is burned to make energy",
+      "spellings": [
+        "fossil fuel"
+      ],
+      "synonyms": [
+        {
+          "text": "non-renewable fuel"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-protecting-nature-016",
+        "s:b2-protecting-nature-017"
+      ]
+    },
+    {
+      "id": "w:habitat:noun",
+      "level": "B2",
+      "topic": "environment",
+      "tags": [
+        "task2"
+      ],
+      "source": "Collocation.pdf, Writing Task 2 Vocabulary.pdf, VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "habitat",
+      "type": "noun",
+      "meaning": "the natural home of an animal or plant",
+      "spellings": [
+        "habitat"
+      ],
+      "synonyms": [
+        {
+          "text": "natural home"
+        },
+        {
+          "text": "environment",
+          "note": "wider: everything around a living thing"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-protecting-nature-018",
+        "s:b2-protecting-nature-019"
+      ]
+    },
+    {
+      "id": "w:restrict:verb",
+      "level": "B2",
+      "topic": "environment",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "restrict",
+      "type": "verb",
+      "meaning": "to limit what people can do, or how much of something there is",
+      "verb": {
+        "v1": "restrict",
+        "v2": [
+          "restricted"
+        ],
+        "v3": [
+          "restricted"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "restrict"
+      ],
+      "synonyms": [
+        {
+          "text": "limit"
+        },
+        {
+          "text": "control",
+          "note": "more general; it does not always mean making less"
+        }
+      ],
+      "family": [
+        "restriction",
+        "restrictive"
+      ],
+      "examples": [
+        "s:b2-protecting-nature-020",
+        "s:b2-protecting-nature-021"
+      ]
+    },
+    {
+      "id": "w:toxic:adjective",
+      "level": "B2",
+      "topic": "environment",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "toxic",
+      "type": "adjective",
+      "meaning": "containing poison and able to hurt living things",
+      "spellings": [
+        "toxic"
+      ],
+      "synonyms": [
+        {
+          "text": "poisonous"
+        },
+        {
+          "text": "harmful",
+          "note": "more general and less strong"
+        }
+      ],
+      "family": [
+        "toxin",
+        "toxicity"
+      ],
+      "examples": [
+        "s:b2-protecting-nature-022",
+        "s:b2-protecting-nature-023"
+      ]
+    },
+    {
+      "id": "w:contaminate:verb",
+      "level": "B2",
+      "topic": "environment",
+      "tags": [
+        "task2"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "contaminate",
+      "type": "verb",
+      "meaning": "to make water, food or land dirty and dangerous",
+      "verb": {
+        "v1": "contaminate",
+        "v2": [
+          "contaminated"
+        ],
+        "v3": [
+          "contaminated"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "contaminate"
+      ],
+      "synonyms": [
+        {
+          "text": "pollute"
+        },
+        {
+          "text": "poison",
+          "note": "stronger: enough to kill or make someone ill"
+        }
+      ],
+      "family": [
+        "contamination",
+        "contaminated"
+      ],
+      "examples": [
+        "s:b2-protecting-nature-028",
+        "s:b2-protecting-nature-029"
+      ]
+    },
+    {
+      "id": "w:pesticide:noun",
+      "level": "B2",
+      "topic": "environment",
+      "tags": [
+        "task2"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "pesticide",
+      "type": "noun",
+      "meaning": "a chemical used to kill insects that damage plants",
+      "spellings": [
+        "pesticide"
+      ],
+      "synonyms": [
+        {
+          "text": "insecticide",
+          "note": "kills insects only; a pesticide can kill other pests too"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-protecting-nature-030",
+        "s:b2-protecting-nature-031"
+      ]
+    },
+    {
+      "id": "w:crop:noun",
+      "level": "B2",
+      "topic": "environment",
+      "tags": [
+        "task1",
+        "task2"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "crop",
+      "type": "noun",
+      "meaning": "a plant that farmers grow in large amounts for food or to sell",
+      "spellings": [
+        "crop"
+      ],
+      "synonyms": [
+        {
+          "text": "harvest",
+          "note": "the amount collected from the fields"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-protecting-nature-032",
+        "s:b2-protecting-nature-033"
+      ]
+    },
+    {
+      "id": "w:ecosystem:noun",
+      "level": "B2",
+      "topic": "environment",
+      "tags": [
+        "task2"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf, VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "ecosystem",
+      "type": "noun",
+      "meaning": "all the living things in a place and the way they need each other",
+      "spellings": [
+        "ecosystem"
+      ],
+      "synonyms": [
+        {
+          "text": "ecological system"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-protecting-nature-034",
+        "s:b2-protecting-nature-035"
+      ]
+    },
+    {
+      "id": "w:sustainable:adjective",
+      "level": "B2",
+      "topic": "environment",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf, Writing Task 2 Vocabulary.pdf, Collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "sustainable",
+      "type": "adjective",
+      "meaning": "able to continue for a long time without hurting nature",
+      "spellings": [
+        "sustainable"
+      ],
+      "synonyms": [
+        {
+          "text": "environmentally friendly"
+        },
+        {
+          "text": "green",
+          "note": "less formal"
+        }
+      ],
+      "family": [
+        "sustain",
+        "sustainability",
+        "unsustainable"
+      ],
+      "examples": [
+        "s:b2-protecting-nature-036",
+        "s:b2-protecting-nature-037"
+      ]
+    },
+    {
+      "id": "w:tackle:verb",
+      "level": "B2",
+      "topic": "environment",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "tackle",
+      "type": "verb",
+      "meaning": "to try hard to deal with a problem",
+      "verb": {
+        "v1": "tackle",
+        "v2": [
+          "tackled"
+        ],
+        "v3": [
+          "tackled"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "tackle"
+      ],
+      "synonyms": [
+        {
+          "text": "deal with"
+        },
+        {
+          "text": "address"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-protecting-nature-042",
+        "s:b2-protecting-nature-043"
+      ]
+    },
+    {
+      "id": "w:impose:verb",
+      "level": "B2",
+      "topic": "environment",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "impose",
+      "type": "verb",
+      "meaning": "to make people accept a new rule or pay a new tax",
+      "verb": {
+        "v1": "impose",
+        "v2": [
+          "imposed"
+        ],
+        "v3": [
+          "imposed"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "impose"
+      ],
+      "synonyms": [
+        {
+          "text": "introduce",
+          "note": "more neutral; it does not suggest people are forced"
+        }
+      ],
+      "family": [
+        "imposition"
+      ],
+      "examples": [
+        "s:b2-protecting-nature-044",
+        "s:b2-protecting-nature-045"
+      ]
+    },
+    {
+      "id": "w:conservation:noun",
+      "level": "B2",
+      "topic": "environment",
+      "tags": [
+        "task2"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "conservation",
+      "type": "noun",
+      "meaning": "the protection of nature, animals and plants",
+      "spellings": [
+        "conservation"
+      ],
+      "synonyms": [
+        {
+          "text": "protection"
+        },
+        {
+          "text": "preservation"
+        }
+      ],
+      "family": [
+        "conserve",
+        "conservationist"
+      ],
+      "examples": [
+        "s:b2-protecting-nature-046",
+        "s:b2-protecting-nature-047"
+      ]
+    },
+    {
+      "id": "w:crucial:adjective",
+      "level": "B2",
+      "topic": "environment",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "crucial",
+      "type": "adjective",
+      "meaning": "extremely important",
+      "spellings": [
+        "crucial"
+      ],
+      "synonyms": [
+        {
+          "text": "vital"
+        },
+        {
+          "text": "essential"
+        }
+      ],
+      "family": [
+        "crucially"
+      ],
+      "examples": [
+        "s:b2-protecting-nature-048",
+        "s:b2-protecting-nature-049"
+      ]
+    },
+    {
+      "id": "w:furthermore:adverb",
+      "level": "B2",
+      "topic": "environment",
+      "tags": [
+        "linking",
+        "task2",
+        "academic"
+      ],
+      "source": "Linking words for IELTS.pdf, Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "furthermore",
+      "type": "adverb",
+      "meaning": "used to add another point: also",
+      "spellings": [
+        "furthermore"
+      ],
+      "synonyms": [
+        {
+          "text": "moreover"
+        },
+        {
+          "text": "in addition"
+        },
+        {
+          "text": "additionally"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-protecting-nature-050",
+        "s:b2-protecting-nature-051"
+      ]
+    },
+    {
+      "id": "w:implement:verb",
+      "level": "B2",
+      "topic": "environment",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "implement",
+      "type": "verb",
+      "meaning": "to start using a plan, rule or system",
+      "verb": {
+        "v1": "implement",
+        "v2": [
+          "implemented"
+        ],
+        "v3": [
+          "implemented"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "implement"
+      ],
+      "synonyms": [
+        {
+          "text": "carry out"
+        },
+        {
+          "text": "put into practice"
+        }
+      ],
+      "family": [
+        "implementation"
+      ],
+      "examples": [
+        "s:b2-protecting-nature-056",
+        "s:b2-protecting-nature-057"
+      ]
+    },
+    {
+      "id": "w:eliminate:verb",
+      "level": "B2",
+      "topic": "environment",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "eliminate",
+      "type": "verb",
+      "meaning": "to remove something completely",
+      "verb": {
+        "v1": "eliminate",
+        "v2": [
+          "eliminated"
+        ],
+        "v3": [
+          "eliminated"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "eliminate"
+      ],
+      "synonyms": [
+        {
+          "text": "get rid of",
+          "note": "less formal"
+        },
+        {
+          "text": "eradicate"
+        }
+      ],
+      "family": [
+        "elimination"
+      ],
+      "examples": [
+        "s:b2-protecting-nature-058",
+        "s:b2-protecting-nature-059"
+      ]
+    },
+    {
+      "id": "w:widespread:adjective",
+      "level": "B2",
+      "topic": "environment",
+      "tags": [
+        "task1",
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "widespread",
+      "type": "adjective",
+      "meaning": "happening in many places or among many people",
+      "spellings": [
+        "widespread"
+      ],
+      "synonyms": [
+        {
+          "text": "common"
+        },
+        {
+          "text": "extensive"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-protecting-nature-060",
+        "s:b2-protecting-nature-061"
+      ]
+    },
+    {
+      "id": "w:inevitable:adjective",
+      "level": "B2",
+      "topic": "environment",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "inevitable",
+      "type": "adjective",
+      "meaning": "certain to happen and impossible to avoid",
+      "spellings": [
+        "inevitable"
+      ],
+      "synonyms": [
+        {
+          "text": "unavoidable"
+        },
+        {
+          "text": "certain"
+        }
+      ],
+      "family": [
+        "inevitably",
+        "inevitability"
+      ],
+      "examples": [
+        "s:b2-protecting-nature-062",
+        "s:b2-protecting-nature-063"
+      ]
+    },
+    {
+      "id": "w:the-tip-of-the-iceberg:phrase",
+      "level": "B2",
+      "topic": "environment",
+      "tags": [
+        "speaking",
+        "idiom"
+      ],
+      "source": "IDIOMS FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "the tip of the iceberg",
+      "type": "phrase",
+      "meaning": "a small part of a much bigger problem",
+      "spellings": [
+        "the tip of the iceberg"
+      ],
+      "synonyms": [
+        {
+          "text": "only a small part",
+          "note": "plain wording for the same idea"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-protecting-nature-064",
+        "s:b2-protecting-nature-065"
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "id": "c:renewable-energy",
+      "level": "B2",
+      "topic": "environment",
+      "tags": [
+        "task1",
+        "task2"
+      ],
+      "source": "Collocation.pdf, Academic collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "renewable energy",
+      "meaning": "energy from things that do not run out, such as the sun and wind",
+      "gap": "renewable",
+      "accepted": [
+        "green",
+        "clean",
+        "sustainable"
+      ],
+      "wrongPartners": [
+        "repeatable",
+        "returnable",
+        "reusable"
+      ],
+      "pattern": "adj+noun",
+      "examples": [
+        "s:b2-protecting-nature-024",
+        "s:b2-protecting-nature-025"
+      ]
+    },
+    {
+      "id": "c:contribute-to",
+      "level": "B2",
+      "topic": "environment",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "contribute to",
+      "meaning": "to be one of the things that cause or help something",
+      "gap": "to",
+      "accepted": [
+        "towards"
+      ],
+      "wrongPartners": [
+        "for",
+        "on",
+        "at"
+      ],
+      "pattern": "verb+prep",
+      "examples": [
+        "s:b2-protecting-nature-026",
+        "s:b2-protecting-nature-027"
+      ]
+    },
+    {
+      "id": "c:pose-a-threat-to",
+      "level": "B2",
+      "topic": "environment",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "pose a threat to",
+      "meaning": "to be a possible danger to someone or something",
+      "gap": "pose",
+      "accepted": [
+        "present",
+        "represent",
+        "be"
+      ],
+      "wrongPartners": [
+        "do",
+        "give",
+        "put"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b2-protecting-nature-038",
+        "s:b2-protecting-nature-039"
+      ]
+    },
+    {
+      "id": "c:severely-affect",
+      "level": "B2",
+      "topic": "environment",
+      "tags": [
+        "task1",
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "severely affect",
+      "meaning": "to have a very bad effect on something",
+      "gap": "severely",
+      "accepted": [
+        "badly",
+        "seriously",
+        "greatly",
+        "significantly",
+        "strongly"
+      ],
+      "wrongPartners": [
+        "highly",
+        "tightly",
+        "heavy"
+      ],
+      "pattern": "verb+adv",
+      "examples": [
+        "s:b2-protecting-nature-040",
+        "s:b2-protecting-nature-041"
+      ]
+    },
+    {
+      "id": "c:address-an-issue",
+      "level": "B2",
+      "topic": "environment",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "address an issue",
+      "meaning": "to start dealing with a problem",
+      "gap": "address",
+      "accepted": [
+        "tackle",
+        "deal with",
+        "discuss",
+        "resolve",
+        "raise"
+      ],
+      "wrongPartners": [
+        "answer",
+        "direct",
+        "speak"
+      ],
+      "pattern": "verb+noun",
+      "examples": [
+        "s:b2-protecting-nature-052",
+        "s:b2-protecting-nature-053"
+      ]
+    },
+    {
+      "id": "c:highly-controversial",
+      "level": "B2",
+      "topic": "environment",
+      "tags": [
+        "task2"
+      ],
+      "source": "Collocation.pdf, Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "highly controversial",
+      "meaning": "causing a lot of disagreement",
+      "gap": "highly",
+      "accepted": [
+        "very",
+        "extremely",
+        "deeply",
+        "hugely",
+        "particularly",
+        "quite",
+        "rather"
+      ],
+      "wrongPartners": [
+        "strongly",
+        "heavily",
+        "largely"
+      ],
+      "pattern": "adv+adj",
+      "examples": [
+        "s:b2-protecting-nature-054",
+        "s:b2-protecting-nature-055"
+      ]
+    },
+    {
+      "id": "c:an-impact-on",
+      "level": "B2",
+      "topic": "environment",
+      "tags": [
+        "task1",
+        "task2",
+        "academic"
+      ],
+      "source": "Writing Task 1 Advanced Vocabulary.pdf, Writing Task 2 Vocabulary.pdf, Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "an impact on",
+      "meaning": "an effect on someone or something",
+      "gap": "on",
+      "accepted": [
+        "upon"
+      ],
+      "wrongPartners": [
+        "in",
+        "to",
+        "for"
+      ],
+      "pattern": "noun+prep",
+      "examples": [
+        "s:b2-protecting-nature-066",
+        "s:b2-protecting-nature-067"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s:b2-protecting-nature-001",
+      "text": "More trees must be planted.",
+      "grammar": "g:passive-with-modals",
+      "uses": [
+        "g:passive-with-modals"
+      ],
+      "blanks": [
+        {
+          "item": "g:passive-with-modals",
+          "answer": "must be planted",
+          "accepted": [],
+          "cue": "(must / plant)",
+          "wrong": [
+            "must plant",
+            "must be planting",
+            "must been planted"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-002",
+      "text": "Old bottles can be used again.",
+      "grammar": "g:passive-with-modals",
+      "uses": [
+        "g:passive-with-modals"
+      ],
+      "blanks": [
+        {
+          "item": "g:passive-with-modals",
+          "answer": "can be used",
+          "accepted": [],
+          "cue": "(can / use)",
+          "wrong": [
+            "can use",
+            "can be using",
+            "can been used"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-003",
+      "text": "Cars should be left at home.",
+      "grammar": "g:passive-with-modals",
+      "uses": [
+        "g:passive-with-modals"
+      ],
+      "blanks": [
+        {
+          "item": "g:passive-with-modals",
+          "answer": "should be left",
+          "accepted": [],
+          "cue": "(should / leave)",
+          "wrong": [
+            "should leave",
+            "should be leaving",
+            "should been left"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-004",
+      "text": "The windows must be checked every night.",
+      "grammar": "g:passive-with-modals",
+      "uses": [
+        "g:passive-with-modals"
+      ],
+      "blanks": [
+        {
+          "item": "g:passive-with-modals",
+          "answer": "must be checked",
+          "accepted": [],
+          "cue": "(must / check)",
+          "wrong": [
+            "must check",
+            "must be checking",
+            "must been checked"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-005",
+      "text": "Phones must not be used in class.",
+      "grammar": "g:passive-with-modals",
+      "uses": [
+        "g:passive-with-modals"
+      ],
+      "blanks": [
+        {
+          "item": "g:passive-with-modals",
+          "answer": "must not be used",
+          "accepted": [],
+          "cue": "(must not / use)",
+          "wrong": [
+            "must not use",
+            "must not be using",
+            "must not been used"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-006",
+      "text": "The work can be done at home.",
+      "grammar": "g:passive-with-modals",
+      "uses": [
+        "g:passive-with-modals"
+      ],
+      "blanks": [
+        {
+          "item": "g:passive-with-modals",
+          "answer": "can be done",
+          "accepted": [],
+          "cue": "(can / do)",
+          "wrong": [
+            "can do",
+            "can be doing",
+            "can been done"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-007",
+      "text": "The bill should be paid by Friday.",
+      "grammar": "g:passive-with-modals",
+      "uses": [
+        "g:passive-with-modals"
+      ],
+      "blanks": [
+        {
+          "item": "g:passive-with-modals",
+          "answer": "should be paid",
+          "accepted": [],
+          "cue": "(should / pay)",
+          "wrong": [
+            "should pay",
+            "should be paying",
+            "should been paid"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-008",
+      "text": "The kitchen should be cleaned every day.",
+      "grammar": "g:passive-with-modals",
+      "uses": [
+        "g:passive-with-modals"
+      ],
+      "blanks": [
+        {
+          "item": "g:passive-with-modals",
+          "answer": "should be cleaned",
+          "accepted": [],
+          "cue": "(should / clean)",
+          "wrong": [
+            "should clean",
+            "should be cleaning",
+            "should been cleaned"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-009",
+      "text": "Children should be taught to swim.",
+      "grammar": "g:passive-with-modals",
+      "uses": [
+        "g:passive-with-modals"
+      ],
+      "blanks": [
+        {
+          "item": "g:passive-with-modals",
+          "answer": "should be taught",
+          "accepted": [],
+          "cue": "(should / teach)",
+          "wrong": [
+            "should teach",
+            "should be teaching",
+            "should been taught"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-010",
+      "text": "The meeting may be held on Monday.",
+      "grammar": "g:passive-with-modals",
+      "uses": [
+        "g:passive-with-modals"
+      ],
+      "blanks": [
+        {
+          "item": "g:passive-with-modals",
+          "answer": "may be held",
+          "accepted": [],
+          "cue": "(may / hold)",
+          "wrong": [
+            "may hold",
+            "may be holding",
+            "may been held"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-011",
+      "text": "These shoes cannot be washed.",
+      "grammar": "g:passive-with-modals",
+      "uses": [
+        "g:passive-with-modals"
+      ],
+      "blanks": [
+        {
+          "item": "g:passive-with-modals",
+          "answer": "cannot be washed",
+          "accepted": [],
+          "cue": "(cannot / wash)",
+          "wrong": [
+            "cannot wash",
+            "cannot be washing",
+            "cannot been washed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-012",
+      "text": "The letter could be sent today.",
+      "grammar": "g:passive-with-modals",
+      "uses": [
+        "g:passive-with-modals"
+      ],
+      "blanks": [
+        {
+          "item": "g:passive-with-modals",
+          "answer": "could be sent",
+          "accepted": [],
+          "cue": "(could / send)",
+          "wrong": [
+            "could send",
+            "could be sending",
+            "could been sent"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-013",
+      "text": "Your name must be written here.",
+      "grammar": "g:passive-with-modals",
+      "uses": [
+        "g:passive-with-modals"
+      ],
+      "blanks": [
+        {
+          "item": "g:passive-with-modals",
+          "answer": "must be written",
+          "accepted": [],
+          "cue": "(must / write)",
+          "wrong": [
+            "must write",
+            "must be writing",
+            "must been written"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-014",
+      "text": "Emissions from cars must be controlled.",
+      "grammar": "g:passive-with-modals",
+      "uses": [
+        "g:passive-with-modals",
+        "w:emission:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:emission:noun",
+          "answer": "Emissions",
+          "accepted": [],
+          "cue": "(gases sent into the air)",
+          "wrong": [
+            "Habitats",
+            "Incomes",
+            "Consumers"
+          ]
+        },
+        {
+          "item": "g:passive-with-modals",
+          "answer": "must be controlled",
+          "accepted": [],
+          "cue": "(must / control)",
+          "wrong": [
+            "must control",
+            "must be controlling",
+            "must been controlled"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-015",
+      "text": "Factory emissions make the air dirty.",
+      "uses": [
+        "w:emission:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:emission:noun",
+          "answer": "emissions",
+          "accepted": [],
+          "cue": "(gases sent into the air)",
+          "wrong": [
+            "habitats",
+            "incomes",
+            "subsidies"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-016",
+      "text": "Fossil fuels should be replaced by clean energy.",
+      "grammar": "g:passive-with-modals",
+      "uses": [
+        "g:passive-with-modals",
+        "w:fossil-fuel:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:fossil-fuel:noun",
+          "answer": "Fossil fuels",
+          "accepted": [],
+          "cue": "(coal, oil and gas)",
+          "wrong": [
+            "Subsidies",
+            "Habitats",
+            "Households"
+          ]
+        },
+        {
+          "item": "g:passive-with-modals",
+          "answer": "should be replaced",
+          "accepted": [],
+          "cue": "(should / replace)",
+          "wrong": [
+            "should replace",
+            "should be replacing",
+            "should been replaced"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-017",
+      "text": "Oil is a fossil fuel.",
+      "uses": [
+        "w:fossil-fuel:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:fossil-fuel:noun",
+          "answer": "fossil fuel",
+          "accepted": [],
+          "cue": "(like coal and gas)",
+          "wrong": [
+            "subsidy",
+            "habitat",
+            "household"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-018",
+      "text": "The habitat of these birds must be protected.",
+      "grammar": "g:passive-with-modals",
+      "uses": [
+        "g:passive-with-modals",
+        "w:habitat:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:habitat:noun",
+          "answer": "habitat",
+          "accepted": [],
+          "cue": "(natural home)",
+          "wrong": [
+            "emission",
+            "income",
+            "mortgage"
+          ]
+        },
+        {
+          "item": "g:passive-with-modals",
+          "answer": "must be protected",
+          "accepted": [],
+          "cue": "(must / protect)",
+          "wrong": [
+            "must protect",
+            "must be protecting",
+            "must been protected"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-019",
+      "text": "The forest is a perfect habitat for bears.",
+      "uses": [
+        "w:habitat:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:habitat:noun",
+          "answer": "habitat",
+          "accepted": [],
+          "cue": "(natural home)",
+          "wrong": [
+            "emission",
+            "income",
+            "household"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-020",
+      "text": "Traffic in the city centre should be restricted.",
+      "grammar": "g:passive-with-modals",
+      "uses": [
+        "g:passive-with-modals",
+        "w:restrict:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:restrict:verb",
+          "answer": "restricted",
+          "accepted": [],
+          "cue": "(limited)",
+          "wrong": [
+            "purchased",
+            "exceeded",
+            "replaced"
+          ]
+        },
+        {
+          "item": "g:passive-with-modals",
+          "answer": "should be restricted",
+          "accepted": [],
+          "cue": "(should / restrict)",
+          "wrong": [
+            "should restrict",
+            "should be restricting",
+            "should been restricted"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-021",
+      "text": "The new law restricts the use of plastic bags.",
+      "uses": [
+        "w:restrict:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:restrict:verb",
+          "answer": "restricts",
+          "accepted": [],
+          "cue": "(limits)",
+          "wrong": [
+            "purchases",
+            "exceeds",
+            "supports"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-022",
+      "text": "Toxic gas must be removed from the building.",
+      "grammar": "g:passive-with-modals",
+      "uses": [
+        "g:passive-with-modals",
+        "w:toxic:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:toxic:adjective",
+          "answer": "Toxic",
+          "accepted": [],
+          "cue": "(poisonous)",
+          "wrong": [
+            "Fresh",
+            "Cold",
+            "Clean"
+          ]
+        },
+        {
+          "item": "g:passive-with-modals",
+          "answer": "must be removed",
+          "accepted": [],
+          "cue": "(must / remove)",
+          "wrong": [
+            "must remove",
+            "must be removing",
+            "must been removed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-023",
+      "text": "The smoke from the fire was toxic.",
+      "uses": [
+        "w:toxic:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:toxic:adjective",
+          "answer": "toxic",
+          "accepted": [],
+          "cue": "(poisonous)",
+          "wrong": [
+            "fresh",
+            "natural",
+            "clean"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-024",
+      "text": "More renewable energy should be used in schools.",
+      "grammar": "g:passive-with-modals",
+      "uses": [
+        "g:passive-with-modals",
+        "c:renewable-energy"
+      ],
+      "blanks": [
+        {
+          "item": "c:renewable-energy",
+          "answer": "renewable",
+          "accepted": [
+            "green",
+            "clean",
+            "sustainable"
+          ],
+          "cue": "(it does not run out)",
+          "wrong": [
+            "repeatable",
+            "returnable",
+            "reusable"
+          ]
+        },
+        {
+          "item": "g:passive-with-modals",
+          "answer": "should be used",
+          "accepted": [],
+          "cue": "(should / use)",
+          "wrong": [
+            "should use",
+            "should be using",
+            "should been used"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-025",
+      "text": "Wind and sunlight give us renewable energy.",
+      "uses": [
+        "c:renewable-energy"
+      ],
+      "blanks": [
+        {
+          "item": "c:renewable-energy",
+          "answer": "renewable",
+          "accepted": [
+            "green",
+            "clean",
+            "sustainable"
+          ],
+          "cue": "(it does not run out)",
+          "wrong": [
+            "repeatable",
+            "returnable",
+            "reusable"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-026",
+      "text": "Cars and planes contribute to climate change.",
+      "uses": [
+        "c:contribute-to"
+      ],
+      "blanks": [
+        {
+          "item": "c:contribute-to",
+          "answer": "to",
+          "accepted": [
+            "towards"
+          ],
+          "cue": "(preposition)",
+          "wrong": [
+            "for",
+            "on",
+            "at"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-027",
+      "text": "Everyone can contribute to a cleaner city.",
+      "uses": [
+        "c:contribute-to"
+      ],
+      "blanks": [
+        {
+          "item": "c:contribute-to",
+          "answer": "to",
+          "accepted": [
+            "towards"
+          ],
+          "cue": "(preposition)",
+          "wrong": [
+            "for",
+            "on",
+            "at"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-028",
+      "text": "Rivers can be contaminated by factory waste.",
+      "grammar": "g:passive-with-modals",
+      "uses": [
+        "g:passive-with-modals",
+        "w:contaminate:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:contaminate:verb",
+          "answer": "contaminated",
+          "accepted": [],
+          "cue": "(made dirty and dangerous)",
+          "wrong": [
+            "restricted",
+            "purchased",
+            "protected"
+          ]
+        },
+        {
+          "item": "g:passive-with-modals",
+          "answer": "can be contaminated",
+          "accepted": [],
+          "cue": "(can / contaminate)",
+          "wrong": [
+            "can contaminate",
+            "can be contaminating",
+            "can been contaminated"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-029",
+      "text": "Oil from the ship contaminated the beach.",
+      "uses": [
+        "w:contaminate:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:contaminate:verb",
+          "answer": "contaminated",
+          "accepted": [],
+          "cue": "(made dirty and dangerous)",
+          "wrong": [
+            "restricted",
+            "purchased",
+            "cleaned"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-030",
+      "text": "Pesticides should not be used near rivers.",
+      "grammar": "g:passive-with-modals",
+      "uses": [
+        "g:passive-with-modals",
+        "w:pesticide:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:pesticide:noun",
+          "answer": "Pesticides",
+          "accepted": [],
+          "cue": "(chemicals that kill insects)",
+          "wrong": [
+            "Habitats",
+            "Crops",
+            "Subsidies"
+          ]
+        },
+        {
+          "item": "g:passive-with-modals",
+          "answer": "should not be used",
+          "accepted": [],
+          "cue": "(should not / use)",
+          "wrong": [
+            "should not use",
+            "should not be using",
+            "should not been used"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-031",
+      "text": "The farmer put a pesticide on his apple trees.",
+      "uses": [
+        "w:pesticide:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:pesticide:noun",
+          "answer": "pesticide",
+          "accepted": [],
+          "cue": "(a chemical that kills insects)",
+          "wrong": [
+            "habitat",
+            "crop",
+            "mortgage"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-032",
+      "text": "Crops must be watered every day in summer.",
+      "grammar": "g:passive-with-modals",
+      "uses": [
+        "g:passive-with-modals",
+        "w:crop:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:crop:noun",
+          "answer": "Crops",
+          "accepted": [],
+          "cue": "(plants grown by farmers)",
+          "wrong": [
+            "Pesticides",
+            "Habitats",
+            "Emissions"
+          ]
+        },
+        {
+          "item": "g:passive-with-modals",
+          "answer": "must be watered",
+          "accepted": [],
+          "cue": "(must / water)",
+          "wrong": [
+            "must water",
+            "must be watering",
+            "must been watered"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-033",
+      "text": "Rice is the main crop in this area.",
+      "uses": [
+        "w:crop:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:crop:noun",
+          "answer": "crop",
+          "accepted": [],
+          "cue": "(plant grown by farmers)",
+          "wrong": [
+            "pesticide",
+            "habitat",
+            "emission"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-034",
+      "text": "The whole ecosystem can be damaged by toxic waste.",
+      "grammar": "g:passive-with-modals",
+      "uses": [
+        "g:passive-with-modals",
+        "w:toxic:adjective",
+        "w:ecosystem:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:ecosystem:noun",
+          "answer": "ecosystem",
+          "accepted": [],
+          "cue": "(living things in one place)",
+          "wrong": [
+            "pesticide",
+            "emission",
+            "subsidy"
+          ]
+        },
+        {
+          "item": "g:passive-with-modals",
+          "answer": "can be damaged",
+          "accepted": [],
+          "cue": "(can / damage)",
+          "wrong": [
+            "can damage",
+            "can be damaging",
+            "can been damaged"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-035",
+      "text": "A lake is a small ecosystem of fish, plants and birds.",
+      "uses": [
+        "w:ecosystem:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:ecosystem:noun",
+          "answer": "ecosystem",
+          "accepted": [],
+          "cue": "(living things in one place)",
+          "wrong": [
+            "pesticide",
+            "emission",
+            "fossil fuel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-036",
+      "text": "Food should be produced in a more sustainable way.",
+      "grammar": "g:passive-with-modals",
+      "uses": [
+        "g:passive-with-modals",
+        "w:sustainable:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:sustainable:adjective",
+          "answer": "sustainable",
+          "accepted": [],
+          "cue": "(not hurting nature)",
+          "wrong": [
+            "toxic",
+            "expensive",
+            "dangerous"
+          ]
+        },
+        {
+          "item": "g:passive-with-modals",
+          "answer": "should be produced",
+          "accepted": [],
+          "cue": "(should / produce)",
+          "wrong": [
+            "should produce",
+            "should be producing",
+            "should been produced"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-037",
+      "text": "Cycling is a cheap and sustainable way to travel.",
+      "uses": [
+        "w:sustainable:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:sustainable:adjective",
+          "answer": "sustainable",
+          "accepted": [],
+          "cue": "(not hurting nature)",
+          "wrong": [
+            "toxic",
+            "slow",
+            "dangerous"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-038",
+      "text": "Pesticides pose a threat to birds.",
+      "uses": [
+        "w:pesticide:noun",
+        "c:pose-a-threat-to"
+      ],
+      "blanks": [
+        {
+          "item": "c:pose-a-threat-to",
+          "answer": "pose",
+          "accepted": [
+            "present",
+            "represent",
+            "are"
+          ],
+          "cue": "(are a danger)",
+          "wrong": [
+            "do",
+            "give",
+            "put"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-039",
+      "text": "Plastic in the sea poses a threat to fish.",
+      "uses": [
+        "c:pose-a-threat-to"
+      ],
+      "blanks": [
+        {
+          "item": "c:pose-a-threat-to",
+          "answer": "poses",
+          "accepted": [
+            "presents",
+            "represents",
+            "is"
+          ],
+          "cue": "(is a danger)",
+          "wrong": [
+            "does",
+            "gives",
+            "puts"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-040",
+      "text": "The cold winter severely affected the crops.",
+      "uses": [
+        "w:crop:noun",
+        "c:severely-affect"
+      ],
+      "blanks": [
+        {
+          "item": "c:severely-affect",
+          "answer": "severely",
+          "accepted": [
+            "badly",
+            "seriously",
+            "greatly",
+            "significantly",
+            "strongly"
+          ],
+          "cue": "(very badly)",
+          "wrong": [
+            "highly",
+            "tightly",
+            "heavy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-041",
+      "text": "Small farms can be severely affected by dry weather.",
+      "uses": [
+        "c:severely-affect",
+        "g:passive-with-modals"
+      ],
+      "blanks": [
+        {
+          "item": "c:severely-affect",
+          "answer": "severely",
+          "accepted": [
+            "badly",
+            "seriously",
+            "greatly",
+            "significantly",
+            "strongly"
+          ],
+          "cue": "(very badly)",
+          "wrong": [
+            "highly",
+            "tightly",
+            "heavy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-042",
+      "text": "Air pollution must be tackled by every city.",
+      "grammar": "g:passive-with-modals",
+      "uses": [
+        "g:passive-with-modals",
+        "w:tackle:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:tackle:verb",
+          "answer": "tackled",
+          "accepted": [],
+          "cue": "(dealt with)",
+          "wrong": [
+            "imposed",
+            "contaminated",
+            "purchased"
+          ]
+        },
+        {
+          "item": "g:passive-with-modals",
+          "answer": "must be tackled",
+          "accepted": [],
+          "cue": "(must / tackle)",
+          "wrong": [
+            "must tackle",
+            "must be tackling",
+            "must been tackled"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-043",
+      "text": "The school tackled the problem of food waste.",
+      "uses": [
+        "w:tackle:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:tackle:verb",
+          "answer": "tackled",
+          "accepted": [],
+          "cue": "(tried to deal with)",
+          "wrong": [
+            "imposed",
+            "contaminated",
+            "purchased"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-044",
+      "text": "A tax could be imposed on plastic bags.",
+      "grammar": "g:passive-with-modals",
+      "uses": [
+        "g:passive-with-modals",
+        "w:impose:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:impose:verb",
+          "answer": "imposed",
+          "accepted": [],
+          "cue": "(people are made to accept it)",
+          "wrong": [
+            "tackled",
+            "purchased",
+            "contaminated"
+          ]
+        },
+        {
+          "item": "g:passive-with-modals",
+          "answer": "could be imposed",
+          "accepted": [],
+          "cue": "(could / impose)",
+          "wrong": [
+            "could impose",
+            "could be imposing",
+            "could been imposed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-045",
+      "text": "The government imposed new rules on factories.",
+      "uses": [
+        "w:impose:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:impose:verb",
+          "answer": "imposed",
+          "accepted": [],
+          "cue": "(made them accept)",
+          "wrong": [
+            "tackled",
+            "purchased",
+            "contaminated"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-046",
+      "text": "More money should be spent on conservation.",
+      "grammar": "g:passive-with-modals",
+      "uses": [
+        "g:passive-with-modals",
+        "w:conservation:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:conservation:noun",
+          "answer": "conservation",
+          "accepted": [],
+          "cue": "(protecting nature)",
+          "wrong": [
+            "inflation",
+            "pollution",
+            "tourism"
+          ]
+        },
+        {
+          "item": "g:passive-with-modals",
+          "answer": "should be spent",
+          "accepted": [],
+          "cue": "(should / spend)",
+          "wrong": [
+            "should spend",
+            "should be spending",
+            "should been spent"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-047",
+      "text": "She works for a wildlife conservation group.",
+      "uses": [
+        "w:conservation:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:conservation:noun",
+          "answer": "conservation",
+          "accepted": [],
+          "cue": "(protecting nature)",
+          "wrong": [
+            "inflation",
+            "pollution",
+            "music"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-048",
+      "text": "Crucial habitats must be protected by law.",
+      "grammar": "g:passive-with-modals",
+      "uses": [
+        "g:passive-with-modals",
+        "w:habitat:noun",
+        "w:crucial:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:crucial:adjective",
+          "answer": "Crucial",
+          "accepted": [],
+          "cue": "(extremely important)",
+          "wrong": [
+            "Toxic",
+            "Cheap",
+            "Empty"
+          ]
+        },
+        {
+          "item": "g:passive-with-modals",
+          "answer": "must be protected",
+          "accepted": [],
+          "cue": "(must / protect)",
+          "wrong": [
+            "must protect",
+            "must be protecting",
+            "must been protected"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-049",
+      "text": "Clean water is crucial for every ecosystem.",
+      "uses": [
+        "w:ecosystem:noun",
+        "w:crucial:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:crucial:adjective",
+          "answer": "crucial",
+          "accepted": [],
+          "cue": "(extremely important)",
+          "wrong": [
+            "toxic",
+            "cheap",
+            "useless"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-050",
+      "text": "Bikes are cheap. Furthermore, they can be used by almost everyone.",
+      "grammar": "g:passive-with-modals",
+      "uses": [
+        "g:passive-with-modals",
+        "w:furthermore:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:furthermore:adverb",
+          "answer": "Furthermore",
+          "accepted": [],
+          "cue": "(also)",
+          "wrong": [
+            "However",
+            "Instead",
+            "Consequently"
+          ]
+        },
+        {
+          "item": "g:passive-with-modals",
+          "answer": "can be used",
+          "accepted": [],
+          "cue": "(can / use)",
+          "wrong": [
+            "can use",
+            "can be using",
+            "can been used"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-051",
+      "text": "The bus is slow. Furthermore, it is often late.",
+      "uses": [
+        "w:furthermore:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:furthermore:adverb",
+          "answer": "Furthermore",
+          "accepted": [],
+          "cue": "(also)",
+          "wrong": [
+            "However",
+            "Instead",
+            "Consequently"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-052",
+      "text": "The issue of plastic waste must be addressed now.",
+      "grammar": "g:passive-with-modals",
+      "uses": [
+        "g:passive-with-modals",
+        "c:address-an-issue"
+      ],
+      "blanks": [
+        {
+          "item": "c:address-an-issue",
+          "answer": "addressed",
+          "accepted": [
+            "tackled",
+            "dealt with",
+            "discussed",
+            "resolved",
+            "raised"
+          ],
+          "cue": "(start to solve)",
+          "wrong": [
+            "answered",
+            "directed",
+            "spoken"
+          ]
+        },
+        {
+          "item": "g:passive-with-modals",
+          "answer": "must be addressed",
+          "accepted": [],
+          "cue": "(must / address)",
+          "wrong": [
+            "must address",
+            "must be addressing",
+            "must been addressed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-053",
+      "text": "World leaders met to address the issue of climate change.",
+      "uses": [
+        "c:address-an-issue"
+      ],
+      "blanks": [
+        {
+          "item": "c:address-an-issue",
+          "answer": "address",
+          "accepted": [
+            "tackle",
+            "deal with",
+            "discuss",
+            "resolve",
+            "raise"
+          ],
+          "cue": "(start to solve)",
+          "wrong": [
+            "answer",
+            "direct",
+            "speak"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-054",
+      "text": "The plan to build a new airport is highly controversial.",
+      "uses": [
+        "c:highly-controversial"
+      ],
+      "blanks": [
+        {
+          "item": "c:highly-controversial",
+          "answer": "highly",
+          "accepted": [
+            "very",
+            "extremely",
+            "deeply",
+            "hugely",
+            "particularly",
+            "quite",
+            "rather"
+          ],
+          "cue": "(to a great degree)",
+          "wrong": [
+            "strongly",
+            "heavily",
+            "largely"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-055",
+      "text": "Highly controversial plans should be discussed by everyone.",
+      "grammar": "g:passive-with-modals",
+      "uses": [
+        "g:passive-with-modals",
+        "c:highly-controversial"
+      ],
+      "blanks": [
+        {
+          "item": "c:highly-controversial",
+          "answer": "Highly",
+          "accepted": [
+            "Very",
+            "Extremely",
+            "Deeply",
+            "Hugely",
+            "Particularly",
+            "Quite",
+            "Rather"
+          ],
+          "cue": "(to a great degree)",
+          "wrong": [
+            "Strongly",
+            "Heavily",
+            "Largely"
+          ]
+        },
+        {
+          "item": "g:passive-with-modals",
+          "answer": "should be discussed",
+          "accepted": [],
+          "cue": "(should / discuss)",
+          "wrong": [
+            "should discuss",
+            "should be discussing",
+            "should been discussed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-056",
+      "text": "The new rules must be implemented by next year.",
+      "grammar": "g:passive-with-modals",
+      "uses": [
+        "g:passive-with-modals",
+        "w:implement:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:implement:verb",
+          "answer": "implemented",
+          "accepted": [],
+          "cue": "(put into practice)",
+          "wrong": [
+            "contaminated",
+            "purchased",
+            "exceeded"
+          ]
+        },
+        {
+          "item": "g:passive-with-modals",
+          "answer": "must be implemented",
+          "accepted": [],
+          "cue": "(must / implement)",
+          "wrong": [
+            "must implement",
+            "must be implementing",
+            "must been implemented"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-057",
+      "text": "The city implemented a plan to cut traffic.",
+      "uses": [
+        "w:implement:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:implement:verb",
+          "answer": "implemented",
+          "accepted": [],
+          "cue": "(put into practice)",
+          "wrong": [
+            "contaminated",
+            "purchased",
+            "exceeded"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-058",
+      "text": "Plastic bags could be eliminated in ten years.",
+      "grammar": "g:passive-with-modals",
+      "uses": [
+        "g:passive-with-modals",
+        "w:eliminate:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:eliminate:verb",
+          "answer": "eliminated",
+          "accepted": [],
+          "cue": "(removed completely)",
+          "wrong": [
+            "implemented",
+            "imposed",
+            "contaminated"
+          ]
+        },
+        {
+          "item": "g:passive-with-modals",
+          "answer": "could be eliminated",
+          "accepted": [],
+          "cue": "(could / eliminate)",
+          "wrong": [
+            "could eliminate",
+            "could be eliminating",
+            "could been eliminated"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-059",
+      "text": "The company eliminated toxic paint from its toys.",
+      "uses": [
+        "w:toxic:adjective",
+        "w:eliminate:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:eliminate:verb",
+          "answer": "eliminated",
+          "accepted": [],
+          "cue": "(removed completely)",
+          "wrong": [
+            "implemented",
+            "imposed",
+            "tackled"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-060",
+      "text": "Widespread damage can be caused by one storm.",
+      "grammar": "g:passive-with-modals",
+      "uses": [
+        "g:passive-with-modals",
+        "w:widespread:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:widespread:adjective",
+          "answer": "Widespread",
+          "accepted": [],
+          "cue": "(in many places)",
+          "wrong": [
+            "Rare",
+            "Empty",
+            "Private"
+          ]
+        },
+        {
+          "item": "g:passive-with-modals",
+          "answer": "can be caused",
+          "accepted": [],
+          "cue": "(can / cause)",
+          "wrong": [
+            "can cause",
+            "can be causing",
+            "can been caused"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-061",
+      "text": "There is widespread support for renewable energy.",
+      "uses": [
+        "w:widespread:adjective",
+        "c:renewable-energy"
+      ],
+      "blanks": [
+        {
+          "item": "w:widespread:adjective",
+          "answer": "widespread",
+          "accepted": [],
+          "cue": "(among many people)",
+          "wrong": [
+            "rare",
+            "empty",
+            "private"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-062",
+      "text": "Some change is inevitable, but most damage can be avoided.",
+      "grammar": "g:passive-with-modals",
+      "uses": [
+        "g:passive-with-modals",
+        "w:inevitable:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:inevitable:adjective",
+          "answer": "inevitable",
+          "accepted": [],
+          "cue": "(certain to happen)",
+          "wrong": [
+            "toxic",
+            "sustainable",
+            "rare"
+          ]
+        },
+        {
+          "item": "g:passive-with-modals",
+          "answer": "can be avoided",
+          "accepted": [],
+          "cue": "(can / avoid)",
+          "wrong": [
+            "can avoid",
+            "can be avoiding",
+            "can been avoided"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-063",
+      "text": "Higher prices are inevitable after a bad year for crops.",
+      "uses": [
+        "w:crop:noun",
+        "w:inevitable:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:inevitable:adjective",
+          "answer": "inevitable",
+          "accepted": [],
+          "cue": "(certain to happen)",
+          "wrong": [
+            "toxic",
+            "sustainable",
+            "rare"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-064",
+      "text": "These bottles are just the tip of the iceberg: much more plastic must be collected.",
+      "grammar": "g:passive-with-modals",
+      "uses": [
+        "g:passive-with-modals",
+        "w:the-tip-of-the-iceberg:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:the-tip-of-the-iceberg:phrase",
+          "answer": "the tip of the iceberg",
+          "accepted": [],
+          "cue": "(a small part of a bigger problem)",
+          "wrong": [
+            "the icing on the cake",
+            "the bottom line",
+            "a grey area"
+          ]
+        },
+        {
+          "item": "g:passive-with-modals",
+          "answer": "must be collected",
+          "accepted": [],
+          "cue": "(must / collect)",
+          "wrong": [
+            "must collect",
+            "must be collecting",
+            "must been collected"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-065",
+      "text": "One dirty beach is only the tip of the iceberg.",
+      "uses": [
+        "w:the-tip-of-the-iceberg:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:the-tip-of-the-iceberg:phrase",
+          "answer": "the tip of the iceberg",
+          "accepted": [],
+          "cue": "(a small part of a bigger problem)",
+          "wrong": [
+            "the icing on the cake",
+            "the bottom line",
+            "a grey area"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-066",
+      "text": "Fossil fuels have a huge impact on the climate.",
+      "uses": [
+        "w:fossil-fuel:noun",
+        "c:an-impact-on"
+      ],
+      "blanks": [
+        {
+          "item": "c:an-impact-on",
+          "answer": "on",
+          "accepted": [
+            "upon"
+          ],
+          "cue": "(preposition)",
+          "wrong": [
+            "in",
+            "to",
+            "for"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-protecting-nature-067",
+      "text": "The impact on local animals must be studied.",
+      "grammar": "g:passive-with-modals",
+      "uses": [
+        "g:passive-with-modals",
+        "c:an-impact-on"
+      ],
+      "blanks": [
+        {
+          "item": "c:an-impact-on",
+          "answer": "on",
+          "accepted": [
+            "upon"
+          ],
+          "cue": "(preposition)",
+          "wrong": [
+            "in",
+            "to",
+            "for"
+          ]
+        },
+        {
+          "item": "g:passive-with-modals",
+          "answer": "must be studied",
+          "accepted": [],
+          "cue": "(must / study)",
+          "wrong": [
+            "must study",
+            "must be studying",
+            "must been studied"
+          ]
+        }
+      ]
+    }
+  ]
+}

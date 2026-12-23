@@ -1,0 +1,2879 @@
+{
+  "unit": {
+    "id": "b2-cost-of-living",
+    "level": "B2",
+    "order": 1,
+    "topic": "money",
+    "grammar": "g:present-perfect-continuous",
+    "lessons": [
+      {
+        "id": "b2-cost-of-living-l1",
+        "newItems": [
+          "g:present-perfect-continuous"
+        ],
+        "sentences": [
+          "s:b2-cost-of-living-001",
+          "s:b2-cost-of-living-002",
+          "s:b2-cost-of-living-003",
+          "s:b2-cost-of-living-004",
+          "s:b2-cost-of-living-005",
+          "s:b2-cost-of-living-006",
+          "s:b2-cost-of-living-007",
+          "s:b2-cost-of-living-008",
+          "s:b2-cost-of-living-009",
+          "s:b2-cost-of-living-010",
+          "s:b2-cost-of-living-011",
+          "s:b2-cost-of-living-012",
+          "s:b2-cost-of-living-013"
+        ]
+      },
+      {
+        "id": "b2-cost-of-living-l2",
+        "newItems": [
+          "w:inflation:noun",
+          "w:household:noun",
+          "w:income:noun",
+          "w:gradually:adverb",
+          "w:mortgage:noun",
+          "c:affordable-housing",
+          "c:a-rise-in"
+        ],
+        "sentences": [
+          "s:b2-cost-of-living-014",
+          "s:b2-cost-of-living-015",
+          "s:b2-cost-of-living-016",
+          "s:b2-cost-of-living-017",
+          "s:b2-cost-of-living-018",
+          "s:b2-cost-of-living-019",
+          "s:b2-cost-of-living-020",
+          "s:b2-cost-of-living-021",
+          "s:b2-cost-of-living-022",
+          "s:b2-cost-of-living-023",
+          "s:b2-cost-of-living-024",
+          "s:b2-cost-of-living-025",
+          "s:b2-cost-of-living-026",
+          "s:b2-cost-of-living-027"
+        ]
+      },
+      {
+        "id": "b2-cost-of-living-l3",
+        "newItems": [
+          "w:decline:verb",
+          "w:fluctuate:verb",
+          "w:steadily:adverb",
+          "w:consumer:noun",
+          "w:considerable:adjective",
+          "c:fall-sharply",
+          "c:rely-on"
+        ],
+        "sentences": [
+          "s:b2-cost-of-living-028",
+          "s:b2-cost-of-living-029",
+          "s:b2-cost-of-living-030",
+          "s:b2-cost-of-living-031",
+          "s:b2-cost-of-living-032",
+          "s:b2-cost-of-living-033",
+          "s:b2-cost-of-living-034",
+          "s:b2-cost-of-living-035",
+          "s:b2-cost-of-living-036",
+          "s:b2-cost-of-living-037",
+          "s:b2-cost-of-living-038",
+          "s:b2-cost-of-living-039",
+          "s:b2-cost-of-living-040",
+          "s:b2-cost-of-living-041"
+        ]
+      },
+      {
+        "id": "b2-cost-of-living-l4",
+        "newItems": [
+          "w:exceed:verb",
+          "w:adjust:verb",
+          "w:purchase:verb",
+          "w:sufficient:adjective",
+          "w:consequently:adverb",
+          "c:relatively-low",
+          "c:take-out-a-mortgage"
+        ],
+        "sentences": [
+          "s:b2-cost-of-living-042",
+          "s:b2-cost-of-living-043",
+          "s:b2-cost-of-living-044",
+          "s:b2-cost-of-living-045",
+          "s:b2-cost-of-living-046",
+          "s:b2-cost-of-living-047",
+          "s:b2-cost-of-living-048",
+          "s:b2-cost-of-living-049",
+          "s:b2-cost-of-living-050",
+          "s:b2-cost-of-living-051",
+          "s:b2-cost-of-living-052",
+          "s:b2-cost-of-living-053",
+          "s:b2-cost-of-living-054",
+          "s:b2-cost-of-living-055"
+        ]
+      },
+      {
+        "id": "b2-cost-of-living-l5",
+        "newItems": [
+          "w:substantial:adjective",
+          "w:soar:verb",
+          "w:subsidy:noun",
+          "w:meanwhile:adverb",
+          "w:make-ends-meet:phrase",
+          "c:financial-stability"
+        ],
+        "sentences": [
+          "s:b2-cost-of-living-056",
+          "s:b2-cost-of-living-057",
+          "s:b2-cost-of-living-058",
+          "s:b2-cost-of-living-059",
+          "s:b2-cost-of-living-060",
+          "s:b2-cost-of-living-061",
+          "s:b2-cost-of-living-062",
+          "s:b2-cost-of-living-063",
+          "s:b2-cost-of-living-064",
+          "s:b2-cost-of-living-065",
+          "s:b2-cost-of-living-066",
+          "s:b2-cost-of-living-067"
+        ]
+      },
+      {
+        "id": "b2-cost-of-living-l6",
+        "newItems": [],
+        "sentences": [
+          "s:b2-cost-of-living-014",
+          "s:b2-cost-of-living-018",
+          "s:b2-cost-of-living-022",
+          "s:b2-cost-of-living-028",
+          "s:b2-cost-of-living-032",
+          "s:b2-cost-of-living-036",
+          "s:b2-cost-of-living-041",
+          "s:b2-cost-of-living-044",
+          "s:b2-cost-of-living-048",
+          "s:b2-cost-of-living-056",
+          "s:b2-cost-of-living-060",
+          "s:b2-cost-of-living-064"
+        ]
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g:present-perfect-continuous",
+      "level": "B2",
+      "topic": "money",
+      "tags": [
+        "task1",
+        "task2",
+        "speaking"
+      ],
+      "source": "B2 grammar list in the PRD; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "grammar",
+      "title": "Present perfect continuous",
+      "rule": "Use it for an action that started in the past and is still going on, or has only just stopped.",
+      "form": "have/has + been + V-ing",
+      "area": "tenses",
+      "mistake": {
+        "wrong": "I am living here for five years.",
+        "right": "I have been living here for five years.",
+        "why": "With “for” or “since”, an action that started in the past and continues now needs have/has been + V-ing."
+      },
+      "examples": [
+        "s:b2-cost-of-living-001",
+        "s:b2-cost-of-living-002",
+        "s:b2-cost-of-living-003"
+      ],
+      "practice": [
+        "s:b2-cost-of-living-004",
+        "s:b2-cost-of-living-005",
+        "s:b2-cost-of-living-006",
+        "s:b2-cost-of-living-007",
+        "s:b2-cost-of-living-008",
+        "s:b2-cost-of-living-009",
+        "s:b2-cost-of-living-010",
+        "s:b2-cost-of-living-011",
+        "s:b2-cost-of-living-012",
+        "s:b2-cost-of-living-013",
+        "s:b2-cost-of-living-014",
+        "s:b2-cost-of-living-016",
+        "s:b2-cost-of-living-018",
+        "s:b2-cost-of-living-020",
+        "s:b2-cost-of-living-022",
+        "s:b2-cost-of-living-024",
+        "s:b2-cost-of-living-028",
+        "s:b2-cost-of-living-030",
+        "s:b2-cost-of-living-032",
+        "s:b2-cost-of-living-034",
+        "s:b2-cost-of-living-036",
+        "s:b2-cost-of-living-039",
+        "s:b2-cost-of-living-041",
+        "s:b2-cost-of-living-042",
+        "s:b2-cost-of-living-044",
+        "s:b2-cost-of-living-046",
+        "s:b2-cost-of-living-048",
+        "s:b2-cost-of-living-050",
+        "s:b2-cost-of-living-056",
+        "s:b2-cost-of-living-058",
+        "s:b2-cost-of-living-060",
+        "s:b2-cost-of-living-062",
+        "s:b2-cost-of-living-064",
+        "s:b2-cost-of-living-067"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "id": "w:inflation:noun",
+      "level": "B2",
+      "topic": "money",
+      "tags": [
+        "task1",
+        "task2"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "inflation",
+      "type": "noun",
+      "meaning": "a general rise in prices over time, so your money buys less",
+      "spellings": [
+        "inflation"
+      ],
+      "synonyms": [
+        {
+          "text": "rising prices"
+        }
+      ],
+      "family": [
+        "inflationary"
+      ],
+      "examples": [
+        "s:b2-cost-of-living-014",
+        "s:b2-cost-of-living-015"
+      ]
+    },
+    {
+      "id": "w:household:noun",
+      "level": "B2",
+      "topic": "money",
+      "tags": [
+        "task1",
+        "task2"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf, VOCABULARY LIST FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "household",
+      "type": "noun",
+      "meaning": "all the people who live together in one home",
+      "spellings": [
+        "household"
+      ],
+      "synonyms": [
+        {
+          "text": "home"
+        },
+        {
+          "text": "family",
+          "note": "a family can live in different homes; a household lives in one"
+        }
+      ],
+      "family": [
+        "householder"
+      ],
+      "examples": [
+        "s:b2-cost-of-living-016",
+        "s:b2-cost-of-living-017"
+      ]
+    },
+    {
+      "id": "w:income:noun",
+      "level": "B2",
+      "topic": "money",
+      "tags": [
+        "task1",
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Academic collocation.pdf, Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "income",
+      "type": "noun",
+      "meaning": "the money a person or family receives, usually from work",
+      "spellings": [
+        "income"
+      ],
+      "synonyms": [
+        {
+          "text": "earnings"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-cost-of-living-018",
+        "s:b2-cost-of-living-019"
+      ]
+    },
+    {
+      "id": "w:gradually:adverb",
+      "level": "B2",
+      "topic": "money",
+      "tags": [
+        "task1"
+      ],
+      "source": "Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "gradually",
+      "type": "adverb",
+      "meaning": "slowly, in small steps over a period of time",
+      "spellings": [
+        "gradually"
+      ],
+      "synonyms": [
+        {
+          "text": "slowly",
+          "note": "“slowly” is about speed; “gradually” is about small steps"
+        },
+        {
+          "text": "bit by bit"
+        }
+      ],
+      "family": [
+        "gradual"
+      ],
+      "examples": [
+        "s:b2-cost-of-living-020",
+        "s:b2-cost-of-living-021"
+      ]
+    },
+    {
+      "id": "w:mortgage:noun",
+      "level": "B2",
+      "topic": "money",
+      "tags": [
+        "task2"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "mortgage",
+      "type": "noun",
+      "meaning": "money borrowed from a bank to buy a home, paid back over many years",
+      "spellings": [
+        "mortgage"
+      ],
+      "synonyms": [
+        {
+          "text": "home loan"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-cost-of-living-022",
+        "s:b2-cost-of-living-023"
+      ]
+    },
+    {
+      "id": "w:decline:verb",
+      "level": "B2",
+      "topic": "money",
+      "tags": [
+        "task1",
+        "academic"
+      ],
+      "source": "Writing Task 1 Vocabulary.pdf, Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "decline",
+      "type": "verb",
+      "meaning": "to become less or lower",
+      "verb": {
+        "v1": "decline",
+        "v2": [
+          "declined"
+        ],
+        "v3": [
+          "declined"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "decline"
+      ],
+      "synonyms": [
+        {
+          "text": "decrease"
+        },
+        {
+          "text": "fall"
+        },
+        {
+          "text": "drop",
+          "note": "less formal, often sudden"
+        }
+      ],
+      "family": [
+        "decline (noun)",
+        "declining"
+      ],
+      "examples": [
+        "s:b2-cost-of-living-028",
+        "s:b2-cost-of-living-029"
+      ]
+    },
+    {
+      "id": "w:fluctuate:verb",
+      "level": "B2",
+      "topic": "money",
+      "tags": [
+        "task1",
+        "academic"
+      ],
+      "source": "Writing Task 1 Vocabulary.pdf, Writing Task 1 Advanced Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "fluctuate",
+      "type": "verb",
+      "meaning": "to keep going up and down",
+      "verb": {
+        "v1": "fluctuate",
+        "v2": [
+          "fluctuated"
+        ],
+        "v3": [
+          "fluctuated"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "fluctuate"
+      ],
+      "synonyms": [
+        {
+          "text": "vary"
+        },
+        {
+          "text": "go up and down"
+        }
+      ],
+      "family": [
+        "fluctuation"
+      ],
+      "examples": [
+        "s:b2-cost-of-living-030",
+        "s:b2-cost-of-living-031"
+      ]
+    },
+    {
+      "id": "w:steadily:adverb",
+      "level": "B2",
+      "topic": "money",
+      "tags": [
+        "task1"
+      ],
+      "source": "Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "steadily",
+      "type": "adverb",
+      "meaning": "at a regular speed, without sudden changes",
+      "spellings": [
+        "steadily"
+      ],
+      "synonyms": [
+        {
+          "text": "continuously",
+          "note": "means without stopping; “steadily” also means at an even speed"
+        }
+      ],
+      "family": [
+        "steady"
+      ],
+      "examples": [
+        "s:b2-cost-of-living-032",
+        "s:b2-cost-of-living-033"
+      ]
+    },
+    {
+      "id": "w:consumer:noun",
+      "level": "B2",
+      "topic": "money",
+      "tags": [
+        "task1",
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "consumer",
+      "type": "noun",
+      "meaning": "a person who buys goods or uses services",
+      "spellings": [
+        "consumer"
+      ],
+      "synonyms": [
+        {
+          "text": "customer",
+          "note": "a customer buys from one particular shop or company"
+        },
+        {
+          "text": "buyer"
+        }
+      ],
+      "family": [
+        "consume",
+        "consumption"
+      ],
+      "examples": [
+        "s:b2-cost-of-living-034",
+        "s:b2-cost-of-living-035"
+      ]
+    },
+    {
+      "id": "w:considerable:adjective",
+      "level": "B2",
+      "topic": "money",
+      "tags": [
+        "task1",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "considerable",
+      "type": "adjective",
+      "meaning": "large enough to matter",
+      "spellings": [
+        "considerable"
+      ],
+      "synonyms": [
+        {
+          "text": "significant"
+        },
+        {
+          "text": "large"
+        }
+      ],
+      "family": [
+        "considerably"
+      ],
+      "examples": [
+        "s:b2-cost-of-living-036",
+        "s:b2-cost-of-living-037"
+      ]
+    },
+    {
+      "id": "w:exceed:verb",
+      "level": "B2",
+      "topic": "money",
+      "tags": [
+        "task1",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "exceed",
+      "type": "verb",
+      "meaning": "to be more than a number or a limit",
+      "verb": {
+        "v1": "exceed",
+        "v2": [
+          "exceeded"
+        ],
+        "v3": [
+          "exceeded"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "exceed"
+      ],
+      "synonyms": [
+        {
+          "text": "go over"
+        },
+        {
+          "text": "surpass",
+          "note": "often means doing better than something"
+        }
+      ],
+      "family": [
+        "excess",
+        "excessive"
+      ],
+      "examples": [
+        "s:b2-cost-of-living-042",
+        "s:b2-cost-of-living-043"
+      ]
+    },
+    {
+      "id": "w:adjust:verb",
+      "level": "B2",
+      "topic": "money",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "adjust",
+      "type": "verb",
+      "meaning": "to change something a little so that it fits or works better",
+      "verb": {
+        "v1": "adjust",
+        "v2": [
+          "adjusted"
+        ],
+        "v3": [
+          "adjusted"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "adjust"
+      ],
+      "synonyms": [
+        {
+          "text": "modify"
+        },
+        {
+          "text": "adapt",
+          "note": "to change for a new situation"
+        }
+      ],
+      "family": [
+        "adjustment",
+        "adjustable"
+      ],
+      "examples": [
+        "s:b2-cost-of-living-044",
+        "s:b2-cost-of-living-045"
+      ]
+    },
+    {
+      "id": "w:purchase:verb",
+      "level": "B2",
+      "topic": "money",
+      "tags": [
+        "task1",
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "purchase",
+      "type": "verb",
+      "meaning": "to buy something",
+      "verb": {
+        "v1": "purchase",
+        "v2": [
+          "purchased"
+        ],
+        "v3": [
+          "purchased"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "purchase"
+      ],
+      "synonyms": [
+        {
+          "text": "buy",
+          "note": "the everyday word; “purchase” is formal"
+        }
+      ],
+      "family": [
+        "purchase (noun)",
+        "purchaser"
+      ],
+      "examples": [
+        "s:b2-cost-of-living-046",
+        "s:b2-cost-of-living-047"
+      ]
+    },
+    {
+      "id": "w:sufficient:adjective",
+      "level": "B2",
+      "topic": "money",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "sufficient",
+      "type": "adjective",
+      "meaning": "as much as you need",
+      "spellings": [
+        "sufficient"
+      ],
+      "synonyms": [
+        {
+          "text": "enough",
+          "note": "the everyday word"
+        },
+        {
+          "text": "adequate"
+        }
+      ],
+      "family": [
+        "sufficiently",
+        "insufficient"
+      ],
+      "examples": [
+        "s:b2-cost-of-living-048",
+        "s:b2-cost-of-living-049"
+      ]
+    },
+    {
+      "id": "w:consequently:adverb",
+      "level": "B2",
+      "topic": "money",
+      "tags": [
+        "linking",
+        "task2"
+      ],
+      "source": "Linking words for IELTS.pdf, Writing Task 1 Advanced Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "consequently",
+      "type": "adverb",
+      "meaning": "because of this",
+      "spellings": [
+        "consequently"
+      ],
+      "synonyms": [
+        {
+          "text": "therefore"
+        },
+        {
+          "text": "as a result"
+        },
+        {
+          "text": "thus"
+        }
+      ],
+      "family": [
+        "consequence",
+        "consequent"
+      ],
+      "examples": [
+        "s:b2-cost-of-living-050",
+        "s:b2-cost-of-living-051"
+      ]
+    },
+    {
+      "id": "w:substantial:adjective",
+      "level": "B2",
+      "topic": "money",
+      "tags": [
+        "task1",
+        "academic"
+      ],
+      "source": "Writing Task 1 Vocabulary.pdf, Writing Task 1 Advanced Vocabulary.pdf, Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "substantial",
+      "type": "adjective",
+      "meaning": "large in amount or importance",
+      "spellings": [
+        "substantial"
+      ],
+      "synonyms": [
+        {
+          "text": "considerable"
+        },
+        {
+          "text": "significant"
+        }
+      ],
+      "family": [
+        "substantially"
+      ],
+      "examples": [
+        "s:b2-cost-of-living-056",
+        "s:b2-cost-of-living-057"
+      ]
+    },
+    {
+      "id": "w:soar:verb",
+      "level": "B2",
+      "topic": "money",
+      "tags": [
+        "task1"
+      ],
+      "source": "Writing Task 1 Vocabulary.pdf, Writing Task 1 Advanced Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "soar",
+      "type": "verb",
+      "meaning": "to rise very quickly to a high level",
+      "verb": {
+        "v1": "soar",
+        "v2": [
+          "soared"
+        ],
+        "v3": [
+          "soared"
+        ],
+        "regular": true
+      },
+      "spellings": [
+        "soar"
+      ],
+      "synonyms": [
+        {
+          "text": "surge"
+        },
+        {
+          "text": "shoot up",
+          "note": "less formal"
+        }
+      ],
+      "family": [
+        "soaring"
+      ],
+      "examples": [
+        "s:b2-cost-of-living-058",
+        "s:b2-cost-of-living-059"
+      ]
+    },
+    {
+      "id": "w:subsidy:noun",
+      "level": "B2",
+      "topic": "money",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "subsidy",
+      "type": "noun",
+      "meaning": "money a government pays to keep the price of something low",
+      "otherForms": [
+        "subsidies"
+      ],
+      "spellings": [
+        "subsidy"
+      ],
+      "synonyms": [
+        {
+          "text": "grant",
+          "note": "usually one payment for one purpose"
+        },
+        {
+          "text": "financial support"
+        }
+      ],
+      "family": [
+        "subsidise",
+        "subsidised"
+      ],
+      "examples": [
+        "s:b2-cost-of-living-060",
+        "s:b2-cost-of-living-061"
+      ]
+    },
+    {
+      "id": "w:meanwhile:adverb",
+      "level": "B2",
+      "topic": "money",
+      "tags": [
+        "linking"
+      ],
+      "source": "Linking words for IELTS.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "meanwhile",
+      "type": "adverb",
+      "meaning": "at the same time, while something else is happening",
+      "spellings": [
+        "meanwhile"
+      ],
+      "synonyms": [
+        {
+          "text": "at the same time"
+        },
+        {
+          "text": "in the meantime"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-cost-of-living-062",
+        "s:b2-cost-of-living-063"
+      ]
+    },
+    {
+      "id": "w:make-ends-meet:phrase",
+      "level": "B2",
+      "topic": "money",
+      "tags": [
+        "speaking",
+        "idiom"
+      ],
+      "source": "IDIOMS FOR SPEAKING.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "word",
+      "headword": "make ends meet",
+      "type": "phrase",
+      "meaning": "to have just enough money for the things you need",
+      "spellings": [
+        "make ends meet"
+      ],
+      "synonyms": [
+        {
+          "text": "get by"
+        }
+      ],
+      "family": [],
+      "examples": [
+        "s:b2-cost-of-living-064",
+        "s:b2-cost-of-living-065"
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "id": "c:affordable-housing",
+      "level": "B2",
+      "topic": "money",
+      "tags": [
+        "task2"
+      ],
+      "source": "Collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "affordable housing",
+      "meaning": "homes that people on ordinary incomes can pay for",
+      "gap": "affordable",
+      "accepted": [
+        "cheap",
+        "low-cost"
+      ],
+      "wrongPartners": [
+        "payable",
+        "little",
+        "poor"
+      ],
+      "pattern": "adj+noun",
+      "examples": [
+        "s:b2-cost-of-living-024",
+        "s:b2-cost-of-living-025"
+      ]
+    },
+    {
+      "id": "c:a-rise-in",
+      "level": "B2",
+      "topic": "money",
+      "tags": [
+        "task1"
+      ],
+      "source": "Writing Task 1 Advanced Vocabulary.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "a rise in",
+      "meaning": "an increase in the amount or number of something",
+      "gap": "in",
+      "accepted": [],
+      "wrongPartners": [
+        "of",
+        "on",
+        "for"
+      ],
+      "pattern": "noun+prep",
+      "examples": [
+        "s:b2-cost-of-living-026",
+        "s:b2-cost-of-living-027"
+      ]
+    },
+    {
+      "id": "c:fall-sharply",
+      "level": "B2",
+      "topic": "money",
+      "tags": [
+        "task1"
+      ],
+      "source": "Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "fall sharply",
+      "meaning": "to go down suddenly and by a lot",
+      "gap": "sharply",
+      "accepted": [
+        "dramatically",
+        "steeply",
+        "rapidly",
+        "significantly",
+        "suddenly",
+        "quickly"
+      ],
+      "wrongPartners": [
+        "highly",
+        "strongly",
+        "largely"
+      ],
+      "pattern": "verb+adv",
+      "examples": [
+        "s:b2-cost-of-living-038",
+        "s:b2-cost-of-living-039"
+      ]
+    },
+    {
+      "id": "c:rely-on",
+      "level": "B2",
+      "topic": "money",
+      "tags": [
+        "task2",
+        "academic"
+      ],
+      "source": "Academic wordlist.pdf, Academic collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "rely on",
+      "meaning": "to need someone or something, or to trust them to help",
+      "gap": "on",
+      "accepted": [
+        "upon"
+      ],
+      "wrongPartners": [
+        "in",
+        "of",
+        "to"
+      ],
+      "pattern": "verb+prep",
+      "examples": [
+        "s:b2-cost-of-living-040",
+        "s:b2-cost-of-living-041"
+      ]
+    },
+    {
+      "id": "c:relatively-low",
+      "level": "B2",
+      "topic": "money",
+      "tags": [
+        "task1",
+        "academic"
+      ],
+      "source": "Academic collocation.pdf, Writing Task 1 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "relatively low",
+      "meaning": "low when you compare it with other things",
+      "gap": "relatively",
+      "accepted": [
+        "comparatively",
+        "fairly",
+        "quite",
+        "rather",
+        "very",
+        "extremely",
+        "reasonably"
+      ],
+      "wrongPartners": [
+        "highly",
+        "strongly",
+        "deeply"
+      ],
+      "pattern": "adv+adj",
+      "examples": [
+        "s:b2-cost-of-living-052",
+        "s:b2-cost-of-living-053"
+      ]
+    },
+    {
+      "id": "c:take-out-a-mortgage",
+      "level": "B2",
+      "topic": "money",
+      "tags": [
+        "task2"
+      ],
+      "source": "Writing Task 2 Vocabulary.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "take out a mortgage",
+      "meaning": "to borrow money from a bank to buy a home",
+      "gap": "take out",
+      "accepted": [
+        "get",
+        "arrange",
+        "obtain"
+      ],
+      "wrongPartners": [
+        "make out",
+        "do",
+        "pick up"
+      ],
+      "pattern": "verb+noun",
+      "linkedWord": "w:mortgage:noun",
+      "examples": [
+        "s:b2-cost-of-living-054",
+        "s:b2-cost-of-living-055"
+      ]
+    },
+    {
+      "id": "c:financial-stability",
+      "level": "B2",
+      "topic": "money",
+      "tags": [
+        "task2",
+        "speaking"
+      ],
+      "source": "Collocation.pdf; level: set by Claude, not yet checked against CEFR-J",
+      "approved": false,
+      "kind": "collocation",
+      "phrase": "financial stability",
+      "meaning": "having regular money, with no big money problems",
+      "gap": "financial",
+      "accepted": [
+        "economic"
+      ],
+      "wrongPartners": [
+        "money",
+        "rich",
+        "pricey"
+      ],
+      "pattern": "adj+noun",
+      "examples": [
+        "s:b2-cost-of-living-066",
+        "s:b2-cost-of-living-067"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s:b2-cost-of-living-001",
+      "text": "I have been saving money since January.",
+      "grammar": "g:present-perfect-continuous",
+      "uses": [
+        "g:present-perfect-continuous"
+      ],
+      "blanks": [
+        {
+          "item": "g:present-perfect-continuous",
+          "answer": "have been saving",
+          "accepted": [],
+          "cue": "(save, -ing form)",
+          "wrong": [
+            "am saving",
+            "has been saving",
+            "have been save"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-002",
+      "text": "Food prices have been going up all year.",
+      "grammar": "g:present-perfect-continuous",
+      "uses": [
+        "g:present-perfect-continuous"
+      ],
+      "blanks": [
+        {
+          "item": "g:present-perfect-continuous",
+          "answer": "have been going",
+          "accepted": [],
+          "cue": "(go, -ing form)",
+          "wrong": [
+            "are going",
+            "has been going",
+            "have been go"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-003",
+      "text": "She has been working there for six months.",
+      "grammar": "g:present-perfect-continuous",
+      "uses": [
+        "g:present-perfect-continuous"
+      ],
+      "blanks": [
+        {
+          "item": "g:present-perfect-continuous",
+          "answer": "has been working",
+          "accepted": [],
+          "cue": "(work, -ing form)",
+          "wrong": [
+            "is working",
+            "have been working",
+            "has been work"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-004",
+      "text": "I have been waiting for you for an hour.",
+      "grammar": "g:present-perfect-continuous",
+      "uses": [
+        "g:present-perfect-continuous"
+      ],
+      "blanks": [
+        {
+          "item": "g:present-perfect-continuous",
+          "answer": "have been waiting",
+          "accepted": [],
+          "cue": "(wait, -ing form)",
+          "wrong": [
+            "am waiting",
+            "has been waiting",
+            "have been wait"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-005",
+      "text": "She has been learning English since 2023.",
+      "grammar": "g:present-perfect-continuous",
+      "uses": [
+        "g:present-perfect-continuous"
+      ],
+      "blanks": [
+        {
+          "item": "g:present-perfect-continuous",
+          "answer": "has been learning",
+          "accepted": [],
+          "cue": "(learn, -ing form)",
+          "wrong": [
+            "is learning",
+            "have been learning",
+            "has been learn"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-006",
+      "text": "It has been raining all morning.",
+      "grammar": "g:present-perfect-continuous",
+      "uses": [
+        "g:present-perfect-continuous"
+      ],
+      "blanks": [
+        {
+          "item": "g:present-perfect-continuous",
+          "answer": "has been raining",
+          "accepted": [],
+          "cue": "(rain, -ing form)",
+          "wrong": [
+            "is raining",
+            "have been raining",
+            "has been rain"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-007",
+      "text": "They have been living here for ten years.",
+      "grammar": "g:present-perfect-continuous",
+      "uses": [
+        "g:present-perfect-continuous"
+      ],
+      "blanks": [
+        {
+          "item": "g:present-perfect-continuous",
+          "answer": "have been living",
+          "accepted": [],
+          "cue": "(live, -ing form)",
+          "wrong": [
+            "are living",
+            "has been living",
+            "have been live"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-008",
+      "text": "My brother has been working in a bank since June.",
+      "grammar": "g:present-perfect-continuous",
+      "uses": [
+        "g:present-perfect-continuous"
+      ],
+      "blanks": [
+        {
+          "item": "g:present-perfect-continuous",
+          "answer": "has been working",
+          "accepted": [],
+          "cue": "(work, -ing form)",
+          "wrong": [
+            "is working",
+            "have been working",
+            "has been work"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-009",
+      "text": "We have been looking for a new house for months.",
+      "grammar": "g:present-perfect-continuous",
+      "uses": [
+        "g:present-perfect-continuous"
+      ],
+      "blanks": [
+        {
+          "item": "g:present-perfect-continuous",
+          "answer": "have been looking",
+          "accepted": [],
+          "cue": "(look, -ing form)",
+          "wrong": [
+            "are looking",
+            "has been looking",
+            "have been look"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-010",
+      "text": "How long have you been studying English?",
+      "grammar": "g:present-perfect-continuous",
+      "uses": [
+        "g:present-perfect-continuous"
+      ],
+      "blanks": [
+        {
+          "item": "g:present-perfect-continuous",
+          "answer": "have you been studying",
+          "accepted": [],
+          "cue": "(you / study, -ing form)",
+          "wrong": [
+            "are you studying",
+            "has you been studying",
+            "have you been study"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-011",
+      "text": "He has not been sleeping well since Monday.",
+      "grammar": "g:present-perfect-continuous",
+      "uses": [
+        "g:present-perfect-continuous"
+      ],
+      "blanks": [
+        {
+          "item": "g:present-perfect-continuous",
+          "answer": "has not been sleeping",
+          "accepted": [],
+          "cue": "(not / sleep, -ing form)",
+          "wrong": [
+            "is not sleeping",
+            "have not been sleeping",
+            "has not been sleep"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-012",
+      "text": "My eyes hurt because I have been reading all day.",
+      "grammar": "g:present-perfect-continuous",
+      "uses": [
+        "g:present-perfect-continuous"
+      ],
+      "blanks": [
+        {
+          "item": "g:present-perfect-continuous",
+          "answer": "have been reading",
+          "accepted": [],
+          "cue": "(read, -ing form)",
+          "wrong": [
+            "am reading",
+            "has been reading",
+            "have been read"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-013",
+      "text": "The children have been playing outside since lunch.",
+      "grammar": "g:present-perfect-continuous",
+      "uses": [
+        "g:present-perfect-continuous"
+      ],
+      "blanks": [
+        {
+          "item": "g:present-perfect-continuous",
+          "answer": "have been playing",
+          "accepted": [],
+          "cue": "(play, -ing form)",
+          "wrong": [
+            "are playing",
+            "has been playing",
+            "have been play"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-014",
+      "text": "Inflation has been getting worse since last year.",
+      "grammar": "g:present-perfect-continuous",
+      "uses": [
+        "g:present-perfect-continuous",
+        "w:inflation:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:inflation:noun",
+          "answer": "Inflation",
+          "accepted": [],
+          "cue": "(a general rise in prices)",
+          "wrong": [
+            "Income",
+            "Weather",
+            "Traffic"
+          ]
+        },
+        {
+          "item": "g:present-perfect-continuous",
+          "answer": "has been getting",
+          "accepted": [],
+          "cue": "(get, -ing form)",
+          "wrong": [
+            "is getting",
+            "have been getting",
+            "has been get"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-015",
+      "text": "When inflation is high, people buy less.",
+      "uses": [
+        "w:inflation:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:inflation:noun",
+          "answer": "inflation",
+          "accepted": [],
+          "cue": "(a general rise in prices)",
+          "wrong": [
+            "income",
+            "quality",
+            "education"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-016",
+      "text": "Many households have been spending less on food.",
+      "grammar": "g:present-perfect-continuous",
+      "uses": [
+        "g:present-perfect-continuous",
+        "w:household:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:household:noun",
+          "answer": "households",
+          "accepted": [],
+          "cue": "(groups living in one home)",
+          "wrong": [
+            "mortgages",
+            "incomes",
+            "holidays"
+          ]
+        },
+        {
+          "item": "g:present-perfect-continuous",
+          "answer": "have been spending",
+          "accepted": [],
+          "cue": "(spend, -ing form)",
+          "wrong": [
+            "are spending",
+            "has been spending",
+            "have been spend"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-017",
+      "text": "There are four people in my household.",
+      "uses": [
+        "w:household:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:household:noun",
+          "answer": "household",
+          "accepted": [],
+          "cue": "(all the people in one home)",
+          "wrong": [
+            "mortgage",
+            "income",
+            "country"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-018",
+      "text": "Her income has been growing since she changed jobs.",
+      "grammar": "g:present-perfect-continuous",
+      "uses": [
+        "g:present-perfect-continuous",
+        "w:income:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:income:noun",
+          "answer": "income",
+          "accepted": [],
+          "cue": "(money received)",
+          "wrong": [
+            "mortgage",
+            "household",
+            "inflation"
+          ]
+        },
+        {
+          "item": "g:present-perfect-continuous",
+          "answer": "has been growing",
+          "accepted": [],
+          "cue": "(grow, -ing form)",
+          "wrong": [
+            "is growing",
+            "have been growing",
+            "has been grow"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-019",
+      "text": "They spend half of their income on rent.",
+      "uses": [
+        "w:income:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:income:noun",
+          "answer": "income",
+          "accepted": [],
+          "cue": "(money received)",
+          "wrong": [
+            "household",
+            "mortgage",
+            "inflation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-020",
+      "text": "Rents have been going up gradually since 2022.",
+      "grammar": "g:present-perfect-continuous",
+      "uses": [
+        "g:present-perfect-continuous",
+        "w:gradually:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:gradually:adverb",
+          "answer": "gradually",
+          "accepted": [],
+          "cue": "(in small steps)",
+          "wrong": [
+            "suddenly",
+            "quickly",
+            "hardly"
+          ]
+        },
+        {
+          "item": "g:present-perfect-continuous",
+          "answer": "have been going",
+          "accepted": [],
+          "cue": "(go, -ing form)",
+          "wrong": [
+            "are going",
+            "has been going",
+            "have been go"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-021",
+      "text": "The weather gradually became warmer.",
+      "uses": [
+        "w:gradually:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:gradually:adverb",
+          "answer": "gradually",
+          "accepted": [],
+          "cue": "(in small steps)",
+          "wrong": [
+            "suddenly",
+            "quickly",
+            "never"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-022",
+      "text": "We have been paying our mortgage for ten years.",
+      "grammar": "g:present-perfect-continuous",
+      "uses": [
+        "g:present-perfect-continuous",
+        "w:mortgage:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:mortgage:noun",
+          "answer": "mortgage",
+          "accepted": [],
+          "cue": "(money borrowed to buy a home)",
+          "wrong": [
+            "income",
+            "household",
+            "inflation"
+          ]
+        },
+        {
+          "item": "g:present-perfect-continuous",
+          "answer": "have been paying",
+          "accepted": [],
+          "cue": "(pay, -ing form)",
+          "wrong": [
+            "are paying",
+            "has been paying",
+            "have been pay"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-023",
+      "text": "Their mortgage is 900 pounds a month.",
+      "uses": [
+        "w:mortgage:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:mortgage:noun",
+          "answer": "mortgage",
+          "accepted": [],
+          "cue": "(money borrowed to buy a home)",
+          "wrong": [
+            "income",
+            "household",
+            "inflation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-024",
+      "text": "The city has been building affordable housing since 2020.",
+      "grammar": "g:present-perfect-continuous",
+      "uses": [
+        "g:present-perfect-continuous",
+        "c:affordable-housing"
+      ],
+      "blanks": [
+        {
+          "item": "c:affordable-housing",
+          "answer": "affordable",
+          "accepted": [
+            "cheap",
+            "low-cost"
+          ],
+          "cue": "(not too expensive)",
+          "wrong": [
+            "payable",
+            "little",
+            "poor"
+          ]
+        },
+        {
+          "item": "g:present-perfect-continuous",
+          "answer": "has been building",
+          "accepted": [],
+          "cue": "(build, -ing form)",
+          "wrong": [
+            "is building",
+            "have been building",
+            "has been build"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-025",
+      "text": "Young families need affordable housing.",
+      "uses": [
+        "c:affordable-housing"
+      ],
+      "blanks": [
+        {
+          "item": "c:affordable-housing",
+          "answer": "affordable",
+          "accepted": [
+            "cheap",
+            "low-cost"
+          ],
+          "cue": "(not too expensive)",
+          "wrong": [
+            "payable",
+            "little",
+            "poor"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-026",
+      "text": "There has been a rise in food prices this year.",
+      "uses": [
+        "c:a-rise-in"
+      ],
+      "blanks": [
+        {
+          "item": "c:a-rise-in",
+          "answer": "in",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "of",
+            "on",
+            "for"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-027",
+      "text": "A rise in rents is bad news for students.",
+      "uses": [
+        "c:a-rise-in"
+      ],
+      "blanks": [
+        {
+          "item": "c:a-rise-in",
+          "answer": "in",
+          "accepted": [],
+          "cue": "(preposition)",
+          "wrong": [
+            "of",
+            "on",
+            "at"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-028",
+      "text": "Sales of newspapers have been declining for years.",
+      "grammar": "g:present-perfect-continuous",
+      "uses": [
+        "g:present-perfect-continuous",
+        "w:decline:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:decline:verb",
+          "answer": "declining",
+          "accepted": [],
+          "cue": "(become less)",
+          "wrong": [
+            "growing",
+            "rising",
+            "improving"
+          ]
+        },
+        {
+          "item": "g:present-perfect-continuous",
+          "answer": "have been declining",
+          "accepted": [],
+          "cue": "(decline, -ing form)",
+          "wrong": [
+            "are declining",
+            "has been declining",
+            "have been decline"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-029",
+      "text": "The number of visitors declined in winter.",
+      "uses": [
+        "w:decline:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:decline:verb",
+          "answer": "declined",
+          "accepted": [],
+          "cue": "(became less)",
+          "wrong": [
+            "grew",
+            "rose",
+            "improved"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-030",
+      "text": "The price of oil has been fluctuating all year.",
+      "grammar": "g:present-perfect-continuous",
+      "uses": [
+        "g:present-perfect-continuous",
+        "w:fluctuate:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:fluctuate:verb",
+          "answer": "fluctuating",
+          "accepted": [],
+          "cue": "(go up and down)",
+          "wrong": [
+            "declining",
+            "rising",
+            "staying the same"
+          ]
+        },
+        {
+          "item": "g:present-perfect-continuous",
+          "answer": "has been fluctuating",
+          "accepted": [],
+          "cue": "(fluctuate, -ing form)",
+          "wrong": [
+            "is fluctuating",
+            "have been fluctuating",
+            "has been fluctuate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-031",
+      "text": "Our income fluctuates from month to month.",
+      "uses": [
+        "w:income:noun",
+        "w:fluctuate:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:fluctuate:verb",
+          "answer": "fluctuates",
+          "accepted": [],
+          "cue": "(goes up and down)",
+          "wrong": [
+            "declines",
+            "rises",
+            "stays the same"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-032",
+      "text": "Her income has been growing steadily since 2021.",
+      "grammar": "g:present-perfect-continuous",
+      "uses": [
+        "g:present-perfect-continuous",
+        "w:income:noun",
+        "w:steadily:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:steadily:adverb",
+          "answer": "steadily",
+          "accepted": [],
+          "cue": "(at an even speed)",
+          "wrong": [
+            "suddenly",
+            "rarely",
+            "badly"
+          ]
+        },
+        {
+          "item": "g:present-perfect-continuous",
+          "answer": "has been growing",
+          "accepted": [],
+          "cue": "(grow, -ing form)",
+          "wrong": [
+            "is growing",
+            "have been growing",
+            "has been grow"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-033",
+      "text": "The population of the town rose steadily for ten years.",
+      "uses": [
+        "w:steadily:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:steadily:adverb",
+          "answer": "steadily",
+          "accepted": [],
+          "cue": "(at an even speed)",
+          "wrong": [
+            "suddenly",
+            "rarely",
+            "badly"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-034",
+      "text": "Consumers have been spending more online this year.",
+      "grammar": "g:present-perfect-continuous",
+      "uses": [
+        "g:present-perfect-continuous",
+        "w:consumer:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:consumer:noun",
+          "answer": "Consumers",
+          "accepted": [],
+          "cue": "(people who buy things)",
+          "wrong": [
+            "Mortgages",
+            "Incomes",
+            "Neighbours"
+          ]
+        },
+        {
+          "item": "g:present-perfect-continuous",
+          "answer": "have been spending",
+          "accepted": [],
+          "cue": "(spend, -ing form)",
+          "wrong": [
+            "are spending",
+            "has been spending",
+            "have been spend"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-035",
+      "text": "Low prices are good for consumers.",
+      "uses": [
+        "w:consumer:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:consumer:noun",
+          "answer": "consumers",
+          "accepted": [],
+          "cue": "(people who buy things)",
+          "wrong": [
+            "mortgages",
+            "incomes",
+            "farmers"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-036",
+      "text": "We have been saving a considerable amount of money each month.",
+      "grammar": "g:present-perfect-continuous",
+      "uses": [
+        "g:present-perfect-continuous",
+        "w:considerable:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:considerable:adjective",
+          "answer": "considerable",
+          "accepted": [],
+          "cue": "(quite large)",
+          "wrong": [
+            "tiny",
+            "similar",
+            "normal"
+          ]
+        },
+        {
+          "item": "g:present-perfect-continuous",
+          "answer": "have been saving",
+          "accepted": [],
+          "cue": "(save, -ing form)",
+          "wrong": [
+            "are saving",
+            "has been saving",
+            "have been save"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-037",
+      "text": "There is a considerable difference between the two prices.",
+      "uses": [
+        "w:considerable:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:considerable:adjective",
+          "answer": "considerable",
+          "accepted": [],
+          "cue": "(quite large)",
+          "wrong": [
+            "tiny",
+            "similar",
+            "normal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-038",
+      "text": "House prices fell sharply in 2009.",
+      "uses": [
+        "c:fall-sharply"
+      ],
+      "blanks": [
+        {
+          "item": "c:fall-sharply",
+          "answer": "sharply",
+          "accepted": [
+            "dramatically",
+            "steeply",
+            "rapidly",
+            "significantly",
+            "suddenly",
+            "quickly"
+          ],
+          "cue": "(suddenly and by a lot)",
+          "wrong": [
+            "highly",
+            "strongly",
+            "largely"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-039",
+      "text": "Sales have been falling sharply since May.",
+      "grammar": "g:present-perfect-continuous",
+      "uses": [
+        "g:present-perfect-continuous",
+        "c:fall-sharply"
+      ],
+      "blanks": [
+        {
+          "item": "c:fall-sharply",
+          "answer": "sharply",
+          "accepted": [
+            "dramatically",
+            "steeply",
+            "rapidly",
+            "significantly",
+            "quickly"
+          ],
+          "cue": "(suddenly and by a lot)",
+          "wrong": [
+            "highly",
+            "strongly",
+            "largely"
+          ]
+        },
+        {
+          "item": "g:present-perfect-continuous",
+          "answer": "have been falling",
+          "accepted": [],
+          "cue": "(fall, -ing form)",
+          "wrong": [
+            "are falling",
+            "has been falling",
+            "have been fall"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-040",
+      "text": "Many students rely on their parents for money.",
+      "uses": [
+        "c:rely-on"
+      ],
+      "blanks": [
+        {
+          "item": "c:rely-on",
+          "answer": "on",
+          "accepted": [
+            "upon"
+          ],
+          "cue": "(preposition)",
+          "wrong": [
+            "in",
+            "of",
+            "to"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-041",
+      "text": "She has been relying on her savings since she lost her job.",
+      "grammar": "g:present-perfect-continuous",
+      "uses": [
+        "g:present-perfect-continuous",
+        "c:rely-on"
+      ],
+      "blanks": [
+        {
+          "item": "c:rely-on",
+          "answer": "on",
+          "accepted": [
+            "upon"
+          ],
+          "cue": "(preposition)",
+          "wrong": [
+            "in",
+            "of",
+            "to"
+          ]
+        },
+        {
+          "item": "g:present-perfect-continuous",
+          "answer": "has been relying",
+          "accepted": [],
+          "cue": "(rely, -ing form)",
+          "wrong": [
+            "is relying",
+            "have been relying",
+            "has been rely"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-042",
+      "text": "Our costs have been exceeding our income for months.",
+      "grammar": "g:present-perfect-continuous",
+      "uses": [
+        "g:present-perfect-continuous",
+        "w:income:noun",
+        "w:exceed:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:exceed:verb",
+          "answer": "exceeding",
+          "accepted": [],
+          "cue": "(be more than)",
+          "wrong": [
+            "adjusting",
+            "purchasing",
+            "declining"
+          ]
+        },
+        {
+          "item": "g:present-perfect-continuous",
+          "answer": "have been exceeding",
+          "accepted": [],
+          "cue": "(exceed, -ing form)",
+          "wrong": [
+            "are exceeding",
+            "has been exceeding",
+            "have been exceed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-043",
+      "text": "The price must not exceed 50 pounds.",
+      "uses": [
+        "w:exceed:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:exceed:verb",
+          "answer": "exceed",
+          "accepted": [],
+          "cue": "(be more than)",
+          "wrong": [
+            "adjust",
+            "purchase",
+            "decline"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-044",
+      "text": "Shops have been adjusting their prices every week.",
+      "grammar": "g:present-perfect-continuous",
+      "uses": [
+        "g:present-perfect-continuous",
+        "w:adjust:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:adjust:verb",
+          "answer": "adjusting",
+          "accepted": [],
+          "cue": "(change a little)",
+          "wrong": [
+            "exceeding",
+            "relying",
+            "wasting"
+          ]
+        },
+        {
+          "item": "g:present-perfect-continuous",
+          "answer": "have been adjusting",
+          "accepted": [],
+          "cue": "(adjust, -ing form)",
+          "wrong": [
+            "are adjusting",
+            "has been adjusting",
+            "have been adjust"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-045",
+      "text": "We adjusted our plans after the rent went up.",
+      "uses": [
+        "w:adjust:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:adjust:verb",
+          "answer": "adjusted",
+          "accepted": [],
+          "cue": "(changed a little)",
+          "wrong": [
+            "exceeded",
+            "declined",
+            "purchased"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-046",
+      "text": "More people have been purchasing used cars this year.",
+      "grammar": "g:present-perfect-continuous",
+      "uses": [
+        "g:present-perfect-continuous",
+        "w:purchase:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:purchase:verb",
+          "answer": "purchasing",
+          "accepted": [],
+          "cue": "(buy, formal)",
+          "wrong": [
+            "adjusting",
+            "exceeding",
+            "selling"
+          ]
+        },
+        {
+          "item": "g:present-perfect-continuous",
+          "answer": "have been purchasing",
+          "accepted": [],
+          "cue": "(purchase, -ing form)",
+          "wrong": [
+            "are been purchasing",
+            "has been purchasing",
+            "have been purchase"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-047",
+      "text": "They purchased their first home in 2019.",
+      "uses": [
+        "w:purchase:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:purchase:verb",
+          "answer": "purchased",
+          "accepted": [],
+          "cue": "(bought, formal)",
+          "wrong": [
+            "exceeded",
+            "declined",
+            "sold"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-048",
+      "text": "She has been looking for a job with sufficient pay.",
+      "grammar": "g:present-perfect-continuous",
+      "uses": [
+        "g:present-perfect-continuous",
+        "w:sufficient:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:sufficient:adjective",
+          "answer": "sufficient",
+          "accepted": [],
+          "cue": "(enough)",
+          "wrong": [
+            "similar",
+            "gradual",
+            "little"
+          ]
+        },
+        {
+          "item": "g:present-perfect-continuous",
+          "answer": "has been looking",
+          "accepted": [],
+          "cue": "(look, -ing form)",
+          "wrong": [
+            "has been look",
+            "have been looking",
+            "has being looking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-049",
+      "text": "We do not have sufficient money for a holiday.",
+      "uses": [
+        "w:sufficient:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:sufficient:adjective",
+          "answer": "sufficient",
+          "accepted": [],
+          "cue": "(enough)",
+          "wrong": [
+            "similar",
+            "gradual",
+            "expensive"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-050",
+      "text": "Rents have been rising since May; consequently, many students live with their parents.",
+      "grammar": "g:present-perfect-continuous",
+      "uses": [
+        "g:present-perfect-continuous",
+        "w:consequently:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:consequently:adverb",
+          "answer": "consequently",
+          "accepted": [],
+          "cue": "(because of this)",
+          "wrong": [
+            "however",
+            "for example",
+            "instead"
+          ]
+        },
+        {
+          "item": "g:present-perfect-continuous",
+          "answer": "have been rising",
+          "accepted": [],
+          "cue": "(rise, -ing form)",
+          "wrong": [
+            "are rising",
+            "has been rising",
+            "have been rise"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-051",
+      "text": "He lost his job. Consequently, he could not pay his mortgage.",
+      "uses": [
+        "w:mortgage:noun",
+        "w:consequently:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:consequently:adverb",
+          "answer": "Consequently",
+          "accepted": [],
+          "cue": "(because of this)",
+          "wrong": [
+            "However",
+            "For example",
+            "Instead"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-052",
+      "text": "Rents are relatively low outside the city.",
+      "uses": [
+        "c:relatively-low"
+      ],
+      "blanks": [
+        {
+          "item": "c:relatively-low",
+          "answer": "relatively",
+          "accepted": [
+            "comparatively",
+            "fairly",
+            "quite",
+            "rather",
+            "very",
+            "extremely",
+            "reasonably"
+          ],
+          "cue": "(compared with others)",
+          "wrong": [
+            "highly",
+            "strongly",
+            "deeply"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-053",
+      "text": "The price of rice is relatively low this year.",
+      "uses": [
+        "c:relatively-low"
+      ],
+      "blanks": [
+        {
+          "item": "c:relatively-low",
+          "answer": "relatively",
+          "accepted": [
+            "comparatively",
+            "fairly",
+            "quite",
+            "rather",
+            "very",
+            "extremely",
+            "reasonably"
+          ],
+          "cue": "(compared with others)",
+          "wrong": [
+            "highly",
+            "strongly",
+            "deeply"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-054",
+      "text": "They took out a mortgage to buy a small flat.",
+      "uses": [
+        "w:mortgage:noun",
+        "c:take-out-a-mortgage"
+      ],
+      "blanks": [
+        {
+          "item": "c:take-out-a-mortgage",
+          "answer": "took out",
+          "accepted": [
+            "got",
+            "arranged",
+            "obtained"
+          ],
+          "cue": "(arranged)",
+          "wrong": [
+            "made out",
+            "did",
+            "picked up"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-055",
+      "text": "She is too young to take out a mortgage.",
+      "uses": [
+        "w:mortgage:noun",
+        "c:take-out-a-mortgage"
+      ],
+      "blanks": [
+        {
+          "item": "c:take-out-a-mortgage",
+          "answer": "take out",
+          "accepted": [
+            "get",
+            "arrange",
+            "obtain"
+          ],
+          "cue": "(arrange)",
+          "wrong": [
+            "make out",
+            "do",
+            "pick up"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-056",
+      "text": "The shop has been making a substantial amount of money since 2020.",
+      "grammar": "g:present-perfect-continuous",
+      "uses": [
+        "g:present-perfect-continuous",
+        "w:substantial:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:substantial:adjective",
+          "answer": "substantial",
+          "accepted": [],
+          "cue": "(large)",
+          "wrong": [
+            "tiny",
+            "similar",
+            "normal"
+          ]
+        },
+        {
+          "item": "g:present-perfect-continuous",
+          "answer": "has been making",
+          "accepted": [],
+          "cue": "(make, -ing form)",
+          "wrong": [
+            "is making",
+            "have been making",
+            "has been make"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-057",
+      "text": "We made a substantial change to our plans.",
+      "uses": [
+        "w:substantial:adjective"
+      ],
+      "blanks": [
+        {
+          "item": "w:substantial:adjective",
+          "answer": "substantial",
+          "accepted": [],
+          "cue": "(large)",
+          "wrong": [
+            "tiny",
+            "similar",
+            "gradual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-058",
+      "text": "The cost of energy has been soaring since last winter.",
+      "grammar": "g:present-perfect-continuous",
+      "uses": [
+        "g:present-perfect-continuous",
+        "w:soar:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:soar:verb",
+          "answer": "soaring",
+          "accepted": [],
+          "cue": "(rise very quickly)",
+          "wrong": [
+            "declining",
+            "fluctuating",
+            "falling"
+          ]
+        },
+        {
+          "item": "g:present-perfect-continuous",
+          "answer": "has been soaring",
+          "accepted": [],
+          "cue": "(soar, -ing form)",
+          "wrong": [
+            "is soaring",
+            "have been soaring",
+            "has been soar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-059",
+      "text": "House prices soared after the new station opened.",
+      "uses": [
+        "w:soar:verb"
+      ],
+      "blanks": [
+        {
+          "item": "w:soar:verb",
+          "answer": "soared",
+          "accepted": [],
+          "cue": "(rose very quickly)",
+          "wrong": [
+            "declined",
+            "fluctuated",
+            "fell"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-060",
+      "text": "Farmers have been receiving subsidies since the 1960s.",
+      "grammar": "g:present-perfect-continuous",
+      "uses": [
+        "g:present-perfect-continuous",
+        "w:subsidy:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:subsidy:noun",
+          "answer": "subsidies",
+          "accepted": [],
+          "cue": "(money from the government)",
+          "wrong": [
+            "mortgages",
+            "consumers",
+            "households"
+          ]
+        },
+        {
+          "item": "g:present-perfect-continuous",
+          "answer": "have been receiving",
+          "accepted": [],
+          "cue": "(receive, -ing form)",
+          "wrong": [
+            "are receiving",
+            "has been receiving",
+            "have been receive"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-061",
+      "text": "The government pays a subsidy to keep bus tickets cheap.",
+      "uses": [
+        "w:subsidy:noun"
+      ],
+      "blanks": [
+        {
+          "item": "w:subsidy:noun",
+          "answer": "subsidy",
+          "accepted": [],
+          "cue": "(money from the government)",
+          "wrong": [
+            "mortgage",
+            "consumer",
+            "household"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-062",
+      "text": "Rents have been soaring since May. Meanwhile, pay has stayed the same.",
+      "grammar": "g:present-perfect-continuous",
+      "uses": [
+        "g:present-perfect-continuous",
+        "w:soar:verb",
+        "w:meanwhile:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:meanwhile:adverb",
+          "answer": "Meanwhile",
+          "accepted": [],
+          "cue": "(at the same time)",
+          "wrong": [
+            "Consequently",
+            "For example",
+            "Finally"
+          ]
+        },
+        {
+          "item": "g:present-perfect-continuous",
+          "answer": "have been soaring",
+          "accepted": [],
+          "cue": "(soar, -ing form)",
+          "wrong": [
+            "are soaring",
+            "has been soaring",
+            "have been soar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-063",
+      "text": "He cooked dinner. Meanwhile, she paid the bills.",
+      "uses": [
+        "w:meanwhile:adverb"
+      ],
+      "blanks": [
+        {
+          "item": "w:meanwhile:adverb",
+          "answer": "Meanwhile",
+          "accepted": [],
+          "cue": "(at the same time)",
+          "wrong": [
+            "Consequently",
+            "For example",
+            "However"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-064",
+      "text": "They have been working two jobs to make ends meet.",
+      "grammar": "g:present-perfect-continuous",
+      "uses": [
+        "g:present-perfect-continuous",
+        "w:make-ends-meet:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:make-ends-meet:phrase",
+          "answer": "make ends meet",
+          "accepted": [],
+          "cue": "(have just enough money)",
+          "wrong": [
+            "break the ice",
+            "save face",
+            "hit it off"
+          ]
+        },
+        {
+          "item": "g:present-perfect-continuous",
+          "answer": "have been working",
+          "accepted": [],
+          "cue": "(work, -ing form)",
+          "wrong": [
+            "are working",
+            "has been working",
+            "have been work"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-065",
+      "text": "It is hard to make ends meet on one income.",
+      "uses": [
+        "w:income:noun",
+        "w:make-ends-meet:phrase"
+      ],
+      "blanks": [
+        {
+          "item": "w:make-ends-meet:phrase",
+          "answer": "make ends meet",
+          "accepted": [],
+          "cue": "(have just enough money)",
+          "wrong": [
+            "break the ice",
+            "save face",
+            "hit it off"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-066",
+      "text": "A regular job gives you financial stability.",
+      "uses": [
+        "c:financial-stability"
+      ],
+      "blanks": [
+        {
+          "item": "c:financial-stability",
+          "answer": "financial",
+          "accepted": [
+            "economic"
+          ],
+          "cue": "(about money)",
+          "wrong": [
+            "money",
+            "rich",
+            "pricey"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s:b2-cost-of-living-067",
+      "text": "We have been working hard for financial stability.",
+      "grammar": "g:present-perfect-continuous",
+      "uses": [
+        "g:present-perfect-continuous",
+        "c:financial-stability"
+      ],
+      "blanks": [
+        {
+          "item": "c:financial-stability",
+          "answer": "financial",
+          "accepted": [
+            "economic"
+          ],
+          "cue": "(about money)",
+          "wrong": [
+            "money",
+            "rich",
+            "pricey"
+          ]
+        },
+        {
+          "item": "g:present-perfect-continuous",
+          "answer": "have been working",
+          "accepted": [],
+          "cue": "(work, -ing form)",
+          "wrong": [
+            "are working",
+            "has been working",
+            "have been work"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+node_modules
+dist
+dist-preview
+*.local
+*.log
+.DS_Store
+# Built from content/units by `npm run content`
+public/content/
+# Your PDFs and lists taken from them: never committed
+private/
+*.pdf
+test-results
+playwright-report
