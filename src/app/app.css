@@ -21,6 +21,15 @@
 @media (max-width: 719px) { .ui-main > .ui-stack { gap: var(--space-3); } }
 .ed-boot { min-height: 100dvh; display: grid; align-content: center; padding: 24px; max-width: 480px; margin: 0 auto; }
 
+/* Sign-in */
+.ed-door { min-height: 100dvh; display: flex; flex-direction: column; max-width: 480px; margin: 0 auto; padding: max(54px, env(safe-area-inset-top)) 16px max(24px, env(safe-area-inset-bottom)); }
+.ed-door > div { flex: 1; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; padding: 0 8px; }
+.ed-door h1 { margin-top: 22px; font-size: 34px; line-height: 38px; letter-spacing: -0.045em; } .ed-door[data-big='true'] h1 { font-size: 46px; line-height: 48px; }
+.ed-door div > p { margin-top: 12px; font: 400 18px/26px var(--font-sans); color: var(--text-soft); max-width: 320px; }
+.ed-door footer { display: grid; gap: 12px; text-align: center; } .ed-door-lock { display: grid; place-items: center; width: 64px; height: 64px; border-radius: 20px; background: var(--surface); border: 1px solid var(--border); }
+@media (min-width: 720px) { .ed-door { justify-content: center; } .ed-door > div { flex: none; margin-bottom: 48px; } }
+.ed-account .ui-row { min-width: 0; } .ed-account .ui-row b { overflow-wrap: anywhere; }
+
 /* Shared bits */
 .ed-chip { display: inline-flex; align-items: center; gap: 4px; padding: 3px 9px; border-radius: 99px; font: 600 12px/18px var(--font-sans); white-space: nowrap; color: var(--on-accent); }
 .ed-chip[data-stage='0'] { background: var(--ed-new); color: var(--text-soft); }

@@ -4,8 +4,9 @@ import { nameOf, kindOf } from '../domain/model';
 import { coverage, examPace, placementBlocks, xpOn } from '../domain/progress';
 import { addDays, studyDate } from '../domain/time';
 import { levelsFor, pathUnits } from '../domain/content';
-import { Badge, BarChart, Button, Card, EmptyState, Grid, Icon, Meter, PageHeader, StageLegend, Stat, Tile } from '../ui';
+import { Badge, Banner, BarChart, Button, Card, EmptyState, Grid, Icon, Meter, PageHeader, StageLegend, Stat, Tile } from '../ui';
 import { ButtonTo, COVERAGE_LABELS, CoverageBar, KIND_PLURALS, KINDS, plural, TopicArt } from '../app/pieces';
+import { useAccount, useSync } from '../app/account';
 import { useApp, useStudy } from '../app/study';
 
 const greeting = (h: number) => (h >= 5 && h < 12 ? 'Good morning' : h >= 12 && h < 18 ? 'Good afternoon' : 'Good evening');
@@ -19,6 +20,8 @@ export function Home() {
   const { content, store } = useApp();
   const s = useStudy();
   const go = useNavigate();
+  const account = useAccount();
+  const expired = useSync()?.status === 'signin';
   const items = pathUnits(content, s.settings.band).flatMap(unitItems);
   const cover = coverage(items, s.cards);
   const levels = listLevels(levelsFor(s.settings.band));
@@ -38,6 +41,8 @@ export function Home() {
     <PageHeader title={greeting(new Date(s.now).getHours())} note={note}>
       {s.streak > 0 && <Badge tone="warning" icon="flame">{plural(s.streak, 'day')}</Badge>}
     </PageHeader>
+
+    {account && expired && <Banner tone="warning" title="Sign in to sync" action={<Button onClick={account.signIn}>Sign in</Button>}>Your progress is still saved on this device.</Banner>}
 
     {/* With a single group of units, four right answers would skip the whole path, so the check is only in Settings. */}
     {!started && s.settings.placement === 'open' && placementBlocks(content, s.settings.band).length > 1 && (

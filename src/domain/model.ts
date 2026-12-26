@@ -135,4 +135,6 @@ export interface SettingsRow {
 export const DEFAULT_SETTINGS: SettingsRow = {
   id: 'me', band: 6.5, examDate: null, pace: 10, dailyGoal: 20, accent: 'british', placement: 'open', bestMatch: null, updatedAt: 0,
 };
-export type SyncedTable = 'cards' | 'lessons' | 'answers' | 'activity' | 'freezes' | 'settings';
+/** The tables kept on every device, and what a row in each holds. */
+export interface RowOf { cards: Card; lessons: LessonRow; answers: AnswerRow; activity: ActivityRow; freezes: FreezeRow; settings: SettingsRow }
+export type SyncedTable = keyof RowOf;

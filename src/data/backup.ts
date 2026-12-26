@@ -1,6 +1,6 @@
 // Export all progress to one JSON file, and restore it. A file with any bad part changes nothing.
 import { z } from 'zod';
-import { PROGRESS_TABLES, progressTables, type DojoDb } from './db';
+import { localRow, markAll, PROGRESS_TABLES, progressTables, type DojoDb } from './db';
 
 const n = z.number().finite();
 const int = z.number().int().min(0);
@@ -53,10 +53,14 @@ export function readBackup(text: string): BackupFile {
 }
 
 export async function restoreBackup(db: DojoDb, backup: BackupFile): Promise<void> {
-  await db.transaction('rw', progressTables(db), async () => {
+  await db.transaction('rw', [...progressTables(db), db.local, db.outbox], async () => {
     for (const t of PROGRESS_TABLES) {
       await db.table(t).clear();
       await db.table(t).bulkAdd(backup.tables[t]);
     }
+    // The next sync puts this on the server in place of what is there.
+    await db.outbox.clear();
+    await markAll(db);
+    await db.local.put({ ...(await localRow(db)), restored: true });
   });
 }
