@@ -22,4 +22,7 @@ const apply = registerSW({
 // Asks the browser not to clear progress when the phone runs low on space.
 navigator.storage?.persist?.().catch(() => {});
 
-createRoot(document.getElementById('root')!).render(<App router={router} load={load} openDb={openDb} />);
+const root = createRoot(document.getElementById('root')!);
+// Without a Supabase address in the settings (npm run dev, for one) there is no sign-in, and progress stays on this device.
+if (import.meta.env.VITE_SUPABASE_URL) void import('./app/Gate').then(({ Gate }) => root.render(<Gate router={router} load={load} />));
+else root.render(<App router={router} load={load} openDb={openDb} />);

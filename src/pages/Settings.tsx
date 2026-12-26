@@ -6,6 +6,7 @@ import { examPace } from '../domain/progress';
 import { studyDate } from '../domain/time';
 import { AppearanceSettings, Button, Card, Dialog, Grid, ListRow, PageHeader, Stepper, toast } from '../ui';
 import { ButtonTo, plural, showDate } from '../app/pieces';
+import { useAccount, useSync } from '../app/account';
 import { useApp, useStudy } from '../app/study';
 
 const PACES = [5, 6, 8, 10, 12, 15, 20, 25, 30];
@@ -40,6 +41,7 @@ export function Settings() {
         </div>
       </Card>
       <Card title="Appearance"><AppearanceSettings /></Card>
+      <AccountCard now={s.now} />
       {/* The trial page runs in a frame that blocks downloads. */}
       {!import.meta.env.VITE_TRIAL && <Backup />}
     </Grid>
@@ -51,8 +53,27 @@ const Pick = ({ label, value, options, onChange }: { label: string; value: strin
   <select aria-label={label} value={value} onChange={(e) => onChange(e.target.value)}>{options.map(([v, t]) => <option key={v} value={v}>{t}</option>)}</select>
 );
 
+function AccountCard({ now }: { now: number }) {
+  const account = useAccount();
+  const sync = useSync();
+  if (!account || !sync) return null;
+  const minutes = sync.at === null ? 0 : Math.max(0, Math.floor((now - sync.at) / 60_000));
+  const ago = minutes < 1 ? 'just now' : minutes < 60 ? `${plural(minutes, 'minute')} ago` : minutes < 1440 ? `${plural(Math.floor(minutes / 60), 'hour')} ago` : `${plural(Math.floor(minutes / 1440), 'day')} ago`;
+  const note = { syncing: 'Syncing', synced: `Synced ${ago}`, waiting: `Can't sync right now. Last synced ${ago}`, signin: 'Sign in again to sync. Your progress is safe here.' }[sync.status];
+  return (
+    <Card title="Account">
+      <div className="ui-list ed-rows ed-account">
+        <Row title={account.email} note={note}>
+          {sync.status === 'signin' ? <Button onClick={account.signIn}>Sign in</Button> : <Button variant="secondary" onClick={account.signOut}>Sign out</Button>}
+        </Row>
+      </div>
+    </Card>
+  );
+}
+
 function Backup() {
   const { store } = useApp();
+  const synced = !!useAccount();
   const input = useRef<HTMLInputElement>(null);
   const [found, setFound] = useState<BackupFile | null>(null);
   const [error, setError] = useState('');
@@ -88,7 +109,7 @@ function Backup() {
     setFound(null);
   }
   return (
-    <Card title="Backup" note="Your progress is saved on this device only. Keep a copy.">
+    <Card title="Backup" note={synced ? 'Your progress is on all your devices. A copy in a file is extra safety.' : 'Your progress is saved on this device only. Keep a copy.'}>
       <div className="ed-pair">
         <Button variant="secondary" size="lg" icon="download" onClick={() => void save()}>Export</Button>
         <Button variant="secondary" size="lg" icon="upload" onClick={() => input.current?.click()}>Restore</Button>
@@ -96,7 +117,7 @@ function Backup() {
       <input ref={input} type="file" accept="application/json,.json" hidden aria-label="Backup file" onChange={(e) => void open(e.target.files?.[0])} />
       {error && <p className="ed-error" role="alert">{error}</p>}
       <Dialog open={!!found} onClose={() => setFound(null)} title="Replace your progress?" footer={<><Button variant="secondary" onClick={() => setFound(null)}>Cancel</Button><Button variant="danger" onClick={() => void restore()}>Replace</Button></>}>
-        {found && <p>This backup is from {showDate(found.exportedAt.slice(0, 10))} and holds {plural(new Set(found.tables.cards.map((c) => c.itemId)).size, 'item')} and {plural(found.tables.lessons.length, 'finished lesson')}. It replaces everything saved on this device.</p>}
+        {found && <p>This backup is from {showDate(found.exportedAt.slice(0, 10))} and holds {plural(new Set(found.tables.cards.map((c) => c.itemId)).size, 'item')} and {plural(found.tables.lessons.length, 'finished lesson')}. It replaces everything saved on {synced ? 'all your devices' : 'this device'}.</p>}
       </Dialog>
     </Card>
   );
