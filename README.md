@@ -3,7 +3,7 @@
 A phone-first app for memorizing IELTS vocabulary, collocations and grammar a little every day. Every item climbs from
 New to Mastered by its own review schedule. Personal project for a few invited people.
 
-The published app asks for a Google sign-in and lets in only the emails on a list kept in Supabase. Each account has its own
+The published app asks for an email and password and lets in only the emails on a list kept in Supabase. Each account has its own
 progress. It is saved on the device first, so studying works offline, and syncs between that account's devices.
 
 ## Set up
@@ -60,9 +60,11 @@ To set up a new Supabase project:
 1. Run `supabase/migrations/0001_sign_in_and_sync.sql` in its SQL editor.
 2. Add each person there, never in this repository: `insert into public.ed_allowed_emails (email) values ('you@example.com');`
    Deleting an email shuts that person out at once.
-3. In Google Cloud, create an OAuth client of type "Web application" with the return address Supabase shows under
-   Authentication > Sign In / Providers > Google. Put its id and secret there and turn Google on.
-4. Under Authentication > URL Configuration, set the Site URL to the app's address, and add it to the Redirect URLs.
+3. Make each account under Authentication > Users > Add user, with "Auto Confirm User" on. The app has no sign-up and no
+   "forgot password": Supabase's own mail service only writes to members of the Supabase organization. New passwords are
+   set in Supabase too.
+4. Keep "Confirm email" on under Authentication > Sign In / Providers > Email. Without it, someone could register a listed
+   email that has no account yet.
 5. Put the address and the publishable key in `.env.production`.
 
 When two devices changed the same record, `src/domain/merge.ts` decides. Restoring a backup replaces the progress on all of

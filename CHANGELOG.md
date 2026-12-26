@@ -1,7 +1,7 @@
 # Changelog
 
 ## Unreleased
-- Google sign-in for the accounts on a private list, and a page that turns others away.
+- Sign-in with email and password for the accounts on a private list, and a page that turns others away.
 - Progress syncs between a person's devices, and each account keeps its own. Studying still works offline.
 - All screens: Home, Learn, Review, Settings, and cards for words, collocations and grammar.
 - Lessons, daily reviews with an optional rating, the placement check, and a summary after each.

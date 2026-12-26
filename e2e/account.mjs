@@ -12,9 +12,9 @@ const SHOTS = process.env.SHOTS;
 if (SHOTS) mkdirSync(SHOTS, { recursive: true });
 
 // ---- the stand-in ----
-const allowed = new Set(['ann@example.com', 'ben@example.com', 'eve@example.com']);
+const people = ['ann@example.com', 'ben@example.com', 'eve@example.com'], allowed = new Set(people);
 const saved = new Map(); // user id -> { generation, seq, rows }
-let nextUser = 'ann@example.com', down = false, expired = false;
+let down = false, expired = false;
 const b64 = (o) => Buffer.from(JSON.stringify(o)).toString('base64url');
 const session = (email) => {
   const exp = Math.floor(Date.now() / 1000) + 3600, user = { id: `id-${email.split('@')[0]}`, aud: 'authenticated', email, app_metadata: {}, user_metadata: {}, created_at: '2027-01-01' };
@@ -26,14 +26,9 @@ const api = createServer(async (req, res) => {
   if (req.method === 'OPTIONS') return send(200);
   let text = ''; for await (const c of req) text += c;
   const body = text ? JSON.parse(text) : {};
-  if (url.pathname === '/auth/v1/authorize') {
-    assert.equal(url.searchParams.get('provider'), 'google'); assert(url.searchParams.get('code_challenge'), 'signs in with PKCE');
-    const to = new URL(url.searchParams.get('redirect_to'));
-    if (nextUser === 'stranger@example.com') { to.searchParams.set('error', 'server_error'); to.searchParams.set('error_description', 'Database error saving new user'); } else to.searchParams.set('code', nextUser);
-    res.writeHead(302, { location: to.href }); return res.end();
-  }
   if (down) return send(503, { message: 'down' });
-  if (url.pathname === '/auth/v1/token') return expired ? send(400, { error_code: 'refresh_token_not_found', msg: 'gone' }) : send(200, session(body.auth_code ?? body.refresh_token));
+  if (url.searchParams.get('grant_type') === 'password') return body.password === 'right' && people.includes(body.email) ? send(200, session(body.email)) : send(400, { error_code: 'invalid_credentials', msg: 'Invalid login credentials' });
+  if (url.pathname === '/auth/v1/token') return expired ? send(400, { error_code: 'refresh_token_not_found', msg: 'gone' }) : send(200, session(body.refresh_token));
   if (url.pathname === '/auth/v1/logout') { assert.equal(url.searchParams.get('scope'), 'local'); return send(204); }
   const token = (req.headers.authorization ?? '').split('.')[1];
   let who; try { who = JSON.parse(Buffer.from(token, 'base64url').toString()); } catch { return send(401, { code: '42501', message: 'permission denied' }); }
@@ -67,7 +62,7 @@ async function open(size = { width: 390, height: 844 }) {
 }
 const shot = async (page, name) => { if (SHOTS) { await page.waitForTimeout(300); await page.screenshot({ path: `${SHOTS}/${name}.png` }); } };
 const button = (page, name) => page.getByRole('button', { name, exact: true });
-const signIn = async (page, email) => { nextUser = email; await button(page, 'Continue with Google').or(button(page, 'Use another account')).or(button(page, 'Sign in')).first().click(); };
+const signIn = async (page, email, password = 'right') => { await page.getByLabel('Email').fill(email); await page.getByLabel('Password').fill(password); await page.keyboard.press('Enter'); };
 const settings = async (page) => { await page.goto(`${URL_}settings`); await page.getByRole('heading', { name: 'Settings' }).waitFor(); };
 const pace = async (page) => page.getByLabel('New items a day').inputValue();
 const until = async (what, f) => { for (let i = 0; i < 60; i++) { if (await f()) return; await new Promise((r) => setTimeout(r, 100)); } throw new Error(`Never happened: ${what}`); };
@@ -79,19 +74,20 @@ try {
 
   step = 'nothing opens before signing in';
   const phone = await open();
-  await phone.page.goto(`${URL_}settings`); await button(phone.page, 'Continue with Google').waitFor();
+  await phone.page.goto(`${URL_}settings`); await button(phone.page, 'Sign in').waitFor();
   assert.equal(await phone.page.locator('.ui-nav').count(), 0); await shot(phone.page, '60-sign-in');
 
-  step = 'accounts that are not on the list';
-  await signIn(phone.page, 'stranger@example.com'); await phone.page.getByText('This app is private').waitFor(); await shot(phone.page, '61-private');
-  assert.equal(new URL(phone.page.url()).search, '', 'the address is tidied');
+  step = 'accounts that cannot get in';
+  await signIn(phone.page, 'ann@example.com', 'wrong'); await phone.page.getByText('Wrong email or password').waitFor(); await shot(phone.page, '61-wrong');
+  await signIn(phone.page, 'stranger@example.com'); await phone.page.getByText('Wrong email or password').waitFor();
+  down = true; await signIn(phone.page, 'ann@example.com'); await phone.page.getByText('Could not sign in').waitFor(); down = false;
   allowed.delete('eve@example.com');
-  await signIn(phone.page, 'eve@example.com'); await phone.page.getByText('This app is private').waitFor();
+  await signIn(phone.page, 'eve@example.com'); await phone.page.getByText('This app is private').waitFor(); await shot(phone.page, '61-private');
   assert.deepEqual(await phone.page.evaluate(() => Object.keys(localStorage).filter((k) => /auth$|owner/.test(k))), [], 'signed out again');
+  await button(phone.page, 'Use another account').click();
 
   step = 'signing in';
-  await signIn(phone.page, 'ann@example.com'); await phone.page.getByText('Already know some of this?').waitFor();
-  assert.equal(new URL(phone.page.url()).search, '');
+  await signIn(phone.page, 'ann@example.com'); await phone.page.getByRole('heading', { name: 'Settings' }).waitFor(); await phone.page.goto(URL_); await phone.page.getByText('Already know some of this?').waitFor();
   await settings(phone.page); await phone.page.getByText('ann@example.com').waitFor(); await phone.page.getByText('Synced just now').waitFor(); await shot(phone.page, '62-settings');
 
   step = 'a change reaches another device by itself';
@@ -115,6 +111,8 @@ try {
   step = 'an expired sign-in only pauses sync';
   await phone.page.evaluate(() => { const s = JSON.parse(localStorage['english-dojo-auth']); s.expires_at = 1; localStorage['english-dojo-auth'] = JSON.stringify(s); });
   expired = true; await phone.page.goto(URL_); await phone.page.getByText('Sign in to sync').waitFor(); await phone.page.getByText('Next lesson').waitFor(); await shot(phone.page, '66-expired');
+  await button(phone.page, 'Sign in').click(); await shot(phone.page, '67-again'); await button(phone.page, 'Not now').click(); await phone.page.getByText('Next lesson').waitFor(); await phone.page.getByText('Sign in to sync').waitFor();
+  await button(phone.page, 'Sign in').click(); assert.equal(await phone.page.getByLabel('Email').inputValue(), 'ann@example.com');
   expired = false; await signIn(phone.page, 'ann@example.com'); await phone.page.getByText('Next lesson').waitFor(); await syncs(phone.page);
 
   step = 'a second person on the same device';
@@ -125,7 +123,7 @@ try {
 
   step = 'removed from the list';
   allowed.delete('ann@example.com'); await phone.page.goto(URL_); await phone.page.getByText('This app is private').waitFor();
-  await phone.page.reload(); await button(phone.page, 'Continue with Google').waitFor();
+  await phone.page.reload(); await button(phone.page, 'Sign in').waitFor();
 
   step = 'names';
   const keys = await phone.page.evaluate(async () => [...await caches.keys(), ...Object.keys(localStorage), ...(await indexedDB.databases()).map((d) => d.name)].filter((k) => !k.startsWith('english-dojo') && k !== '__dbnames'));
